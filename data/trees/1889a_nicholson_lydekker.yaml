@@ -1,0 +1,408 @@
+taxonomies:
+- taxon: animalia
+  citedAs: Animal Kingdom
+  editorial:
+    inferred: [taxon]
+  rank: Kingdom
+  pages: 87
+  children:
+  - taxon: invertebrata
+    citedAs: Invertebrate Animals
+    rank: null
+    editorial:
+      inferred: [taxon]
+    pages: 87
+    - taxon: protozoa
+      rank: Sub-Kingdom
+      pages: 87
+    - taxon: porifera
+      rank: Sub-Kingdom
+      pages: 87
+    - taxon: coelenterata
+      rank: Sub-Kingdom
+      pages: 88
+    - taxon: echinodermata
+      rank: Sub-Kingdom
+      pages: 89
+      children:
+      - taxon: echinozoa
+        rank: Division
+        pages: 89
+        children:
+        - taxon: echinoidea
+          rank: Class
+          pages: 89
+          children:
+          - taxon: palechinoidea
+            extinct: true
+            pages: 89
+          - taxon: euechinoidea
+            pages: 89
+        - taxon: asteroidea
+          rank: Class
+          pages: 89
+          children:
+          - taxon: encrinasteriae
+            extinct: true
+            pages: 89
+          - taxon: asteriae verae
+            pages: 89
+        - taxon: ophiuroidea
+          rank: Class
+          pages: 89
+          children:
+          - taxon: euryalida
+            pages: 89
+          - taxon: ophiurida
+            pages: 89
+        - taxon: holothuroidea
+          rank: Class
+          pages: 89
+      - taxon: pelmatozoa
+        rank: Division
+        pages: 89
+        children:
+        - taxon: crinoidea
+          rank: Class
+          pages: 89
+          children:
+          - taxon: palaeocrinoidea
+            extinct: true
+            pages: 89
+          - taxon: neocrinoidea
+            pages: 89
+        - taxon: cystoidea
+          rank: Class
+          exctinct: true
+          pages:
+          - 89
+          - [447, 452]
+          children:
+          - taxon: aporitidae
+            rank: Order
+            pages:
+            - 89
+            - 452
+            children:
+            - taxon: agelacrinidae
+              questionable: true
+              rank: Family
+              pages:
+              - [452, 453]
+          - taxon: diploporitidae
+            pages: 89
+          - taxon: rhombiferi
+            pages: 89
+        - taxon: blastoidia
+          rank: Class
+          extinct: true
+          children:
+          - taxon: regulares
+            pages: 89
+          - taxon: irregulares
+            pages: 89
+
+- taxon: animals
+  rank: Kingdom
+  pages: 87
+  children:
+  - taxon: invertebrate animals
+    pages: 87
+    - taxon: protozoa
+      rank: Sub-Kingdom
+      pages: 87
+    - taxon: porifera
+      rank: Sub-Kingdom
+      pages: 87
+    - taxon: coelenterata
+      rank: Sub-Kingdom
+      pages: 88
+    - taxon: echinodermata
+      rank: Sub-Kingdom
+      pages: 89
+      children:
+      - taxon: pelmatozoa
+        rank: Division
+        pages: 89
+        children:
+        - taxon: crinoidea
+          rank: Class
+          pages: 89
+          children:
+          - taxon: coadunata
+            rank: Order
+            citedAs: Order I. Coadunata
+            pages: 445
+            diagnosis: |
+              Crinoids in which the interradials, where present, are
+              incorporated into the calyx, the latter generally also
+              including the higher radials, which are immovably united by
+              suture ; while an anal system is well developed.  The mouth
+              and ambulacra are subtegminal, the centre of the vault being
+              occupied by five oral plates, and the arms are usually biserial.
+            children:
+            - taxon: camerata
+              rank: Suborder
+              citedAs: Sub-order I. Camerata
+              pages: 445
+              synonyms: null
+              diagnosis: null
+              notes: |
+                Family list on one row prefaced by "Families — " rather than
+                each being written with its rank individually.
+              children:
+              - taxon: Actinocrinidae
+                rank: Family
+                pages: 445
+                synonyms: null
+                diagnosis: null
+              - taxon: Rhodocrinidae
+                rank: Family
+                pages: 445
+                synonyms: null
+                diagnosis: null
+              - taxon: Reteocrinidae
+                rank: Family
+                pages: 445
+                synonyms: null
+                diagnosis: null
+              - taxon: Glyptocrinidae
+                rank: Family
+                pages: 445
+                synonyms: null
+                diagnosis: null
+              - taxon: Melocrinidae
+                rank: Family
+                pages: 445
+                synonyms: null
+                diagnosis: null
+              - taxon: Platycrinidae
+                rank: Family
+                pages: 445
+                synonyms: null
+                diagnosis: null
+              - taxon: Hexacrinidae
+                rank: Family
+                pages: 445
+                synonyms: null
+                diagnosis: null
+              - taxon: Barrandeocrinidae
+                rank: Family
+                pages: 445
+                synonyms: null
+                diagnosis: null
+              - taxon: Calyptocrinidae
+                rank: Family
+                pages: 445
+                synonyms: null
+                diagnosis: null
+            - taxon: reticulata
+              rank: Suborder
+              citedAs: Sub-order II. Reticulata
+              pages: 445
+              synonyms: null
+              diagnosis: null
+              children:
+              - taxon: Crotalocrinidae
+                rank: Family
+                citedAs: Family — Crotalocrinidae
+                pages: 445
+                synonyms: null
+                diagnosis: null
+          - taxon: inadunata
+            rank: Order
+            citedAs: Order II. Inadunata
+            pages: 445
+            synonyms: null
+            diagnosis: |
+              Crinoids in which the arms are free from the first radials.
+              The calyx generally has an anal side, and frequently a dicyclic
+              base. Interradials may or may not be present. The mouth may be
+              concealed beneath an oral pyramid, or in the centre of a plated
+              disc with open ambulacra.
+            synonyms: null
+            children:
+            - taxon: larviformia
+              rank: Suborder
+              citedAs: Sub-order I. Larviformia
+              pages: 445
+              synonyms: null
+              diagnosis: |
+                Interradial and anal plates rarely present.
+                Base monocyclic: arms uniserial. Ambulacra closed,
+                and mouth concealed by an oral pyramid.
+              notes: |
+                Family list on one row prefaced by "Families — " rather than
+                each being written with its rank individually.
+              children:
+              - taxon: haplocrinidae
+                rank: Family
+                pages: 446
+                diagnosis: null
+                synonyms: null
+              - taxon: symbathocrinidae
+                rank: Family
+                pages: 446
+                diagnosis: null
+                synonyms: null
+              - taxon: cupressocrinidae
+                rank: Family
+                pages: 446
+                diagnosis: null
+                synonyms: null
+              - taxon: gasterocomidae
+                rank: Family
+                pages: 446
+                diagnosis: null
+                synonyms: null
+            - taxon: fistulata
+              rank: Suborder
+              citedAs: Sub-order II. Fistulata
+              pages: 446
+              synonyms: null
+              diagnosis: |
+                Interradial and anal plates generally well developed.
+                Base usually dicyclic, and arms often biserial. Oral plates
+                generally reduced, and the calyx covered by a plated perisome
+                which often bears open ambulacra. The posterior interradius may
+                be greatly developed to form the ventral sac or anal proboscis.
+              notes: |
+                Family list on one row prefaced by "Families — " rather than
+                each being written with its rank individually.
+              children:
+              - taxon: hybocrinidae
+                rank: Family
+                pages: 446
+                diagnosis: null
+                synonyms: null
+              - taxon: hetercinidae
+                rank: Family
+                pages: 446
+                diagnosis: null
+                synonyms: null
+              - taxon: anomalocrinidae
+                rank: Family
+                pages: 446
+                diagnosis: null
+                synonyms: null
+              - taxon: belemnocrinidae
+                rank: Family
+                pages: 446
+                diagnosis: null
+                synonyms: null
+              - taxon: cyathocrinidae
+                rank: Family
+                pages: 446
+                diagnosis: null
+                synonyms: null
+              - taxon: poteriocrinidae
+                rank: Family
+                pages: 446
+                diagnosis: null
+                synonyms: null
+              - taxon: encrinidae
+                rank: Family
+                pages: 446
+                diagnosis: null
+                synonyms: null
+              - taxon: astylocrinidae
+                rank: Family
+                pages: 446
+                diagnosis: null
+                synonyms: null
+              - taxon: catillocrinidae
+                rank: Family
+                pages: 446
+                diagnosis: null
+                synonyms: null
+              - taxon: calceocrinidae
+                rank: Family
+                pages: 446
+                diagnosis: null
+                synonyms: null
+          - taxon: articulata
+            rank: Order
+            citedAs: Order III. Articulata
+            pages: 446
+            synonyms: null
+            diagnosis: |
+              Crinoids in which the higher radials are more or less movably
+              articulated on one another, though often united laterally by
+              the plated perisome of the disc. The ambulacra are generally
+              open and the mouth exposed, though often surrounded by oral
+              plates. Interradial and anal plates rarely present: arms
+              uniserial.
+            children:
+            - taxon: impinnata
+              rank: Suborder
+              citedAs: Sub-order I. Impinnata
+              pages: 446
+              synonyms: null
+              diagnosis: null
+              children:
+              - taxon: ichthyocrinidae
+                rank: Family
+                citedAs: Family — Ichthyocrinidae
+                pages: 446
+                synonyms: null
+                diagnosis: null
+            - taxon: pinnata
+              rank: Suborder
+              citedAs: Sub-order II. Pinnata
+              pages: 446
+              synonyms: null
+              diagnosis: null
+              notes: |
+                Family list on one row prefaced by "Families — " rather than
+                each being written with its rank individually.
+              children:
+              - taxon: pentacrinidae
+                rank: Family
+                pages: 446
+                synonyms: null
+                diagnosis: null
+              - taxon: comatulidae
+                rank: Family
+                pages: 446
+                synonyms: null
+                diagnosis: null
+              - taxon: apiocrinidae
+                rank: Family
+                pages: 446
+                synonyms: null
+                diagnosis: null
+              - taxon: bourgueticrinidae
+                rank: Family
+                pages: 446
+                synonyms: null
+                diagnosis: null
+              - taxon: eugeniacrinidae
+                rank: Family
+                pages: 446
+                synonyms: null
+                diagnosis: null
+              - taxon: holopidae
+                rank: Family
+                pages: 446
+                synonyms: null
+                diagnosis: null
+              - taxon: marsupitidae
+                rank: Family
+                pages: 446
+                synonyms: null
+                diagnosis: null
+              - taxon: plicatocrinidae
+                rank: Family
+                pages: 446
+                synonyms: null
+                diagnosis: null
+              - taxon: hyocrinidae
+                rank: Family
+                pages: 446
+                synonyms: null
+                diagnosis: null
+              - taxon: saccocomidae
+                rank: Family
+                pages: 446
+                synonyms: null
+                diagnosis: null
