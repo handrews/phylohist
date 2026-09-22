@@ -38,6 +38,7 @@
   "buch": "Buch",
   "burmeister": "Burmeister",
   "burrett": "Burrett",
+  "cabibel": "Cabibel",
   "calvin.s": "Calvin",
   "candia carnevali": "Candia Carnevali",
   "caron": "Caron",
@@ -9413,6 +9414,43 @@
    "material": {},
    "tree": false
   },
+  "1958_cabibel_termier.h_termier.g": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Cabibel",
+     "Termier",
+     "Termier"
+    ],
+    "in": "Annales de Paleontologie",
+    "pages": [
+     281,
+     294
+    ],
+    "title": "Les Échinoderms mésocambriens de la Montagne Noire. Ann/s",
+    "volume": 44,
+    "year": 1958
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
   "1959_hyman": {
    "acts": {},
    "audit": {
@@ -14216,6 +14254,7 @@
    "claims": {
     "acceptance": 1,
     "act": 34,
+    "editorial": 1,
     "placement": 151,
     "usage": 165
    },

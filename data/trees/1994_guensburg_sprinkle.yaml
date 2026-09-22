@@ -21,6 +21,8 @@ taxonomies:
       children:
       - taxon: camptostromatidae
         citedAs: Camptostromatidae Durham, 1968
+        authority:
+          source: 1968a_durham
         children:
         - taxon: camptostroma
     - taxon: stromatocystitida
@@ -41,6 +43,18 @@ taxonomies:
         children:
         - taxon: edriodiscus
           citedAs: Edriodiscus Smith, 1985
+          authority:
+            source: 1985_smith.a.b
+          editorial:
+            corrections:
+              authority:
+                source: 1985_jell_burrett_banks
+            basis: >
+              Smith 1985 correctly attributes this taxon to Jell, Burrett
+              and Banks 1985 in the main text of the paper, but erroneously
+              to himself in one table; presumably this is the reason for
+              the error here.  It is definitely an error as Smith does not
+              emend the genus, so there is no reason to cite him specifically.
         - taxon: stromatocystites
           children:
           - taxon: walcotti_schuchert_1919
