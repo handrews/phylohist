@@ -57,34 +57,48 @@
   authors:
   - linnaeus
   notes: The first formal source of Linnaeant taxonomy. (volume 2)
-1760a_linnaeus:
-  book: systema-naturae-11th-ed
+1759_baster:
+  book: natuurkundige
   volume: 1
   number: 1
+  pages:
+  - 1
+  - 56
   pubDate:
-    year: 1760
+    year: 1759
   authors:
-  - linnaeus
+  - baster
   identifiers:
-    url: https://www.biodiversitylibrary.org/item/31224#page/5/mode/1up
-  notes: >
-    Essentially a reprint of the 10th edition, but in two parts
-    with minor typographcial changes such as conversion of ligatures
-    to separate letters.  Even the page numbers appear to be identical.
-1760b_linnaeus:
-  book: systema-naturae-11th-ed
+    url: https://archive.org/details/natuurkundigeuit01bast/page/n7/mode/2up
+  notes: Simultaneously published in Latin; did not use binomial nomenclature
+1760_baster:
+  book: natuurkundige
   volume: 1
   number: 2
+  pages:
+  - 61
+  - 112
   pubDate:
     year: 1760
   authors:
-  - linnaeus
+  - baster
   identifiers:
-    url: https://www.biodiversitylibrary.org/item/31242#page/7/mode/1up
-  notes: >
-    Essentially a reprint of the 10th edition, but in two parts
-    with minor typographcial changes such as conversion of ligatures
-    to separate letters.  Even the page numbers appear to be identical.
+    url: https://archive.org/details/natuurkundigeuit01bast/page/n77/mode/2up
+  notes: Simultaneously published in Latin; did not use binomial nomenclature
+1761_baster:
+  book: natuurkundige
+  volume: 1
+  number: 3
+  pages:
+  - 113
+  - 174
+  pubDate:
+    year: 1761
+  authors:
+  - baster
+  identifiers:
+    url: https://archive.org/details/natuurkundigeuit01bast/page/n141/mode/2up
+  notes: Simultaneously published in Latin; did not use binomial nomenclature
 1761_bohadsch:
   book: quibusdam
   pubDate:
@@ -94,29 +108,48 @@
   identifiers:
     url: https://www.biodiversitylibrary.org/bibliography/11527
   notes: Suppressed by ICZN Opinion 185. (1944)
-1761_linnaeus:
-  book: fauna-svecica
-  pubDate:
-    year: 1761
-  authors:
-  - linnaeus
-  identifiers:
-    url: https://www.biodiversitylibrary.org/item/100333#page/11/mode/1up
-1762_gaertner:
-  title: >-
-    An Account of the Urtica Marina: In a Letter to
-    Mr. Peter Collinson, F. R. S. from Joseph Gaertner, M. D.
-  journal: phil-trans
-  volume: 52
+1762_baster:
+  book: natuurkundige
+  volume: 2
+  number: 1
   pages:
-  - 75
-  - 85
+  - 1
+  - 52
   pubDate:
     year: 1762
   authors:
-  - gaertner
+  - baster
   identifiers:
-    url: http://www.biodiversitylibrary.org/page/50911829
+    url: https://archive.org/details/natuurkundigeuit02bast/page/n7/mode/2up
+  notes: Simultaneously published in Latin; did not use binomial nomenclature
+1765a_baster:
+  book: natuurkundige
+  volume: 2
+  number: 2
+  pages:
+  - 53
+  - 110
+  pubDate:
+    year: 1765
+  authors:
+  - baster
+  identifiers:
+    url: https://archive.org/details/natuurkundigeuit02bast/page/n67/mode/2up
+  notes: Simultaneously published in Latin; did not use binomial nomenclature
+1765b_baster:
+  book: natuurkundige
+  volume: 2
+  number: 3
+  pages:
+  - 111
+  - 171
+  pubDate:
+    year: 1765
+  authors:
+  - baster
+  identifiers:
+    url: https://archive.org/details/natuurkundigeuit02bast/page/110/mode/2up
+  notes: Simultaneously published in Latin; did not use binomial nomenclature
 1766_linnaeus:
   book: systema-naturae-12th-ed
   volume: 1
