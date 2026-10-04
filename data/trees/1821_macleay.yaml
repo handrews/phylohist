@@ -76,6 +76,7 @@ taxonomies:
       rank: Class
     - taxon: amphibia
       rank: Class
+      notes: Possibly sensu Blainville 1816 but not immediately clear.
   - taxon: cephalopoda
     rank: null
   - taxon: mollusca
