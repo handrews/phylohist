@@ -1,0 +1,44 @@
+notes: >
+  TODO: Still missing genus and species level within Asterida.
+taxonomies:
+- taxon: echinodermen
+  rank: Class
+  pages: 1
+  children:
+  - taxon: holothuriae
+    rank: Order
+    new: true
+    pages: 1
+    children: null
+  - taxon: echini
+    rank: Order
+    new: true
+    pages: 1
+    children: null
+  - taxon: asterida
+    rank: Order
+    pages: 1
+    children:
+    - taxon: asteriae
+      rank: null
+      new: true
+      pages: 7
+    - taxon: ophiuriae
+      rank: null
+      new: true
+      pages: 79
+      children:
+      - taxon: ophiurae
+        rank: Division
+        new: true
+        pages: 83
+        notes: The rank in German is "Abtheilung"
+      - taxon: euryalae
+        rank: Division
+        new: true
+        pages: 119
+        notes: The rank in German is "Abtheilung"
+  - taxon: crinoidea
+    rank: Order
+    pages: 1
+    children: null

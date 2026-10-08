@@ -601,13 +601,16 @@
     url: https://www.biodiversitylibrary.org/bibliography/36932
 1798_cuvier:
   book: tableau-cuvier
-  notes: Date may be 1797 or 1798
   pubDate:
     year: 1798
   authors:
   - cuvier
   identifiers:
     url: https://www.biodiversitylibrary.org/item/42906
+  notes: >
+    Published "An. 6" (the sixth year of the French Republic), which spanned
+    1979–1798, leading to much confusion over which to use for attribution.
+    1798 is the more conservative choice.
 1801_lamarck:
   book: systeme-sans-vertebres
   pubDate:
@@ -1153,7 +1156,8 @@
   - burmeister
   identifiers:
     url: https://www.biodiversitylibrary.org/bibliography/100177
-1837c_burmeister:
+  notes: Botanik (sometimes considered part of vol. 1)
+1837b_burmeister:
   book: handbuch-nat
   volume: 3
   pages:
@@ -1165,7 +1169,7 @@
   - burmeister
   identifiers:
     url: https://www.biodiversitylibrary.org/bibliography/100177
-  notes: Zoologie
+  notes: Zoologie (sometimes considered vol. 2 if Botanik included in vol. 1)
 1837_hisinger:
   book: lethaea-suecica
   authors:
@@ -1291,6 +1295,15 @@
       illustrations: none
       phylogeny: na
     notes: Reviewed against the paper 2026-09-10; see notes/reviews/review_1842_conrad.t.a.md
+1842_müller.j.p_troschel:
+  book: syst-asteriden
+  pubDate:
+    year: 1842
+  authors:
+  - müller.j.p
+  - troschel
+  identifiers:
+    url: https://www.biodiversitylibrary.org/bibliography/11715
 1842_vanuxem:
   title: Geology of New-York. Part III. Comprising the Survey of the Third Geological District
   book: nat-hist-ny

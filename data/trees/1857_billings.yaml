@@ -128,7 +128,9 @@ taxonomies:
         - taxon: radiatus_billings_1854
         - taxon: tenuistriatus_billings_1854
     - taxon: asteriadae
+      citedAs: Order ASTERIADÆ.
       rank: Order
+      pages: 290
       children:
       - taxon: palaeasterina
         children:

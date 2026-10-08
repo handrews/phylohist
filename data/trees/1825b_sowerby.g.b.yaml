@@ -1,5 +1,6 @@
 taxonomies:
 - taxon: radiaria
+  rank: Class
   children:
   - taxon: asteriadae
     rank: Family
