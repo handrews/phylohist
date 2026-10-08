@@ -397,57 +397,29 @@ taxonomies:
         - plate: IX
           figures:
           - [10, 12]
-      - taxon: coriaceus_plancus_1760
-        synonyms:
-        - parents:
-          - taxon: echinus
-          authority:
-            auth: [Plancus]
-            year: 1760
-            pages: 99
-            illustrations:
-            - plate: VI
-              figures: [D, E, F]
-      - taxon: marinus_vallisneri_1733
-        notes: This is generic description more than a proper name.
-        synonyms:
-        - authority:
-            auth: [Vallisneri]
-            year: 1733
-            pages: 442
-          parents:
-          - taxon: priapus
-      - taxon: marinus_barrelier_1714
-        notes: This is generic description more than a proper name.
-        synonyms:
-        - authority:
-            auth: [Barrelier]
-            year: 1714
-            illustrations:
-            - plate: 1293
-          parents:
-          - taxon: cucumis_barrelier_1714
-      - openTaxon: hydra-sp_bohadsch_1761
+        sectionStart:
+          section: fixas
+          pages: 152
+      - taxon: gaertner-1
+      - taxon: gaertner-2
+      - taxon: gaertner-3
+      - taxon: gaertner-4
+      - taxon: zeeland-essex-1
+      - taxon: zeeland-essex-2
+        sectionEnd: fixas
+      - taxon: corolliflora_gaertner_1762
         synonyms:
         - parents:
           - taxon: hydra
-          authority:
-            source: 1761_bohadsch
-            illustrations:
-            - plate: 6
-      - taxon: marina_plancus_1760
-        notes: This is generic description more than a proper name.
-        synonyms:
-        - authority:
-            auth: [Plancus]
-            year: 1760
-            pages: 108
-            illustrations:
-            - plate: 8
-              figures: [A, B]
+        - taxon: coriaceus_plancus_
           parents:
-          - taxon: mentula_plancus_1760
-        sectionEnd: ambulantes
+          - taxon: echinus
+        - taxon: marinus_vallisneri_
+          parents:
+          - taxon: priapus
+        - taxon: marinus_bohadsch_1791
+          parents:
+          - taxon: cucumis_bohadsch_1791
     - taxon: echinus
       citedAs: Echini
       pages: 153

@@ -2,6 +2,33 @@ notes: >
   Only the sea cucumber tuicate, and sipunculid are included so far.
   Most taxa are not properly binomial, this is an approximation.
 taxonomies:
+- taxon: lernaea
+  illustrations:
+  - plate: I
+  - plate: II
+  - plate: III
+  - plate: IV
+- taxon: fimbria
+  new: true
+  pages: 54
+  children:
+  - openTaxon: fimbria-sp_bohadsch_1761
+    new: true
+    pages: 54
+    illustrations:
+    - plate: V
+      figures:
+      - [1, 3]
+- taxon: argus_bohadsch_1761
+  new: true
+  pages: 65
+  children:
+  - openTaxon: argus-sp_bohadsch_1761
+    new: true
+    pages: 65
+    illustrations:
+    - plate: V
+      figures: [4, 5]
 - taxon: hydra
   pages: 75
   children:
@@ -20,6 +47,49 @@ taxonomies:
     illustrations:
     - plate: VII
       figures: [6, 7]
+- taxon: penna
+  new: true
+  pages: 98
+  substituted:
+    taxon: pennatula
+  children:
+  - taxon: rubra_bohadsch_1761 # -?> pennatula rubra_ellis_1764
+    citedAs: >
+      Penna rubra, pinnis falciformibus,
+      tentaculis im pinnarum facie coucava positis.
+    new: true
+    pages: 101
+    illustrations:
+    - plate: VIII
+      figures:
+      - [1, 4]
+      - 6
+  - taxon: phosphorea_linnaeus_1761
+    citedAs: Penna Phosphorea. Linn.
+    pages: 101
+    synonyms:
+    - authority:
+        source: 1758_linnaeus
+        pages: 818
+      parents:
+      - taxon: pennatula
+  - taxon: grisea_bohadsch_1761
+    citedAs: >
+      Penna grisea, pinnis convexo planis,
+      tentaculis in pinnarum facie comvexa pofitis.
+    new: true
+    pages: 101, 109
+    illustrations:
+    - plate: IX
+      figures: 
+  - taxon: rubescens_bohadsch_1761 # -> pennatula rubra_ellis_1764
+    citedAs: >
+      Penna rubescens, pinnis carens, tentaculis in corporis trunco positis 
+    new: true
+  - taxon: ramosa_bohadsch_1761 # -> Alcyonium palmatum
+    citedAs: Penna ramosa, pinnis carens, tentaculis in ramis positis.
+    new: true
+    pages: 101
 - taxon: tethyum
   new: true
   pages: 129
@@ -51,3 +121,8 @@ taxonomies:
     illustrations:
     - plate: X
       figures: [5, 6]
+- taxon: medusa
+  children:
+  - taxon: palliata_bohadsch_1761
+    new: true
+    pages: 135
