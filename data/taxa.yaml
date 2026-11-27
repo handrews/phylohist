@@ -976,6 +976,12 @@ archegonaster:
   authority:
     auth: [jaekel]
     year: 1923
+acrothele:
+  name: Acrothele
+  rank: genus
+  authority:
+    auth: [Linnarsson]
+    year: 1876
 arctus_sardeson_1928:
   name: arctus
   authority:
@@ -1834,6 +1840,13 @@ bohemica_barrande_1867:
   authority:
     auth: [barrande]
     year: 1867
+bohemica_barrande_1879:
+  name: bohemica
+  rank: species
+  authority:
+    auth: [barrande]
+    year: 1879
+  notes: A brachiopod.
 bohemica_fatka_kordule_1985:
   name: bohemica
   authority:
@@ -5173,7 +5186,7 @@ enterocoelia:
   name: Enterocoelia
   rank: Division
   authority:
-    auth: [Hatschek]
+    auth: [hatschek]
     year: 1888
   notes: Rank unclear
 enterocoela:
@@ -6198,6 +6211,20 @@ glutenotunica_he.k.y_mussini_han.j_reich.m_ou.q_cheng.m.r_shu.d_2026:
     source: 2026_he.k.y_mussini_han.j_reich.m_ou.q_cheng.m.r_shu.d
     pages: 2
   citedAs: Yujingia glutenotunica gen. et sp. nov.
+glyptacrothele_termier.h_termier.g_1974:
+  name: Glyptacrothele
+  needsQualification: true
+  rank: genus
+  authority:
+    auth: [termier.h, termier.g]
+    year: 1974
+  notes: Nomen nudum later formally described by Mergl and Šlehoferová (1990).
+glyptacrothele:
+  name: Glyptacrothele
+  rank: genus
+  authority:
+    auth: [Mergl, Šlehoferová]
+    year: 1990
 glyptaster:
   name: Glyptaster
   authority:
@@ -7890,6 +7917,12 @@ kunmingeocrinus:
   name: Kunmingeocrinus
   authority:
     source: 2022_zhao.j_guo.j_selden_cong.p.y_li.y.j
+kutorgina:
+  name: Kutorgina
+  rank: genus
+  authority:
+    auth: [billings]
+    year: 1861
 kypsi_sumrall_2001:
   name: kypsi
   authority:
@@ -8330,6 +8363,12 @@ lingula:
   authority:
     auth: [bruguière]
     year: 1797
+lingulella:
+  name: Lingulella
+  rank: genus
+  authority:
+    auth: [salter]
+    year: 1866
 lingulocystidae:
   name: Lingulocystidae
   rank: Family
@@ -8346,6 +8385,12 @@ lingulocystis-aff-deani_nardin_2007:
   rank: species
   authority:
     source: 2007a_nardin
+linnarssonia:
+  name: Linnarssonia
+  rank: genus
+  authority:
+    auth: [walcott]
+    year: 1885
 lipsanocystis:
   name: Lipsanocystis
   authority:
@@ -8449,6 +8494,20 @@ lophotocystis:
   authority:
     auth: [paul.c.r.c]
     year: 1972
+lophophorata:
+  name: Lophophorata
+  rank: null
+  authority:
+    source: 1959_hyman
+    pages: 229
+  notes: >-
+    Suggested as a better name than Tentaculata Hatschek 1888 which is
+    a homonym of a class within Ctenophora.  Not formally established
+    with a rank, but this seems to be the first use.
+lophophorates:
+  name: Lophophorates
+  vulgarSpellingOf: lophophorata
+  lang: EN
 loricatus_say_1825:
   name: loricatus
   authority:
@@ -9655,6 +9714,12 @@ nimius_bell.b.m_sprinkle_1978:
   authority:
     auth: [bell.b.m, sprinkle]
     year: 1978
+nisusia:
+  name: Nisusia
+  rank: genus
+  authority:
+    auth: [walcott]
+    year: 1905
 nitidus_sinclair_1945:
   name: nitidus
   authority:
@@ -13549,15 +13614,15 @@ taeniaster:
   name: Taeniaster
   authority:
     source: 1858b_billings
-taijiangensis_zhao.y.l_zhu.m.y_1994:
+taijiangensis_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y_1999:
   name: taijiangensis
+  rank: species
   authority:
-    source: 1994_zhao.y.l_zhu.m.y
+    source: 1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y
+    pages: 13
+  citedAs: Pararotadiscus taijiangensis (Zhao and Zhu, 1994)
   notes: >
-    Used as Pararotadiscus taijiangensis in
-    1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y
-    without formal description.  Apparently this is actually
-    guizhouensis_zhao.y.l_zhu.m.y_1994.
+    Apparently actually intended to be guizhouensis_zhao.y.l_zhu.m.y_1994.
 talpa:
   name: Talpa
   rank: genus
@@ -13628,6 +13693,23 @@ tennesseensis_bassler_1936:
   name: tennesseensis
   authority:
     source: 1936_bassler
+tentaculata_hatschek_1888:
+  name: Tentaculata
+  homonym: true
+  rank: Phylum
+  authority:
+    auth: [hatschek]
+    year: 1888
+  notes: >-
+    Rank based on 1959_hyman's account of Hatschek's work, although she
+    used Tentaculata to contain several Phyla.
+tentaculata:
+  name: Tentaculata
+  rank: Class
+  authority:
+    auth: [eschscholtz]
+    year: 1825
+  notes: Rank is a guess based on later usage.
 tentaculées:
   name: Tentaculées
   rank: section

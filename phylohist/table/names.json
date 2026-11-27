@@ -162,6 +162,21 @@
   "name": "Acrita",
   "rank": "Phylum"
  },
+ "acrothele": {
+  "authority": {
+   "authors": [
+    "Linnarsson"
+   ],
+   "display": "Linnarsson 1876",
+   "year": 1876
+  },
+  "folded": [
+   "acrothele"
+  ],
+  "kind": "primary",
+  "name": "Acrothele",
+  "rank": "genus"
+ },
  "actinia": {
   "authority": {
    "authors": [
@@ -5538,6 +5553,21 @@
    ],
    "display": "Barrande 1867",
    "year": 1867
+  },
+  "folded": [
+   "bohemica"
+  ],
+  "kind": "primary",
+  "name": "bohemica",
+  "rank": "species"
+ },
+ "bohemica_barrande_1879": {
+  "authority": {
+   "authors": [
+    "Barrande"
+   ],
+   "display": "Barrande 1879",
+   "year": 1879
   },
   "folded": [
    "bohemica"
@@ -19132,6 +19162,38 @@
   "name": "glutinosa",
   "rank": "species"
  },
+ "glyptacrothele": {
+  "authority": {
+   "authors": [
+    "Mergl",
+    "Šlehoferová"
+   ],
+   "display": "Mergl, Šlehoferová 1990",
+   "year": 1990
+  },
+  "folded": [
+   "glyptacrothele"
+  ],
+  "kind": "primary",
+  "name": "Glyptacrothele",
+  "rank": "genus"
+ },
+ "glyptacrothele_termier.h_termier.g_1974": {
+  "authority": {
+   "authors": [
+    "Termier",
+    "Termier"
+   ],
+   "display": "Termier, Termier 1974",
+   "year": 1974
+  },
+  "folded": [
+   "glyptacrothele"
+  ],
+  "kind": "primary",
+  "name": "Glyptacrothele",
+  "rank": "genus"
+ },
  "glyptaster": {
   "authority": {
    "authors": [
@@ -24354,6 +24416,21 @@
   "name": "Kunmingeocrinus",
   "rank": "genus"
  },
+ "kutorgina": {
+  "authority": {
+   "authors": [
+    "Billings"
+   ],
+   "display": "Billings 1861",
+   "year": 1861
+  },
+  "folded": [
+   "kutorgina"
+  ],
+  "kind": "primary",
+  "name": "Kutorgina",
+  "rank": "genus"
+ },
  "kypsi_sumrall_2001": {
   "authority": {
    "authors": [
@@ -25720,6 +25797,21 @@
   "name": "Lingula",
   "rank": "genus"
  },
+ "lingulella": {
+  "authority": {
+   "authors": [
+    "Salter"
+   ],
+   "display": "Salter 1866",
+   "year": 1866
+  },
+  "folded": [
+   "lingulella"
+  ],
+  "kind": "primary",
+  "name": "Lingulella",
+  "rank": "genus"
+ },
  "lingulocystidae": {
   "authority": {
    "authors": [
@@ -25764,6 +25856,21 @@
   "name": null,
   "placeholder": "open",
   "rank": "species"
+ },
+ "linnarssonia": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1885",
+   "year": 1885
+  },
+  "folded": [
+   "linnarssonia"
+  ],
+  "kind": "primary",
+  "name": "Linnarssonia",
+  "rank": "genus"
  },
  "lipsanocystis": {
   "authority": {
@@ -26100,6 +26207,40 @@
   "kind": "primary",
   "name": "longus",
   "rank": "species"
+ },
+ "lophophorata": {
+  "authority": {
+   "authors": [
+    "Hyman"
+   ],
+   "display": "Hyman 1959",
+   "source": "1959_hyman",
+   "year": 1959
+  },
+  "folded": [
+   "lophophorata"
+  ],
+  "kind": "primary",
+  "name": "Lophophorata",
+  "rank": null
+ },
+ "lophophorates": {
+  "authority": {
+   "authors": [
+    "Hyman"
+   ],
+   "display": "Hyman 1959",
+   "source": "1959_hyman",
+   "year": 1959
+  },
+  "folded": [
+   "lophophorates"
+  ],
+  "kind": "vulgarSpellingOf",
+  "lang": "EN",
+  "name": "Lophophorates",
+  "of": "lophophorata",
+  "rank": null
  },
  "lophotocystis": {
   "authority": {
@@ -29831,6 +29972,21 @@
   "kind": "primary",
   "name": "nimius",
   "rank": "species"
+ },
+ "nisusia": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1905",
+   "year": 1905
+  },
+  "folded": [
+   "nisusia"
+  ],
+  "kind": "primary",
+  "name": "Nisusia",
+  "rank": "genus"
  },
  "nitidus_sinclair_1945": {
   "authority": {
@@ -42550,15 +42706,21 @@
   "name": "Taeniaster",
   "rank": "genus"
  },
- "taijiangensis_zhao.y.l_zhu.m.y_1994": {
+ "taijiangensis_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y_1999": {
   "authority": {
    "authors": [
     "Zhao",
-    "Zhu"
+    "Yuan",
+    "Zhu",
+    "Yang",
+    "Guo",
+    "Qian",
+    "Huang",
+    "Pan"
    ],
-   "display": "Zhao, Zhu 1994",
-   "source": "1994_zhao.y.l_zhu.m.y",
-   "year": 1994
+   "display": "Zhao, Yuan, Zhu, Yang, Guo, Qian, Huang, Pan 1999",
+   "source": "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y",
+   "year": 1999
   },
   "folded": [
    "taijiangensis"
@@ -42789,6 +42951,37 @@
   "kind": "primary",
   "name": "tennesseensis",
   "rank": "species"
+ },
+ "tentaculata": {
+  "authority": {
+   "authors": [
+    "Eschscholtz"
+   ],
+   "display": "Eschscholtz 1825",
+   "year": 1825
+  },
+  "folded": [
+   "tentaculata"
+  ],
+  "kind": "primary",
+  "name": "Tentaculata",
+  "rank": "Class"
+ },
+ "tentaculata_hatschek_1888": {
+  "authority": {
+   "authors": [
+    "Hatschek"
+   ],
+   "display": "Hatschek 1888",
+   "year": 1888
+  },
+  "folded": [
+   "tentaculata"
+  ],
+  "homonym": true,
+  "kind": "primary",
+  "name": "Tentaculata",
+  "rank": "Phylum"
  },
  "tentaculites_emmons_1842": {
   "authority": {
