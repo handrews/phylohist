@@ -4936,8 +4936,6 @@ edrioasteroidea:
   name: Edrioasteroidea
   rank: Class
   bracket: Edrioasteroids
-  authority:
-    source: 1858b_billings
   altRankOf: edrioasteridae_billings_1858b
 edrioasteroidea-order-uncertain_bassler_1935:
   name: null
