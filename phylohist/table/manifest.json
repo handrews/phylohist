@@ -8302,6 +8302,70 @@
    "material": {},
    "tree": true
   },
+  "1900_clarke.j.m": {
+   "acts": {
+    "new": 2
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Clarke"
+    ],
+    "in": "Bulletin of the New York State Museum",
+    "number": 39,
+    "pages": [
+     172,
+     178
+    ],
+    "plates": [
+     5,
+     9
+    ],
+    "title": "Paropsonema cryptophya: A peculiar echinoderm from the Intumescens-zone (Portage beds) of western New York",
+    "volume": 8,
+    "year": 1900
+   },
+   "claims": {
+    "act": 2,
+    "material": 10,
+    "placement": 3,
+    "usage": 4
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 8,
+    "material": 1,
+    "newTaxa": 2,
+    "occurrences": 1,
+    "skeleton": 7
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 8,
+    "occurrence": 1,
+    "specimen": 1
+   },
+   "tree": true
+  },
   "1900_jaekel": {
    "acts": {},
    "audit": {
@@ -22276,6 +22340,9 @@
    "1980_bell.b.m",
    "1994_guensburg_sprinkle"
   ],
+  "cryptophya_clarke.j.m_1900": [
+   "1900_clarke.j.m"
+  ],
   "crystalensis_guensburg_sprinkle_1994": [
    "1994_guensburg_sprinkle"
   ],
@@ -23102,6 +23169,7 @@
    "1857_billings",
    "1858_salter_billings",
    "1881b_metschnikoff",
+   "1900_clarke.j.m",
    "1941_whitehouse",
    "1960_gill_caster",
    "1963_brown.i.a",
@@ -23211,6 +23279,7 @@
   ],
   "echinoidea": [
    "1900_bather",
+   "1900_clarke.j.m",
    "1965_fell",
    "1967a_ubaghs",
    "1975_kolata",
@@ -27489,6 +27558,9 @@
   ],
   "parma_smith.a.b_jell_1990": [
    "1990_smith.a.b_jell"
+  ],
+  "paropsonema": [
+   "1900_clarke.j.m"
   ],
   "parsleya": [
    "2022_deshmukh"

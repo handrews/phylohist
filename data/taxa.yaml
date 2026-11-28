@@ -3542,6 +3542,42 @@ cryptogoleus:
   name: Cryptogoleus
   authority:
     source: 1976_bell.b.m
+cryptophya_clarke.j.m_1900:
+  name: cryptophya
+  rank: species
+  authority:
+    source: 1900_clarke.j.m
+    pages: 176
+    illustrations:
+    - plate: 5
+      depicts: drawing
+      notes: Diagram of "the 3 cycles of nonambulacral areas"
+    - plate: 6
+      of: nearly entire specimen
+      depicts: specimen
+    - plate: 7
+      of: nearly entire specimen
+      depicts: specimen
+    - plate: 8
+      figures: 1
+      of: half-specimen showing three cycles of ambulacral bands
+      depicts: specimen
+    - plate: 8
+      figures: 2
+      of: infolded and imperfect specimen with clear detail
+      depicts: specimen
+    - plate: 9
+      figures: 1
+      of: young specimen 1 with no indication of second cycle of bands
+      depicts: specimen
+    - plate: 9
+      figures: 2
+      of: young specimen 2, adambulacral side
+      depicts: specimen
+    - plate: 9
+      figures: 3
+      of: infolded and distorted specimen, ambulacral side
+      depicts: specimen
 crystalensis_guensburg_sprinkle_1994:
   name: crystalensis
   authority:
@@ -10421,6 +10457,12 @@ parma_smith.a.b_jell_1990:
   name: parma
   authority:
     source: 1990_smith.a.b_jell
+paropsonema:
+  name: Paropsonema
+  rank: genus
+  authority:
+    source: 1900_clarke.j.m
+    pages: 176
 parsleya:
   name: Parsleya
   authority:

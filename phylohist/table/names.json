@@ -10768,6 +10768,22 @@
   "name": "Cryptogoleus",
   "rank": "genus"
  },
+ "cryptophya_clarke.j.m_1900": {
+  "authority": {
+   "authors": [
+    "Clarke"
+   ],
+   "display": "Clarke 1900",
+   "source": "1900_clarke.j.m",
+   "year": 1900
+  },
+  "folded": [
+   "cryptophya"
+  ],
+  "kind": "primary",
+  "name": "cryptophya",
+  "rank": "species"
+ },
  "crystalensis_guensburg_sprinkle_1994": {
   "authority": {
    "authors": [
@@ -32309,6 +32325,22 @@
   "kind": "primary",
   "name": "parma",
   "rank": "species"
+ },
+ "paropsonema": {
+  "authority": {
+   "authors": [
+    "Clarke"
+   ],
+   "display": "Clarke 1900",
+   "source": "1900_clarke.j.m",
+   "year": 1900
+  },
+  "folded": [
+   "paropsonema"
+  ],
+  "kind": "primary",
+  "name": "Paropsonema",
+  "rank": "genus"
  },
  "parsleya": {
   "authority": {
