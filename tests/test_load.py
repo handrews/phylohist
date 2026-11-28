@@ -229,7 +229,7 @@ def test_a_tree_cites_only_sources_with_a_record(records, caplog):
   ]
 
 
-def test_the_colour_handler_colours_a_copy_of_the_record(caplog):
+def test_the_color_handler_colors_a_copy_of_the_record(caplog):
   # `coloredlog` writes its codes into the record it formats; the package's
   # handler hands it a copy, so a handler after it (caplog here, the
   # expected-warnings collectors in the scripts) sees the message as logged.
@@ -237,17 +237,17 @@ def test_the_colour_handler_colours_a_copy_of_the_record(caplog):
 
   import phylohist
 
-  coloured = phylohist.ColourHandler(stream=stdio.StringIO())
+  colored = phylohist.ColorHandler(stream=stdio.StringIO())
   package = logging.getLogger('phylohist')
-  package.addHandler(coloured)
+  package.addHandler(colored)
   try:
     with caplog.at_level(logging.WARNING, logger='phylohist'):
       logging.getLogger('phylohist.loader.taxa').warning('as logged')
   finally:
-    package.removeHandler(coloured)
+    package.removeHandler(colored)
   [record] = [r for r in caplog.records if r.name == 'phylohist.loader.taxa']
   assert record.getMessage() == 'as logged'
-  assert '\x1b[' in coloured.stream.getvalue() and 'as logged' in coloured.stream.getvalue()
+  assert '\x1b[' in colored.stream.getvalue() and 'as logged' in colored.stream.getvalue()
 
 
 def test_collecting_keeps_the_package_warnings_and_errors():
