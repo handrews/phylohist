@@ -2460,6 +2460,26 @@
       illustrations: none
       phylogeny: na
     notes: Reviewed against the paper 2026-09-10; see notes/reviews/review_1900_bather.md
+1900_clarke.j.m:
+  title: >-
+    Paropsonema cryptophya: A peculiar echinoderm from the Intumescens-zone
+    (Portage beds) of western New York
+  journal: bullnysm
+  volume: 8
+  number: 39
+  pages:
+  - 172
+  - 178
+  plates:
+  - 5
+  - 9
+  pubDate:
+    year: 1900
+    month: 10
+  authors:
+  - clarke.j.m
+  identifiers:
+    url: http://www.biodiversitylibrary.org/page/34822752
 1900_jaekel:
   title: Ueber Carpoideen, eine neue Classe von Pelmatozoen
   journal: zeitschrift
