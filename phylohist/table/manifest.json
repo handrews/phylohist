@@ -18,6 +18,7 @@
   "beecher": "Beecher",
   "bell.b.m": "Bell",
   "bell.f.j": "Bell",
+  "bergstrom.j": "Bergstrom",
   "bernard.f": "Bernard",
   "billings": "Billings",
   "billings.w.r": "Billings",
@@ -145,6 +146,7 @@
   "holland": "Holland",
   "holloway": "Holloway",
   "hou.s.g": "Hou",
+  "hou.x.g": "Hou",
   "house": "House",
   "hoşgör": "Hoşgör",
   "hu.s.x": "Hu",
@@ -192,6 +194,7 @@
   "luo.h.l": "Luo",
   "luo.x.c": "Luo",
   "lydekker": "Lydekker",
+  "ma.x.y": "Ma",
   "macleay": "Macleay",
   "makhlouf": "Makhlouf",
   "mantell": "Mantell",
@@ -288,10 +291,12 @@
   "stewart": "Stewart",
   "strimple": "Strimple",
   "sumrall": "Sumrall",
+  "sun.w.g": "Sun",
   "sun.z.x": "Sun",
   "sutton.m.d": "Sutton",
   "szabad": "Szabad",
   "tao.j.l": "Tao",
+  "tao.y.h": "Tao",
   "tarlo": "Tarlo",
   "termier.g": "Termier",
   "termier.h": "Termier",
@@ -335,6 +340,7 @@
   "yuan.x.l": "Yuan",
   "zamora": "Zamora",
   "zeng.h": "Zeng",
+  "zhang.s.s": "Zhang",
   "zhang.x.l": "Zhang",
   "zhang.y.p": "Zhang",
   "zhang.z": "Zhang",
@@ -15878,6 +15884,45 @@
    "material": {},
    "tree": false
   },
+  "2006_hou.x.g_bergstrom.j_ma.x.y_zhao.jie": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Hou",
+     "Bergstrom",
+     "Ma",
+     "Zhao"
+    ],
+    "in": "GFF",
+    "number": 1,
+    "pages": [
+     47,
+     51
+    ],
+    "title": "The Lower Cambrian Phlogites Luo & Hu re-considered",
+    "volume": 128,
+    "year": 2006
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
   "2006_parsley_zhao.y.l": {
    "acts": {
     "emended": 2,
@@ -16841,6 +16886,68 @@
    },
    "inconsistencies": [],
    "material": {},
+   "tree": true
+  },
+  "2010_caron_conway morris_shu.d": {
+   "acts": {
+    "new": 3,
+    "type": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Caron",
+     "Conway Morris",
+     "Shu"
+    ],
+    "in": "PLoS ONE",
+    "number": 3,
+    "title": "Tentaculate Fossils from the Cambrian of Canada (British Columbia) and China (Yunnan) Interpreted as Primitive Deuterostomes",
+    "volume": 5,
+    "year": 2010
+   },
+   "claims": {
+    "absence": 1,
+    "act": 4,
+    "editorial": 2,
+    "material": 27,
+    "placement": 18,
+    "usage": 20
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": "all",
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 19,
+    "material": 5,
+    "newTaxa": 3,
+    "occurrences": 3,
+    "skeleton": 36,
+    "types": 1
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": "all",
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 19,
+    "occurrence": 3,
+    "specimen": 5
+   },
    "tree": true
   },
   "2010_liu.q_hu.s.x_zhang.z_cuevas-castell_gong.y.m_tao.j.l": {
@@ -20336,6 +20443,7 @@
   "ambulacraria": [
    "1881b_metschnikoff",
    "2004_shu.d_conway morris_han.j_zhang.z.f_liu.j.n",
+   "2010_caron_conway morris_shu.d",
    "2015_conway morris_halgedahl_selden_jarrard",
    "2026_he.k.y_mussini_han.j_reich.m_ou.q_cheng.m.r_shu.d"
   ],
@@ -21613,6 +21721,9 @@
   "cambrocystidae": [
    "2021_parsley"
   ],
+  "cambroernids": [
+   "2010_caron_conway morris_shu.d"
+  ],
   "camelus": [
    "1758_linnaeus"
   ],
@@ -22164,6 +22275,9 @@
   "collaspididae": [
    "1966_durham"
   ],
+  "collinsi_caron_conway morris_shu.d_2010": [
+   "2010_caron_conway morris_shu.d"
+  ],
   "colodon_ubaghs_robison_1988": [
    "1988_ubaghs_robison",
    "1999_domínguez alonso"
@@ -22239,6 +22353,9 @@
   "conglomeratus_gaertner_1774": [
    "1789a_bruguière",
    "1798_cuvier"
+  ],
+  "conicula": [
+   "2010_caron_conway morris_shu.d"
   ],
   "conicus_billings_1857_hybocrinus": [
    "1857_billings",
@@ -23880,6 +23997,12 @@
    "2003_guensburg_sprinkle",
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler"
   ],
+  "eldonia": [
+   "2010_caron_conway morris_shu.d"
+  ],
+  "eldoniids": [
+   "2010_caron_conway morris_shu.d"
+  ],
   "elegans_billings_1857_lecanocrinus": [
    "1857_billings"
   ],
@@ -24243,6 +24366,9 @@
   ],
   "eumorphocystoidea": [
    "1982c_parsley"
+  ],
+  "eumorphus_sun.w.g_hou.x.g_1987": [
+   "2010_caron_conway morris_shu.d"
   ],
   "europaeus_linnaeus_1758": [
    "1758_linnaeus"
@@ -24928,6 +25054,9 @@
   "grandis_chauvel_1971": [
    "2017_allaire_lefebvre_nardin_martin.e.l.o_vaucher_escarguel"
   ],
+  "grandis_sun.w.g_hou.x.g_1987": [
+   "2010_caron_conway morris_shu.d"
+  ],
   "granifera_lamarck_1816": [
    "1816a_lamarck"
   ],
@@ -25000,7 +25129,8 @@
    "2006_parsley_zhao.y.l"
   ],
   "guizhouensis_zhao.y.l_zhu.m.y_1994": [
-   "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
+   "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y",
+   "2010_caron_conway morris_shu.d"
   ],
   "guizhoueocrinus": [
    "2007_zhao.y.l_parsley_peng.j",
@@ -25276,6 +25406,9 @@
   "heropyrgus": [
    "2017_briggs.d.e.g_siveter.de.j_siveter.da.j_sutton.m.d_rahman",
    "2020_ewin_martin.m_isotalo_zamora"
+  ],
+  "herpetogaster": [
+   "2010_caron_conway morris_shu.d"
   ],
   "hesperocystis": [
    "1982g_sprinkle"
@@ -26444,6 +26577,9 @@
   "longipeda_lamarck_1816": [
    "1816a_lamarck"
   ],
+  "longus_luo.h.l_hu.s.x_1999": [
+   "2010_caron_conway morris_shu.d"
+  ],
   "longus_zhao.y.l_huang.y.z_gong.x.y_1994": [
    "2006_parsley_zhao.y.l"
   ],
@@ -26481,6 +26617,9 @@
    "1758_linnaeus",
    "1767_linnaeus",
    "1816b_lamarck"
+  ],
+  "ludwigi_walcott_1911": [
+   "2010_caron_conway morris_shu.d"
   ],
   "lui_zhao.y.l_huang.y.z_gong.x.y_1994": [
    "2006_parsley_zhao.y.l"
@@ -27752,6 +27891,9 @@
   "parapostibulls-sp-indeterminate_sumrall_garbisch_pope.j.p_2000": [
    "2000_sumrall_garbisch_pope.j.p"
   ],
+  "pararotadiscus": [
+   "2010_caron_conway morris_shu.d"
+  ],
   "pararotadiscus_zhu.m.y_erdtmann_zhao.y.l_1999": [
    "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
   ],
@@ -27784,7 +27926,8 @@
    "1990_smith.a.b_jell"
   ],
   "paropsonema": [
-   "1900_clarke.j.m"
+   "1900_clarke.j.m",
+   "2010_caron_conway morris_shu.d"
   ],
   "parsleya": [
    "2022_deshmukh"
@@ -28024,6 +28167,12 @@
    "1767_linnaeus",
    "1776_müller.o.f",
    "1816b_lamarck"
+  ],
+  "phlogites": [
+   "2010_caron_conway morris_shu.d"
+  ],
+  "phlogitids": [
+   "2010_caron_conway morris_shu.d"
   ],
   "phoca": [
    "1758_linnaeus"
@@ -29144,6 +29293,9 @@
   "rostrata_pallas_1766": [
    "1766b_pallas"
   ],
+  "rotadiscus": [
+   "2010_caron_conway morris_shu.d"
+  ],
   "rotalaria_lamarck_1816": [
    "1816a_lamarck"
   ],
@@ -29884,6 +30036,9 @@
   "stelliferus_lamarck_1816": [
    "1816b_lamarck"
   ],
+  "stellostomites": [
+   "2010_caron_conway morris_shu.d"
+  ],
   "stellérides": [
    "1801_lamarck",
    "1816a_lamarck",
@@ -29938,6 +30093,9 @@
   ],
   "striata_lamarck_1816_asterias": [
    "1816a_lamarck"
+  ],
+  "striata_luo.h.l_hu.s.x_1999": [
+   "2010_caron_conway morris_shu.d"
   ],
   "striata_pander_1830": [
    "1830_pander",
