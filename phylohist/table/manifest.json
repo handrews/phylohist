@@ -83,6 +83,7 @@
   "eichwald": "Eichwald",
   "erdtmann": "Erdtmann",
   "escarguel": "Escarguel",
+  "eschscholtz": "Eschscholtz",
   "ewin": "Ewin",
   "exline": "Exline",
   "fatka": "Fatka",
@@ -135,6 +136,7 @@
   "han.j": "Han",
   "han.n.r": "Han",
   "harland": "Harland",
+  "hatschek": "Hatschek",
   "he.k.y": "He",
   "heredia": "Heredia",
   "hisinger": "Hisinger",
@@ -289,6 +291,8 @@
   "szabad": "Szabad",
   "tao.j.l": "Tao",
   "tarlo": "Tarlo",
+  "termier.g": "Termier",
+  "termier.h": "Termier",
   "thompson": "Thompson",
   "tilas": "Tilas",
   "topper.t.p": "Topper",
@@ -9274,6 +9278,37 @@
    "material": {},
    "tree": false
   },
+  "1959_hyman": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Hyman"
+    ],
+    "in": "The Invertebrates",
+    "title": "Smaller Coelomate Groups",
+    "volume": 5,
+    "year": 1959
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
   "1960_gill_caster": {
    "acts": {
     "corrected": 2,
@@ -14147,6 +14182,7 @@
      "Gong"
     ],
     "in": "Acta Palaeontologica Sinica",
+    "number": 3,
     "pages": [
      305,
      324
@@ -14183,9 +14219,10 @@
      "Zhu"
     ],
     "in": "Acta Palaeontologica Sinica",
+    "number": 3,
     "pages": [
-     350,
-     358
+     272,
+     280
     ],
     "title": "Medusiform fossils of Kaili Fauna from Taijiang, Guizhou",
     "volume": 33,
@@ -14690,9 +14727,9 @@
   },
   "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y": {
    "acts": {
-    "lapsus": 1,
+    "lapsus": 2,
     "new": 1,
-    "nomNudum": 3,
+    "nomNudum": 2,
     "placeholder": 6
    },
    "audit": {
@@ -14716,12 +14753,12 @@
     "year": 1999
    },
    "claims": {
-    "absence": 3,
+    "absence": 8,
     "act": 11,
     "editorial": 3,
-    "material": 23,
-    "placement": 19,
-    "usage": 22
+    "material": 27,
+    "placement": 28,
+    "usage": 32
    },
    "coverage": {
     "illustrations": null,
@@ -14734,11 +14771,11 @@
     "types": null
    },
    "derived": {
-    "illustrations": 7,
-    "material": 7,
+    "illustrations": 8,
+    "material": 8,
     "newTaxa": 7,
-    "occurrences": 9,
-    "skeleton": 41
+    "occurrences": 11,
+    "skeleton": 59
    },
    "derivedCoverage": {
     "illustrations": null,
@@ -14750,10 +14787,10 @@
    },
    "inconsistencies": [],
    "material": {
-    "illustration": 7,
-    "occurrence": 6,
+    "illustration": 8,
+    "occurrence": 8,
     "range": 3,
-    "specimen": 7
+    "specimen": 8
    },
    "tree": true
   },
@@ -19732,6 +19769,9 @@
   "acrita": [
    "1821_macleay"
   ],
+  "acrothele": [
+   "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
+  ],
   "actinia": [
    "1767_gunnerus",
    "1767_linnaeus",
@@ -21034,6 +21074,9 @@
   "bohemica_barrande_1867": [
    "1968b_paul.c.r.c"
   ],
+  "bohemica_barrande_1879": [
+   "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
+  ],
   "bohemica_fatka_kordule_1985": [
    "1985_fatka_kordule",
    "1999_domínguez alonso"
@@ -21108,6 +21151,9 @@
    "1789a_bruguière",
    "1798_cuvier",
    "1801_lamarck"
+  ],
+  "brachiopoda": [
+   "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
   ],
   "brachiopoda-class": [
    "1821_macleay"
@@ -24366,6 +24412,9 @@
    "1767_linnaeus",
    "1776_müller.o.f"
   ],
+  "glyptacrothele": [
+   "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
+  ],
   "glyptaster": [
    "1852_hall"
   ],
@@ -24661,6 +24710,9 @@
   ],
   "guizhouensis_zhao.y.l_huang.y.z_gong.x.y_1994": [
    "2006_parsley_zhao.y.l"
+  ],
+  "guizhouensis_zhao.y.l_zhu.m.y_1994": [
+   "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
   ],
   "guizhoueocrinus": [
    "2007_zhao.y.l_parsley_peng.j",
@@ -25667,6 +25719,9 @@
   "kunmingeocrinus": [
    "2022_zhao.j_guo.j_selden_cong.p.y_li.y.j"
   ],
+  "kutorgina": [
+   "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
+  ],
   "kypsi_sumrall_2001": [
    "2001_sumrall"
   ],
@@ -26008,6 +26063,9 @@
   "linguatula_frölich_1789": [
    "1798_cuvier"
   ],
+  "lingulella": [
+   "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
+  ],
   "lingulocystidae": [
    "1973_sprinkle",
    "1998_dean.j_smith.a.b",
@@ -26020,6 +26078,9 @@
   ],
   "lingulocystis-aff-deani_nardin_2007": [
    "2007a_nardin"
+  ],
+  "linnarssonia": [
+   "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
   ],
   "lipsanocystis": [
    "1968b_paul.c.r.c"
@@ -26099,6 +26160,9 @@
   ],
   "longus_zhao.y.l_huang.y.z_gong.x.y_1994": [
    "2006_parsley_zhao.y.l"
+  ],
+  "lophophorates": [
+   "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
   ],
   "lophotocystis": [
    "1997_paul.c.r.c"
@@ -26920,6 +26984,9 @@
    "1985_sprinkle",
    "1990_smith.a.b_jell",
    "2019_wen.r.q_babcock_peng.j_robison"
+  ],
+  "nisusia": [
+   "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
   ],
   "nitidus_sinclair_1945": [
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler"
@@ -29809,7 +29876,7 @@
   "taeniaster": [
    "1858b_billings"
   ],
-  "taijiangensis_zhao.y.l_zhu.m.y_1994": [
+  "taijiangensis_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y_1999": [
    "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
   ],
   "talpa": [
