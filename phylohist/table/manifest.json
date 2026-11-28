@@ -337,7 +337,8 @@
   "zhang.z": "Zhang",
   "zhang.z.f": "Zhang",
   "zhao.f.c": "Zhao",
-  "zhao.j": "Zhao",
+  "zhao.jie": "Zhao",
+  "zhao.jun": "Zhao",
   "zhao.y.l": "Zhao",
   "zheng.y.j": "Zheng",
   "zhou.j.r": "Zhou",
@@ -19365,7 +19366,7 @@
    },
    "tree": true
   },
-  "2022_zhao.j_guo.j_selden_cong.p.y_li.y.j": {
+  "2022_zhao.jun_guo.j_selden_cong.p.y_li.y.j": {
    "acts": {
     "emended": 1,
     "new": 2,
@@ -19423,7 +19424,7 @@
    "material": {},
    "tree": true
   },
-  "2022_zhao.j_rahman_zamora_chen.a_cong.p.y": {
+  "2022_zhao.jun_rahman_zamora_chen.a_cong.p.y": {
    "acts": {
     "moved": 1,
     "new": 2,
@@ -21046,7 +21047,7 @@
    "2021_jell_sprinkle",
    "2021_parsley",
    "2022_zamora_rahman_sumrall_gibson_thompson",
-   "2022_zhao.j_guo.j_selden_cong.p.y_li.y.j",
+   "2022_zhao.jun_guo.j_selden_cong.p.y_li.y.j",
    "2024_wang.d.z_nohejlová_sun.z.x_zeng.h_lefebvre_yang.x.l_zhao.f.c"
   ],
   "blastozoa-indeterminate-class_sprinkle_1973": [
@@ -22332,8 +22333,8 @@
   "cupressocrinites": [
    "1840_eichwald"
   ],
-  "cupuliformis_zhao.j_guo.j_selden_cong.p.y_li.y.j_2022": [
-   "2022_zhao.j_guo.j_selden_cong.p.y_li.y.j"
+  "cupuliformis_zhao.jun_guo.j_selden_cong.p.y_li.y.j_2022": [
+   "2022_zhao.jun_guo.j_selden_cong.p.y_li.y.j"
   ],
   "cupulocrinidae": [
    "1975_kolata"
@@ -23148,8 +23149,8 @@
    "2020_zamora_sprinkle_sumrall",
    "2021_jell_sprinkle",
    "2022_zamora_rahman_sumrall_gibson_thompson",
-   "2022_zhao.j_guo.j_selden_cong.p.y_li.y.j",
-   "2022_zhao.j_rahman_zamora_chen.a_cong.p.y",
+   "2022_zhao.jun_guo.j_selden_cong.p.y_li.y.j",
+   "2022_zhao.jun_rahman_zamora_chen.a_cong.p.y",
    "2024_wang.d.z_nohejlová_sun.z.x_zeng.h_lefebvre_yang.x.l_zhao.f.c",
    "2024_zamora_guensburg_sprinkle"
   ],
@@ -23409,7 +23410,7 @@
    "2017_briggs.d.e.g_siveter.de.j_siveter.da.j_sutton.m.d_rahman",
    "2019_wen.r.q_babcock_peng.j_robison",
    "2020_ewin_martin.m_isotalo_zamora",
-   "2022_zhao.j_rahman_zamora_chen.a_cong.p.y",
+   "2022_zhao.jun_rahman_zamora_chen.a_cong.p.y",
    "2024_zamora_guensburg_sprinkle"
   ],
   "edrioasterida-indeterminate-family_sumrall_sprinkle_guensburg_1997": [
@@ -23505,7 +23506,7 @@
    "2020_ewin_martin.m_isotalo_zamora",
    "2021_jell_sprinkle",
    "2022_zamora_rahman_sumrall_gibson_thompson",
-   "2022_zhao.j_rahman_zamora_chen.a_cong.p.y",
+   "2022_zhao.jun_rahman_zamora_chen.a_cong.p.y",
    "2024_zamora_guensburg_sprinkle"
   ],
   "edrioasteroidea-family-uncertain_guensburg_sprinkle_1994": [
@@ -23724,7 +23725,7 @@
    "2015_yang.z.c_lin.j.p_zhang.y.p_wu.y.s_meng.x.y",
    "2015_zhao.y.l_peng.j_wu.m.y_luo.x.c_wen.r.q_liu.y.j",
    "2017_nardin_lefebvre_fatka_nohejlová_kašiča_šinágl_szabad",
-   "2022_zhao.j_guo.j_selden_cong.p.y_li.y.j"
+   "2022_zhao.jun_guo.j_selden_cong.p.y_li.y.j"
   ],
   "eocrinoidae": [
    "2021_parsley"
@@ -23776,7 +23777,7 @@
    "2020_zamora_sprinkle_sumrall",
    "2021_jell_sprinkle",
    "2021_parsley",
-   "2022_zhao.j_guo.j_selden_cong.p.y_li.y.j"
+   "2022_zhao.jun_guo.j_selden_cong.p.y_li.y.j"
   ],
   "eocrinoidea-family-uncertain_sumrall_zamora_2015": [
    "2015_sumrall_zamora"
@@ -24003,8 +24004,8 @@
   "expansus_phillips.j_1839": [
    "1839_murchison"
   ],
-  "extenuatus_zhao.j_rahman_zamora_chen.a_cong.p.y_2022": [
-   "2022_zhao.j_rahman_zamora_chen.a_cong.p.y",
+  "extenuatus_zhao.jun_rahman_zamora_chen.a_cong.p.y_2022": [
+   "2022_zhao.jun_rahman_zamora_chen.a_cong.p.y",
    "2024_zamora_guensburg_sprinkle"
   ],
   "externes": [
@@ -24525,7 +24526,7 @@
    "2015_zhao.y.l_peng.j_wu.m.y_luo.x.c_wen.r.q_liu.y.j",
    "2021_jell_sprinkle",
    "2021_parsley",
-   "2022_zhao.j_guo.j_selden_cong.p.y_li.y.j"
+   "2022_zhao.jun_guo.j_selden_cong.p.y_li.y.j"
   ],
   "gogiida-indeterminate-family-1_sumrall_sprinkle_guensburg_1997": [
    "1997_sumrall_sprinkle_guensburg"
@@ -25717,7 +25718,7 @@
    "1960_gill_caster"
   ],
   "kunmingeocrinus": [
-   "2022_zhao.j_guo.j_selden_cong.p.y_li.y.j"
+   "2022_zhao.jun_guo.j_selden_cong.p.y_li.y.j"
   ],
   "kutorgina": [
    "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
@@ -26132,7 +26133,7 @@
    "1990_smith.a.b_jell",
    "1994_guensburg_sprinkle",
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler",
-   "2022_zhao.j_rahman_zamora_chen.a_cong.p.y",
+   "2022_zhao.jun_rahman_zamora_chen.a_cong.p.y",
    "2024_zamora_guensburg_sprinkle"
   ],
   "lobaria": [
@@ -29477,7 +29478,7 @@
    "1988_ubaghs_robison"
   ],
   "sprinkleoglobus": [
-   "2022_zhao.j_rahman_zamora_chen.a_cong.p.y",
+   "2022_zhao.jun_rahman_zamora_chen.a_cong.p.y",
    "2024_zamora_guensburg_sprinkle"
   ],
   "squamata_lamarck_1816": [
@@ -30133,7 +30134,7 @@
    "2013_zamora",
    "2019_wen.r.q_babcock_peng.j_robison",
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler",
-   "2022_zhao.j_rahman_zamora_chen.a_cong.p.y",
+   "2022_zhao.jun_rahman_zamora_chen.a_cong.p.y",
    "2024_zamora_guensburg_sprinkle"
   ],
   "trachelocrinida": [

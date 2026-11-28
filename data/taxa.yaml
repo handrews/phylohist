@@ -3620,10 +3620,10 @@ cupressocrinites:
   name: Cupressocrinites
   authority:
     source: 1831_goldfuss
-cupuliformis_zhao.j_guo.j_selden_cong.p.y_li.y.j_2022:
+cupuliformis_zhao.jun_guo.j_selden_cong.p.y_li.y.j_2022:
   name: cupuliformis
   authority:
-    source: 2022_zhao.j_guo.j_selden_cong.p.y_li.y.j
+    source: 2022_zhao.jun_guo.j_selden_cong.p.y_li.y.j
 cupulocrinidae:
   name: Cupulocrinidae
   rank: Family
@@ -4936,8 +4936,6 @@ edrioasteroidea:
   name: Edrioasteroidea
   rank: Class
   bracket: Edrioasteroids
-  authority:
-    source: 1858b_billings
   altRankOf: edrioasteridae_billings_1858b
 edrioasteroidea-order-uncertain_bassler_1935:
   name: null
@@ -5619,10 +5617,10 @@ expansus_phillips.j_1839:
   authority:
     attributedTo: [phillips.j]
     source: 1839_murchison
-extenuatus_zhao.j_rahman_zamora_chen.a_cong.p.y_2022:
+extenuatus_zhao.jun_rahman_zamora_chen.a_cong.p.y_2022:
   name: extenuatus
   authority:
-    auth: [zhao.j, rahman, zamora, chen.a, cong.p.y]
+    auth: [zhao.jun, rahman, zamora, chen.a, cong.p.y]
     year: 2022
 externes:
   name: Externes
@@ -7916,7 +7914,7 @@ kukersiana_hecker_1940:
 kunmingeocrinus:
   name: Kunmingeocrinus
   authority:
-    source: 2022_zhao.j_guo.j_selden_cong.p.y_li.y.j
+    source: 2022_zhao.jun_guo.j_selden_cong.p.y_li.y.j
 kutorgina:
   name: Kutorgina
   rank: genus

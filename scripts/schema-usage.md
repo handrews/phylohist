@@ -114,11 +114,11 @@ property.
 | `quotes` | 1 | 0.2% |
 | `reading` | 0 | 0.0% |
 
-### `authority` -- 3031 instances in `data/`
+### `authority` -- 3030 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `source` | 2134 | 70.4% |
+| `source` | 2133 | 70.4% |
 | `auth` | 873 | 28.8% |
 | `year` | 870 | 28.7% |
 | `pages` | 448 | 14.8% |
@@ -322,13 +322,13 @@ property.
 | `notes` | 0 | 0.0% |
 | `tentative` | 0 | 0.0% |
 
-### `person` -- 346 instances in `data/`
+### `person` -- 347 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `given` | 346 | 100.0% |
-| `surname` | 346 | 100.0% |
-| `birth` | 116 | 33.5% |
+| `given` | 347 | 100.0% |
+| `surname` | 347 | 100.0% |
+| `birth` | 116 | 33.4% |
 | `death` | 114 | 32.9% |
 | `suffix` | 0 | 0.0% |
 
@@ -460,8 +460,8 @@ property.
 | property | data | data % |
 |---|---|---|
 | `name` | 2904 | 99.0% |
-| `authority` | 2709 | 92.3% |
-| `/if.authority` | 2708 | 100.0% |
+| `authority` | 2708 | 92.3% |
+| `/if.authority` | 2707 | 100.0% |
 | `rank` | 1078 | 36.7% |
 | `notes` | 262 | 8.9% |
 | `altSpellingOf` | 149 | 5.1% |
