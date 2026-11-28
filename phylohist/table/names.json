@@ -13375,21 +13375,6 @@
   "name": "Discophyllum",
   "rank": "genus"
  },
- "discophyllum-sp_hall_1847": {
-  "authority": {
-   "authors": [
-    "Hall"
-   ],
-   "display": "Hall 1847",
-   "source": "1847_hall",
-   "year": 1847
-  },
-  "folded": [],
-  "kind": "placeholder",
-  "name": null,
-  "placeholder": "open",
-  "rank": "species"
- },
  "disparida": {
   "authority": {
    "authors": [
