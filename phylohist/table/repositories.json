@@ -23,6 +23,10 @@
   ],
   "type": "institution"
  },
+ "cook": {
+  "name": "Cabinet of Prof. Cook",
+  "type": "person"
+ },
  "cpc": {
   "name": "Commonwealth Palaeontological Collection",
   "place": "Canberra",
@@ -143,6 +147,10 @@
    "PWL"
   ],
   "type": "institution"
+ },
+ "lyceum": {
+  "name": "Cabinet of Troy Lyceum",
+  "type": "person"
  },
  "mcz": {
   "name": "Museum of Comparative Zoology, Harvard University",

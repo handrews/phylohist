@@ -5421,10 +5421,10 @@
    "claims": {
     "acceptance": 7,
     "act": 18,
-    "editorial": 3,
-    "material": 3,
-    "placement": 26,
-    "usage": 35
+    "editorial": 4,
+    "material": 5,
+    "placement": 25,
+    "usage": 34
    },
    "coverage": {
     "illustrations": null,
@@ -5437,9 +5437,11 @@
     "types": null
    },
    "derived": {
-    "illustrations": 3,
-    "newTaxa": 18,
-    "skeleton": 61,
+    "illustrations": 2,
+    "material": 2,
+    "newTaxa": 17,
+    "occurrences": 1,
+    "skeleton": 59,
     "synonymy": 7
    },
    "derivedCoverage": {
@@ -5452,7 +5454,9 @@
    },
    "inconsistencies": [],
    "material": {
-    "illustration": 3
+    "illustration": 2,
+    "occurrence": 1,
+    "specimen": 2
    },
    "tree": true
   },
@@ -22924,9 +22928,6 @@
    "1816a_lamarck"
   ],
   "discophyllum": [
-   "1847_hall"
-  ],
-  "discophyllum-sp_hall_1847": [
    "1847_hall"
   ],
   "disparida": [
