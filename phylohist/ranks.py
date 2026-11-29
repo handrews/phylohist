@@ -103,6 +103,24 @@ RANKS = TABLE.names
 SPECIES_GROUP = TABLE.group('species')
 GENUS_GROUP = TABLE.group('genus')
 
+
+def unwritten_rank(record_rank, named=True):
+  """The rank a node that writes none sits at, from its record's. A
+  record's rank is its protologue's, and a node that leaves the rank out
+  leaves a genus or a species implicit: a named record of the genus group
+  is a genus there and one of the species group a species, so a name first
+  published as a subgenus or a variety is used at the rank above without a
+  word, and a node that uses it as first published writes that rank. Any
+  other record (a higher rank, none, an unnamed record or a mineral, which
+  have no name to read a rank from) gives the node its own rank."""
+  folded = fold_rank(record_rank)
+  if named and folded in GENUS_GROUP:
+    return 'genus'
+  if named and folded in SPECIES_GROUP:
+    return 'species'
+  return record_rank
+
+
 _ORDER = {rank.lower(): index for index, rank in enumerate(RANKS)}
 
 

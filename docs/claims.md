@@ -89,9 +89,10 @@ every `synonyms`, `non`, `removed`, `parents`, `or` and `type` entry. Fields add
 - `designation`: the phrase the node prints for an open taxon, when it
   declares one (an `openTaxon` node only; the loader rejects it beside
   `taxon` or `mineralTaxon`).
-- `rankAsPrinted`: on a root's usage only, the rank the root writes, a
-  word or null (the source prints no rank word; a printed "Unranked" is
-  the word `Unranked`); a child's written rank
+- `rankAsPrinted`: the rank the node writes, a word or null (the source
+  prints no rank word; a printed "Unranked" is the word `Unranked`), on
+  the usage of every node that has no placement claim: a root, an entry
+  of a synonymy or of a `parents` chain, a `type`. A child's written rank
   goes on its placement claim.
 - A `synonyms` or `non` entry with no name field of its own is a usage of
   the node's own name by the cited source (the 2020 tree's stacked
@@ -108,13 +109,28 @@ Emitted for every child under its parent in a taxonomy. Fields added:
 - `rank`: the rank the source places the taxon at: the word the node
   writes, null for a node written `rank: null` (the source places the
   taxon with no rank word; a printed "Unranked" is the rank `Unranked`),
-  else the record's (null
-  for a record written `rank: null`). `rankAsPrinted` is present exactly
-  when the node writes `rank`, with the same word or null; a root, which
-  has no placement claim, carries it on its usage claim. The listings,
-  `history`'s ranks and the placements cell read the node's rank; the
-  names index, `resolve_name`, the combination, the block headings and
-  the rank columns read the record's.
+  else the rank its record leaves implicit. A record's rank is its
+  protologue's, and a node that writes none leaves a genus or a species
+  implicit: `genus` for a named record of the genus group and `species`
+  for one of the species group, whatever rank the name was published at,
+  so a name published as a subgenus is used as a genus, and a variety as
+  a species, without a word, and a node that uses it as published writes
+  `rank: subgenus` or `rank: variety`. Any other record gives the node
+  its own rank (null for a record written `rank: null`; an unnamed
+  record, which has no name to read a rank from, spells the rank its
+  nodes take). `phylohist.ranks.unwritten_rank` is the rule.
+  `rankAsPrinted` is present exactly when the node writes `rank`, with
+  the same word or null; a node with no placement claim carries it on
+  its usage claim. Everything that says what a source does reads the
+  node's rank: the listings and their headings, the combination
+  ("Pyrgocystis (Rhenopyrgus)" where the node is a subgenus,
+  "Rhenopyrgus" where it is a genus), `history`'s ranks, the placements
+  cell, and the rank column of a row of the genus or species group,
+  which is one use of the name. The names index and `resolve_name` give
+  the record's rank, the one it was published at; `resolve_name` finds a
+  record by that rank or by any rank a source uses it at. Where no node
+  is in view, a name published as a subgenus that some source uses as a
+  genus is shown as the genus.
 - Flags copied from the node: `provisional`, `mutable` (the source
   prints "sedis mutabilis"), `questionable`, `quoted`,
   `quotedParent` (the genus is printed in quotation marks in this
@@ -576,8 +592,8 @@ Otherwise, when no node writes a `null` for the kind's fields, it is `None` and 
 records what the source prints, not that the file was audited for it. When
 some node writes a null, the kind is `all` if no node lacks the fields
 (`partly` if a material entry has `listComplete: false`), and `partly` if
-some node does. Each node counts at the rank it sits at, the word it
-writes, else its record's. For `material` and `illustrations` only the
+some node does. Each node counts at the rank it sits at (the `rank` of
+its placement claim, above). For `material` and `illustrations` only the
 species-level nodes (species, subspecies, variety) are counted, since
 specimens are cited and figures drawn for species; `occurrences` counts
 every named
@@ -635,8 +651,11 @@ not fail on them.
 - No merging of spellings (B28): a lookup folds ligatures, diacritics,
   hyphens and spaces (G10) to find records, and the claims keep the key
   as cited.
-- No rank inference: a node that writes no `rank` takes its record's, a
-  convenience; one that writes it sits at the rank written.
+- No rank inference beyond the genus or species a node leaves implicit:
+  a node that writes `rank` sits at the rank written, and one that
+  writes none is a genus or a species when its record is a named one of
+  those groups, and otherwise takes its record's rank (`rank`, under the
+  placement claim).
 - No inference from absence: a kind with no claims for a source means
   "not captured", and only the declared coverage can say whether the paper
   prints any.
@@ -686,8 +705,8 @@ registration.
 
 The renderings follow the community's conventions. The listing is a
 Systematic Paleontology section: rank words on the headings above the
-species level (the paper's rank where it writes one, else the
-record's), the type species as its own line under the genus, a new
+species level (the paper's rank where it writes one, else the genus
+its record leaves implicit or the record's own rank), the type species as its own line under the genus, a new
 taxon marked by the rank's abbreviation (`fam. nov.`, `gen. nov.`,
 `sp. nov.`), `emend.`, `restr.`, `nom. transl.`, `nom. correct.` and
 `nom. subst.` after the name, `?` for a provisional or questionable
@@ -760,14 +779,14 @@ eval runner all go through `tools.call`:
 
 | tool | answers |
 |---|---|
-| `resolve_name(query, rank)` | which records a printed name can mean, with each record's variants (the same name at other ranks or spellings) and the count of sources with statements about it; empty is the closed-world answer. `rank` restricts the candidates to one rank word, `not ranked` to the records written `rank: null` (`unranked` is the rank word `Unranked`). A mineral formation's name resolves like any named record and is marked `mineral`. Unnamed records (bins, open nomenclature) are never found by name: the words in their designation name other taxa. Keys are lowercase; every tool accepts a key in any case, or a printed name that resolves to one record ("Rhenopyrgus grayae", "Pyrgocystis (Rhenopyrgus) coronaeformis", "Pyrgocystis (Rhenopyrgus)"); a name that can mean several records is refused with the candidates |
+| `resolve_name(query, rank)` | which records a printed name can mean, with each record's variants (the same name at other ranks or spellings) and the count of sources with statements about it; empty is the closed-world answer. `rank` restricts the candidates to one rank word, the rank a record was published at or one a source uses it at (a genus first named as a subgenus is found as either), `not ranked` to the records written `rank: null` (`unranked` is the rank word `Unranked`). A mineral formation's name resolves like any named record and is marked `mineral`. Unnamed records (bins, open nomenclature) are never found by name: the words in their designation name other taxa. Keys are lowercase; every tool accepts a key in any case, or a printed name that resolves to one record ("Rhenopyrgus grayae", "Pyrgocystis (Rhenopyrgus) coronaeformis", "Pyrgocystis (Rhenopyrgus)"); a name that can mean several records is refused with the candidates |
 | `resolve_source(query)` | the sources a citation can mean ("Dehm 1961", "Holloway & Jell 1983", "Sumrall et al. 2013", "Fay 1967a"): key, citation, year, authors, entered or not; empty means no source in the corpus is that paper. Every `source` parameter accepts a key or the citation as the blocks print it; a citation that can mean several papers is refused with their keys |
 | `contents(source, record, depth, synonymy)` | a classification block of what a source places under a record; every source that places it when no source is given |
 | `placements(records, sources, years, …)` | the matrix: records as rows (variants folded) with their rank, sources as columns in year order, the parent each gives (a rejection marked "; not X"); the schemes measured in the header |
 | `descendants(records, …)` | a table over the closure: everything any source places under the records, with how each was reached; what a source places under a position it prints several names for (`via: or`) is under each of them |
 | `ancestors(records, …)` | a chains block: each source's chain of taxa above the records, one line per source and position, a position with several names shown with all of them |
 | `placed_under(record, parent)` | a chains block of the sources that place the record under the parent, with the taxa between; first and last stated |
-| `history(record, include_related, synonymy)` | a timeline: one line per source in year order with the name as used, its position, the acts and the page; the measurement as the heading (the papers, the positions given and the ranks used, each paper at the rank its node writes, else the record's); each source's synonymy with `synonymy`; with `years`, only the sources in that span: the parameters report the span asked, the heading the span found |
+| `history(record, include_related, synonymy)` | a timeline: one line per source in year order with the name as used, its position, the acts and the page; the measurement as the heading (the papers, the positions given and the ranks used, each paper at the rank its node sits at); each source's synonymy with `synonymy`; with `years`, only the sources in that span: the parameters report the span asked, the heading the span found |
 | `synonymy(record, source)` | the synonymy a source prints under a record, as a list |
 | `statements(record, source, kind, act_kind)` | every claim about a record as a sentence with source, year and page, the drill-down; with a source named and nothing of that kind entered, the gap block for it ("nothing of this kind" when the source holds other claims about the record), and with no kind asked the gap names every kind of the source not yet entered; with a source and `kind='absence'`, a table of what the source gives for the record per content kind (members, specimens, occurrences, figures, synonymy, type; one group per node), each `N entered`, `none printed` (the auditor's `absence` claim, or a source coverage of `na` or `all` that leaves none to enter) or `not entered`; above species rank the specimens and figures rows appear only when the node carries some, since those kinds are cited for species, and the type row appears for a genus or subgenus, and at another rank only with a type statement (a `type` node, or a child marked `isType`) or a `types` absence, and the members row (the placements of the node's children, `N entered`, or a `skeleton` absence) appears for a named node above the species level, and at species level only with children entered or a `skeleton` absence; with no kind and an `act_kind` of `type`, or `kind='act'`, the `types` absence is selected too, and `kind='placement'` selects the `skeleton` absence; `kind` is one of the claim kinds other than `section` and `secondhand`, or `occurrences`, `illustrations`, `specimens` for one kind of material, and `act_kind` one of the act kinds: any other value is refused |
 | `specimen_history(number, repository, source, label)` | every citation of one specimen, by catalog number as a paper prints it ("UQF 5404", "F. 5404"): a list of the specimen claims whose `joinKeys` hold the number's key (`<repository>:<folded bare number>`, built as the extractor builds it) and those whose printed range contains it, one line per claim in year order: the role ("holotype of X") or, with none, "cited under X", "(doubtfully assigned)", the number as printed when it is not the one asked about (or "in the run …"), and the figures tied to it (locator notes left out) or "not figured"; for an entry with a run or several numbers only the figures whose own `of` names the number asked about, and nothing about figures when none does unless the claim is `figured: false`. The prefix names the repository; a number without one, or with a shared prefix, takes `repository` (a registry key, name or prefix, or an institution with one specimen register within it; the block's parameter is the register's key), and without it the result is the `absent` statement, naming the competing repositories when the prefix is shared. A specimen with no number is asked for by `source` and `label` (the specimen claim of that source one of whose labels matches, folded; no match is the `absent` statement, worded `the specimen "A" of Bather 1914`); with neither a number nor both of them the call is refused. The heading names what was asked (`Specimen UQF 5404 (holder)` or `Specimen "A" of Bather 1914`). Either way every claim carrying the key asked for or a key tied to it is listed (a `sameAsLinks` pair in either direction, directly or through a chain; a join key is one specimen in every claim that carries it), with the claims whose printed run holds one of those join keys, still in year order. A line reached only through a link names the one number (with its prefix) or label (in double quotes) the link ties, as `as ELI HS18` or `as "A"`, shows only that specimen's figures when the claim lists several numbers or labels, and ends `(the same specimen according to Bather 1914)`, naming the source that carries the link, or `(the same specimen, editor's inference)` when the carrying claim's `inferredFields` lists `sameAs`. By source and label, a claim with several labels shows only the figures whose `of` names the label asked about |

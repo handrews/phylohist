@@ -83,6 +83,7 @@ taxonomies:
         - [1a, 1h]
       children:
       - taxon: gracilis_billings_1858
+        rank: variety
         new: true
         pages: 59
         illustrations:

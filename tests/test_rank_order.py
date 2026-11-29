@@ -18,6 +18,7 @@ import pytest
 
 from phylohist.loader.load import _report_rank_order
 from phylohist.loader.taxa import Tree
+from phylohist.ranks import unwritten_rank
 from tests import support
 
 SOURCE = '1766_linnaeus'
@@ -28,6 +29,7 @@ GENUS = 'testum'
 OTHER_GENUS = 'testorum'
 SUBGENUS = 'testulum-subgenus'
 SPECIES = 'testa_linnaeus_1758'
+VARIETY = 'testella_linnaeus_1758'
 OPEN = 'testum-sp_linnaeus_1766'
 POSITIONS = itertools.count(500)
 INFO = ' taxa placed under a genus or species at no lower rank'
@@ -41,6 +43,7 @@ def records(records):
   records.add_taxon({'name': 'Testorum', 'rank': 'genus', **EARLIER}, OTHER_GENUS)
   records.add_taxon({'name': 'Testulum', 'rank': 'subgenus', **EARLIER}, SUBGENUS)
   records.add_taxon({'name': 'testa', 'rank': 'species', **EARLIER}, SPECIES)
+  records.add_taxon({'name': 'testella', 'rank': 'variety', **EARLIER}, VARIETY)
   return records
 
 
@@ -63,8 +66,10 @@ def _open_under(parent, **node):
   return {'taxon': parent, 'children': [{'openTaxon': OPEN, 'new': True, **node}]}
 
 
-def _misplaced(key, rank, parent, above, where, printed=False):
+def _misplaced(key, rank, parent, above, where, printed=False, unwritten=False):
   opening = f'{key}: printed rank' if printed else f'taxa.yaml {key}: rank'
+  if unwritten:
+    opening = f'{key}: no rank written, so'
   return f'{opening} "{rank}" but the tree places it under {parent} ({above}) at {where}'
 
 
@@ -82,11 +87,36 @@ def test_a_record_ranked_genus_under_a_genus_is_named_with_both_ranks(records, c
 
 def test_a_subgenus_under_a_genus_is_below_it_and_a_genus_is_not(records, caplog):
   assert _check(records, _open_under(GENUS), rank='subgenus', caplog=caplog)[0] == []
-  tree = {'taxon': GENUS, 'children': [_open_under(SUBGENUS)]}
+  tree = {'taxon': GENUS, 'children': [{**_open_under(SUBGENUS), 'rank': 'subgenus'}]}
   errors, _, root = _check(records, tree, rank='genus', caplog=caplog)
   assert errors == [
     _misplaced(OPEN, 'genus', SUBGENUS, 'subgenus', f'{root}/0/{SUBGENUS}/0/{OPEN}')
   ]
+
+
+def test_a_subgenus_or_a_variety_is_written_on_the_node(records, caplog):
+  # A node that writes no rank is a genus or a species, whatever rank its
+  # record was published at, so under a genus or a species it is misplaced
+  # until it writes the rank, and the error says the rank was left out.
+  tree = {'taxon': GENUS, 'children': [{'taxon': SUBGENUS}]}
+  errors, _, root = _check(records, tree, caplog=caplog)
+  assert errors == [
+    _misplaced(SUBGENUS, 'genus', GENUS, 'genus', f'{root}/0/{SUBGENUS}', unwritten=True)
+  ]
+  tree['children'][0]['rank'] = 'subgenus'
+  assert _check(records, tree, caplog=caplog)[0] == []
+  tree = {'taxon': GENUS, 'children': [{'taxon': SPECIES, 'children': [{'taxon': VARIETY}]}]}
+  errors, _, root = _check(records, tree, caplog=caplog)
+  assert errors == [
+    _misplaced(
+      VARIETY, 'species', SPECIES, 'species', f'{root}/0/{SPECIES}/0/{VARIETY}', unwritten=True
+    )
+  ]
+  tree['children'][0]['children'][0]['rank'] = 'variety'
+  assert _check(records, tree, caplog=caplog)[0] == []
+  # Used at the rank above, the same records need no word.
+  tree = {'taxon': FAMILY, 'children': [{'taxon': SUBGENUS, 'children': [{'taxon': VARIETY}]}]}
+  assert _check(records, tree, caplog=caplog)[0] == []
 
 
 def test_a_variety_under_a_species_is_below_it_and_a_species_is_not(records, caplog):
@@ -130,7 +160,8 @@ def test_a_parent_and_child_at_printed_words(records, caplog):
   assert _check(records, tree, rank='genus', caplog=caplog)[0] == []
 
 
-def test_a_node_sits_at_the_rank_it_writes_else_at_its_records(records):
+def test_a_node_sits_at_the_rank_it_writes_else_at_the_rank_its_record_leaves_implicit(records):
+  records.add_taxon({'name': None, 'rank': 'variety', 'authority': {'source': SOURCE}}, OPEN)
   tree = {
     'taxon': GENUS,
     'rank': 'Subgenus',
@@ -138,6 +169,11 @@ def test_a_node_sits_at_the_rank_it_writes_else_at_its_records(records):
       {'taxon': SPECIES, 'rank': None},
       {'taxon': SUBGENUS},
       {'notes': 'a bin', 'children': []},
+      {'taxon': SUBGENUS, 'rank': 'subgenus'},
+      {'taxon': VARIETY},
+      {'taxon': VARIETY, 'rank': 'variety'},
+      {'taxon': FAMILY},
+      {'openTaxon': OPEN},
     ],
   }
   metadata = {'source_key': SOURCE, 'type': 'taxonomy', 'position': next(POSITIONS)}
@@ -145,8 +181,36 @@ def test_a_node_sits_at_the_rank_it_writes_else_at_its_records(records):
   nodes = {node.pointer: node for node in root.walk()}
   assert root.rank == 'Subgenus'
   assert nodes['/children/0'].rank is None
-  assert nodes['/children/1'].rank == 'subgenus'
+  # A record's rank is its protologue's: left unwritten, a name published
+  # as a subgenus is a genus and one published as a variety a species.
+  assert nodes['/children/1'].rank == 'genus'
   assert nodes['/children/2'].rank is None
+  assert nodes['/children/3'].rank == 'subgenus'
+  assert nodes['/children/4'].rank == 'species'
+  assert nodes['/children/5'].rank == 'variety'
+  # Above the genus group, and for a record with no name to read a rank
+  # from, the record's rank is the node's.
+  assert nodes['/children/6'].rank == 'Family'
+  assert nodes['/children/7'].rank == 'variety'
+
+
+@pytest.mark.parametrize(
+  ('record_rank', 'named', 'expected'),
+  [
+    ('genus', True, 'genus'),
+    ('subgenus', True, 'genus'),
+    ('species', True, 'species'),
+    ('subspecies', True, 'species'),
+    ('variety', True, 'species'),
+    ('Family', True, 'Family'),
+    ('section', True, 'section'),
+    (None, True, None),
+    ('subgenus', False, 'subgenus'),
+    ('variety', False, 'variety'),
+  ],
+)
+def test_the_rank_an_unwritten_node_takes(record_rank, named, expected):
+  assert unwritten_rank(record_rank, named=named) == expected
 
 
 def test_a_null_rank_stands_outside_the_order(records, caplog):

@@ -24,7 +24,7 @@ from .closure import TAXONOMY, Closure, in_years
 from .derivatives import KINDS as DERIVATIVE_KINDS
 from .loader.material import in_run
 from .names import fold
-from .ranks import GENUS_GROUP, SPECIES_GROUP, fold_rank, rank_order
+from .ranks import GENUS_GROUP, SPECIES_GROUP, fold_rank, rank_order, unwritten_rank
 from .render import node_label, pages_text, render
 from .resolve import Resolver
 from .words import COVERAGE_WORDS, PLURAL_KINDS, Words, short_citation, years_span
@@ -297,6 +297,7 @@ class ClaimStore:
         self.variants_of[row['of']].append(key)
     self._closure = None
     self._combinations_at = {}
+    self._ranks_used = None
     # An `or` entry is another name the source prints for the node's
     # position without choosing between them: its usage claim sits on an
     # `or` axis under the node, and its placement (`via: or`) beside it.
@@ -415,10 +416,13 @@ class ClaimStore:
 
   def node_rank(self, source_key, path, record):
     """The rank the node at `path` places `record` at: its placement
-    claim's `rank` (the word the tree writes, else the record's), a root
-    usage's `rankAsPrinted`, else the record's. Only a claim whose subject
-    is the record counts: a bracket's placement and a cladogram terminal's
-    second usage sit at the same path as the node's own."""
+    claim's `rank` (the word the tree writes, else the rank the record
+    leaves implicit), the `rankAsPrinted` of the usage of a node with no
+    placement claim (a root, a synonymy or `parents` entry, a `type`),
+    else the rank the record leaves implicit (`unwritten_rank`). Only a
+    claim whose subject is the record counts: a bracket's placement and a
+    cladogram terminal's second usage sit at the same path as the node's
+    own."""
     # A name printed beside the node's own has its claims on its `or` entry.
     paths = [path] + [
       use['path']
@@ -432,7 +436,58 @@ class ClaimStore:
         return claim.get('rank')
       if claim['kind'] == 'usage' and 'rankAsPrinted' in claim:
         return claim['rankAsPrinted']
-    return self.rank(record)
+    return self.unwritten_rank(record)
+
+  def unwritten_rank(self, key):
+    """The rank a node that writes none places the record at
+    (`ranks.unwritten_rank`): a genus or a species for a named record of
+    those groups, whatever rank it was published at, else the record's."""
+    row = self.names.get(key) or {}
+    return unwritten_rank(row.get('rank'), named=row.get('name') is not None)
+
+  def row_rank(self, key, claims):
+    """The rank a table row gives a record. A named record of the genus
+    or species group has the rank it was published at, and a row is one
+    combination, so one use of the name: the row gives the one rank its
+    claims place the record at ("Pyrgocystis (Rhenopyrgus)" a subgenus,
+    "Rhenopyrgus" a genus). Any other record, and a row whose claims
+    differ, gives the record's."""
+    row, rank = self.names.get(key) or {}, self.rank(key)
+    if row.get('name') is None or fold_rank(rank) not in GENUS_GROUP + SPECIES_GROUP:
+      return rank
+    ranks = {self.node_rank(c['source'], c['path'], key) for c in claims}
+    return ranks.pop() if len(ranks) == 1 else rank
+
+  def shown_rank(self, key):
+    """The rank beside a record's name where no node is in view: a genus
+    for a name published as a subgenus that some source uses as a genus,
+    as `Words.display` shows it by the plain name; else the record's."""
+    if self._rank_of(key) == 'subgenus' and 'genus' in self.ranks_used(key):
+      return 'genus'
+    return self.rank(key)
+
+  def parent_rank(self, claim):
+    """The rank the parent a placement claim names sits at, at the node
+    above the claim's."""
+    return self.node_rank(claim['source'], Closure.parent_path(claim), claim['parent'])
+
+  def ranks_used(self, key):
+    """The ranks, folded, at which any source uses a record: each
+    placement's, and the rank a node with no placement writes."""
+    if self._ranks_used is None:
+      used = collections.defaultdict(set)
+      for claims in self.by_source.values():
+        for claim in claims:
+          if claim['kind'] == 'placement':
+            rank = claim.get('rank')
+          elif claim['kind'] == 'usage':
+            rank = claim.get('rankAsPrinted')
+          else:
+            continue
+          if rank is not None:
+            used[claim['subject']].add(fold_rank(rank))
+      self._ranks_used = used
+    return self._ranks_used.get(key, frozenset())
 
   def _node(self, source_key, path, depth):
     at = self._node_claims(source_key, path)
@@ -662,6 +717,7 @@ class ClaimStore:
           if claim['subject'] not in rows_keys:
             rows_keys.append(claim['subject'])
     cells = collections.defaultdict(lambda: collections.defaultdict(list))
+    row_claims = collections.defaultdict(list)
     column_sources = set()
     for key in rows_keys:
       for claim in closure.placements_of.get(key, ()):
@@ -700,6 +756,7 @@ class ClaimStore:
             'rank': claim.get('rank'),
           }
         )
+        row_claims[(key, row_label)].append(claim)
         column_sources.add(claim['source'])
     columns_keys = sorted(column_sources, key=lambda s: (self.source_year(s), s))
     columns = [{'name': 'record', 'kind': 'record'}, {'name': 'rank', 'kind': 'rank'}] + [
@@ -711,7 +768,8 @@ class ClaimStore:
       for row_label in sorted(
         labels, key=lambda name: min(self.source_year(s) for s in cells[(key, name)])
       ):
-        row_cells = [[{'value': row_label, 'key': key}], [{'value': self.rank(key) or ''}]]
+        rank = self.row_rank(key, row_claims[(key, row_label)])
+        row_cells = [[{'value': row_label, 'key': key}], [{'value': rank or ''}]]
         for s in columns_keys:
           row_cells.append(cells[(key, row_label)].get(s, []))
         rows.append({'cells': row_cells, 'record': key, 'combination': row_label})
@@ -800,11 +858,12 @@ class ClaimStore:
             )
           else:
             how.append({'value': self.words.variant_words(key, via['variantOf'])})
+        placed = [self.by_id[v['claim']] for v in vias if v.get('claim') in self.by_id]
         rows.append(
           {
             'cells': [
               [{'value': label, 'key': key}],
-              [{'value': self.rank(key) or ''}],
+              [{'value': self.row_rank(key, placed) or ''}],
               how,
               [{'value': len({v['source'] for v in vias if 'source' in v})}],
             ],
@@ -1214,11 +1273,12 @@ class ClaimStore:
             )
             out.append(_with_style(block, style))
           continue
+        rank = self.node_rank(source_key, path, record)
         block = blocks.listing(
           {
             'key': record,
             'name': self.words.display(record, source_key, path),
-            'rank': None if self._rank_of(record) in SPECIES_GROUP else self.rank(record),
+            'rank': None if fold_rank(rank) in SPECIES_GROUP else rank,
           },
           entries,
           {'record': record, 'source': source_key, 'path': path},
@@ -1268,8 +1328,7 @@ class ClaimStore:
     """What a source gives at one node, per content kind: entered (with the
     count and the claims it rests on), none printed (the auditor's `absence`
     claim, or a source coverage that leaves nothing to enter), or not
-    entered, the node at the rank it sits at (`node_rank`: the word the
-    tree writes, else the record's). Above species rank the specimens and
+    entered, the node at the rank it sits at (`node_rank`). Above species rank the specimens and
     figures rows appear only
     when the node carries something of the kind, and the type row appears
     for a genus or subgenus, and at any other rank only with a type
@@ -1743,7 +1802,7 @@ class ClaimStore:
       {
         'key': record,
         'name': self.words.display(record),
-        'rank': None if self._rank_of(record) in SPECIES_GROUP else self.rank(record),
+        'rank': None if self._rank_of(record) in SPECIES_GROUP else self.shown_rank(record),
       },
       entries,
       {'record': record, 'source': source},

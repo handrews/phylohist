@@ -382,7 +382,7 @@ class Closure:
   def measurement(self, record, include_related=True, trees=TAXONOMY, years=None):
     """The trajectory's header: the positions a name has been given
     (parent families) and the ranks it has been used at (each paper at the
-    rank its node writes, else the record's), each with the papers,
+    rank its node sits at, `ClaimStore.node_rank`), each with the papers,
     co-author sets and years; the latest position by year; the last paper
     for each earlier one."""
     schemes = self.schemes([record], include_related, trees, years)

@@ -256,7 +256,9 @@ def _report_protologue_mismatches(corpus):
             # and its record says so.
             continue
           # The node leaves a genus or species implicit; the record, which
-          # has `pages`, spells its rank, and the two must agree.
+          # has `pages`, spells its rank, and the two must agree: a name
+          # published as a subgenus or a variety has a protologue node
+          # that writes so.
           implied = implied_rank(taxon.name)
           if taxon.declared_rank != implied:
             logger.error(
@@ -288,10 +290,12 @@ _ORDERED_GROUPS = GENUS_GROUP + SPECIES_GROUP
 def _report_rank_order(corpus):
   # A child of a genus, subgenus or species in a taxonomy is at a rank
   # below its parent's, each node at the rank it sits at (`Tree.rank`):
-  # the word it writes, else its record's, so a record must agree with the
+  # the word it writes, else the genus or species its record leaves
+  # implicit, else its record's, so an unnamed record must agree with the
   # tree where its node gives no rank (an open form under a genus is a
-  # species, whatever its record says). A node written `rank: null`
-  # stands outside the order.
+  # species, whatever its record says), and a subgenus or a variety is
+  # written on the node. A node written `rank: null` stands outside the
+  # order.
   misplaced = 0
   for trees in corpus.roots.values():
     for root in trees:
@@ -315,6 +319,10 @@ def _report_rank_order(corpus):
           continue
         if 'rank' in node.data:
           where = f'{node.taxon.key}: printed rank'
+        elif own != node.taxon.rank:
+          # The record's rank is its protologue's; the node, writing none,
+          # is at the genus or species that leaves implicit.
+          where = f'{node.taxon.key}: no rank written, so'
         else:
           where = f'taxa.yaml {node.taxon.key}: rank'
         logger.error(

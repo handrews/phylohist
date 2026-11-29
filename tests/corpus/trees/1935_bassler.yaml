@@ -27,6 +27,7 @@ taxonomies:
       - taxon: walcotti_schuchert_1919
         children:
         - taxon: minor_schuchert_1919
+          rank: variety
     - taxon: walcottidiscus
       new: true
       children:
@@ -43,6 +44,7 @@ taxonomies:
         - taxon: granulatus_hall_1871
           parents:
           - taxon: cystaster-subgenus
+            rank: subgenus
           - taxon: hemicystites
     - taxon: cincinnatidiscus
       new: true
@@ -57,6 +59,7 @@ taxonomies:
         - taxon: stellatus_hall_1866
           parents:
           - taxon: hemicystites-subgenus
+            rank: subgenus
           - taxon: agelacrinus
       - taxon: carnensis_foerste_1914
     - taxon: carneyella
@@ -67,6 +70,7 @@ taxonomies:
         - taxon: pileus_hall_1866
           parents:
           - taxon: lepidodiscus-subgenus
+            rank: subgenus
           - taxon: agelacrinus
       - taxon: vetusta_foerste_1914
       - taxon: valcourensis_clark_1920
@@ -86,6 +90,7 @@ taxonomies:
             (not Roemer); see Isorophus cincinnatiensis for Roemer's species
           parents:
           - taxon: lepidodiscus-subgenus
+            rank: subgenus
           - taxon: agelacrinus
     - taxon: isorophus
       children:
@@ -270,6 +275,7 @@ taxonomies:
         - taxon: kaskaskiensis_hall_1858
           parents:
           - taxon: agelacrinus-subgenus_discocystis
+            rank: subgenus
           - taxon: discocystis
       - taxon: sampsoni_miller.s.a_1891
         synonyms:

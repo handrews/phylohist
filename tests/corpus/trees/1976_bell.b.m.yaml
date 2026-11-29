@@ -232,6 +232,7 @@ taxonomies:
             - taxon: squamosus_meek_worthen_1868
               parents:
               - taxon: lepidodiscus-subgenus
+                rank: subgenus
               - taxon: agelacrinites
           - taxon: laudoni_bassler_1936
           - taxon: sampsoni_miller.s.a_1891

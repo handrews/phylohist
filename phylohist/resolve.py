@@ -245,8 +245,10 @@ class Resolver:
         k
         for form in sub_forms
         for k in self.store.by_folded.get(form, ())
-        if self.store._rank_of(k) == 'subgenus'
-        and genus_forms & fold_forms(self.store.name(self.store.words._genus_of_subgenus(k) or ''))
+        if any(
+          genus_forms & fold_forms(self.store.name(genus))
+          for genus in self.store.words.genera_of_subgenus(k)
+        )
       }
     wanted = fold_forms(' '.join(bare))
     epithet_keys = {
@@ -304,9 +306,15 @@ class Resolver:
 
     if rank is not None:
       # A record written `rank: null` has no rank word; `not ranked` asks for
-      # it. `unranked` is the rank word a source prints.
+      # it. `unranked` is the rank word a source prints. A record's rank is
+      # the one it was published at, so a rank a source uses it at finds it
+      # too: a genus first named as a subgenus is found as either.
       wanted = fold_rank(rank)
-      keys = {k for k in keys if (self.store._rank_of(k) or 'not ranked') == wanted}
+      keys = {
+        k
+        for k in keys
+        if (self.store._rank_of(k) or 'not ranked') == wanted or wanted in self.store.ranks_used(k)
+      }
 
     candidates = [self._candidate(k) for k in keys]
     candidates.sort(

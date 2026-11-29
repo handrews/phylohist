@@ -102,7 +102,9 @@ def test_a_parent_and_its_spellings_are_one_scheme(closure):
 
 def test_measurement_of_rhenopyrgus(closure):
   m = closure.measurement('rhenopyrgus')
-  assert m['records'] == ['rhenopyrgus', 'rhenopyrgus-subgenus']
+  # One record, published as a subgenus: each paper counts at the rank its
+  # node sits at.
+  assert m['records'] == ['rhenopyrgus']
   ranks = {r['rank']: r for r in m['ranks']}
   assert m['latestRank']['rank'] == 'genus'
   assert ranks['genus']['firstYear'] == 1983

@@ -18,7 +18,7 @@ key to an object with `name`, `rank` (`None` for a record with none) and
 import collections
 
 from ..derivatives import kind_of
-from ..ranks import SPECIES_GROUP, fold_rank, implied_rank
+from ..ranks import SPECIES_GROUP, fold_rank, implied_rank, unwritten_rank
 from .material import walk_document
 
 # The two signs of an open form's link, as the node fields naming the taxon
@@ -103,11 +103,14 @@ def _level_known(record):
 def _node_record(node, record):
   """The record at the rank its node sits at, as the loader's `Tree.rank`
   reads it: the node's written `rank` (a word, or `None` for a written
-  null) over the record's; the record itself when the node writes none
-  (or there is none)."""
-  if record is None or 'rank' not in node:
-    return record
-  return _Record(record.name, node['rank'], record.mineral)
+  null), else the rank the record leaves implicit
+  (`ranks.unwritten_rank`); `None` when there is no record."""
+  if record is None:
+    return None
+  if 'rank' in node:
+    return _Record(record.name, node['rank'], record.mineral)
+  rank = unwritten_rank(record.rank, named=record.name is not None)
+  return _Record(record.name, rank, record.mineral)
 
 
 def _rank_words(record):
@@ -127,7 +130,7 @@ def compared_links(node, taxa):
   """A `cf` or `aff` sits only on an `openTaxon` node, never both on one
   node; its target has a record that is named (not itself a placeholder),
   and the open form and the target are both species-level or both not,
-  the open form at the rank its node writes, else its record's (a form
+  the open form at the rank its node sits at (`_node_record`; a form
   at no rank, written or recorded, is not compared; a mineral, which has
   no rank, is no species-level name); an error otherwise."""
   signs = [sign for sign in SIGNS if sign in node]
@@ -166,7 +169,7 @@ def compared_links(node, taxa):
 
 def quoted_parent(node, taxa):
   """`quotedParent` quotes a species' genus, so the node is species-level,
-  at the rank it writes, else its record's; an error otherwise (a node at
+  at the rank it sits at (`_node_record`); an error otherwise (a node at
   no rank, written or recorded, is not reported; a mineral, which has no
   rank, is no species-level name)."""
   if not node.get('quotedParent'):

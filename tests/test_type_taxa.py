@@ -616,6 +616,7 @@ SUBGENUS = {
   'children': [
     {
       'taxon': 'agelacrinus-subgenus_carneyella',
+      'rank': 'subgenus',
       'type': {'taxon': BIGSBYI},
       'children': [],
     },

@@ -82,7 +82,8 @@ taxonomies:
     occurrences:
     - horizon: greywacke-slates
       locality: bornich
-  - taxon: rhenopyrgus-subgenus
+  - taxon: rhenopyrgus
+    rank: subgenus
     new: true
     citedAs: Rhenopyrgus nov. subgen.
     pages: 16
