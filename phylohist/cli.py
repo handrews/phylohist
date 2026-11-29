@@ -32,8 +32,8 @@ from . import tools
 from .render import render_composition, styles
 from .words import years_span
 
-# Every subcommand that is a tool, by the tool's name; `plan` and `tools`
-# are the CLI's own.
+# Map subcommand names to tool names.
+# `plan` and `tool` are CLI-only commands so there is no tool map for them.
 SUBCOMMANDS = {
   'resolve': 'resolve_name',
   'source': 'resolve_source',
@@ -80,19 +80,23 @@ def build_parser():
   def add_parser(name, **kwargs):
     return sub.add_parser(name, parents=[common], **kwargs)
 
+  ##### resolve
   p = add_parser('resolve', help='records a printed name can refer to')
   p.add_argument('query')
   p.add_argument('--rank', help='a rank word; "not ranked" for a record whose source prints none')
 
+  ##### source
   p = add_parser('source', help='the sources a citation can mean')
   p.add_argument('query')
 
+  ##### contents
   p = add_parser('contents', help='what a source places under a record')
   p.add_argument('source', nargs='?', help='a source key, or - for every source')
   p.add_argument('record')
   p.add_argument('--depth', type=int)
   p.add_argument('--synonymy', action='store_true')
 
+  ##### placements, descendants, ancestors
   for name, help_text in (
     ('placements', 'where each source places each record'),
     ('descendants', 'everything any source places under the records'),
@@ -108,6 +112,7 @@ def build_parser():
     if name == 'placements':
       p.add_argument('--sources', nargs='+')
 
+  ##### under
   p = add_parser('under', help='the sources that place a record under a higher taxon')
   p.add_argument('record')
   p.add_argument('parent')
@@ -115,6 +120,7 @@ def build_parser():
   p.add_argument('--trees', nargs='+', choices=['taxonomy', 'cladogram', 'diagram', 'other'])
   p.add_argument('--no-variants', dest='include_variants', action='store_false')
 
+  ##### history
   p = add_parser('history', help='what each source does with a name')
   p.add_argument('record')
   p.add_argument(
@@ -127,16 +133,19 @@ def build_parser():
   p.add_argument('--years', nargs=2, type=int, metavar=('FIRST', 'LAST'))
   p.add_argument('--trees', nargs='+', choices=['taxonomy', 'cladogram', 'diagram', 'other'])
 
+  ##### synonymy
   p = add_parser('synonymy', help='the synonymy a source prints under a record')
   p.add_argument('record')
   p.add_argument('--source')
 
+  ##### statements
   p = add_parser('statements', help='every statement about a record, in words')
   p.add_argument('record')
   p.add_argument('--source')
   p.add_argument('--kind', choices=list(tools.STATEMENT_KINDS))
   p.add_argument('--act', dest='act_kind', choices=list(tools.ACT_KINDS))
 
+  ##### specimen
   p = add_parser(
     'specimen', help='every citation of one specimen, by catalog number or by source and label'
   )
@@ -155,9 +164,11 @@ def build_parser():
   p.add_argument('--source', help='with --label, a specimen with no number: its source')
   p.add_argument('--label', help='the label the source gives the specimen ("A")')
 
+  ##### coverage
   p = add_parser('coverage', help='what the corpus holds of a source')
   p.add_argument('source')
 
+  ##### gap
   p = add_parser(
     'gap', help='the sentence for what is not yet entered, or for a name no source carries'
   )
@@ -165,15 +176,18 @@ def build_parser():
   p.add_argument('kind', nargs='?', choices=list(tools.COVERAGE_WORDS))
   p.add_argument('--name', help='a name no source in the corpus carries')
 
+  ##### printed
   p = add_parser('printed', help='each form a source prints for a record')
   p.add_argument('record')
   p.add_argument('--source')
 
+  ##### plan
   p = add_parser(
     'plan', help='execute a plan (YAML or JSON: header, blocks, question) and print the answer'
   )
   p.add_argument('file', help='a plan file, or - for stdin')
 
+  ##### tools
   add_parser('tools', help='the tools and what they answer')
   return parser
 
