@@ -1,4 +1,4 @@
-"""Resolution: what a printed name or a citation means in the corpus.
+"""Resolution: what a taxon name prefix, or a citation, matches in the corpus.
 
 A `Resolver` holds the store's indices and answers the lookups: the
 records a printed name can refer to, the sources a citation can mean,
