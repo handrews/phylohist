@@ -1123,6 +1123,13 @@ $defs:
         - $ref: "#/$defs/typeNode"
         - type: "null"
       or:
+        description: |
+          The other names this source prints for the node's position
+          without choosing between them ("Pentacrinites or Pentacrinus").
+          Which name is written as the node and which here is no statement
+          of the source: each is placed at the position, and what the node
+          says of the position holds for each. An entry's `rank` is its
+          own.
         type: array
         items:
           $ref: taxonomyTree

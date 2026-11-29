@@ -3377,7 +3377,7 @@
    "claims": {
     "acceptance": 2,
     "act": 41,
-    "placement": 48,
+    "placement": 49,
     "usage": 52
    },
    "coverage": {
@@ -3392,7 +3392,7 @@
    },
    "derived": {
     "newTaxa": 40,
-    "skeleton": 100,
+    "skeleton": 101,
     "synonymy": 2,
     "types": 1
    },
@@ -5180,7 +5180,7 @@
    "claims": {
     "acceptance": 11,
     "act": 1,
-    "placement": 18,
+    "placement": 19,
     "usage": 42
    },
    "coverage": {
@@ -5194,7 +5194,7 @@
     "types": null
    },
    "derived": {
-    "skeleton": 60,
+    "skeleton": 61,
     "synonymy": 11,
     "types": 1
    },
@@ -5679,7 +5679,7 @@
    "claims": {
     "acceptance": 17,
     "act": 17,
-    "placement": 33,
+    "placement": 34,
     "usage": 62
    },
    "coverage": {
@@ -5694,7 +5694,7 @@
    },
    "derived": {
     "newTaxa": 16,
-    "skeleton": 95,
+    "skeleton": 96,
     "synonymy": 17
    },
    "derivedCoverage": {
@@ -7275,7 +7275,7 @@
     "absence": 2,
     "act": 3,
     "editorial": 1,
-    "placement": 2,
+    "placement": 4,
     "usage": 5
    },
    "coverage": {
@@ -7290,7 +7290,7 @@
    },
    "derived": {
     "newTaxa": 2,
-    "skeleton": 7
+    "skeleton": 9
    },
    "derivedCoverage": {
     "illustrations": null,

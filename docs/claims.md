@@ -169,6 +169,28 @@ child is the placement and the `type` node adds none; a `type` on a cited
 entry (a synonym genus) places nothing. The tools list a record placed this
 way and mark the line as named only as the type.
 
+A source can print several names for one position and choose none of
+them: "Genus Pentacrinites or Pentacrinus" (Miller 1821). The tree file
+writes one name as the node and the others as its `or` entries, and which
+it writes as the node is no statement of the source. Each name is placed
+there. An `or` entry under a node that has a placement claim emits one of
+its own, marked `via: or`, at its own path (`…/or/0`), with the node's
+`parent`, `parentPlaceholder`, `parentPath` and `position`. Its `rank` and
+`rankAsPrinted` are the entry's own. The flags, the valued fields and
+`altPlacements` say something of the position, so the entry takes the
+node's unless it writes its own. Every placement at such a position, the
+node's and each entry's, carries `or`: the keys of the other names printed
+there, the node's first, then the entries in file order. An `or` entry of
+a root has no placement claim, as the root has none; its `usage` claim on
+the `or` axis is the statement.
+
+The node's children name the node's key as their `parent`. The tools read
+them as placed under every name of the position, and show the position
+with all its names ("Pentacrinites or Pentacrinus") wherever it stands in
+a chain or above a record. The acts on the node are acts on the node's
+name: `history` leaves them off the line of an `or` name that stands
+alone.
+
 A source can also say where a name does *not* belong. Two printed shapes,
 one claim: "we are confining the family Cyathocystidae to Cyathocystis and
 Cyathotheca" (Bockelie & Paul 1983, the `removed` list, B5) and "we do not
@@ -676,11 +698,12 @@ name, `=` lines for the synonymy:
         Rhenopyrgus whitei sp. nov.
 
 A listing is headed by its source, the tree indented under it, so a
-list of listings reads source by source. An `or` entry (the same taxon
-under another name in that source) reads on the node's line, "Genus
-Pentacrinites or Pentacrinus", and the `or` name matches wherever its
-node does: `contents`, `placements`, `history` and the closures treat
-the node as that name's own.
+list of listings reads source by source. An `or` entry (another name the
+source prints for the node's position, choosing neither) reads on the
+node's line, "Genus Pentacrinites or Pentacrinus", and the `or` name
+matches wherever its node does: `contents`, `placements`, `history`,
+`statements` and the closures treat the position as each name's own
+(`placement`, `via: or`).
 
 A block's heading names the combination that was asked for with the
 recorded author, in parentheses when the corpus knows the name is a
@@ -738,8 +761,8 @@ eval runner all go through `tools.call`:
 | `resolve_source(query)` | the sources a citation can mean ("Dehm 1961", "Holloway & Jell 1983", "Sumrall et al. 2013", "Fay 1967a"): key, citation, year, authors, entered or not; empty means no source in the corpus is that paper. Every `source` parameter accepts a key or the citation as the blocks print it; a citation that can mean several papers is refused with their keys |
 | `contents(source, record, depth, synonymy)` | a classification block of what a source places under a record; every source that places it when no source is given |
 | `placements(records, sources, years, …)` | the matrix: records as rows (variants folded) with their rank, sources as columns in year order, the parent each gives (a rejection marked "; not X"); the schemes measured in the header |
-| `descendants(records, …)` | a table over the closure: everything any source places under the records, with how each was reached |
-| `ancestors(records, …)` | a chains block: each source's chain of taxa above the records, one line per source |
+| `descendants(records, …)` | a table over the closure: everything any source places under the records, with how each was reached; what a source places under a position it prints several names for (`via: or`) is under each of them |
+| `ancestors(records, …)` | a chains block: each source's chain of taxa above the records, one line per source and position, a position with several names shown with all of them |
 | `placed_under(record, parent)` | a chains block of the sources that place the record under the parent, with the taxa between; first and last stated |
 | `history(record, include_related, synonymy)` | a timeline: one line per source in year order with the name as used, its position, the acts and the page; the measurement as the heading (the papers, the positions given and the ranks used, each paper at the rank its node writes, else the record's); each source's synonymy with `synonymy`; with `years`, only the sources in that span: the parameters report the span asked, the heading the span found |
 | `synonymy(record, source)` | the synonymy a source prints under a record, as a list |

@@ -55,12 +55,24 @@ class Closure:
           usage = next((c for c in at if c['kind'] == 'usage'), None)
           if usage is not None and usage['subject'] != claim['subject']:
             self.accepted_under[claim['subject']].append(dict(usage, under=claim['subject']))
-    # An `or` name is placed wherever its node is.
-    for record, uses in store.or_usages.items():
-      for source_key, node_path, _ in uses:
-        placement = self.by_path[source_key].get(node_path)
-        if placement is not None and placement not in self.placements_of[record]:
-          self.placements_of[record].append(placement)
+    # A source that prints several names for one position places each of
+    # them there (`via: or`), and what it places under the position it
+    # places under each: the children name only the node's own key as
+    # their parent, so the other names take the same children.
+    for source_key, by_path in self.by_path.items():
+      for claim in list(by_path.values()):
+        if claim.get('via') != 'or':
+          continue
+        node_path = self.node_path(claim)
+        node = by_path.get(node_path)
+        if node is None:
+          continue
+        below = self.by_parent[source_key]
+        below[claim['subject']] += [
+          child
+          for child in below.get(node['subject'], ())
+          if child['path'].startswith(node_path + '/') and child not in below[claim['subject']]
+        ]
 
   # -- helpers -------------------------------------------------------------
 
@@ -113,6 +125,12 @@ class Closure:
     head, _, last = path.rpartition('/')
     return head.rpartition('/')[0] if last.isdigit() else head
 
+  @classmethod
+  def node_path(cls, claim):
+    """The path of the tree node a placement claim is about: its own, or
+    for a name the source prints beside the node's (`via: or`) the node's."""
+    return cls.owner_path(claim['path']) if claim.get('via') == 'or' else claim['path']
+
   def parent_claim(self, source_key, claim):
     """The placement claim of the node above, along the children axis (or,
     for a `via: type` placement, of the node that carries the `type`)."""
@@ -151,6 +169,10 @@ class Closure:
           node['mutable'] = True
         if current.get('via') == 'type':
           node['via'] = 'type'
+        if current.get('or'):
+          # The other names the source prints for this position.
+          node['or'] = list(current['or'])
+          node['nodePath'] = self.node_path(current)
         nodes.append(node)
         above = self.parent_claim(source_key, current)
         if above is None and current.get('parent'):
@@ -207,6 +229,10 @@ class Closure:
             if not self._wanted(claim, trees, years):
               continue
             key = claim['subject']
+            # A child of a position with several names is reached once,
+            # under whichever of them the walk met first.
+            if any(v.get('claim') == claim['id'] for v in found.get(key, ())):
+              continue
             via = {
               'source': source_key,
               'year': self.year(source_key),
@@ -370,9 +396,11 @@ class Closure:
         if claim['kind'] != 'usage':
           continue
         # A name a source cites only as a type is used there too: the
-        # `type` node is its placement.
+        # `type` node is its placement. So is a name printed beside the
+        # node's own (`via: or`).
         placed = self.by_path[claim['source']].get(claim['path']) or {}
-        if claim.get('axis') not in ('children', 'root') and placed.get('via') != 'type':
+        primary = claim.get('axis') in ('children', 'root')
+        if not primary and placed.get('via') not in ('type', 'or'):
           continue
         if not self._wanted(claim, trees, years):
           continue

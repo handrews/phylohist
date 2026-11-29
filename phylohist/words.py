@@ -423,6 +423,13 @@ class Words:
       label = self.combination(source, path).get('label')
       if label and self.combination(source, path).get('record') == key:
         return label
+      # A name the source prints beside the node's own reads in the
+      # combination its own `or` entry gives.
+      for use_source, node_path, use in self.store.or_usages.get(key, ()):
+        if use_source == source and node_path == path:
+          own = self.combination(source, use['path'])
+          if own.get('label') and own.get('record') == key:
+            return own['label']
     if self.store._rank_of(key) in SPECIES_GROUP:
       combos = self.combinations(key)
       if combos:
