@@ -241,10 +241,10 @@ def _related_key(node, axis):
   return related.taxon.key if related is not None and related.taxon is not None else None
 
 
-def _names_at(node, subject):
-  """The other names a source prints for the position of `node`: its own
-  record and those of its named `or` entries, in file order, without
-  `subject`."""
+def _other_names_at(node, subject):
+  """The names a source prints for the position of `node` besides
+  `subject`, in file order: the node's own record and those of its named
+  `or` entries, whichever of them `subject` is not."""
   names = [node.taxon.key] if node.taxon is not None else []
   names += [entry.taxon.key for entry in node.related_nodes('or') if entry.taxon is not None]
   return [key for key in dict.fromkeys(names) if key != subject]
@@ -472,7 +472,7 @@ class _NodeClaims:
     if named and node.axis == 'children':
       claim = self._placement_base()
       self._place(claim, node)
-      if others := _names_at(node, self.subject):
+      if others := _other_names_at(node, self.subject):
         claim['or'] = others
       self._emit(claim, 'children')
 
@@ -483,7 +483,7 @@ class _NodeClaims:
       claim = self._placement_base(self.owner)
       self._place(claim, self.owner)
       claim['via'] = 'or'
-      claim['or'] = _names_at(self.owner, self.subject)
+      claim['or'] = _other_names_at(self.owner, self.subject)
       self._emit(claim, 'or')
 
     if named and self._places_type():
