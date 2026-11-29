@@ -2762,7 +2762,6 @@
   audit:
     state: partial
     coverage:
-      skeleton: all
       newTaxa: partly
       types: all
       synonymy: partly
@@ -2796,7 +2795,6 @@
   audit:
     state: partial
     coverage:
-      skeleton: all
       newTaxa: partly
       types: all
       synonymy: partly

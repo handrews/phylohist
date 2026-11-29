@@ -111,7 +111,7 @@
   "name": "Accipitres",
   "rank": "Order"
  },
- "acephala-class": {
+ "acephala": {
   "authority": {
    "authors": [
     "Cuvier"
@@ -121,30 +121,11 @@
    "year": 1798
   },
   "folded": [
-   "acephala",
-   "acephalaclass"
+   "acephala"
   ],
   "kind": "primary",
   "name": "Acephala",
   "rank": "Class"
- },
- "acephala-order": {
-  "authority": {
-   "authors": [
-    "Cuvier"
-   ],
-   "display": "Cuvier 1798",
-   "source": "1798_cuvier",
-   "year": 1798
-  },
-  "folded": [
-   "acephala",
-   "acephalaorder"
-  ],
-  "kind": "altRankOf",
-  "name": "Acephala",
-  "of": "acephala-class",
-  "rank": "Order"
  },
  "acrita": {
   "authority": {
@@ -460,7 +441,7 @@
   "name": "acutus",
   "rank": "species"
  },
- "acéphales-class": {
+ "acéphales": {
   "authority": {
    "authors": [
     "Cuvier"
@@ -470,33 +451,13 @@
    "year": 1798
   },
   "folded": [
-   "acephales",
-   "acephalesclass"
+   "acephales"
   ],
   "kind": "vulgarSpellingOf",
   "lang": "FR",
   "name": "Acéphales",
-  "of": "acephala-class",
+  "of": "acephala",
   "rank": "Class"
- },
- "acéphales-order": {
-  "authority": {
-   "authors": [
-    "Cuvier"
-   ],
-   "display": "Cuvier 1798",
-   "source": "1798_cuvier",
-   "year": 1798
-  },
-  "folded": [
-   "acephales",
-   "acephalesorder"
-  ],
-  "kind": "vulgarSpellingOf",
-  "lang": "FR",
-  "name": "Acéphales",
-  "of": "acephala-order",
-  "rank": "Order"
  },
  "adami_gehling_1987": {
   "authority": {
@@ -786,23 +747,6 @@
   "placeholder": "open",
   "rank": "species"
  },
- "agelacrinites-subgenus": {
-  "authority": {
-   "authors": [
-    "Vanuxem"
-   ],
-   "display": "Vanuxem 1842",
-   "source": "1842_vanuxem",
-   "year": 1842
-  },
-  "folded": [
-   "agelacrinites",
-   "agelacrinitessubgenus"
-  ],
-  "kind": "primary",
-  "name": "Agelacrinites",
-  "rank": "subgenus"
- },
  "agelacrinitidae": {
   "authority": {
    "authors": [
@@ -896,74 +840,6 @@
   "name": "Agelacrinus",
   "of": "agelacrinites",
   "rank": "genus"
- },
- "agelacrinus-subgenus_carneyella": {
-  "authority": {
-   "authors": [
-    "Hall"
-   ],
-   "display": "Hall 1858",
-   "year": 1858
-  },
-  "folded": [
-   "agelacrinus",
-   "agelacrinussubgenus"
-  ],
-  "kind": "primary",
-  "name": "Agelacrinus",
-  "originalParent": "carneyella",
-  "rank": "subgenus"
- },
- "agelacrinus-subgenus_discocystis": {
-  "authority": {
-   "authors": [
-    "Hall"
-   ],
-   "display": "Hall 1858",
-   "year": 1858
-  },
-  "folded": [
-   "agelacrinus",
-   "agelacrinussubgenus"
-  ],
-  "kind": "primary",
-  "name": "Agelacrinus",
-  "originalParent": "discocystis",
-  "rank": "subgenus"
- },
- "agelacrinus-subgenus_isorophus": {
-  "authority": {
-   "authors": [
-    "Hall"
-   ],
-   "display": "Hall 1858",
-   "year": 1858
-  },
-  "folded": [
-   "agelacrinus",
-   "agelacrinussubgenus"
-  ],
-  "kind": "primary",
-  "name": "Agelacrinus",
-  "originalParent": "isorophus",
-  "rank": "subgenus"
- },
- "agelacrinus-subgenus_streptaster": {
-  "authority": {
-   "authors": [
-    "Hall"
-   ],
-   "display": "Hall 1858",
-   "year": 1858
-  },
-  "folded": [
-   "agelacrinus",
-   "agelacrinussubgenus"
-  ],
-  "kind": "primary",
-  "name": "Agelacrinus",
-  "originalParent": "streptaster",
-  "rank": "subgenus"
  },
  "agelacystis": {
   "authority": {
@@ -1059,25 +935,6 @@
   ],
   "kind": "primary",
   "name": "Alanisicystis",
-  "rank": "genus"
- },
- "alanisicystis-subgenus": {
-  "authority": {
-   "authors": [
-    "Ubaghs",
-    "Vizcaïno"
-   ],
-   "display": "Ubaghs, Vizcaïno 1990",
-   "source": "1990_ubaghs_vizcaïno",
-   "year": 1990
-  },
-  "folded": [
-   "alanisicystis",
-   "alanisicystissubgenus"
-  ],
-  "kind": "altRankOf",
-  "name": "Alanisicystis",
-  "of": "alanisicystis",
   "rank": "subgenus"
  },
  "alba_forsskål_1775": {
@@ -2147,7 +2004,7 @@
   "name": "anitae",
   "rank": "species"
  },
- "annelida-class": {
+ "annelida": {
   "authority": {
    "authors": [
     "Lamarck"
@@ -2156,11 +2013,11 @@
    "year": 1809
   },
   "folded": [
-   "annelida",
-   "annelidaclass"
+   "annelida"
   ],
-  "kind": "primary",
+  "kind": "latinSpellingOf",
   "name": "Annelida",
+  "of": "annélides",
   "rank": "Class"
  },
  "annulifera_lamarck_1816": {
@@ -2193,7 +2050,7 @@
   ],
   "kind": "primary",
   "name": "Annulosa",
-  "rank": "Phylum"
+  "rank": null
  },
  "annulosa_lamarck_1816": {
   "authority": {
@@ -2222,10 +2079,9 @@
   "folded": [
    "annelides"
   ],
-  "kind": "vulgarSpellingOf",
+  "kind": "primary",
   "lang": "FR",
   "name": "Annélides",
-  "of": "annelida-class",
   "rank": "Class"
  },
  "anomales": {
@@ -3251,23 +3107,6 @@
   ],
   "kind": "primary",
   "name": "Articulata",
-  "rank": "Subclass"
- },
- "articulata-division": {
-  "authority": {
-   "authors": [
-    "Miller"
-   ],
-   "display": "Miller 1821",
-   "source": "1821_miller.j.s",
-   "year": 1821
-  },
-  "folded": [
-   "articulata",
-   "articulatadivision"
-  ],
-  "kind": "primary",
-  "name": "Articulata",
   "rank": "Division"
  },
  "articulés": {
@@ -3577,7 +3416,7 @@
   "name": "asteria",
   "rank": "species"
  },
- "asteriadae-family": {
+ "asteriadae": {
   "authority": {
    "authors": [
     "Gray"
@@ -3586,13 +3425,11 @@
    "year": 1840
   },
   "folded": [
-   "asteriadae",
-   "asteriadaefamily"
+   "asteriadae"
   ],
-  "kind": "altRankOf",
+  "kind": "primary",
   "name": "Asteriadae",
-  "of": "asteriadae-order",
-  "rank": "Family"
+  "rank": "Order"
  },
  "asteriadae-gen-sp_sowerby.g.b_1825": {
   "authority": {
@@ -3624,22 +3461,6 @@
   "placeholder": "open",
   "rank": "genus"
  },
- "asteriadae-order": {
-  "authority": {
-   "authors": [
-    "Gray"
-   ],
-   "display": "Gray 1840",
-   "year": 1840
-  },
-  "folded": [
-   "asteriadae",
-   "asteriadaeorder"
-  ],
-  "kind": "primary",
-  "name": "Asteriadae",
-  "rank": "Order"
- },
  "asterias": {
   "authority": {
    "authors": [
@@ -3655,24 +3476,6 @@
   "kind": "primary",
   "name": "Asterias",
   "rank": "genus"
- },
- "asterias-family": {
-  "authority": {
-   "authors": [
-    "Linnaeus"
-   ],
-   "display": "Linnaeus 1758",
-   "source": "1758_linnaeus",
-   "year": 1758
-  },
-  "folded": [
-   "asterias",
-   "asteriasfamily"
-  ],
-  "kind": "altRankOf",
-  "name": "Asterias",
-  "of": "asterias",
-  "rank": "Family"
  },
  "asterias-sp_hall_1847": {
   "authority": {
@@ -3734,40 +3537,6 @@
   "kind": "primary",
   "name": "Asteroidea",
   "rank": "Class"
- },
- "asteroidea-order": {
-  "authority": {
-   "authors": [
-    "Blainville"
-   ],
-   "display": "Blainville 1830",
-   "year": 1830
-  },
-  "folded": [
-   "asteroidea",
-   "asteroideaorder"
-  ],
-  "kind": "altRankOf",
-  "name": "Asteroidea",
-  "of": "asteroidea",
-  "rank": "Order"
- },
- "asteroidea-subclass": {
-  "authority": {
-   "authors": [
-    "Blainville"
-   ],
-   "display": "Blainville 1830",
-   "year": 1830
-  },
-  "folded": [
-   "asteroidea",
-   "asteroideasubclass"
-  ],
-  "kind": "altRankOf",
-  "name": "Asteroidea",
-  "of": "asteroidea",
-  "rank": "Subclass"
  },
  "asteroids": {
   "authority": {
@@ -5358,7 +5127,7 @@
   "name": "Bistomiacystis",
   "rank": "genus"
  },
- "blairi_miller_1894": {
+ "blairi_miller.s.a_1894": {
   "authority": {
    "authors": [
     "Miller"
@@ -5418,24 +5187,6 @@
   "kind": "primary",
   "name": "Blastoidea",
   "rank": "Class"
- },
- "blastoidea-family": {
-  "authority": {
-   "authors": [
-    "Say"
-   ],
-   "display": "Say 1825",
-   "source": "1825a_say",
-   "year": 1825
-  },
-  "folded": [
-   "blastoidea",
-   "blastoideafamily"
-  ],
-  "kind": "altRankOf",
-  "name": "Blastoidea",
-  "of": "blastoidea",
-  "rank": "Family"
  },
  "blastoidocrinus": {
   "authority": {
@@ -5971,9 +5722,9 @@
   ],
   "kind": "primary",
   "name": "Brachiopoda",
-  "rank": "Phylum"
+  "rank": "Order"
  },
- "brachiopoda-class": {
+ "brachiopodes": {
   "authority": {
    "authors": [
     "Dumeril"
@@ -5982,30 +5733,13 @@
    "year": 1806
   },
   "folded": [
-   "brachiopoda",
-   "brachiopodaclass"
-  ],
-  "kind": "primary",
-  "name": "Brachiopoda",
-  "rank": "Class"
- },
- "brachiopodes-class": {
-  "authority": {
-   "authors": [
-    "Dumeril"
-   ],
-   "display": "Dumeril 1806",
-   "year": 1806
-  },
-  "folded": [
-   "brachiopodes",
-   "brachiopodesclass"
+   "brachiopodes"
   ],
   "kind": "vulgarSpellingOf",
   "lang": "FR",
   "name": "Brachiopodes",
-  "of": "brachiopoda-class",
-  "rank": "Class"
+  "of": "brachiopoda",
+  "rank": "Order"
  },
  "bradypus": {
   "authority": {
@@ -7907,7 +7641,7 @@
   "name": "Cellepora",
   "rank": "genus"
  },
- "cellulana-order": {
+ "cellulana": {
   "authority": {
    "authors": [
     "Müller"
@@ -7917,8 +7651,7 @@
    "year": 1776
   },
   "folded": [
-   "cellulana",
-   "cellulanaorder"
+   "cellulana"
   ],
   "kind": "primary",
   "name": "Cellulana",
@@ -7972,7 +7705,7 @@
   "name": "Centronia",
   "rank": "Order"
  },
- "cephalopoda-class": {
+ "cephalopoda": {
   "authority": {
    "authors": [
     "Cuvier"
@@ -7982,29 +7715,11 @@
    "year": 1798
   },
   "folded": [
-   "cephalopoda",
-   "cephalopodaclass"
+   "cephalopoda"
   ],
-  "kind": "altRankOf",
+  "kind": "latinSpellingOf",
   "name": "Cephalopoda",
-  "of": "cephalopoda-order",
-  "rank": "Class"
- },
- "cephalopoda-order": {
-  "authority": {
-   "authors": [
-    "Cuvier"
-   ],
-   "display": "Cuvier 1798",
-   "source": "1798_cuvier",
-   "year": 1798
-  },
-  "folded": [
-   "cephalopoda",
-   "cephalopodaorder"
-  ],
-  "kind": "primary",
-  "name": "Cephalopoda",
+  "of": "céphalopodes",
   "rank": "Order"
  },
  "cephus_linnaeus_1758": {
@@ -8699,22 +8414,37 @@
   "name": "circinnatus",
   "rank": "species"
  },
+ "cirrhipèdes": {
+  "authority": {
+   "authors": [
+    "Lamarck"
+   ],
+   "display": "Lamarck 1809",
+   "year": 1809
+  },
+  "folded": [
+   "cirrhipedes"
+  ],
+  "kind": "primary",
+  "lang": "FR",
+  "name": "Cirrhipèdes",
+  "rank": "Order"
+ },
  "cirrhopodes": {
   "authority": {
    "authors": [
-    "Cuvier"
+    "Lamarck"
    ],
-   "display": "Cuvier 1817",
-   "source": "1817b_cuvier",
-   "year": 1817
+   "display": "Lamarck 1809",
+   "year": 1809
   },
   "folded": [
    "cirrhopodes"
   ],
-  "kind": "primary",
-  "lang": "FR",
+  "kind": "altSpellingOf",
   "name": "Cirrhopodes",
-  "rank": "Class"
+  "of": "cirrhipèdes",
+  "rank": "Order"
  },
  "cirrhosa_pallas_1766": {
   "authority": {
@@ -8735,18 +8465,35 @@
  "cirripeda": {
   "authority": {
    "authors": [
-    "Macleay"
+    "Lamarck"
    ],
-   "display": "Macleay 1821",
-   "source": "1821_macleay",
-   "year": 1821
+   "display": "Lamarck 1809",
+   "year": 1809
   },
   "folded": [
    "cirripeda"
   ],
-  "kind": "primary",
+  "kind": "latinSpellingOf",
   "name": "Cirripeda",
-  "rank": "Class"
+  "of": "cirrhipèdes",
+  "rank": "Order"
+ },
+ "cirripèdes": {
+  "authority": {
+   "authors": [
+    "Lamarck"
+   ],
+   "display": "Lamarck 1809",
+   "year": 1809
+  },
+  "folded": [
+   "cirripedes"
+  ],
+  "kind": "altSpellingOf",
+  "lang": "FR",
+  "name": "Cirripèdes",
+  "of": "cirrhipèdes",
+  "rank": "Order"
  },
  "citrus_hisinger_1837": {
   "authority": {
@@ -10361,24 +10108,6 @@
   ],
   "kind": "primary",
   "name": "Crinoidea",
-  "rank": "Class"
- },
- "crinoidea-family": {
-  "authority": {
-   "authors": [
-    "Miller"
-   ],
-   "display": "Miller 1821",
-   "source": "1821_miller.j.s",
-   "year": 1821
-  },
-  "folded": [
-   "crinoidea",
-   "crinoideafamily"
-  ],
-  "kind": "altRankOf",
-  "name": "Crinoidea",
-  "of": "crinoidea",
   "rank": "Family"
  },
  "crinoidea-genus-a_guensburg_sprinkle_2003": {
@@ -10427,24 +10156,6 @@
   "placeholder": "uncertain",
   "rank": "Subclass"
  },
- "crinoidea-order": {
-  "authority": {
-   "authors": [
-    "Miller"
-   ],
-   "display": "Miller 1821",
-   "source": "1821_miller.j.s",
-   "year": 1821
-  },
-  "folded": [
-   "crinoidea",
-   "crinoideaorder"
-  ],
-  "kind": "altRankOf",
-  "name": "Crinoidea",
-  "of": "crinoidea",
-  "rank": "Order"
- },
  "crinoideae": {
   "authority": {
    "authors": [
@@ -10460,43 +10171,7 @@
   "kind": "altSpellingOf",
   "name": "Crinoideae",
   "of": "crinoidea",
-  "rank": "Class"
- },
- "crinoideae-family": {
-  "authority": {
-   "authors": [
-    "Miller"
-   ],
-   "display": "Miller 1821",
-   "source": "1821_miller.j.s",
-   "year": 1821
-  },
-  "folded": [
-   "crinoideae",
-   "crinoideaefamily"
-  ],
-  "kind": "altSpellingOf",
-  "name": "Crinoideae",
-  "of": "crinoidea-family",
   "rank": "Family"
- },
- "crinoideae-order": {
-  "authority": {
-   "authors": [
-    "Miller"
-   ],
-   "display": "Miller 1821",
-   "source": "1821_miller.j.s",
-   "year": 1821
-  },
-  "folded": [
-   "crinoideae",
-   "crinoideaeorder"
-  ],
-  "kind": "altSpellingOf",
-  "name": "Crinoideae",
-  "of": "crinoidea-order",
-  "rank": "Order"
  },
  "crinoideen": {
   "authority": {
@@ -10513,7 +10188,7 @@
   "kind": "vulgarSpellingOf",
   "lang": "DE",
   "name": "Crinoideen",
-  "of": "crinoidea-family",
+  "of": "crinoidea",
   "rank": "Family"
  },
  "crinoiden": {
@@ -10531,7 +10206,25 @@
   "kind": "vulgarSpellingOf",
   "lang": "DE",
   "name": "Crinoiden",
-  "of": "crinoidea-family",
+  "of": "crinoidea",
+  "rank": "Family"
+ },
+ "crinoider": {
+  "authority": {
+   "authors": [
+    "Miller"
+   ],
+   "display": "Miller 1821",
+   "source": "1821_miller.j.s",
+   "year": 1821
+  },
+  "folded": [
+   "crinoider"
+  ],
+  "kind": "vulgarSpellingOf",
+  "lang": "SV",
+  "name": "Crinoider",
+  "of": "crinoidea",
   "rank": "Family"
  },
  "crinozoa": {
@@ -10637,41 +10330,9 @@
   ],
   "kind": "primary",
   "name": "Crustacea",
-  "rank": "Subphylum"
- },
- "crustacea-class": {
-  "authority": {
-   "authors": [
-    "Brünnich"
-   ],
-   "display": "Brünnich 1772",
-   "year": 1772
-  },
-  "folded": [
-   "crustacea",
-   "crustaceaclass"
-  ],
-  "kind": "primary",
-  "name": "Crustacea",
-  "rank": "Class"
- },
- "crustacea-order": {
-  "authority": {
-   "authors": [
-    "Brünnich"
-   ],
-   "display": "Brünnich 1772",
-   "year": 1772
-  },
-  "folded": [
-   "crustacea",
-   "crustaceaorder"
-  ],
-  "kind": "primary",
-  "name": "Crustacea",
   "rank": "Order"
  },
- "crustacés-class": {
+ "crustacés": {
   "authority": {
    "authors": [
     "Brünnich"
@@ -10680,31 +10341,12 @@
    "year": 1772
   },
   "folded": [
-   "crustaces",
-   "crustacesclass"
+   "crustaces"
   ],
   "kind": "vulgarSpellingOf",
   "lang": "FR",
   "name": "Crustacés",
-  "of": "crustacea-class",
-  "rank": "Class"
- },
- "crustacés-order": {
-  "authority": {
-   "authors": [
-    "Brünnich"
-   ],
-   "display": "Brünnich 1772",
-   "year": 1772
-  },
-  "folded": [
-   "crustaces",
-   "crustacesorder"
-  ],
-  "kind": "vulgarSpellingOf",
-  "lang": "FR",
-  "name": "Crustacés",
-  "of": "crustacea-order",
+  "of": "crustacea",
   "rank": "Order"
  },
  "crux andraae_lamarck_1816": {
@@ -11844,23 +11486,6 @@
   ],
   "kind": "primary",
   "name": "Cystaster",
-  "rank": "genus"
- },
- "cystaster-subgenus": {
-  "authority": {
-   "authors": [
-    "Hall"
-   ],
-   "display": "Hall 1871",
-   "source": "1871_hall",
-   "year": 1871
-  },
-  "folded": [
-   "cystaster",
-   "cystastersubgenus"
-  ],
-  "kind": "primary",
-  "name": "Cystaster",
   "rank": "subgenus"
  },
  "cystasteroidea": {
@@ -11890,7 +11515,7 @@
   "folded": [
    "cystidea"
   ],
-  "kind": "altSpellingOf",
+  "kind": "latinSpellingOf",
   "name": "Cystidea",
   "of": "cystideen",
   "rank": null
@@ -12006,7 +11631,7 @@
   "name": "Cystostellaroidea",
   "rank": "Order"
  },
- "céphalopodes-class": {
+ "céphalopodes": {
   "authority": {
    "authors": [
     "Cuvier"
@@ -12016,32 +11641,11 @@
    "year": 1798
   },
   "folded": [
-   "cephalopodes",
-   "cephalopodesclass"
+   "cephalopodes"
   ],
-  "kind": "vulgarSpellingOf",
+  "kind": "primary",
   "lang": "FR",
   "name": "Céphalopodes",
-  "of": "cephalopoda-class",
-  "rank": "Class"
- },
- "céphalopodes-order": {
-  "authority": {
-   "authors": [
-    "Cuvier"
-   ],
-   "display": "Cuvier 1798",
-   "source": "1798_cuvier",
-   "year": 1798
-  },
-  "folded": [
-   "cephalopodes",
-   "cephalopodesorder"
-  ],
-  "kind": "vulgarSpellingOf",
-  "lang": "FR",
-  "name": "Céphalopodes",
-  "of": "cephalopoda-order",
   "rank": "Order"
  },
  "cératophytes": {
@@ -13060,7 +12664,7 @@
   "name": "diktyotos",
   "rank": "species"
  },
- "dimerocrinites-subgenus": {
+ "dimerocrinites": {
   "authority": {
    "authors": [
     "Phillips"
@@ -13073,8 +12677,7 @@
    "year": 1839
   },
   "folded": [
-   "dimerocrinites",
-   "dimerocrinitessubgenus"
+   "dimerocrinites"
   ],
   "kind": "primary",
   "name": "dimerocrinites",
@@ -13189,6 +12792,7 @@
    "diploporiten"
   ],
   "kind": "primary",
+  "lang": "DE",
   "name": "Diploporiten",
   "rank": "Group"
  },
@@ -13204,7 +12808,7 @@
   "folded": [
    "diploporitidae"
   ],
-  "kind": "altSpellingOf",
+  "kind": "latinSpellingOf",
   "name": "Diploporitidae",
   "of": "diploporiten",
   "rank": "Group"
@@ -13831,27 +13435,9 @@
   "folded": [
    "echinida"
   ],
-  "kind": "altRankOf",
+  "kind": "latinSpellingOf",
   "name": "Echinida",
   "of": "échinides",
-  "rank": "Class"
- },
- "echinida-family": {
-  "authority": {
-   "authors": [
-    "Lamarck"
-   ],
-   "display": "Lamarck 1801",
-   "source": "1801_lamarck",
-   "year": 1801
-  },
-  "folded": [
-   "echinida",
-   "echinidafamily"
-  ],
-  "kind": "altRankOf",
-  "name": "Echinida",
-  "of": "echinida",
   "rank": "Family"
  },
  "echinidae": {
@@ -13870,25 +13456,7 @@
   "name": "Echinidae",
   "rank": "Family"
  },
- "echinidae-order": {
-  "authority": {
-   "authors": [
-    "Gray"
-   ],
-   "display": "Gray 1825",
-   "source": "1825i_gray.j.e",
-   "year": 1825
-  },
-  "folded": [
-   "echinidae",
-   "echinidaeorder"
-  ],
-  "kind": "altRankOf",
-  "name": "Echinidae",
-  "of": "echinidae",
-  "rank": "Order"
- },
- "echinidea-family": {
+ "echinidea": {
   "authority": {
    "authors": [
     "Lamarck"
@@ -13898,15 +13466,14 @@
    "year": 1801
   },
   "folded": [
-   "echinidea",
-   "echinideafamily"
+   "echinidea"
   ],
-  "kind": "altRankOf",
+  "kind": "latinSpellingOf",
   "name": "Echinidea",
-  "of": "echinida",
+  "of": "échinides",
   "rank": "Family"
  },
- "echinides": {
+ "echiniter": {
   "authority": {
    "authors": [
     "Lamarck"
@@ -13916,12 +13483,12 @@
    "year": 1801
   },
   "folded": [
-   "echinides"
+   "echiniter"
   ],
-  "kind": "altSpellingOf",
-  "lang": "FR",
-  "name": "Echinides",
-  "of": "échinides",
+  "kind": "vulgarSpellingOf",
+  "lang": "SV",
+  "name": "Echiniter",
+  "of": "echinidea",
   "rank": "Family"
  },
  "echinites": {
@@ -14147,24 +13714,6 @@
   "name": "Echinodermata",
   "rank": null
  },
- "echinodermata-class": {
-  "authority": {
-   "authors": [
-    "Klein"
-   ],
-   "display": "Klein 1778",
-   "source": "1778_klein",
-   "year": 1778
-  },
-  "folded": [
-   "echinodermata",
-   "echinodermataclass"
-  ],
-  "kind": "altRankOf",
-  "name": "Echinodermata",
-  "of": "echinodermata",
-  "rank": "Class"
- },
  "echinodermata-class-uncertain_topper.t.p_guo.j.f_clausen.s_skovsted.c.b_zhang.z.f_2019": {
   "authority": {
    "authors": [
@@ -14248,24 +13797,6 @@
   "placeholder": "uncertain",
   "rank": "Subphylum"
  },
- "echinodermata-order": {
-  "authority": {
-   "authors": [
-    "Klein"
-   ],
-   "display": "Klein 1778",
-   "source": "1778_klein",
-   "year": 1778
-  },
-  "folded": [
-   "echinodermata",
-   "echinodermataorder"
-  ],
-  "kind": "altRankOf",
-  "name": "Echinodermata",
-  "of": "echinodermata",
-  "rank": "Order"
- },
  "echinodermata-order-uncertain_topper.t.p_guo.j.f_clausen.s_skovsted.c.b_zhang.z.f_2019": {
   "authority": {
    "authors": [
@@ -14315,8 +13846,8 @@
   "kind": "vulgarSpellingOf",
   "lang": "DE",
   "name": "Echinodermen",
-  "of": "echinodermata-order",
-  "rank": "Order"
+  "of": "echinodermata",
+  "rank": null
  },
  "echinodiscus": {
   "authority": {
@@ -14334,7 +13865,7 @@
   "name": "Echinodiscus",
   "rank": "genus"
  },
- "echinodiscus_worthen_miller_1883": {
+ "echinodiscus_worthen_miller.s.a_1883": {
   "authority": {
    "authors": [
     "Worthen",
@@ -14447,42 +13978,6 @@
   "name": "Echinoidea",
   "of": "echinus_leske_1778",
   "rank": "Class"
- },
- "echinoidea-family": {
-  "authority": {
-   "authors": [
-    "Leske"
-   ],
-   "display": "Leske 1778",
-   "source": "1778_leske",
-   "year": 1778
-  },
-  "folded": [
-   "echinoidea",
-   "echinoideafamily"
-  ],
-  "kind": "altRankOf",
-  "name": "Echinoidea",
-  "of": "echinoidea",
-  "rank": "Family"
- },
- "echinoidea-order": {
-  "authority": {
-   "authors": [
-    "Leske"
-   ],
-   "display": "Leske 1778",
-   "source": "1778_leske",
-   "year": 1778
-  },
-  "folded": [
-   "echinoidea",
-   "echinoideaorder"
-  ],
-  "kind": "altRankOf",
-  "name": "Echinoidea",
-  "of": "echinoidea",
-  "rank": "Order"
  },
  "echinolampas": {
   "authority": {
@@ -14780,23 +14275,6 @@
   "placeholder": "open",
   "rank": "species"
  },
- "echinosphaerites-subgenus": {
-  "authority": {
-   "authors": [
-    "Wahlenberg"
-   ],
-   "display": "Wahlenberg 1821",
-   "year": 1821
-  },
-  "folded": [
-   "echinosphaerites",
-   "echinosphaeritessubgenus"
-  ],
-  "kind": "altRankOf",
-  "name": "Echinosphaerites",
-  "of": "echinosphaerites",
-  "rank": "subgenus"
- },
  "echinosphaeritidae": {
   "authority": {
    "authors": [
@@ -14842,24 +14320,6 @@
   "kind": "primary",
   "name": "Echinus",
   "rank": "genus"
- },
- "echinus-family": {
-  "authority": {
-   "authors": [
-    "Linnaeus"
-   ],
-   "display": "Linnaeus 1758",
-   "source": "1758_linnaeus",
-   "year": 1758
-  },
-  "folded": [
-   "echinus",
-   "echinusfamily"
-  ],
-  "kind": "altRankOf",
-  "name": "Echinus",
-  "of": "echinus",
-  "rank": "Family"
  },
  "echinus-sp_hisinger_1802": {
   "authority": {
@@ -15708,22 +15168,6 @@
   "name": "Eleutherozoa",
   "rank": "Subphylum"
  },
- "eleutherozoa-grade": {
-  "authority": {
-   "authors": [
-    "Bell"
-   ],
-   "display": "Bell 1891",
-   "year": 1891
-  },
-  "folded": [
-   "eleutherozoa",
-   "eleutherozoagrade"
-  ],
-  "kind": "primary",
-  "name": "Eleutherozoa",
-  "rank": "Grade"
- },
  "elizae_bather_1913": {
   "authority": {
    "authors": [
@@ -15932,6 +15376,23 @@
   ],
   "kind": "primary",
   "name": "Enchelis",
+  "rank": "genus"
+ },
+ "encriniter": {
+  "authority": {
+   "authors": [
+    "Hisinger"
+   ],
+   "display": "Hisinger 1828",
+   "source": "1828_hisinger",
+   "year": 1828
+  },
+  "folded": [
+   "encriniter"
+  ],
+  "kind": "primary",
+  "lang": "SV",
+  "name": "Encriniter",
   "rank": "genus"
  },
  "encrinites": {
@@ -17791,7 +17252,7 @@
   "name": "Fistularia",
   "rank": "genus"
  },
- "fistulida-class": {
+ "fistulida": {
   "authority": {
    "authors": [
     "Lamarck"
@@ -17801,13 +17262,12 @@
    "year": 1801
   },
   "folded": [
-   "fistulida",
-   "fistulidaclass"
+   "fistulida"
   ],
-  "kind": "altRankOf",
+  "kind": "latinSpellingOf",
   "name": "Fistulida",
-  "of": "fistulidae",
-  "rank": "Class"
+  "of": "fistulides",
+  "rank": "Family"
  },
  "fistulidae": {
   "authority": {
@@ -17821,8 +17281,9 @@
   "folded": [
    "fistulidae"
   ],
-  "kind": "primary",
+  "kind": "latinSpellingOf",
   "name": "Fistulidae",
+  "of": "fistulides",
   "rank": "Family"
  },
  "fistulides": {
@@ -17837,10 +17298,9 @@
   "folded": [
    "fistulides"
   ],
-  "kind": "vulgarSpellingOf",
+  "kind": "primary",
   "lang": "FR",
   "name": "Fistulides",
-  "of": "fistulidae",
   "rank": "Family"
  },
  "fistuliporita": {
@@ -18456,7 +17916,7 @@
   "name": "Gasterocomacea",
   "rank": "Superfamily"
  },
- "gastéropodes-class": {
+ "gastéropodes": {
   "authority": {
    "authors": [
     "Cuvier"
@@ -18465,25 +17925,7 @@
    "year": 1795
   },
   "folded": [
-   "gasteropodes",
-   "gasteropodesclass"
-  ],
-  "kind": "altRankOf",
-  "name": "Gastéropodes",
-  "of": "gastéropodes-order",
-  "rank": "Class"
- },
- "gastéropodes-order": {
-  "authority": {
-   "authors": [
-    "Cuvier"
-   ],
-   "display": "Cuvier 1795",
-   "year": 1795
-  },
-  "folded": [
-   "gasteropodes",
-   "gasteropodesorder"
+   "gasteropodes"
   ],
   "kind": "primary",
   "lang": "FR",
@@ -19669,7 +19111,7 @@
   "placeholder": "open",
   "rank": "species"
  },
- "gogiida-subclass": {
+ "gogiida_parsley_2021": {
   "authority": {
    "authors": [
     "Parsley"
@@ -19679,9 +19121,9 @@
    "year": 2021
   },
   "folded": [
-   "gogiida",
-   "gogiidasubclass"
+   "gogiida"
   ],
+  "homonym": true,
   "kind": "primary",
   "name": "Gogiida",
   "rank": "Subclass"
@@ -20237,7 +19679,7 @@
   "folded": [
    "gravus"
   ],
-  "kind": "altSpellingOf",
+  "kind": "altGenderOf",
   "name": "gravus",
   "of": "grava_bockelie_1981",
   "rank": "species"
@@ -21171,7 +20613,7 @@
   "name": "Helix",
   "rank": "genus"
  },
- "helminthica-order": {
+ "helminthica": {
   "authority": {
    "authors": [
     "Müller"
@@ -21181,8 +20623,7 @@
    "year": 1773
   },
   "folded": [
-   "helminthica",
-   "helminthicaorder"
+   "helminthica"
   ],
   "kind": "primary",
   "name": "Helminthica",
@@ -21325,24 +20766,6 @@
   "name": null,
   "placeholder": "open",
   "rank": "genus"
- },
- "hemicystites-subgenus": {
-  "authority": {
-   "authors": [
-    "Hall"
-   ],
-   "display": "Hall 1852",
-   "source": "1852_hall",
-   "year": 1852
-  },
-  "folded": [
-   "hemicystites",
-   "hemicystitessubgenus"
-  ],
-  "kind": "altRankOf",
-  "name": "Hemicystites",
-  "of": "hemicystites",
-  "rank": "subgenus"
  },
  "hemicystitidae": {
   "authority": {
@@ -21955,23 +21378,6 @@
   "name": "Holothuria",
   "rank": "genus"
  },
- "holothuria-order": {
-  "authority": {
-   "authors": [
-    "Blainville"
-   ],
-   "display": "Blainville 1834",
-   "year": 1834
-  },
-  "folded": [
-   "holothuria",
-   "holothuriaorder"
-  ],
-  "kind": "altRankOf",
-  "name": "Holothuria",
-  "of": "holothuroidea",
-  "rank": "Order"
- },
  "holothuria_linnaeus_1758": {
   "authority": {
    "authors": [
@@ -22159,24 +21565,6 @@
   "placeholder": "uncertain",
   "rank": "Family"
  },
- "homoiostelea-subclass": {
-  "authority": {
-   "authors": [
-    "Gill",
-    "Caster"
-   ],
-   "display": "Gill, Caster 1960",
-   "source": "1960_gill_caster",
-   "year": 1960
-  },
-  "folded": [
-   "homoiostelea",
-   "homoiosteleasubclass"
-  ],
-  "kind": "primary",
-  "name": "Homoiostelea",
-  "rank": "Subclass"
- },
  "homoiostenea": {
   "authority": {
    "authors": [
@@ -22211,24 +21599,6 @@
   "kind": "primary",
   "name": "Homostelea",
   "rank": "Class"
- },
- "homostelea-subclass": {
-  "authority": {
-   "authors": [
-    "Gill",
-    "Caster"
-   ],
-   "display": "Gill, Caster 1960",
-   "source": "1960_gill_caster",
-   "year": 1960
-  },
-  "folded": [
-   "homostelea",
-   "homosteleasubclass"
-  ],
-  "kind": "primary",
-  "name": "Homostelea",
-  "rank": "Subclass"
  },
  "hudsonaster": {
   "authority": {
@@ -23166,10 +22536,11 @@
  "infusoires": {
   "authority": {
    "authors": [
-    "Ledermüller"
+    "Müller"
    ],
-   "display": "Ledermüller 1763",
-   "year": 1763
+   "display": "Müller 1773",
+   "source": "1773_müller.o.f",
+   "year": 1773
   },
   "folded": [
    "infusoires"
@@ -23177,92 +22548,24 @@
   "kind": "vulgarSpellingOf",
   "lang": "FR",
   "name": "Infusoires",
-  "of": "infusoria-order",
+  "of": "infusoria",
   "rank": "Order"
  },
- "infusoires-class": {
+ "infusoria": {
   "authority": {
    "authors": [
-    "Ledermüller"
+    "Müller"
    ],
-   "display": "Ledermüller 1763",
-   "year": 1763
+   "display": "Müller 1773",
+   "source": "1773_müller.o.f",
+   "year": 1773
   },
   "folded": [
-   "infusoires",
-   "infusoiresclass"
-  ],
-  "kind": "vulgarSpellingOf",
-  "lang": "FR",
-  "name": "Infusoires",
-  "of": "infusoria-class",
-  "rank": "Class"
- },
- "infusoires-section": {
-  "authority": {
-   "authors": [
-    "Ledermüller"
-   ],
-   "display": "Ledermüller 1763",
-   "year": 1763
-  },
-  "folded": [
-   "infusoires",
-   "infusoiressection"
-  ],
-  "kind": "vulgarSpellingOf",
-  "lang": "FR",
-  "name": "Infusoires",
-  "of": "infusoria-section",
-  "rank": "section"
- },
- "infusoria-class": {
-  "authority": {
-   "authors": [
-    "Ledermüller"
-   ],
-   "display": "Ledermüller 1763",
-   "year": 1763
-  },
-  "folded": [
-   "infusoria",
-   "infusoriaclass"
-  ],
-  "kind": "primary",
-  "name": "Infusoria",
-  "rank": "Class"
- },
- "infusoria-order": {
-  "authority": {
-   "authors": [
-    "Ledermüller"
-   ],
-   "display": "Ledermüller 1763",
-   "year": 1763
-  },
-  "folded": [
-   "infusoria",
-   "infusoriaorder"
+   "infusoria"
   ],
   "kind": "primary",
   "name": "Infusoria",
   "rank": "Order"
- },
- "infusoria-section": {
-  "authority": {
-   "authors": [
-    "Ledermüller"
-   ],
-   "display": "Ledermüller 1763",
-   "year": 1763
-  },
-  "folded": [
-   "infusoria",
-   "infusoriasection"
-  ],
-  "kind": "primary",
-  "name": "Infusoria",
-  "rank": "section"
  },
  "inhaerens_müller.o.f_1776": {
   "authority": {
@@ -25047,22 +24350,6 @@
   "name": "Lebetodiscus",
   "rank": "genus"
  },
- "lebetodiscus-subgenus": {
-  "authority": {
-   "authors": [
-    "Bather"
-   ],
-   "display": "Bather 1908",
-   "year": 1908
-  },
-  "folded": [
-   "lebetodiscus",
-   "lebetodiscussubgenus"
-  ],
-  "kind": "primary",
-  "name": "Lebetodiscus",
-  "rank": "subgenus"
- },
  "lebouri_sladen_1879": {
   "authority": {
    "authors": [
@@ -25384,23 +24671,6 @@
   "name": null,
   "placeholder": "open",
   "rank": "species"
- },
- "lepidodiscus-subgenus": {
-  "authority": {
-   "authors": [
-    "Meek",
-    "Worthen"
-   ],
-   "display": "Meek, Worthen 1868",
-   "year": 1868
-  },
-  "folded": [
-   "lepidodiscus",
-   "lepidodiscussubgenus"
-  ],
-  "kind": "primary",
-  "name": "Lepidodiscus",
-  "rank": "subgenus"
  },
  "lepidoptera": {
   "authority": {
@@ -27601,23 +26871,24 @@
   "lang": "FR",
   "name": "Medusaires",
   "of": "médusaires",
-  "rank": "section"
+  "rank": "Family"
  },
  "medusida": {
   "authority": {
    "authors": [
-    "Macleay"
+    "Lamarck"
    ],
-   "display": "Macleay 1821",
-   "source": "1821_macleay",
-   "year": 1821
+   "display": "Lamarck 1816",
+   "source": "1816a_lamarck",
+   "year": 1816
   },
   "folded": [
    "medusida"
   ],
-  "kind": "primary",
+  "kind": "latinSpellingOf",
   "name": "Medusida",
-  "rank": "Class"
+  "of": "médusaires",
+  "rank": "Family"
  },
  "megapinacotus_ehlers_kesling_1958": {
   "authority": {
@@ -29513,7 +28784,7 @@
   "kind": "primary",
   "lang": "FR",
   "name": "Médusaires",
-  "rank": "section"
+  "rank": "Family"
  },
  "münsteri_eichwald_1840": {
   "authority": {
@@ -29609,24 +28880,6 @@
   "kind": "primary",
   "name": "Natantes",
   "rank": "Order"
- },
- "natantes-class": {
-  "authority": {
-   "authors": [
-    "Lamarck"
-   ],
-   "display": "Lamarck 1816",
-   "source": "1816a_lamarck",
-   "year": 1816
-  },
-  "folded": [
-   "natantes",
-   "natantesclass"
-  ],
-  "kind": "altRankOf",
-  "name": "Natantes",
-  "of": "natantes",
-  "rank": "Class"
  },
  "natus_strimple_1953": {
   "authority": {
@@ -30856,23 +30109,6 @@
   "placeholder": "open",
   "rank": "Family"
  },
- "ophiuroidea-subclass": {
-  "authority": {
-   "authors": [
-    "Gray"
-   ],
-   "display": "Gray 1840",
-   "year": 1840
-  },
-  "folded": [
-   "ophiuroidea",
-   "ophiuroideasubclass"
-  ],
-  "kind": "altRankOf",
-  "name": "Ophiuroidea",
-  "of": "ophiuroidea",
-  "rank": "Subclass"
- },
  "ophiuroids": {
   "authority": {
    "authors": [
@@ -30888,7 +30124,7 @@
   "name": "Ophiuroids",
   "rank": "Group"
  },
- "optatus_worthen_miller_1883": {
+ "optatus_worthen_miller.s.a_1883": {
   "authority": {
    "authors": [
     "Worthen",
@@ -32715,24 +31951,6 @@
   "name": "Pelmatozoa",
   "rank": "Subphylum"
  },
- "pelmatozoa-class": {
-  "authority": {
-   "authors": [
-    "Leuckart"
-   ],
-   "display": "Leuckart 1848",
-   "source": "1848_leuckart",
-   "year": 1848
-  },
-  "folded": [
-   "pelmatozoa",
-   "pelmatozoaclass"
-  ],
-  "kind": "altRankOf",
-  "name": "Pelmatozoa",
-  "of": "pelmatozoa",
-  "rank": "Class"
- },
  "pelmatozoa-uncertain-order_bassler_1936": {
   "authority": {
    "authors": [
@@ -33257,7 +32475,7 @@
   "of": "perischoechinoidea",
   "rank": "Subclass"
  },
- "peritaphros-subgenus": {
+ "peritaphros": {
   "authority": {
    "authors": [
     "Paul"
@@ -33266,8 +32484,7 @@
    "year": 1973
   },
   "folded": [
-   "peritaphros",
-   "peritaphrossubgenus"
+   "peritaphros"
   ],
   "kind": "primary",
   "name": "Peritaphros",
@@ -34543,26 +33760,7 @@
   "name": "polydactylus",
   "rank": "species"
  },
- "polypes-class": {
-  "authority": {
-   "authors": [
-    "Lamarck"
-   ],
-   "display": "Lamarck 1801",
-   "source": "1801_lamarck",
-   "year": 1801
-  },
-  "folded": [
-   "polypes",
-   "polypesclass"
-  ],
-  "kind": "vulgarSpellingOf",
-  "lang": "FR",
-  "name": "Polypes",
-  "of": "polypi",
-  "rank": "Class"
- },
- "polypes-section": {
+ "polypes": {
   "authority": {
    "authors": [
     "Cuvier"
@@ -34572,8 +33770,7 @@
    "year": 1798
   },
   "folded": [
-   "polypes",
-   "polypessection"
+   "polypes"
   ],
   "kind": "primary",
   "lang": "FR",
@@ -34599,18 +33796,19 @@
  "polypi": {
   "authority": {
    "authors": [
-    "Lamarck"
+    "Cuvier"
    ],
-   "display": "Lamarck 1815",
-   "source": "1815_lamarck",
-   "year": 1815
+   "display": "Cuvier 1798",
+   "source": "1798_cuvier",
+   "year": 1798
   },
   "folded": [
    "polypi"
   ],
-  "kind": "primary",
+  "kind": "latinSpellingOf",
   "name": "Polypi",
-  "rank": "Class"
+  "of": "polypes",
+  "rank": "section"
  },
  "polyplacida": {
   "authority": {
@@ -35617,7 +34815,7 @@
   "name": "pseudogranatus",
   "rank": "species"
  },
- "pteropoda-class": {
+ "pteropoda": {
   "authority": {
    "authors": [
     "Cuvier"
@@ -35626,28 +34824,11 @@
    "year": 1804
   },
   "folded": [
-   "pteropoda",
-   "pteropodaclass"
+   "pteropoda"
   ],
-  "kind": "altRankOf",
+  "kind": "latinSpellingOf",
   "name": "Pteropoda",
-  "of": "pteropoda-order",
-  "rank": "Class"
- },
- "pteropoda-order": {
-  "authority": {
-   "authors": [
-    "Cuvier"
-   ],
-   "display": "Cuvier 1804",
-   "year": 1804
-  },
-  "folded": [
-   "pteropoda",
-   "pteropodaorder"
-  ],
-  "kind": "primary",
-  "name": "Pteropoda",
+  "of": "ptéropodes",
   "rank": "Order"
  },
  "ptychopariida": {
@@ -35680,7 +34861,7 @@
   "name": "Ptychopariidae",
   "rank": "Family"
  },
- "ptéropodes-class": {
+ "ptéropodes": {
   "authority": {
    "authors": [
     "Cuvier"
@@ -35689,31 +34870,11 @@
    "year": 1804
   },
   "folded": [
-   "pteropodes",
-   "pteropodesclass"
+   "pteropodes"
   ],
-  "kind": "vulgarSpellingOf",
+  "kind": "primary",
   "lang": "FR",
   "name": "Ptéropodes",
-  "of": "pteropoda-class",
-  "rank": "Class"
- },
- "ptéropodes-order": {
-  "authority": {
-   "authors": [
-    "Cuvier"
-   ],
-   "display": "Cuvier 1804",
-   "year": 1804
-  },
-  "folded": [
-   "pteropodes",
-   "pteropodesorder"
-  ],
-  "kind": "vulgarSpellingOf",
-  "lang": "FR",
-  "name": "Ptéropodes",
-  "of": "pteropoda-order",
   "rank": "Order"
  },
  "pulaskiensis_miller.s.a_gurley_1894": {
@@ -36226,22 +35387,6 @@
   "placeholder": "open",
   "rank": "species"
  },
- "pyrgocystis-subgenus": {
-  "authority": {
-   "authors": [
-    "Bather"
-   ],
-   "display": "Bather 1915",
-   "year": 1915
-  },
-  "folded": [
-   "pyrgocystis",
-   "pyrgocystissubgenus"
-  ],
-  "kind": "primary",
-  "name": "Pyrgocystis",
-  "rank": "subgenus"
- },
  "pyrgopostibulla": {
   "authority": {
    "authors": [
@@ -36393,7 +35538,7 @@
   "name": "pyriformis",
   "rank": "species"
  },
- "pédicellés-order": {
+ "pédicellés": {
   "authority": {
    "authors": [
     "Cuvier"
@@ -36403,8 +35548,7 @@
    "year": 1817
   },
   "folded": [
-   "pedicelles",
-   "pedicellesorder"
+   "pedicelles"
   ],
   "kind": "primary",
   "lang": "FR",
@@ -36631,10 +35775,9 @@
   "folded": [
    "radiares"
   ],
-  "kind": "vulgarSpellingOf",
+  "kind": "primary",
   "lang": "FR",
   "name": "Radiares",
-  "of": "radiata",
   "rank": "Class"
  },
  "radiaria": {
@@ -36651,7 +35794,7 @@
   ],
   "kind": "altSpellingOf",
   "name": "Radiaria",
-  "of": "radiata",
+  "of": "radiares",
   "rank": "Class"
  },
  "radiata": {
@@ -36666,45 +35809,10 @@
   "folded": [
    "radiata"
   ],
-  "kind": "primary",
+  "kind": "latinSpellingOf",
   "name": "Radiata",
+  "of": "radiares",
   "rank": "Class"
- },
- "radiata-phylum": {
-  "authority": {
-   "authors": [
-    "Lamarck"
-   ],
-   "display": "Lamarck 1801",
-   "source": "1801_lamarck",
-   "year": 1801
-  },
-  "folded": [
-   "radiata",
-   "radiataphylum"
-  ],
-  "kind": "altRankOf",
-  "name": "Radiata",
-  "of": "radiata",
-  "rank": "Phylum"
- },
- "radiata-subkingdom": {
-  "authority": {
-   "authors": [
-    "Lamarck"
-   ],
-   "display": "Lamarck 1801",
-   "source": "1801_lamarck",
-   "year": 1801
-  },
-  "folded": [
-   "radiata",
-   "radiatasubkingdom"
-  ],
-  "kind": "altRankOf",
-  "name": "Radiata",
-  "of": "radiata",
-  "rank": "Subkingdom"
  },
  "radiata_leske_1778": {
   "authority": {
@@ -37546,6 +36654,22 @@
   "name": "retusus",
   "rank": "species"
  },
+ "reversata_foerste_1914": {
+  "authority": {
+   "authors": [
+    "Foerste"
+   ],
+   "display": "Foerste 1914",
+   "year": 1914
+  },
+  "folded": [
+   "reversata"
+  ],
+  "kind": "altGenderOf",
+  "name": "reversata",
+  "of": "reversatus_foerste_1914",
+  "rank": "species"
+ },
  "reversatus_foerste_1914": {
   "authority": {
    "authors": [
@@ -37666,6 +36790,7 @@
     "Dehm"
    ],
    "display": "Dehm 1961",
+   "source": "1961_dehm",
    "year": 1961
   },
   "folded": [
@@ -37673,7 +36798,7 @@
   ],
   "kind": "primary",
   "name": "Rhenopyrgus",
-  "rank": "genus"
+  "rank": "subgenus"
  },
  "rhenopyrgus-sp-1_ewin_martin.m_isotalo_zamora_2020": {
   "authority": {
@@ -37765,22 +36890,6 @@
   "name": null,
   "placeholder": "open",
   "rank": "species"
- },
- "rhenopyrgus-subgenus": {
-  "authority": {
-   "authors": [
-    "Dehm"
-   ],
-   "display": "Dehm 1961",
-   "year": 1961
-  },
-  "folded": [
-   "rhenopyrgus",
-   "rhenopyrgussubgenus"
-  ],
-  "kind": "primary",
-  "name": "Rhenopyrgus",
-  "rank": "subgenus"
  },
  "rhinoceros": {
   "authority": {
@@ -37892,24 +37001,6 @@
   "name": "Rhodocrinus",
   "of": "rhodocrinites",
   "rank": "genus"
- },
- "rhodocrinus-subgenus": {
-  "authority": {
-   "authors": [
-    "Miller"
-   ],
-   "display": "Miller 1821",
-   "source": "1821_miller.j.s",
-   "year": 1821
-  },
-  "folded": [
-   "rhodocrinus",
-   "rhodocrinussubgenus"
-  ],
-  "kind": "altRankOf",
-  "name": "Rhodocrinus",
-  "of": "rhodocrinus",
-  "rank": "subgenus"
  },
  "rhombifera": {
   "authority": {
@@ -38528,7 +37619,7 @@
   "name": "rubra",
   "rank": "species"
  },
- "rudes-class": {
+ "rudes": {
   "authority": {
    "authors": [
     "Macleay"
@@ -38538,8 +37629,7 @@
    "year": 1821
   },
   "folded": [
-   "rudes",
-   "rudesclass"
+   "rudes"
   ],
   "kind": "primary",
   "name": "Rudes",
@@ -38913,7 +38003,7 @@
   "name": "Sanguisuga",
   "rank": "genus"
  },
- "sans pédicellés-order": {
+ "sans pédicellés": {
   "authority": {
    "authors": [
     "Cuvier"
@@ -38923,8 +38013,7 @@
    "year": 1817
   },
   "folded": [
-   "sanspedicelles",
-   "sanspedicellesorder"
+   "sanspedicelles"
   ],
   "kind": "primary",
   "lang": "FR",
@@ -40296,7 +39385,7 @@
   "name": "sinuatus",
   "rank": "species"
  },
- "sipunculida-order": {
+ "sipuncula": {
   "authority": {
    "authors": [
     "Rafinesque"
@@ -40305,12 +39394,27 @@
    "year": 1814
   },
   "folded": [
-   "sipunculida",
-   "sipunculidaorder"
+   "sipuncula"
   ],
   "kind": "primary",
+  "name": "Sipuncula",
+  "rank": "Family"
+ },
+ "sipunculida": {
+  "authority": {
+   "authors": [
+    "Rafinesque"
+   ],
+   "display": "Rafinesque 1814",
+   "year": 1814
+  },
+  "folded": [
+   "sipunculida"
+  ],
+  "kind": "altSpellingOf",
   "name": "Sipunculida",
-  "rank": "Order"
+  "of": "sipuncula",
+  "rank": "Family"
  },
  "sipunculus": {
   "authority": {
@@ -40468,23 +39572,6 @@
   "kind": "primary",
   "name": "Somasteroidea",
   "rank": "Class"
- },
- "somasteroidea-subclass": {
-  "authority": {
-   "authors": [
-    "Spencer"
-   ],
-   "display": "Spencer 1941",
-   "year": 1941
-  },
-  "folded": [
-   "somasteroidea",
-   "somasteroideasubclass"
-  ],
-  "kind": "altRankOf",
-  "name": "Somasteroidea",
-  "of": "somasteroidea",
-  "rank": "Subclass"
  },
  "sorex": {
   "authority": {
@@ -41506,10 +40593,10 @@
   "folded": [
    "stellerida"
   ],
-  "kind": "altRankOf",
+  "kind": "latinSpellingOf",
   "name": "Stellerida",
-  "of": "stelleridae",
-  "rank": "Class"
+  "of": "stellérides",
+  "rank": "Family"
  },
  "stelleridae": {
   "authority": {
@@ -41523,8 +40610,9 @@
   "folded": [
    "stelleridae"
   ],
-  "kind": "primary",
+  "kind": "latinSpellingOf",
   "name": "Stelleridae",
+  "of": "stellérides",
   "rank": "Family"
  },
  "stelleridea": {
@@ -41541,24 +40629,6 @@
   ],
   "kind": "altSpellingOf",
   "name": "Stelleridea",
-  "of": "stelleridae",
-  "rank": "Family"
- },
- "stellerides": {
-  "authority": {
-   "authors": [
-    "Lamarck"
-   ],
-   "display": "Lamarck 1801",
-   "source": "1801_lamarck",
-   "year": 1801
-  },
-  "folded": [
-   "stellerides"
-  ],
-  "kind": "vulgarSpellingOf",
-  "lang": "FR",
-  "name": "Stellerides",
   "of": "stelleridae",
   "rank": "Family"
  },
@@ -41584,14 +40654,16 @@
    "authors": [
     "Lamarck"
    ],
-   "display": "Lamarck 1816",
-   "year": 1816
+   "display": "Lamarck 1801",
+   "source": "1801_lamarck",
+   "year": 1801
   },
   "folded": [
    "stelleroidea"
   ],
-  "kind": "primary",
+  "kind": "altRankOf",
   "name": "Stelleroidea",
+  "of": "stelleridae",
   "rank": "Class"
  },
  "stelliferus_lamarck_1816": {
@@ -41622,10 +40694,9 @@
   "folded": [
    "stellerides"
   ],
-  "kind": "vulgarSpellingOf",
+  "kind": "primary",
   "lang": "FR",
   "name": "Stellérides",
-  "of": "stelleridae",
   "rank": "Family"
  },
  "stenaster": {
@@ -41904,7 +40975,7 @@
   "of": "striato radiatus_leske_1778",
   "rank": "species"
  },
- "striatosphaerites-subgenus": {
+ "striatosphaerites": {
   "authority": {
    "authors": [
     "Paul"
@@ -41914,8 +40985,7 @@
    "year": 1997
   },
   "folded": [
-   "striatosphaerites",
-   "striatosphaeritessubgenus"
+   "striatosphaerites"
   ],
   "kind": "primary",
   "name": "Striatosphaerites",
@@ -44636,24 +43706,6 @@
   ],
   "kind": "primary",
   "name": "Tunicata",
-  "rank": "Subphylum"
- },
- "tunicata-class": {
-  "authority": {
-   "authors": [
-    "Lamarck"
-   ],
-   "display": "Lamarck 1816",
-   "source": "1816b_lamarck",
-   "year": 1816
-  },
-  "folded": [
-   "tunicata",
-   "tunicataclass"
-  ],
-  "kind": "altRankOf",
-  "name": "Tunicata",
-  "of": "tunicata",
   "rank": "Class"
  },
  "turbanicystidae": {
@@ -45311,24 +44363,6 @@
   "kind": "primary",
   "name": "Vaginati",
   "rank": "Order"
- },
- "vaginati-class": {
-  "authority": {
-   "authors": [
-    "Lamarck"
-   ],
-   "display": "Lamarck 1816",
-   "source": "1816a_lamarck",
-   "year": 1816
-  },
-  "folded": [
-   "vaginati",
-   "vaginaticlass"
-  ],
-  "kind": "altRankOf",
-  "name": "Vaginati",
-  "of": "vaginati",
-  "rank": "Class"
  },
  "valcourensis_clark_1920": {
   "authority": {
@@ -47203,7 +46237,7 @@
   ],
   "kind": "primary",
   "name": "Zoanthida",
-  "rank": "Class"
+  "rank": null
  },
  "zoophites": {
   "authority": {
@@ -47239,23 +46273,6 @@
   "name": "Zoophyta",
   "rank": "Order"
  },
- "zoophyta-class": {
-  "authority": {
-   "authors": [
-    "Linnaeus"
-   ],
-   "display": "Linnaeus 1758",
-   "source": "1758_linnaeus",
-   "year": 1758
-  },
-  "folded": [
-   "zoophyta",
-   "zoophytaclass"
-  ],
-  "kind": "primary",
-  "name": "Zoophyta",
-  "rank": "Class"
- },
  "zoophytes": {
   "authority": {
    "authors": [
@@ -47273,43 +46290,6 @@
   "name": "Zoophytes",
   "of": "zoophyta",
   "rank": "Order"
- },
- "zoophytes-class": {
-  "authority": {
-   "authors": [
-    "Linnaeus"
-   ],
-   "display": "Linnaeus 1758",
-   "source": "1758_linnaeus",
-   "year": 1758
-  },
-  "folded": [
-   "zoophytes",
-   "zoophytesclass"
-  ],
-  "kind": "vulgarSpellingOf",
-  "lang": "FR",
-  "name": "Zoophytes",
-  "of": "zoophyta-class",
-  "rank": "Class"
- },
- "zoophytes-phylum": {
-  "authority": {
-   "authors": [
-    "Cuvier"
-   ],
-   "display": "Cuvier 1817",
-   "source": "1817a_cuvier",
-   "year": 1817
-  },
-  "folded": [
-   "zoophytes",
-   "zoophytesphylum"
-  ],
-  "kind": "primary",
-  "lang": "FR",
-  "name": "Zoophytes",
-  "rank": "Phylum"
  },
  "échinides": {
   "authority": {
@@ -47345,44 +46325,6 @@
   "name": "Échinodermes",
   "of": "echinodermata",
   "rank": null
- },
- "échinodermes-class": {
-  "authority": {
-   "authors": [
-    "Klein"
-   ],
-   "display": "Klein 1778",
-   "source": "1778_klein",
-   "year": 1778
-  },
-  "folded": [
-   "echinodermes",
-   "echinodermesclass"
-  ],
-  "kind": "vulgarSpellingOf",
-  "lang": "FR",
-  "name": "Échinodermes",
-  "of": "echinodermata-class",
-  "rank": "Class"
- },
- "échinodermes-order": {
-  "authority": {
-   "authors": [
-    "Bruguière"
-   ],
-   "display": "Bruguière 1789",
-   "source": "1789a_bruguière",
-   "year": 1789
-  },
-  "folded": [
-   "echinodermes",
-   "echinodermesorder"
-  ],
-  "kind": "vulgarSpellingOf",
-  "lang": "FR",
-  "name": "Échinodermes",
-  "of": "echinodermata-order",
-  "rank": "Order"
  },
  "α_linnaeus_1758_orbiculus_linnaeus_1758": {
   "authority": {

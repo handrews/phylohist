@@ -3,15 +3,21 @@ taxonomies:
   taxon: animaux
   children:
   - taxon: infusoires
-  - taxon: polypes-class
+    rank: Class
+  - taxon: polypes
+    rank: Class
     children:
     - taxon: ciliati
+      rank: Order
       new: true
     - taxon: denudati
+      rank: Order
       new: true
     - taxon: vaginati
+      rank: Order
       new: true
     - taxon: natantes
+      rank: Order
       new: true
       children:
       - taxon: veretillum
@@ -32,8 +38,10 @@ taxonomies:
         - taxon: liliiformis_lamarck_1801
       - taxon: umbellularia_lamarck_1801
   - taxon: radiares
+    rank: Class
     children:
     - taxon: mollasses_radiares
+      rank: Order
       children:
       - taxon: anomales
         new: true
@@ -68,7 +76,8 @@ taxonomies:
         - taxon: porpita
       - taxon: médusaires
         new: true
-    - taxon: échinodermes-order
+    - taxon: échinodermes
+      rank: Order
       children:
       - taxon: stellérides
         children:

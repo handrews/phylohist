@@ -1,7 +1,16 @@
+notes: >
+  The taxonomy here is assembled from various mentions throughout the text,
+  many of which are not connected to specimens or figures.  The overall
+  structure of the tree is from the section on Sphaeronites, and as was
+  common in taxonomy of the era, the order is important.  The direction
+  is based on the order of mention in the text, but Hisinger was explicit
+  that the genus Sphaeronites goes between Asterias (sensu lato- see note
+  on that family below) and Encriniter (Crinoidea), while the genus
+  Echino-Encrinites goes between Encriniter and Echiniter (Echinoidea).
 taxonomies:
 - taxon: echinodermata
   citedAs: Echinodermata Cuvier
-  rank: Class
+  rank: null
   authority:
     source: 1817d_cuvier
   editorial:
@@ -9,113 +18,112 @@ taxonomies:
     basis: >
       Cuvier first used "Échinodermes" as an Order in 1798, but
       treated it as a Class in the 1817 1st Edition of Le Règne Animal.
-      Unlike Hisinger 1837, there does not appear to be a list of
+      Unlike Hisinger 1837b, there does not appear to be a list of
       cited works, but given that the 1837 paper cites the 1829 2nd
-      Edition, it seems likely that the 1st Edition rather than the
-      1798 work is intended.
+      Edition, it seems likely Hisinger was aware of the 1st Edition
+      and intended to cite that rather than the 1798 work.
   children:
-  - taxon: pédicellés-order
-    notes: |
-      Order inclusion assumed based on class assignment, although the
-      order Pédicellés is not mentioned in the text in any language.
-      List of families/genera-taking-the-place-of-families included based on
-      Hisinger's text, in the following order, which matches Cuvier —
-      Asterias, Euryale, Comatula, Encriniterna or Crinoiderna, Echiniterna.
-      He notably uses the genus rather than family Asterias and omits
-      Ophiura, uses different (non-latin) family names in place of the genus
-      Encrinus, uses a distinct (non-latin) spelling of Echinus at family
-      rank, and omits the genus Holothuria.  The entire order to the family
-      level, plus the mentioned asterian genera, is given here for context
-      due to the explicit citation at the class level.
-      "The Sphæronites" sometimes seem to be discussed as a family, but
-      mostly as a genus.  However, the mention of Echino-Encrinites grouped
-      with the genus Sphærohites imples some sort of family, so this
-      follows Cuvier's approach of just using the type genus as the family
-      name (e.g. Asterias and Echinus).  As far as I can tell, such a
-      family-level declaration is not generally attributed to Hisinger,
-      but it is the best I can do with such vague prose.
-      Echino-Encrinites is place after Sphæronites simply because it
-      seems of secondary concern to Hisinger, as there is no formal list.
+  - taxon: asterias
+    sensu: lato
+    rank: Family
+    authority:
+      source: 1817d_cuvier
+    editorial:
+      inferred: true
+      basis: >
+        Hisinger notes that he is following Cuvier, and he places
+        Echino-Encrinites between asterias, euryale, and comatula (as a group)
+        and the Encrinites or Crinoids (as a group).  This would correspond
+        to Cuvier's use of Asterias as a family, aside from the omission of
+        Ophiura, but this pubication is clearly not attempting to define
+        a comprehensive tree.
     children:
-    - taxon: asterias-family
-      children:
-      - taxon: asterias
-      - taxon: ophiura
-      - taxon: euryale
-      - taxon: comatula
-    - taxon: encrinus
-    - openTaxon: echinodermata-unnamed-family_hisinger_1828
+    - taxon: asterias
+      children: null
+    - taxon: euryale
+      children: null
+    - taxon: comatula
+      children: null
+  - taxon: echino-encrinites
+    pages: 196
+    synonyms:
+    - authority:
+        source: 1826_meyer
+    children:
+    - taxon: senkenbergii_meyer_1826
       pages: 196
-      new: true
-      children:
-      - taxon: sphaeronites
-        pages: 195
-        new: true
-        notes: The 1967 Treatise incorrectly gives the page as 185.
-        synonyms:
+      synonyms:
+      - authority:
+          source: 1826_meyer
+          pages: 185
+  - taxon: encriniter
+    new: true
+    rank: Family
+    synonyms:
+    - taxon: crinoider
+      authority:
+        source: 1821_miller.j.s
+    notes: >
+      Not entirely clear if this is new, or if it was meant to be
+      a taxon rather than just a casual name for Crinoidea.  But
+      it is given as an alternative to the Swedish form Crionider
+      so it's not just a translation.  Probably.
+  - taxon: sphaeronites
+    substituted:
+      taxon: echinosphaerites
+      authority:
+        source: 1821_wahlenberg
+    pages: 195
+    new: true
+    notes: The 1967 Treatise incorrectly gives the page as 185.
+    children:
+    - taxon: pomum_gyllenhaal_1772
+      pages:
+      - [47, 48]
+      - 195
+      illustrations:
+      - plate: V
+        figures:
+        - [2, 4]
+      synonyms:
+      - parents:
+        - taxon: echinus
+        authority:
+          source: 1772_gyllenhaal
+          pages: 245
+      - parents:
         - taxon: echinosphaerites
-          authority:
-            source: 1821_wahlenberg
-        children:
-        - taxon: pomum_gyllenhaal_1772
+        authority:
+          source: 1821_wahlenberg
           pages:
-          - [47, 48]
-          - 195
+          - [53, 54]
+    - taxon: granatum_wahlenberg_1821
+      pages:
+      - 196
+      illustrations:
+      - plate: V
+        figures:
+        - 1
+      synonyms:
+      - authority:
+          source: 1826_schlotheim
           illustrations:
-          - plate: V
+          - plate: 1
             figures:
-            - [2, 4]
-          synonyms:
-          - parents:
-            - taxon: echinus
-            authority:
-              source: 1772_gyllenhaal
-              pages: 245
-          - parents:
-            - taxon: echinosphaerites
-            authority:
-              source: 1821_wahlenberg
-              pages:
-              - [53, 54]
-        - taxon: granatum_wahlenberg_1821
+            - 1c
+      - parents:
+        - taxon: echinosphaerites
+        authority:
+          source: 1821_wahlenberg
           pages:
-          - 196
-          illustrations:
-          - plate: V
-            figures:
-            - 1
-          synonyms:
-          - authority:
-              source: 1826_schlotheim
-              illustrations:
-              - plate: 1
-                figures:
-                - 1c
-          - parents:
-            - taxon: echinosphaerites
-            authority:
-              source: 1821_wahlenberg
-              pages:
-              - [53, 54]
-        - taxon: aurantium_gyllenhaal_1772
-          notes: |
-            Mentioned as Sphærontes aurantium on page 48, and in a footnote
-            on page 198, but not directly listed in the section renaming
-            Echinosphaerites to Sphaeronites.
-          pages:
-          - 48
-          - 198
-      - taxon: echino-encrinites
-        pages: 196
-        synonyms:
-        - authority:
-            source: 1826_meyer
-        children:
-        - taxon: senkenbergii_meyer_1826
-          pages: 196
-          synonyms:
-          - authority:
-              source: 1826_meyer
-              pages: 185
-    - taxon: echinus-family
-    - taxon: holothuria
+          - [53, 54]
+    - taxon: aurantium_gyllenhaal_1772
+      notes: |
+        Mentioned as Sphæronites aurantium on page 48, and in a footnote
+        on page 198, but not directly listed in the section renaming
+        Echinosphaerites to Sphaeronites.
+      pages:
+      - 48
+      - 198
+  - taxon: echiniter
+    rank: Family

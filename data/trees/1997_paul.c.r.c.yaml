@@ -12,7 +12,8 @@ taxonomies:
         children:
         - taxon: sphaeronites
           children:
-          - taxon: peritaphros-subgenus
+          - taxon: peritaphros
+            rank: subgenus
         - taxon: haplosphaeronis
         - taxon: eucystis
       - taxon: diplosphaeroninae
@@ -129,7 +130,8 @@ taxonomies:
         children:
         - taxon: echinosphaerites
           children:
-          - taxon: echinosphaerites-subgenus
+          - taxon: echinosphaerites
+            rank: subgenus
             children:
             - taxon: aurantium_gyllenhaal_1772
               isType: true
@@ -138,7 +140,8 @@ taxonomies:
               cf: granulatus_mccoy_1846
               new: true
             - openTaxon: echinosphaerites-sp_paul.c.r.c_1997
-          - taxon: striatosphaerites-subgenus
+          - taxon: striatosphaerites
+            rank: subgenus
             new: true
             children:
             - taxon: arachnoideus_forbes_1848

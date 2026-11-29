@@ -1,6 +1,6 @@
 taxonomies:
-- taxon: crinoidea-family
-  notes: Rank is a guess
+- taxon: crinoidea
+  rank: null
   children:
   - taxon: stephanocrinus
     new: true

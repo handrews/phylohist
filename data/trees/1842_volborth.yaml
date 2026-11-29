@@ -1,5 +1,6 @@
 taxonomies:
-- taxon: crinoidea-family
+- taxon: crinoidea
+  rank: Family
   children:
   - taxon: echino-encrinites
     children:

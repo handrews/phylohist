@@ -5,7 +5,8 @@ taxonomies:
     children:
     - taxon: gogia
       children:
-      - taxon: alanisicystis-subgenus
+      - taxon: alanisicystis
+        rank: subgenus
         new: true
         children:
         - taxon: andalusiae_ubaghs_vizcaïno_1990

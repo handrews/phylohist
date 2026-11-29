@@ -76,23 +76,16 @@ accipitres:
     source: 1758_linnaeus
     pages: 86
   citedAs: I. ACCIPITRES.
-acephala-class:
+acephala:
   name: Acephala
   rank: Class
   notes: Possible earlier authority?
   authority:
     source: 1798_cuvier
-acephala-order:
-  rank: Order
-  altRankOf: acephala-class
-acéphales-order:
+acéphales:
   name: Acéphales
   lang: FR
-  vulgarSpellingOf: acephala-order
-acéphales-class:
-  name: Acéphales
-  lang: FR
-  vulgarSpellingOf: acephala-class
+  vulgarSpellingOf: acephala
 acrita:
   name: Acrita
   rank: Phylum
@@ -319,43 +312,6 @@ agelacrinites-sp_billings_1854:
   rank: species
   authority:
     source: 1854c_billings
-agelacrinites-subgenus:
-  name: Agelacrinites
-  rank: subgenus
-  authority:
-    source: 1842_vanuxem
-agelacrinus-subgenus_carneyella:
-  name: Agelacrinus
-  originalParent: carneyella
-  rank: subgenus
-  authority:
-    auth: [hall]
-    year: 1858
-  notes: Copied auth/year from genus, unsure if correct.
-agelacrinus-subgenus_discocystis:
-  name: Agelacrinus
-  originalParent: discocystis
-  rank: subgenus
-  authority:
-    auth: [hall]
-    year: 1858
-  notes: Copied auth/year from genus, unsure if correct.
-agelacrinus-subgenus_isorophus:
-  name: Agelacrinus
-  originalParent: isorophus
-  rank: subgenus
-  authority:
-    auth: [hall]
-    year: 1858
-  notes: Copied auth/year from genus, unsure if correct.
-agelacrinus-subgenus_streptaster:
-  notes: Unclear what to do about this vs Carneyella (Agelacrinus)
-  originalParent: streptaster
-  name: Agelacrinus
-  rank: subgenus
-  authority:
-    auth: [hall]
-    year: 1858
 agelacrinoidea:
   name: Agelacrinoidea
   rank: Order
@@ -393,11 +349,9 @@ alabamensis_sumrall_garbisch_pope.j.p_2000:
     source: 2000_sumrall_garbisch_pope.j.p
 alanisicystis:
   name: Alanisicystis
+  rank: subgenus
   authority:
     source: 1990_ubaghs_vizcaïno
-alanisicystis-subgenus:
-  rank: subgenus
-  altRankOf: alanisicystis
 alba_forsskål_1775:
   name: alba
   altSpellingOf: albus_forsskål_1775
@@ -744,24 +698,23 @@ animaux:
   name: Animaux
   vulgarSpellingOf: animalia
   lang: FR
-annelida-class:
+annelida:
   name: Annelida
+  latinSpellingOf: annélides
+annélides:
+  name: Annélides
   rank: Class
+  lang: FR
   authority:
     auth: [lamarck]
     year: 1809
-annélides:
-  name: Annélides
-  lang: FR
-  notes: Rank based on usage in 1817 Cuvier
-  vulgarSpellingOf: annelida-class
 annulifera_lamarck_1816:
   name: annulifera
   authority:
     source: 1816b_lamarck
 annulosa:
   name: Annulosa
-  rank: Phylum
+  rank: null
   authority:
     source: 1821_macleay
 annulosa_lamarck_1816:
@@ -1102,15 +1055,10 @@ arthropoda-family-uncertain_liu.q_hu.s.x_zhang.z_cuevas-castell_gong.y.m_tao.j.l
   citedAs: Class, Order and Family Uncertain
 articulata:
   name: Articulata
-  rank: Subclass
-  authority:
-    source: 1821_miller.j.s
-  notes: Sometimes attributed to Zittel (1879) when used as a subclass
-articulata-division:
-  name: Articulata
   rank: Division
   authority:
     source: 1821_miller.j.s
+  notes: Sometimes attributed to Zittel (1879) when used as a subclass
 articulés:
   name: Articulés
   rank: Phylum
@@ -1222,18 +1170,12 @@ asterias:
     source: 1758_linnaeus
     pages: 661
   citedAs: 264. ASTERIAS.
-asterias-family:
-  rank: Family
-  altRankOf: asterias
 asterias-sp_hall_1847:
   name: null
   rank: species
   authority:
     source: 1847_hall
-asteriadae-family:
-  rank: Family
-  altRankOf: asteriadae-order
-asteriadae-order:
+asteriadae:
   name: Asteriadae
   rank: Order
   authority:
@@ -1268,12 +1210,6 @@ asteroidea:
   authority:
     auth: [blainville]
     year: 1830
-asteroidea-subclass:
-  rank: Subclass
-  altRankOf: asteroidea
-asteroidea-order:
-  rank: Order
-  altRankOf: asteroidea
 asteroids:
   name: Asteroids
   rank: Group
@@ -1773,10 +1709,10 @@ bistomiacystis:
   name: Bistomiacystis
   authority:
     source: 1982_sprinkle_parsley
-blairi_miller_1894:
+blairi_miller.s.a_1894:
   name: blairi
   authority:
-    auth: [Miller]
+    auth: [miller.s.a]
     year: 1894
 blastocystidae:
   name: Blastocystidae
@@ -1794,9 +1730,6 @@ blastoidea:
   rank: Class
   authority:
     source: 1825a_say
-blastoidea-family:
-  rank: Family
-  altRankOf: blastoidea
 blastoidocrinus:
   name: Blastoidocrinus
   authority:
@@ -1972,20 +1905,14 @@ brachionus:
     source: 1766a_pallas
 brachiopoda:
   name: Brachiopoda
-  rank: Phylum
+  rank: Order
   authority:
     auth: [Dumeril]
     year: 1806
-brachiopoda-class:
-  name: Brachiopoda
-  rank: Class
-  authority:
-    auth: [Dumeril]
-    year: 1806
-brachiopodes-class:
+brachiopodes:
   name: Brachiopodes
   lang: FR
-  vulgarSpellingOf: brachiopoda-class
+  vulgarSpellingOf: brachiopoda
 bradypus:
   name: Bradypus
   rank: genus
@@ -2623,7 +2550,7 @@ cellepora:
   name: Cellepora
   authority:
     source: 1767_linnaeus
-cellulana-order:
+cellulana:
   name: Cellulana
   rank: Order
   authority:
@@ -2646,22 +2573,15 @@ centronia:
     source: 1766b_pallas
     pages: 153
   citedAs: Centroniarum
-cephalopoda-order:
+cephalopoda:
   name: Cephalopoda
+  latinSpellingOf: céphalopodes
+céphalopodes:
+  name: Céphalopodes
   rank: Order
+  lang: FR
   authority:
     source: 1798_cuvier
-cephalopoda-class:
-  rank: Class
-  altRankOf: cephalopoda-order
-céphalopodes-order:
-  name: Céphalopodes
-  lang: FR
-  vulgarSpellingOf: cephalopoda-order
-céphalopodes-class:
-  name: Céphalopodes
-  lang: FR
-  vulgarSpellingOf: cephalopoda-class
 cephus_linnaeus_1758:
   name: cephus
   rank: species
@@ -2895,16 +2815,21 @@ circinnatus_leske_1778:
     source: 1778_leske
 cirripeda:
   name: Cirripeda
-  rank: Class
-  authority:
-    source: 1821_macleay
-  notes: Authority and relation to modern taxa unclear.
+  latinSpellingOf: cirrhipèdes
 cirrhopodes:
   name: Cirrhopodes
-  rank: Class
+  altSpellingOf: cirrhipèdes
+cirrhipèdes:
+  name: Cirrhipèdes
+  rank: Order
   lang: FR
   authority:
-    source: 1817b_cuvier
+    auth: [lamarck]
+    year: 1809
+cirripèdes:
+  name: Cirripèdes
+  lang: FR
+  altSpellingOf: cirrhipèdes
 cirrhosa_pallas_1766:
   name: cirrhosa
   rank: species
@@ -3426,7 +3351,7 @@ crenularis_lamarck_1816:
     source: 1816b_lamarck
 crinoidea:
   name: Crinoidea
-  rank: Class
+  rank: Family
   authority:
     source: 1821_miller.j.s
     pages:
@@ -3434,27 +3359,18 @@ crinoidea:
 crinoideae:
   name: Crinoideae
   altSpellingOf: crinoidea
-crinoidea-order:
-  rank: Order
-  altRankOf: crinoidea
-crinoideae-order:
-  name: Crinoideae
-  altSpellingOf: crinoidea-order
-crinoidea-family:
-  rank: Family
-  altRankOf: crinoidea
-  notes: Original rank as declared by Miller in 1821
-crinoideae-family:
-  name: Crinoideae
-  altSpellingOf: crinoidea-family
 crinoiden:
   name: Crinoiden
   lang: DE
-  vulgarSpellingOf: crinoidea-family
+  vulgarSpellingOf: crinoidea
+crinoider:
+  name: Crinoider
+  lang: SV
+  vulgarSpellingOf: crinoidea
 crinoideen:
   name: Crinoideen
   lang: DE
-  vulgarSpellingOf: crinoidea-family
+  vulgarSpellingOf: crinoidea
 crinoidea-indeterminate-subclass_sprinkle_1973:
   name: null
   rank: Subclass
@@ -3497,30 +3413,14 @@ cristatus_bassler_1943:
     year: 1943
 crustacea:
   name: Crustacea
-  rank: Subphylum
-  authority:
-    auth: [Brünnich]
-    year: 1772
-crustacea-order:
-  name: Crustacea
   rank: Order
   authority:
     auth: [Brünnich]
     year: 1772
-crustacea-class:
-  name: Crustacea
-  rank: Class
-  authority:
-    auth: [Brünnich]
-    year: 1772
-crustacés-order:
+crustacés:
   name: Crustacés
-  vulgarSpellingOf: crustacea-order
+  vulgarSpellingOf: crustacea
   lang: FR
-crustacés-class:
-  name: Crustacés
-  lang: FR
-  vulgarSpellingOf: crustacea-class
 crux andraae_lamarck_1816:
   name: crux andraae
   authority:
@@ -3882,10 +3782,6 @@ cypraea:
   citedAs: 285. CYPRÆA.
 cystaster:
   name: Cystaster
-  authority:
-    source: 1871_hall
-cystaster-subgenus:
-  name: Cystaster
   rank: subgenus
   authority:
     source: 1871_hall
@@ -3898,15 +3794,12 @@ cystasteroidea:
   notes: Actually "Gruppe" (3rd group of class Cystoidea)
 cystidea:
   name: Cystidea
-  altSpellingOf: cystideen
-  rank: Family
+  latinSpellingOf: cystideen
 cystideae:
   name: Cystideae
   altSpellingOf: cystideen
 cystideen:
   name: Cystideen
-  # TODO: Support for vulgar name being first.
-  # vulgarSpellingOf: cystidea
   lang: DE
   rank: null
   authority:
@@ -4273,7 +4166,7 @@ diktyotos_guensburg_1988:
   name: diktyotos
   authority:
     source: 1988_guensburg
-dimerocrinites-subgenus:
+dimerocrinites:
   name: dimerocrinites
   rank: subgenus
   authority:
@@ -4294,7 +4187,7 @@ diplobathra:
   altSpellingOf: diplobathrida
 diploporitidae:
   name: Diploporitidae
-  altSpellingOf: diploporiten
+  latinSpellingOf: diploporiten
 diploporita:
   name: Diploporita
   altSpellingOf: diploporitidae
@@ -4311,9 +4204,7 @@ diploporita-sp-e_paul.c.r.c_1997:
 diploporiten:
   name: Diploporiten
   rank: Group
-  # TODO: Support for vulgar name being first.
-  # vulgarSpellingOf: diploporitidae
-  # lang: DE
+  lang: DE
   authority:
     source: 1854_müller.j.p
 diploptera_lamarck_1816:
@@ -4525,30 +4416,25 @@ echinata_linnaeus_1767:
   notes: Ascidian
 echinida:
   name: Echinida
-  rank: Class
-  altRankOf: échinides
-echinida-family:
-  rank: Family
-  altRankOf: echinida
-  notes: Seen in 1825b_sowerby
+  latinSpellingOf: échinides
 echinidae:
   name: Echinidae
   rank: Family
   authority:
     source: 1825i_gray.j.e
-echinidae-order:
-  rank: Order
-  altRankOf: echinidae
+echinidea:
+  name: Echinidea
+  latinSpellingOf: échinides
 échinides:
   name: Échinides
   rank: Family
   lang: FR
   authority:
     source: 1801_lamarck
-echinides:
-  name: Echinides
-  altSpellingOf: échinides
-  lang: FR
+echiniter:
+  name: Echiniter
+  lang: SV
+  vulgarSpellingOf: echinidea
 echinites:
   name: Echinites
   authority:
@@ -4587,14 +4473,6 @@ echinocyamus-sp_leske_1778:
   rank: species
   authority:
     source: 1778_leske
-echinidea-family:
-  name: Echinidea
-  rank: Family
-  notes: |
-    See 1825a_say; unclear if this is even a real spelling
-    Not to be confused with Echinidea (Kroh & Smith 2010),
-    nor with Echinidae (Gray 1825).
-  altRankOf: echinida
 echinoderma:
   name: Echinoderma
   rank: Phylum
@@ -4622,12 +4500,6 @@ echinodermata:
 
     Common alternatives are Bruguière 1789 or
     Bruguière 1791 [ex Klein 1734].
-echinodermata-class:
-  rank: Class
-  altRankOf: echinodermata
-echinodermata-order:
-  rank: Order
-  altRankOf: echinodermata
 echinodermata-indeterminate-subphylum_bell.b.m_1982:
   name: null
   rank: Subphylum
@@ -4669,30 +4541,20 @@ echinodermata-family-uncertain_topper.t.p_guo.j.f_clausen.s_skovsted.c.b_zhang.z
 echinodermen:
   name: Echinodermen
   lang: DE
-  vulgarSpellingOf: echinodermata-order # maybe?  Rank not at all clear
+  vulgarSpellingOf: echinodermata
 échinodermes:
   name: Échinodermes
   vulgarSpellingOf: echinodermata
   lang: FR
-échinodermes-order:
-  name: Échinodermes
-  vulgarSpellingOf: echinodermata-order
-  lang: FR
-  authority:
-    source: 1789a_bruguière
-échinodermes-class:
-  name: Échinodermes
-  lang: FR
-  vulgarSpellingOf: echinodermata-class
 echinodiscus:
   name: Echinodiscus
   authority:
     source: 1778_leske
-echinodiscus_worthen_miller_1883:
+echinodiscus_worthen_miller.s.a_1883:
   homonym: true
   name: Echinodiscus
   authority:
-    auth: [worthen, Miller]
+    auth: [worthen, miller.s.a]
     year: 1883
 echinoencrinitidae:
   name: Echinoencrinitidae
@@ -4729,12 +4591,6 @@ echinoidea:
   name: Echinoidea
   rank: Class
   altRankOf: echinus_leske_1778
-echinoidea-order:
-  rank: Order
-  altRankOf: echinoidea
-echinoidea-family:
-  rank: Family
-  altRankOf: echinoidea
 echinolampas:
   name: Echinolampas
   authority:
@@ -4811,9 +4667,6 @@ echinosphaerites-cf-granulatus_paul.c.r.c_1997:
   rank: species
   authority:
     source: 1997_paul.c.r.c
-echinosphaerites-subgenus:
-  rank: subgenus
-  altRankOf: echinosphaerites
 echinosphaerites-sp_hisinger_1802:
   name: null
   rank: species
@@ -4850,9 +4703,6 @@ echinus:
     source: 1758_linnaeus
     pages: 663
   citedAs: 265. ECHINUS.
-echinus-family:
-  rank: Family
-  altRankOf: echinus
 echinus_leske_1778:
   name: Echinus
   needsQualification: true
@@ -5118,12 +4968,6 @@ eleutherozoa:
   authority:
     auth: [Bell]
     year: 1891
-eleutherozoa-grade:
-  name: Eleutherozoa
-  rank: Grade
-  authority:
-    auth: [Bell]
-    year: 1891
 elizae_bather_1913:
   name: elizae
   authority:
@@ -5177,6 +5021,15 @@ enchelis:
   name: Enchelis
   authority:
     source: 1773_müller.o.f
+encriniter:
+  name: Encriniter
+  lang: SV
+  authority:
+    source: 1828_hisinger
+  notes: >
+    Unclear if this is actually the first use, or even if it was intended
+    to be a taxon.  It is explicitly synonymizid with "Crinoider Miller"
+    so this treats it as a taxon.
 encrinites:
   name: Encrinites
   altSpellingOf: encrinus
@@ -5827,17 +5680,16 @@ fistularia_forsskål_1775:
     Fistularia (Müller 1776), another homonym, is a cnidarian.
 fistulidae:
   name: Fistulidae
-  rank: Family
-  authority:
-    source: 1801_lamarck
-fistulida-class:
+  latinSpellingOf: fistulides
+fistulida:
   name: Fistulida
-  rank: Class
-  altRankOf: fistulidae
+  latinSpellingOf: fistulides
 fistulides:
   name: Fistulides
+  rank: Family
   lang: FR
-  vulgarSpellingOf: fistulidae
+  authority:
+    source: 1801_lamarck
 fistuliporita:
   name: Fistuliporita
   rank: Order
@@ -6032,16 +5884,13 @@ gasterocomacea:
   authority:
     auth: [Roemer]
     year: 1854
-gastéropodes-order:
+gastéropodes:
   name: Gastéropodes
   rank: Order
   lang: FR
   authority:
     auth: [cuvier]
     year: 1795
-gastéropodes-class:
-  rank: Class
-  altRankOf: gastéropodes-order
 gebhardi_conrad.t.a_1840:
   name: gebhardi
   authority:
@@ -6384,8 +6233,9 @@ gogiida:
   authority:
     auth: [broadhead]
     year: 1982
-gogiida-subclass:
+gogiida_parsley_2021:
   name: Gogiida
+  homonym: true
   bracket: Gogiids
   rank: Subclass
   authority:
@@ -6597,7 +6447,7 @@ grava_bockelie_1981:
     source: 1981_bockelie
 gravus_bockelie_1981:
   name: gravus
-  altSpellingOf: grava_bockelie_1981
+  altGenderOf: grava_bockelie_1981
 grayae_bather_1915:
   name: grayae
   authority:
@@ -6867,7 +6717,7 @@ helix:
     source: 1758_linnaeus
     pages: 768
   citedAs: 293. HELIX.
-helminthica-order:
+helminthica:
   name: Helminthica
   rank: Order
   authority:
@@ -6909,9 +6759,6 @@ hemicystites:
   name: Hemicystites
   authority:
     source: 1852_hall
-hemicystites-subgenus:
-  rank: subgenus
-  altRankOf: hemicystites
 hemicystites-questionable_bell.b.m_1976:
   name: null
   rank: genus
@@ -7132,13 +6979,6 @@ holothuria:
   name: Holothuria
   authority:
     source: 1767_linnaeus
-holothuria-order:
-  name: Holothuria
-  rank: Order
-  altRankOf: holothuroidea
-  notes: |
-    Treating this as a weirdly-named Holothuroidea rather than
-    a "promoted" genus.
 holothurioidea:
   name: Holothurioidea
   altSpellingOf: holothuroidea
@@ -7187,11 +7027,6 @@ homostelea:
   rank: Class
   authority:
     source: 1960_gill_caster
-homostelea-subclass:
-  name: Homostelea
-  rank: Subclass
-  authority:
-    source: 1960_gill_caster
 homoiostelea:
   name: Homoiostelea
   rank: Class
@@ -7203,11 +7038,6 @@ homoiostenea:
   notes: >
     Lapsus calami in
     1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y
-homoiostelea-subclass:
-  name: Homoiostelea
-  rank: Subclass
-  authority:
-    source: 1960_gill_caster
 homoiostelea-indeterminate-family_ubaghs_robison_1988:
   name: null
   rank: Family
@@ -7521,35 +7351,16 @@ infundus_frest_strimple_mcginnis_1976:
   authority:
     auth: [frest, strimple, McGinnis]
     year: 1976
-infusoria-class:
-  name: Infusoria
-  rank: Class
-  authority:
-    auth: [Ledermüller]
-    year: 1763
-infusoria-order:
+infusoria:
   name: Infusoria
   rank: Order
   authority:
-    auth: [Ledermüller]
-    year: 1763
-infusoria-section:
-  name: Infusoria
-  rank: section
-  authority:
-    auth: [Ledermüller]
-    year: 1763
-infusoires-class:
-  name: Infusoires
-  vulgarSpellingOf: infusoria-class
-  lang: FR
+    source: 1773_müller.o.f
+  notes: >
+    Term used by Ledermüller 1763 but apparently not formalized.
 infusoires:
   name: Infusoires
-  vulgarSpellingOf: infusoria-order
-  lang: FR
-infusoires-section:
-  name: Infusoires
-  vulgarSpellingOf: infusoria-section
+  vulgarSpellingOf: infusoria
   lang: FR
 inhaerens_müller.o.f_1776:
   name: inhaerens
@@ -7580,7 +7391,6 @@ intestina:
   citedAs: I. INTESTINA.
 intestinaux:
   name: Intestinaux
-  rank: Class
   lang: FR
   vulgarSpellingOf: intestina
 intestinalis_linnaeus_1767:
@@ -8123,13 +7933,6 @@ lebetodiscus:
   name: Lebetodiscus
   authority:
     source: 1908_bather
-lebetodiscus-subgenus:
-  name: Lebetodiscus
-  rank: subgenus
-  authority:
-    auth: [bather]
-    year: 1908
-  notes: Copied Bather 1908 from genus entry, unsure if it makes sense
 lebouri_sladen_1879:
   name: lebouri
   authority:
@@ -8246,17 +8049,6 @@ lepidodiscus:
     auth: [meek, worthen]
     year: 1868
   notes: IRMNG says 1869
-lepidodiscus-subgenus:
-  name: Lepidodiscus
-  rank: subgenus
-  authority:
-    auth: [meek, worthen]
-    year: 1868
-  notes: |
-    Bassler indicates this as subgenus as synonym for type species of
-    Carneyella (foerste), but Treatise does not, and as a genus its
-    authority is two years later.  Bell gives it as for Agelacrintes
-    by Meek and Worthen, 1868.
 lepidodiscus-sp-1_sumrall_1996:
   name: null
   rank: species
@@ -8968,9 +8760,7 @@ mediterranea_lamarck_1816:
     source: 1816a_lamarck
 medusida:
   name: Medusida
-  rank: Class
-  authority:
-    source: 1821_macleay
+  latinSpellingOf: médusaires
 medusa_barrande_1887:
   name: medusa
   authority:
@@ -8985,7 +8775,7 @@ medusa:
   citedAs: 263. MEDUSA.
 médusaires:
   name: Médusaires
-  rank: section
+  rank: Family
   authority:
     source: 1816a_lamarck
   lang: FR
@@ -9634,9 +9424,6 @@ natantes:
   rank: Order
   authority:
     source: 1816a_lamarck
-natantes-class:
-  rank: Class
-  altRankOf: natantes
 natus_strimple_1953:
   name: natus
   authority:
@@ -10014,9 +9801,6 @@ ophiuroidea:
   authority:
     auth: [Gray]
     year: 1840
-ophiuroidea-subclass:
-  rank: Subclass
-  altRankOf: ophiuroidea
 ophiuroidea-fam-uncertaion_jell_2014:
   name: null
   rank: Family
@@ -10028,10 +9812,10 @@ ophiuroids:
   authority:
     auth: [Gray]
     year: 1840
-optatus_worthen_miller_1883:
+optatus_worthen_miller.s.a_1883:
   name: optatus
   authority:
-    auth: [worthen, Miller]
+    auth: [worthen, miller.s.a]
     year: 1883
 orbicularis_leske_1778:
   name: orbicularis
@@ -10559,7 +10343,7 @@ pedicellaria:
   name: Pedicellaria
   authority:
     source: 1776_müller.o.f
-pédicellés-order:
+pédicellés:
   name: Pédicellés
   rank: Order
   lang: FR
@@ -10580,9 +10364,6 @@ pelmatozoa:
   rank: Subphylum
   authority:
     source: 1848_leuckart
-pelmatozoa-class:
-  rank: Class
-  altRankOf: pelmatozoa
 pelmatozoa-uncertain-order_bassler_1936:
   name: null
   rank: Order
@@ -10742,7 +10523,7 @@ perischoechinoidea:
 perishoechinoidea:
   name: Perishoechinoidea
   altSpellingOf: perischoechinoidea
-peritaphros-subgenus:
+peritaphros:
   name: Peritaphros
   rank: subgenus
   authority:
@@ -11055,7 +10836,7 @@ plautini_schmidt.c.f_1879:
   authority:
     source: 1879_schmidt.c.f
   notes: |
-    This form is from 1835_bassler, with 1880 given as the year.
+    This form is from 1935_bassler, with 1880 given as the year.
     1879_schmidt.c.f is a pre-print; due to confusion over the pre-print,
     1880_schmidt.c.f, the proper publication, is often cited in error.
   altSpellingOf: plautinae_schmidt.c.f_1879
@@ -11162,20 +10943,13 @@ polydactylus_miller.j.s_1821:
   name: polydactylus
   authority:
     source: 1821_miller.j.s
-polypes-class:
-  name: Polypes
-  vulgarSpellingOf: polypi
-  lang: FR
-  authority:
-    source: 1801_lamarck
-  notes: Or nomen trans. from 1798a_cuvier?  Unclear.
-polypes-section:
+polypes:
   name: Polypes
   rank: section
   authority:
     source: 1798_cuvier
   lang: FR
-  notes: Authority uncertain.
+  notes: Or properly 1801_lamarck as a Class? Unclear.
 polyphemi_leske_1778:
   name: polyphemi
   authority:
@@ -11187,8 +10961,8 @@ polyphemi_leske_1778:
 polypi:
   name: Polypi
   rank: Class
-  authority:
-    source: 1815_lamarck
+  latinSpellingOf: polypes
+  notes: First Latin use in 1815_lamarck?
 polyplacida:
   name: Polyplacida
   rank: Subclass
@@ -11584,24 +11358,16 @@ pseudogranatus_paul.c.r.c_1997:
   name: pseudogranatus
   authority:
     source: 1997_paul.c.r.c
-pteropoda-order:
+pteropoda:
   name: Pteropoda
+  latinSpellingOf: ptéropodes
+ptéropodes:
+  name: Ptéropodes
   rank: Order
+  lang: FR
   authority:
     auth: [cuvier]
     year: 1804
-  notes: Rank in authoritative source presumed?
-pteropoda-class:
-  rank: Class
-  altRankOf: pteropoda-order
-ptéropodes-order:
-  name: Ptéropodes
-  lang: FR
-  vulgarSpellingOf: pteropoda-order
-ptéropodes-class:
-  name: Ptéropodes
-  lang: FR
-  vulgarSpellingOf: pteropoda-class
 ptychopariida:
   name: Ptychopariida
   rank: Order
@@ -11640,12 +11406,6 @@ pyrgocystinae:
   altRankOf: pyrgocystidae
 pyrgocystis:
   name: Pyrgocystis
-  authority:
-    auth: [bather]
-    year: 1915
-pyrgocystis-subgenus:
-  name: Pyrgocystis
-  rank: subgenus
   authority:
     auth: [bather]
     year: 1915
@@ -11775,24 +11535,17 @@ quinquies perforatus_leske_1778:
 ###################### R
 radiares:
   name: Radiares
-  vulgarSpellingOf: radiata
+  rank: Class
   lang: FR
+  authority:
+    source: 1801_lamarck
 radiaria:
   name: Radiaria
-  altSpellingOf: radiata
+  altSpellingOf: radiares
   notes: Seen in 1825b_sowerby.g.b
 radiata:
   name: Radiata
-  rank: Class
-  authority:
-    source: 1801_lamarck
-  notes: Authority in the vulgar (French) but that seems to be allowed here.
-radiata-subkingdom:
-  rank: Subkingdom
-  altRankOf: radiata
-radiata-phylum:
-  rank: Phylum
-  altRankOf: radiata
+  latinSpellingOf: radiares
 radiata_leske_1778:
   name: radiata
   authority:
@@ -12050,6 +11803,9 @@ retusus_lamarck_1816:
   name: retusus
   authority:
     source: 1816b_lamarck
+reversata_foerste_1914:
+  name: reversata
+  altGenderOf: reversatus_foerste_1914
 reversatus_foerste_1914:
   name: reversatus
   authority:
@@ -12087,15 +11843,9 @@ rhenopyrginae:
   altRankOf: rhenopyrgidae
 rhenopyrgus:
   name: Rhenopyrgus
-  authority:
-    auth: [dehm]
-    year: 1961
-rhenopyrgus-subgenus:
-  name: Rhenopyrgus
   rank: subgenus
   authority:
-    auth: [dehm]
-    year: 1961
+    source: 1961_dehm
 rhenopyrgus-sp_grigo_2000:
   name: null
   rank: species
@@ -12165,9 +11915,6 @@ rhodocrinites:
 rhodocrinus:
   name: Rhodocrinus
   altSpellingOf: rhodocrinites
-rhodocrinus-subgenus:
-  rank: subgenus
-  altRankOf: rhodocrinus
 rhombifera:
   name: Rhombifera
   authority:
@@ -12373,7 +12120,7 @@ ruber_forsskål_1775:
   authority:
     auth: [forsskål]
     year: 1775
-rudes-class:
+rudes:
   name: Rudes
   rank: Class
   authority:
@@ -12484,7 +12231,7 @@ sanguisuga:
   name: Sanguisuga
   authority:
     source: 1789a_bruguière
-sans pédicellés-order:
+sans pédicellés:
   name: Sans Pédicellés
   rank: Order
   lang: FR
@@ -12916,12 +12663,16 @@ sinuatus_leske_1778:
   name: sinuatus
   authority:
     source: 1778_leske
-sipunculida-order:
-  name: Sipunculida
-  rank: Order
+sipuncula:
+  name: Sipuncula
+  rank: Family
   authority:
     auth: [Rafinesque]
     year: 1814
+    pages: 32
+sipunculida:
+  name: Sipunculida
+  altSpellingOf: sipuncula
 sipunculus:
   name: Sipunculus
   authority:
@@ -12963,9 +12714,6 @@ somasteroidea:
   authority:
     auth: [spencer]
     year: 1941
-somasteroidea-subclass:
-  rank: Subclass
-  altRankOf: somasteroidea
 sorex:
   name: Sorex
   rank: genus
@@ -13286,23 +13034,18 @@ stellatus_hall_1866:
     source: 1866_hall
 stellerida:
   name: Stellerida
-  rank: Class
-  altRankOf: stelleridae
+  latinSpellingOf: stellérides
 stelleridea:
   name: Stelleridea
   altSpellingOf: stelleridae
 stelleridae:
   name: Stelleridae
+  latinSpellingOf: stellérides
+stellérides:
+  name: Stellérides
   rank: Family
   authority:
     source: 1801_lamarck
-stellérides:
-  name: Stellérides
-  vulgarSpellingOf: stelleridae
-  lang: FR
-stellerides:
-  name: Stellerides
-  vulgarSpellingOf: stelleridae
   lang: FR
 stelleridica:
   name: Stelleridica
@@ -13311,12 +13054,11 @@ stelleridica:
 stelleroidea:
   name: Stelleroidea
   rank: Class
-  authority:
-    auth: [lamarck]
-    year: 1816   # Or should this be 1801?
+  altRankOf: stelleridae
   notes: |
     "Lamarck, 1816 [nom. transl. et correct. Gregory, 1900
-    (pro les Stellerides Lamarck, 1816)]"
+    (pro les Stellerides Lamarck, 1816)]" although it seems
+    that 1801 rather than 1816 was the first usage.
 stelliferus_lamarck_1816:
   name: stelliferus
   authority:
@@ -13403,7 +13145,7 @@ striato radiatus_leske_1778:
 striato-radiatus_leske_1778:
   name: striato-radiatus
   altSpellingOf: striato radiatus_leske_1778
-striatosphaerites-subgenus:
+striatosphaerites:
   name: Striatosphaerites
   rank: subgenus
   authority:
@@ -14269,12 +14011,9 @@ tumidus_billings_1857:
   name: tumidus
   authority:
     source: 1857_billings
-tunicata-class:
-  rank: Class
-  altRankOf: tunicata
 tunicata:
   name: Tunicata
-  rank: Subphylum
+  rank: Class
   authority:
     source: 1816b_lamarck
 turbanicystidae:
@@ -14491,9 +14230,6 @@ vaginati:
   rank: Order
   authority:
     source: 1816a_lamarck
-vaginati-class:
-  rank: Class
-  altRankOf: vaginati
 valcourensis_clark_1920:
   name: valcourensis
   authority:
@@ -15085,7 +14821,7 @@ zoantha:
     source: 1801_lamarck
 zoanthida:
   name: Zoanthida
-  rank: Class
+  rank: null
   notes: Authority unclear, relationship to other "Zoanth..." unclear.
   authority:
     source: 1821_macleay
@@ -15104,19 +14840,3 @@ zoophyta:
     source: 1758_linnaeus
     pages: 799
   citedAs: V. ZOOPHYTA.
-zoophytes-class:
-  name: Zoophytes
-  vulgarSpellingOf: zoophyta-class
-  lang: FR
-zoophyta-class:
-  name: Zoophyta
-  rank: Class
-  authority:
-    source: 1758_linnaeus
-  notes: Possibly nomen transl. or new 1798a_cuvier
-zoophytes-phylum:
-  name: Zoophytes
-  rank: Phylum
-  lang: FR
-  authority:
-    source: 1817a_cuvier

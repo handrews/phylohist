@@ -1,34 +1,76 @@
 taxonomies:
 - children:
   - taxon: stelleridica
-    children:
-    - taxon: comatula
-    - taxon: marsupites
-  - taxon: crinoidea-family
+    rank: Family
+    pages: 293
+    notes: Unclear if typo for Stelleridea?
+  - taxon: comatula
+    pages: 293
+    notes: >
+      Connection between Stelleridica and Crinoidea is "by the unequivocal
+      intervention of Comatula and Marsupites."
+  - taxon: marsupites
+    pages: 293
+    notes: >
+      Connection between Stelleridica and Crinoidea is "by the unequivocal
+      intervention of Comatula and Marsupites."
+  - taxon: crinoidea
+    rank: Family
+    pages: 289
+    authority:
+      source: 1821_miller.j.s
     children:
     - taxon: inarticulata
+      rank: Division
+      pages: 289
+      authority:
+        source: 1821_miller.j.s
+      notes: >
+        States that Caryocrinites will, in Miller's arrangement, "occupy
+        a station in the division Inarticulata..."
       children:
       - taxon: cyathocrinites
+        pages: 289
+        authority:
+          source: 1821_miller.j.s
+        notes: >
+          Continued from Inarticulata "...between the genera Cyathocrinites..."
       - taxon: caryocrinites
+        pages: 289
         new: true
         children:
         - taxon: ornatus_say_1825
+          pages: 290
           new: true
         - taxon: loricatus_say_1825
+          pages: 291
           new: true
       - taxon: actinocrinites
-  - taxon: blastoidea-family
+        pages: 289
+        authority:
+          source: 1821_miller.j.s
+        notes: >
+          Continued from Cyathocrinites "...and Actinocrinites"
+  - taxon: blastoidea
+    rank: Family
+    pages: 293
     new: true
     children:
     - taxon: pentremite
+      pages: 292
       children:
       - taxon: globosa_say_1825
+        pages: 293
         new: true
       - taxon: pyriformis_say_1825
+        pages: 294
         new: true
       - taxon: florealis_schlotheim_1820
+        pages: 295
         synonyms:
         - taxon: florealis_schlotheim_1820
           parents:
           - taxon: encrinites
-  - taxon: echinidea-family
+  - taxon: echinidea
+    pages: 293
+    rank: Family

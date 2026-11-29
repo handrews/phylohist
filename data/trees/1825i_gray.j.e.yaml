@@ -6,8 +6,10 @@ taxonomies:
     notes: Quinarian "Normal Group"; determination of Linnaean rank deferred.
     children:
     - taxon: echinida
+      rank: null
       synonyms:
-      - taxon: echinides
+      - taxon: échinides
+        rank: null
       children:
       - notes: Qunarian "Normal Group"
         children:
@@ -61,16 +63,24 @@ taxonomies:
           - taxon: ova
             new: true
     - taxon: stellerida
+      rank: null
       synonyms:
-      - taxon: stellerides
+      - taxon: stellérides
+        rank: null
   - notes: Quinarian "Antecetant Group"
     children:
     - taxon: medusida
+      rank: null
       synonyms:
       - taxon: medusaires
+        rank: null
     - taxon: acalephida
+      rank: null
       synonyms:
       - taxon: anomales
-    - taxon: fistulida-class
+        rank: null
+    - taxon: fistulida
+      rank: null
       synonyms:
       - taxon: fistulides
+        rank: null

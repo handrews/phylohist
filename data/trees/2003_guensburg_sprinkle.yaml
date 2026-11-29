@@ -1,13 +1,17 @@
 taxonomies:
 - taxon: crinozoa
+  rank: Subphylum
   children:
   - taxon: crinoidea
+    rank: Class
     children:
     - taxon: protocrinoida
+      rank: Order
       term: plesion
       new: true
       children:
       - taxon: titanocrinidae
+        rank: Family
         new: true
         children:
         - taxon: titanocrinus
@@ -25,12 +29,15 @@ taxonomies:
             isType: true
             new: true
     - taxon: camerata
+      rank: Subclass
       children:
       - taxon: diplobathrida
+        rank: Order
         questionable: true
         children:
         - taxon: reteocrinidae
-          notes: diagnosis emended
+          rank: Family
+          emended: true
           children:
           - taxon: cnemecrinus
             new: true
@@ -39,9 +46,11 @@ taxonomies:
               isType: true
               new: true
       - taxon: monobathrida
+        rank: Order
         questionable: true
         children:
         - taxon: eknomocrinidae
+          rank: Family
           new: true
           children:
           - taxon: eknomocrinus
@@ -51,6 +60,7 @@ taxonomies:
               isType: true
               new: true
         - openTaxon: monobathrida-uncertain-family_guensburg_sprinkle_2003
+          rank: Family
           new: true
           children:
           - taxon: adelphicrinus
@@ -60,6 +70,7 @@ taxonomies:
               isType: true
               new: true
         - taxon: habrotecrinidae
+          rank: Family
           new: true
           children:
           - taxon: habrotecrinus

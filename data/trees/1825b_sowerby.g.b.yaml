@@ -1,7 +1,8 @@
 taxonomies:
 - taxon: radiaria
   children:
-  - taxon: asteriadae-family
+  - taxon: asteriadae
+    rank: Family
     children:
     - openTaxon: asteriadae-gen_sowerby.g.b_1825
       new: true
@@ -25,8 +26,11 @@ taxonomies:
             notes: Specimen from the plates.
         occurrences:
         - locality: the-falls-of-the-chaudi-re
-  - taxon: crinoidea-family
-  - taxon: blastoidea-family
+  - taxon: crinoidea
+    rank: Family
+  - taxon: blastoidea
+    rank: Family
     authority:
       source: 1825a_say
-  - taxon: echinida-family
+  - taxon: echinida
+    rank: Family

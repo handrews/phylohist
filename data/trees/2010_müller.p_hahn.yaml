@@ -79,7 +79,7 @@ taxonomies:
         children:
         - taxon: hamiltonensis_vanuxem_1842
           isType: true
-        - taxon: blairi_miller_1894
+        - taxon: blairi_miller.s.a_1894
         - taxon: curvatus_grigo_1995
         - taxon: rhenanus_roemer_1851
           provisional: true

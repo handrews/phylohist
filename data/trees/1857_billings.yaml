@@ -35,7 +35,8 @@ taxonomies:
           new: true
       - taxon: thysanocrinus
         children:
-        - taxon: rhodocrinus-subgenus
+        - taxon: rhodocrinus
+          rank: subgenus
           children:
           - taxon: pyriformis_billings_1857
             new: true
@@ -126,7 +127,8 @@ taxonomies:
         - taxon: florealis_billings_1854
         - taxon: radiatus_billings_1854
         - taxon: tenuistriatus_billings_1854
-    - taxon: asteriadae-order
+    - taxon: asteriadae
+      rank: Order
       children:
       - taxon: palaeasterina
         children:

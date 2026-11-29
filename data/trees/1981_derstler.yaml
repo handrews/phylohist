@@ -7,29 +7,41 @@ phylogenies:
     knowledge, this idea was not developed further.
   tree:
     taxon: echinodermata
+    rank: Phylum
     children:
     - notes: early cambrian
       children:
       - taxon: edrioasteroidea
+        rank: Class
       - taxon: helicoplacoidea
+        rank: Class
       - taxon: blastozoa
+        rank: Subphylum
     - notes: early cambrian
       taxon: soluta
+      rank: Class
     - notes: middle cambrian
       taxon: cincta
+      rank: Class
     - notes: middle cambrian
       taxon: ctenocystoidea
+      rank: Class
     - notes: middle cambrian
       taxon: stylophora
+      rank: Class
     - notes: >
         middle cambrian
         Placed here "if they are not related to the edrioasteroids", but it
         is not clear if the alternate placement would be within or beside them.
       taxon: cyclocystoidea
+      rank: Class
       provisional: true
     - notes: middle cambrian or upper cambrian
       taxon: crinoidea
+      rank: Class
     - notes: ordovician
       taxon: asterozoa
+      rank: Subphylum
     - notes: ordovician
       taxon: echinozoa
+      rank: Subphylum

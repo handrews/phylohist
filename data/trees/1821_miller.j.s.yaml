@@ -7,6 +7,7 @@ taxonomies:
     division, the radiated Echinodermata, ..." Page vi of the Preface.
   children:
   - taxon: stelleridae
+    rank: Family
     children:
     - taxon: asteria
     - taxon: ophiura
@@ -23,12 +24,14 @@ taxonomies:
       children:
       - taxon: ornatus_miller.j.s_1821
         new: true
-  - taxon: crinoidea-family
+  - taxon: crinoidea
+    rank: Family
     new: true
     synonyms:
     - taxon: stylastritae
     children:
-    - taxon: articulata-division
+    - taxon: articulata
+      rank: Division
       new: true
       children:
       - taxon: apiocrinites

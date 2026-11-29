@@ -224,7 +224,7 @@ taxonomies:
             - taxon: kaskaskiensis_hall_1858
               parents:
               - taxon: agelacrinus
-            - taxon: optatus_worthen_miller_1883
+            - taxon: optatus_worthen_miller.s.a_1883
               parents:
               - taxon: echinodiscus
         - taxon: lepidodiscus
@@ -234,7 +234,8 @@ taxonomies:
             synonyms:
             - taxon: squamosus_meek_worthen_1868
               parents:
-              - taxon: lepidodiscus-subgenus
+              - taxon: lepidodiscus
+                rank: subgenus
               - taxon: agelacrinites
           - taxon: laudoni_bassler_1936
           - taxon: sampsoni_miller.s.a_1891

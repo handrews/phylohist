@@ -4,7 +4,8 @@ notes: |
   a species, and Ischadites koenigii Murchison is now synonymized
   with Sphaeronites aurantium.
 taxonomies:
-- taxon: crinoidea-family
+- taxon: crinoidea
+  rank: Family
   children:
   - taxon: sphaeronites
     notes: |

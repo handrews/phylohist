@@ -6,7 +6,8 @@ taxonomies:
     provisional: true
     new: true
 - notes: Niagra group (only echinoderms are noted here)
-  taxon: crinoidea-family
+  taxon: crinoidea
+  rank: Family
   children:
   - taxon: caryocrinus
     children:

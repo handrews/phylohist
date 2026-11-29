@@ -1,13 +1,27 @@
 taxonomies:
 - taxon: crinoidea
+  citedAs: >-
+    Class CRINOIDEA Miller, 1821 [emended, Ubaghs, (1978) and herein]
+  rank: Class
   emended: true
+  emendedBy:
+  - auth: [ubaghs]
+    year: 1978
   pages: 357
   children:
   - taxon: cladida
+    citedAs: Subclass CLADIDA? Moore and Laudon, 1943
+    rank: Subclass
     children:
     - openTaxon: cladida-order-uncertain_guensburg_sprinkle_2009
+      citedAs: Order Uncertain
+      rank: Order
+      provisional: true
+      new: true
       children:
       - taxon: apektocrinidae
+        citedAs: Family APEKTOCRINIDAE new family
+        rank: Family
         new: true
         pages: 353
         children:
