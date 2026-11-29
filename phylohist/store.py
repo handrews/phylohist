@@ -581,13 +581,16 @@ class ClaimStore:
       )
       subject = acceptance['subject']
       parents = acceptance.get('parents') or ()
-      parent_names = [self.name(p) for p in parents]
-      if parent_names and acceptance.get('quotedParent'):
-        parent_names[0] = f'"{parent_names[0]}"'
+      # The combination the entry cites the name in, each parent in the
+      # place its rank gives it: "Pyrgocystis (Rhenopyrgus)".
       # An open form cited in its combination ("Gogia cf. longidactylus"):
-      # the words of its key after the genus the parents give.
+      # the words of its key after the genus the parents give, which say
+      # "var." themselves.
       row = self.names.get(subject) or {}
       open_form = row.get('placeholder') and not row.get('designation')
+      parent_names = self.words.cited_chain_words(
+        acceptance, None if open_form else self.node_rank(source_key, candidate, subject)
+      )
       entries.append(
         blocks.list_entry(
           source=cited,

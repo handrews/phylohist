@@ -239,7 +239,12 @@ this name) and each `non` entry (the source rejects it) (B1). Fields added:
 - `stance`: `accepts | rejects`.
 - `under`: the node whose name the entry is accepted or rejected under.
 - `parents`: the original combination, as the list of keys under the
-  entry's `parents` (a genus, or a genus and a subgenus).
+  entry's `parents`, in the file's order: from the nearest name outward
+  (a genus; a subgenus then its genus; for a variety its species then
+  the genus), and a source may go on above the genus. Each entry is read
+  by the rank it sits at (the `rankAsPrinted` of its own usage at
+  `parents/N`, else the rank its record leaves implicit), so the genus
+  is the entry at genus rank wherever it stands (`Words.cited_chain`).
 - `pars`, `tentative` and `quotedParent` copied; `ownName: true` when the
   entry has no name of its own.
 - `lapsusFor`: on an entry whose own name is a lapsus, the record the slip
@@ -257,7 +262,7 @@ Something this source does to a name. One claim per flag, `actKind` being:
 | `new: true` on a named node | `new` (the protologue; F6 checks it) |
 | `new: true` on a placeholder | `placeholder` (the source originates the placeholder; C4) |
 | `isType: true` | `type` |
-| `type: {taxon: y, …}` on the parent | `type`, at the `type` node, the subject being `y`: `typeOf` (the carrying node's record), `parents` (the genus, and subgenus, `y` is cited in), `fixation`, `fixedBy` and `fixedByPages` (the work that fixed it, with its pages), and `listed` (`true` when a `children` node of the carrying node has the same record). `inferred: true` when `editorial.inferred` is `true`; `inferredFields: [fixation]` when it lists `fixation` (the editor's method, not the paper's). It is a cited entry, so its `usage` is on axis `type`, and it emits no `acceptance`. |
+| `type: {taxon: y, …}` on the parent | `type`, at the `type` node, the subject being `y`: `typeOf` (the carrying node's record), `parents` (the names `y` is cited under, as an acceptance carries them), `fixation`, `fixedBy` and `fixedByPages` (the work that fixed it, with its pages), and `listed` (`true` when a `children` node of the carrying node has the same record). `inferred: true` when `editorial.inferred` is `true`; `inferredFields: [fixation]` when it lists `fixation` (the editor's method, not the paper's). It is a cited entry, so its `usage` is on axis `type`, and it emits no `acceptance`. |
 | `emendedBy: [authority, …]` | `emended`, one per entry in printed order, each with `by` and `byPages`: an emendation the source follows from that work |
 | `emended: true` | `emended`, this source's own emendation; after any `emendedBy` acts on the node |
 | `restrictedBy: [authority, …]` | `restricted`, one per entry in printed order, each with `by` and `byPages`: a restriction the source follows from that work |

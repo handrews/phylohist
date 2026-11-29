@@ -904,6 +904,12 @@ $defs:
         items:
           $dynamicRef: "#tree"
       parents:
+        description: |
+          The combination a cited name is given in, from the nearest name
+          outward: the genus; a subgenus, then its genus; for a variety
+          its species, then the genus. An entry used as a subgenus writes
+          `rank: subgenus`, since an entry that writes no rank is read as
+          a genus or a species.
         type: array
         items:
           $dynamicRef: "#tree"

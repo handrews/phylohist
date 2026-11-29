@@ -871,6 +871,45 @@ def test_a_cited_entry_keeps_the_rank_it_writes(store):
   assert store.unwritten_rank('rhenopyrgidae') == 'Family'
 
 
+def test_a_cited_combination_reads_each_parent_by_its_rank(store):
+  # A `parents` chain runs from the nearest name outward, so the genus is
+  # the entry at genus rank, wherever it stands in the list.
+  def synonymy(record, source):
+    [block] = store.synonymy(record, source=source)
+    return [' '.join(line.split()) for line in block['rendered'].splitlines()]
+
+  # subgenus, genus
+  assert synonymy('coronaeformis_rievers_1961', 'Ewin et al. 2020')[1] == (
+    'Pyrgocystis (Rhenopyrgus) coronaeformis'
+  )
+  [claim] = [
+    c
+    for c in store.by_subject['coronaeformis_rievers_1961']
+    if c['kind'] == 'acceptance' and c['source'].startswith('2020_')
+  ]
+  assert claim['parents'] == ['rhenopyrgus', 'pyrgocystis']
+  assert store.words.cited_chain(claim) == ('pyrgocystis', 'rhenopyrgus', None)
+  assert store.words.combination(claim['source'], claim['path'])['label'] == (
+    'Pyrgocystis (Rhenopyrgus) coronaeformis'
+  )
+  # species, genus: a variety in the species it was named in
+  [variety] = [
+    c
+    for c in store.by_subject['unicolor_leske_1778']
+    if c['kind'] == 'acceptance' and c['source'] == '1816b_lamarck'
+  ]
+  assert store.words.cited_chain(variety) == ('spatangus_leske_1778', None, 'brissus_leske_1778')
+  assert store.words.cited_chain_words(variety, 'variety') == ['Spatangus', 'brissus', 'var.']
+  assert store.words.display('unicolor_leske_1778', variety['source'], variety['path']) == (
+    'Spatangus brissus var. unicolor'
+  )
+  # genus, family: what stands above the genus is no part of the name
+  assert store.heading('neglecta_hecker_1940') == 'Bockia neglecta Hecker 1940'
+  # a subgenus cited with no genus stands as the genus
+  alone = {**claim, 'parents': ['rhenopyrgus']}
+  assert store.words.cited_chain(alone) == ('rhenopyrgus', None, None)
+
+
 def test_history_shows_the_name_as_used(store):
   block = store.history('rhenopyrgus', include_related=False, style='json')
   as_used = {e['source']: e['line'] for e in block['entries']}
@@ -1336,9 +1375,9 @@ def test_absence_words_and_not_figured_in_statements(store):
   every = store.statements('neglecta_hecker_1940', kind='absence')
   assert every['type'] == 'list'
   assert [line.rsplit('  ', 1)[-1] for line in _rendered_lines(every)[1:]] == [
-    'Bockia neglecta: no specimens cited (p. 127)',
-    'Bockia neglecta: no locality or range given (p. 127)',
-    'Bockia neglecta: not figured (p. 127)',
+    'no specimens cited (p. 127)',
+    'no locality or range given (p. 127)',
+    'not figured (p. 127)',
   ]
   for kind, words in (
     ('occurrences', 'no locality or range given'),

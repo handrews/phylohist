@@ -298,10 +298,8 @@ class Words:
       elif acceptance is not None and '/' in path:
         # A cited name: the original combination when the entry gives it,
         # else the genus of the node it sits under.
-        parents = acceptance.get('parents') or []
-        if parents:
-          genus = parents[0]
-          subgenus = parents[1] if len(parents) > 1 else None
+        if acceptance.get('parents'):
+          genus, subgenus, species = self.cited_chain(acceptance)
         elif not self.store.names[key].get('placeholder'):
           owner = self.combination(source_key, Closure.owner_path(path))
           genus, subgenus = owner.get('genus'), owner.get('subgenus')
@@ -358,15 +356,48 @@ class Words:
     self.store._combinations_at[(source_key, path)] = result or {}
     return result or {}
 
+  def cited_chain(self, claim):
+    """`(genus, subgenus, species)` of the combination a synonymy entry or
+    a `type` node cites a name in: the entries of its `parents`, each by
+    the rank it sits at (`ClaimStore.node_rank` at `parents/N`), since the
+    list runs from the nearest name outward ("subgenus, genus"; for a
+    variety "species, genus") and may go on above the genus. A subgenus
+    cited with no genus stands as the genus."""
+    roles = {}
+    for index, parent in enumerate(claim.get('parents') or ()):
+      path = f'{claim["path"]}/parents/{index}'
+      roles.setdefault(fold_rank(self.store.node_rank(claim['source'], path, parent)), parent)
+    genus, subgenus = roles.get('genus'), roles.get('subgenus')
+    if genus is None:
+      genus, subgenus = subgenus, None
+    return genus, subgenus, roles.get('species')
+
+  def cited_chain_words(self, claim, rank=None):
+    """The words of that combination before the name itself: the genus
+    (quoted where the entry prints it so), the subgenus in parentheses,
+    and for a name below the species the species, with "var." before a
+    variety."""
+    genus, subgenus, species = self.cited_chain(claim)
+    words = []
+    if genus:
+      name = self.store.name(genus)
+      words.append(f'"{name}"' if claim.get('quotedParent') else name)
+    if subgenus:
+      words.append(f'({self.store.name(subgenus)})')
+    if species:
+      words.append(self.store.name(species))
+    if fold_rank(rank) == 'variety':
+      words.append('var.')
+    return words
+
   def _type_genus(self, source_key, path, key, at):
     """`(genus, subgenus)` for the type at a `type` node: the genus the
-    node cites it under (its `parents`, the genus first), else the genus
+    node cites it under (its `parents`, `cited_chain`), else the genus
     the node it types is (a subgenus gives its genus and itself). None when
     the type is not a species-level name: a type genus prints by its name."""
     act = next((c for c in at if c['kind'] == 'act' and c['actKind'] == 'type'), None)
-    parents = (act or {}).get('parents') or []
-    if parents:
-      return parents[0], parents[1] if len(parents) > 1 else None
+    if (act or {}).get('parents'):
+      return self.cited_chain(act)[:2]
     if self.store._rank_of(key) not in SPECIES_GROUP:
       return None, None
     owner_path = Closure.owner_path(path)
@@ -515,12 +546,11 @@ class Words:
     for c in self.store.by_subject.get(key, ()):
       # A synonymy entry or a `type` node cites the name in a combination.
       cites = c['kind'] == 'acceptance' or (c['kind'] == 'act' and c['actKind'] == 'type')
-      parents = c.get('parents') if cites else None
-      if parents:
-        parts = [self.store.name(parents[0])]
-        if len(parents) > 1:
-          parts.append(f'({self.store.name(parents[1])})')
-        return ' '.join(parts + [self.store.name(key)])
+      if cites and c.get('parents'):
+        rank = self.store.node_rank(c['source'], c['path'], key)
+        chain = self.cited_chain_words({**c, 'quotedParent': False}, rank)
+        if chain:
+          return ' '.join(chain + [self.store.name(key)])
     original = row.get('originalParent')
     if original:
       genus = self.store.name(original) if original in self.store.names else original
