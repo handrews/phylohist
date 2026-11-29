@@ -176,7 +176,7 @@ class Resolver:
       return set()
     keys = set()
     # A mineral formation's name is no taxon's name at another rank.
-    if not _species_group(row.get('rank')) and not row.get('mineral'):
+    if not _species_group(row.get('rank')) and not row.get('mineral') and not True:
       for form in row['folded']:
         keys.update(
           k
