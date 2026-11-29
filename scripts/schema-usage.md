@@ -113,14 +113,14 @@ property.
 | `quotes` | 1 | 0.2% |
 | `reading` | 0 | 0.0% |
 
-### `authority` -- 3031 instances in `data/`
+### `authority` -- 3028 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `source` | 2134 | 70.4% |
-| `auth` | 873 | 28.8% |
-| `year` | 870 | 28.7% |
-| `pages` | 452 | 14.9% |
+| `source` | 2135 | 70.5% |
+| `auth` | 869 | 28.7% |
+| `year` | 866 | 28.6% |
+| `pages` | 453 | 15.0% |
 | `illustrations` | 103 | 3.4% |
 | `attributedTo` | 28 | 0.9% |
 | `in` | 27 | 0.9% |
@@ -459,15 +459,15 @@ property.
 | property | data | data % |
 |---|---|---|
 | `name` | 2905 | 99.0% |
-| `authority` | 2709 | 92.3% |
-| `/if.authority` | 2708 | 100.0% |
-| `rank` | 1081 | 36.8% |
-| `notes` | 262 | 8.9% |
+| `authority` | 2706 | 92.2% |
+| `/if.authority` | 2705 | 100.0% |
+| `rank` | 1079 | 36.8% |
+| `notes` | 264 | 9.0% |
 | `altSpellingOf` | 149 | 5.1% |
-| `lang` | 78 | 2.7% |
+| `lang` | 80 | 2.7% |
 | `originalParent` | 71 | 2.4% |
 | `altRankOf` | 52 | 1.8% |
-| `vulgarSpellingOf` | 47 | 1.6% |
+| `vulgarSpellingOf` | 49 | 1.7% |
 | `homonym` | 19 | 0.6% |
 | `needsQualification` | 18 | 0.6% |
 | `bracket` | 9 | 0.3% |
@@ -699,7 +699,7 @@ property.
 
 ### `phylogeny#/$defs/rank`
 
-25 of 32 members used, 1680 occurrences.
+25 of 32 members used, 1678 occurrences.
 
 | value | count |
 |---|---|
@@ -718,8 +718,8 @@ property.
 | `'subgenus'` | 17 |
 | `'Grade'` | 16 |
 | `'section'` | 14 |
-| `'Group'` | 12 |
 | `'Division'` | 11 |
+| `'Group'` | 10 |
 | `'Kingdom'` | 6 |
 | `'Subtypus'` | 5 |
 | `'Superorder'` | 4 |
@@ -899,7 +899,7 @@ Tests whether each multi-type declaration is actually needed.
 | `phylogeny#/$defs/article/properties/plates/items` | integer/string | intx33, strx17 | `II`, `I`, `XXXVII`, `VI` | - |
 | `phylogeny#/$defs/article/properties/series` | integer/string | intx10, strx4 | `A`, `New Series` | - |
 | `phylogeny#/$defs/article/properties/volume` | integer/string | intx299, strx26 | `New Series`, `3: Echinoderms: Notes fo...`, `Report of the 68th Meeti...`, `Eighty-Three Plates to A...` | - |
-| `phylogeny#/$defs/citationNumber` | integer/string | intx3026, strx471 | `5f`, `3g`, `3d`, `3f` | - |
+| `phylogeny#/$defs/citationNumber` | integer/string | intx3027, strx471 | `5f`, `3g`, `3d`, `3f` | - |
 | `phylogeny#/$defs/cladisticFields/properties/matrix/items` | integer/string | intx139, strx5 | `?` | - |
 | `phylogeny#/$defs/editorialObject/properties/corrections/properties/authority/properties/auth` | array/null | nullx7, listx1 | - | - |
 | `phylogeny#/$defs/editorialObject/properties/inferred` | boolean/array | boolx48, listx35 | - | - |

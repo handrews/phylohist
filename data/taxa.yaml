@@ -4944,28 +4944,33 @@ edrioasteriden:
   vulgarSpellingOf: edrioasteridae_billings_1858b
   notes: >
     Used in Schmidt 1879; unclear if anyone had modified Billings'
-    original taxon in the intervening years.
+    original taxon in the intervening years, but this usage predates
+    Bather's Edrioasteridae.
 edrioasteridae:
   name: Edrioasteridae
   rank: Family
   authority:
-    auth: [bather]
-    year: 1899
+    source: 1898_bather
+    pages: 547
   notes: >-
-    From the 1898 meeting paper, published 1899; cited as both 1898 and 1899.
+    Established in prose to separate Edrioaster and Dinocystis from the
+    Agelacrinidae (=Agelacrinitidae) and Cyathocystidae.
+    Sometimes cited as 1899 from a paper presented in 1898, but the first
+    "Studies in Edrioasteroidea" was published first in 1898.
 edrioasterids:
   name: Edrioasterids
-  rank: Group
-  authority:
-    auth: [bather]
-    year: 1898
+  vulgarSpellingOf: edrioasteridae
+  lang: EN
+  notes: >-
+    Could be used for Edrioasterida or Edrioasteridae, but the known use
+    (Smith and Jell 1990) seems to be Edrioasteridae as it excludes Totiglobus.
 edrioasterina:
   name: Edrioasterina
   rank: Suborder
   altRankOf: edrioasteridae
-  authority:
-    auth: [bather]
-    year: 1898
+  notes: >-
+    Guensburg and Sprinkle 1994 translated and emended/expanded this,
+    and also continued the family Edrioasteridae within it.
 edrioasteroidea:
   name: Edrioasteroidea
   rank: Class
@@ -5032,10 +5037,8 @@ edrioblastoidina:
   altRankOf: edrioblastoidea
 edrioblastoids:
   name: Edrioblastoids
-  rank: Group
-  authority:
-    auth: [fay]
-    year: 1962
+  lang: EN
+  vulgarSpellingOf: edrioblastoida
 edriocystis:
   name: Edriocystis
   authority:
