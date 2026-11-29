@@ -15092,8 +15092,9 @@
    "authors": [
     "Bather"
    ],
-   "display": "Bather 1899",
-   "year": 1899
+   "display": "Bather 1898",
+   "source": "1898_bather",
+   "year": 1898
   },
   "folded": [
    "edrioasteridae"
@@ -15142,14 +15143,17 @@
     "Bather"
    ],
    "display": "Bather 1898",
+   "source": "1898_bather",
    "year": 1898
   },
   "folded": [
    "edrioasterids"
   ],
-  "kind": "primary",
+  "kind": "vulgarSpellingOf",
+  "lang": "EN",
   "name": "Edrioasterids",
-  "rank": "Group"
+  "of": "edrioasteridae",
+  "rank": "Family"
  },
  "edrioasterina": {
   "authority": {
@@ -15157,6 +15161,7 @@
     "Bather"
    ],
    "display": "Bather 1898",
+   "source": "1898_bather",
    "year": 1898
   },
   "folded": [
@@ -15417,9 +15422,11 @@
   "folded": [
    "edrioblastoids"
   ],
-  "kind": "primary",
+  "kind": "vulgarSpellingOf",
+  "lang": "EN",
   "name": "Edrioblastoids",
-  "rank": "Group"
+  "of": "edrioblastoida",
+  "rank": "Order"
  },
  "edriocystis": {
   "authority": {
