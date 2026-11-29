@@ -297,8 +297,9 @@ class ClaimStore:
         self.variants_of[row['of']].append(key)
     self._closure = None
     self._combinations_at = {}
-    # An `or` entry is the same taxon under another name in that source:
-    # the usage claim sits on an `or` axis under the node it belongs to.
+    # An `or` entry is another name the source prints for the node's
+    # position without choosing between them: its usage claim sits on an
+    # `or` axis under the node, and its placement (`via: or`) beside it.
     self.or_usages = collections.defaultdict(list)
     self.or_names_at = collections.defaultdict(list)
     for claims in self.by_source.values():
@@ -414,7 +415,13 @@ class ClaimStore:
     usage's `rankAsPrinted`, else the record's. Only a claim whose subject
     is the record counts: a bracket's placement and a cladogram terminal's
     second usage sit at the same path as the node's own."""
-    for claim in self._node_claims(source_key, path):
+    # A name printed beside the node's own has its claims on its `or` entry.
+    paths = [path] + [
+      use['path']
+      for source, node_path, use in self.or_usages.get(record, ())
+      if source == source_key and node_path == path
+    ]
+    for claim in (c for p in paths for c in self._node_claims(source_key, p)):
       if claim.get('subject') != record:
         continue
       if claim['kind'] == 'placement':
@@ -670,8 +677,11 @@ class ClaimStore:
         if claim.get('via') == 'type':
           value += ' ' + self.words.type_mark(key)
         # Every claim at the node rides with the cell: the usage, the acts,
-        # a rejection, which the cell also shows.
+        # a rejection, which the cell also shows. A name printed beside the
+        # node's own (`via: or`) shares the node's.
         at = self._node_claims(claim['source'], claim['path'])
+        if claim.get('via') == 'or':
+          at = at + self._node_claims(claim['source'], Closure.node_path(claim))
         for c in at:
           if c['kind'] == 'rejection' and c.get('declinedParent'):
             value += f'; not {self.words.display(c["declinedParent"])}'
@@ -755,7 +765,13 @@ class ClaimStore:
           if 'parent' in via:
             claim = self.by_id[via['claim']]
             parent_path = self.closure.parent_path(claim)
-            under = self.words.display(via['parent'], via['source'], parent_path)
+            above = self.closure.by_path[via['source']].get(parent_path) or {}
+            if above.get('or') and via['parent'] in (above['subject'], *above['or']):
+              # A position with several names reads with all of them,
+              # whichever of them the record was reached under.
+              under = self._joint_label(via['source'], parent_path)
+            else:
+              under = self.words.display(via['parent'], via['source'], parent_path)
             if via.get('via') == 'type':
               under += ' ' + self.words.type_mark(key)
             how.append(
@@ -821,7 +837,11 @@ class ClaimStore:
       shown.append(
         {
           'key': n['key'],
-          'label': self.words.display(n['key'], source_key, n['path']),
+          # A position with several names reads with all of them.
+          'label': self._joint_label(source_key, n['nodePath'])
+          if n.get('or')
+          else self.words.display(n['key'], source_key, n['path']),
+          **({'or': n['or']} if n.get('or') else {}),
           'rank': self.node_rank(source_key, n['path'], n['key']),
           'kind': 'placeholder' if n['placeholder'] else 'placement',
           'alternatives': [self.words.display(a) for a in n['alternatives']],
@@ -839,6 +859,8 @@ class ClaimStore:
     last = chain['nodes'][-1]
     claims = [n['claim'] for n in nodes if n.get('claim')]
     claims += [c['id'] for c in self._node_claims(source_key, last['path'])]
+    if last.get('or'):
+      claims += [c['id'] for c in self._node_claims(source_key, last['nodePath'])]
     return {
       'source': source_key,
       'cite': self.cite(source_key),
@@ -847,6 +869,26 @@ class ClaimStore:
       'chain': shown,
       'claims': sorted(set(claims)),
     }
+
+  def _joint_label(self, source_key, path):
+    """The names a source prints for the position at `path`, the node's
+    own first as the file writes it: "Pentacrinites or Pentacrinus"."""
+    own = self.closure.by_path[source_key][path]['subject']
+    words = self.words.display(own, source_key, path)
+    also = self.or_names_at.get((source_key, path), ())
+    return ' or '.join([words, *(self.name(k) for k in also)])
+
+  def _chains(self, keys, trees, years):
+    """The chains above each of `keys`, one per position: a position the
+    source prints several of the keys for gives one chain."""
+    seen = set()
+    for key in keys:
+      for chain in self.closure.chains_of(key, trees, years):
+        last = chain['nodes'][-1]
+        position = (chain['source'], last.get('nodePath', last['path']))
+        if position not in seen:
+          seen.add(position)
+          yield chain
 
   def _chain_decorations(self, entries, first_last=False):
     sources = sorted({e['source'] for e in entries}, key=lambda s: (self.source_year(s), s))
@@ -872,9 +914,8 @@ class ClaimStore:
     trees = tuple(trees) if trees else TAXONOMY
     closure = self.closure
     entries = []
-    for key in closure.expand(list(records), include_variants):
-      for chain in closure.chains_of(key, trees, years):
-        entries.append(self._chain_entry(chain))
+    for chain in self._chains(closure.expand(list(records), include_variants), trees, years):
+      entries.append(self._chain_entry(chain))
     entries.sort(key=lambda e: (e['year'], e['source']))
     parameters = {
       'records': list(records),
@@ -902,12 +943,19 @@ class ClaimStore:
     closure = self.closure
     parents = set(closure.expand([parent], include_variants))
     entries = []
-    for key in closure.expand([record], include_variants):
-      for chain in closure.chains_of(key, trees, years):
-        index = next((i for i, n in enumerate(chain['nodes']) if n['key'] in parents), None)
-        if index is None:
-          continue
-        entries.append(self._chain_entry(chain, chain['nodes'][index + 1 :]))
+    for chain in self._chains(closure.expand([record], include_variants), trees, years):
+      # A position printed under several names is under each of them.
+      index = next(
+        (
+          i
+          for i, n in enumerate(chain['nodes'])
+          if n['key'] in parents or parents.intersection(n.get('or', ()))
+        ),
+        None,
+      )
+      if index is None:
+        continue
+      entries.append(self._chain_entry(chain, chain['nodes'][index + 1 :]))
     entries.sort(key=lambda e: (e['year'], e['source']))
     parameters = {
       'record': record,
@@ -1012,7 +1060,7 @@ class ClaimStore:
       # name is also in the history the two share one line.
       node_paths = {c['path'] for c in uses}
       uses += [
-        dict(c, path=Closure.owner_path(c['path']))
+        dict(c, path=Closure.owner_path(c['path']), ownPath=c['path'])
         for c in claims
         if c['kind'] == 'usage'
         and c.get('axis') == 'or'
@@ -1022,6 +1070,9 @@ class ClaimStore:
         for use in uses:
           path = use['path']
           at = self._node_claims(source_key, path)
+          # An `or` name on a line of its own reads with its own acts: the
+          # node's acts are of the node's name.
+          own = self._node_claims(source_key, use['ownPath']) if 'ownPath' in use else at
           words = self.words.display(use['subject'], source_key, path)
           also = [k for k in self.or_names_at.get((source_key, path), ()) if k != use['subject']]
           if also and use.get('axis') != 'or':
@@ -1029,7 +1080,9 @@ class ClaimStore:
           position = self._position_above(source_key, path)
           if position:
             words += f', in {position["words"]}'
-          acts = [self.words.act_words(c) for c in at if c['kind'] == 'act']
+          acts = [self.words.act_words(c) for c in own if c['kind'] == 'act']
+          if own is not at:
+            at = [*at, *own]
           # A type the taxon also lists: the statement sits on the taxon's
           # `type` node and belongs on the line of the child it names.
           stated = [

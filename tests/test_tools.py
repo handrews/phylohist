@@ -611,6 +611,145 @@ def test_or_names_match_their_node(store):
   )
 
 
+def _or_placements(store, source, node_key, or_key):
+  placements = [c for c in store.by_source[source] if c['kind'] == 'placement']
+  [node] = [c for c in placements if c['subject'] == node_key and not c.get('via')]
+  [other] = [c for c in placements if c['subject'] == or_key and c.get('via') == 'or']
+  return node, other
+
+
+@pytest.mark.parametrize(
+  ('source', 'node_key', 'or_key'),
+  [
+    ('1821_miller.j.s', 'pentacrinites', 'pentacrinus'),
+    ('1844_buch', 'angulosus_buch_1844', 'senckenbergii_meyer_1826'),
+  ],
+)
+def test_each_or_name_has_its_own_placement(store, source, node_key, or_key):
+  # The source prints both names for one position and chooses neither:
+  # each is placed there, and each claim names the other.
+  node, other = _or_placements(store, source, node_key, or_key)
+  assert other['path'] == node['path'] + '/or/0'
+  assert (other['parent'], other['position']) == (node['parent'], node['position'])
+  assert node['or'] == [or_key]
+  assert other['or'] == [node_key]
+  # The `or` entry keeps its usage claim on the `or` axis.
+  [usage] = [c for c in store.at_path[source][other['path']] if c['kind'] == 'usage']
+  assert usage['axis'] == 'or'
+
+
+def _or_claims(corpus, root):
+  metadata = {'source_key': '1821_miller.j.s', 'type': 'taxonomy', 'position': 0}
+  claims = extract(
+    corpus.records, {'1821_miller.j.s': [Tree(root, metadata, corpus=corpus.records)]}
+  )
+  return [c for c in claims['1821_miller.j.s'] if c['kind'] == 'placement']
+
+
+def test_an_or_placement_states_the_position_and_its_own_rank(corpus):
+  # What the source says of the position holds for each name printed
+  # there; the rank word is each name's own.
+  root = {
+    'taxon': 'crinoidea',
+    'children': [
+      {'taxon': 'articulata'},
+      {
+        'taxon': 'pentacrinites',
+        'provisional': True,
+        'monophyly': 'paraphyletic',
+        'altPlacements': [{'taxon': 'articulata'}],
+        'or': [{'taxon': 'pentacrinus', 'rank': 'Subgenus'}],
+        'children': None,
+      },
+    ],
+  }
+  [_, node, other] = _or_claims(corpus, root)
+  assert other['via'] == 'or'
+  for field in ('parent', 'position', 'provisional', 'monophyly', 'altPlacements'):
+    assert other[field] == node[field]
+  assert (node['rank'], 'rankAsPrinted' in node) == ('genus', False)
+  assert (other['rank'], other['rankAsPrinted']) == ('Subgenus', 'Subgenus')
+
+
+def test_an_or_name_of_a_root_has_no_placement(corpus):
+  # A root is placed nowhere, under any of its names.
+  root = {'taxon': 'pentacrinites', 'or': [{'taxon': 'pentacrinus'}], 'children': None}
+  assert _or_claims(corpus, root) == []
+
+
+def test_a_placement_without_or_names_carries_no_or_field(store):
+  placements = [c for c in store.by_source['1821_miller.j.s'] if c['kind'] == 'placement']
+  assert sum(1 for c in placements if 'or' in c) == 2
+
+
+def test_an_or_name_reads_as_the_node_name_does(store):
+  # Buch 1844 prints "angulosus or senckenbergii" under Sycocystites; the
+  # two are different species names, so nothing joins them but the `or`.
+  angulosus, senckenbergii = 'angulosus_buch_1844', 'senckenbergii_meyer_1826'
+  stated = store.statements(senckenbergii, '1844_buch')['rendered']
+  assert 'places it under Sycocystites' in stated
+
+  for record in (angulosus, senckenbergii):
+    chains = store.ancestors([record], include_variants=False)['rendered'].splitlines()
+    [chain] = [line for line in chains if line.startswith('1844  Buch')]
+    assert chain.endswith('› Sycocystites › Sycocystites angulosus or senckenbergii')
+
+  below = store.descendants(['sycocystites'], include_variants=False, style='json')['found']
+  for record in (angulosus, senckenbergii):
+    assert [v['source'] for v in below[record] if 'parent' in v] == ['1844_buch']
+
+  # The name's own line: its own combination, and none of the acts the
+  # source makes on the node's name (angulosus is new there). The source
+  # also cites the name in the synonymy, in another genus: a second line.
+  lines = [
+    line.split(None, 2)[2]
+    for line in store.history(senckenbergii, include_related=False)['rendered'].splitlines()
+    if line.startswith('1844  Buch')
+  ]
+  assert lines[0] == 'Sycocystites senckenbergii, in Cystidea'
+  assert len(lines) == 2 and 'cited as a synonym of' in lines[1]
+  # The paper counts among those that use the name, as it does among
+  # those that place it: a name used only this way has a history.
+  measured = store.closure.measurement(senckenbergii, include_related=False)
+  assert '1844_buch' in measured['sources']
+  assert any('1844_buch' in position['sources'] for position in measured['positions'])
+  [cell] = [
+    row['cells'][2 + columns.index('1844_buch')]
+    for block in [store.placements([senckenbergii], include_variants=False, style='json')]
+    for columns in [block['sourceKeys']]
+    for row in block['rows']
+    if row['combination'] == 'Sycocystites senckenbergii'
+  ]
+  assert [c['value'] for c in cell] == ['Sycocystites']
+
+
+def test_what_a_node_holds_is_under_each_of_its_names(store):
+  # Miller 1821 lists six species under "Pentacrinites or Pentacrinus".
+  for genus in ('pentacrinites', 'pentacrinus'):
+    found = store.descendants([genus], include_variants=False, style='json')['found']
+    miller = [
+      k for k, vias in found.items() if any(v.get('source') == '1821_miller.j.s' for v in vias)
+    ]
+    assert 'briareus_miller.j.s_1821' in miller
+    rendered = store.descendants([genus], include_variants=False)['rendered']
+    assert 'Miller 1821: under Pentacrinites or Pentacrinus' in rendered
+    under = store.placed_under('briareus_miller.j.s_1821', genus, include_variants=False)
+    assert [e['source'] for e in under['entries']] == ['1821_miller.j.s']
+
+
+def test_variant_or_names_give_one_chain_per_position(store):
+  # Pentacrinus is also a spelling variant of Pentacrinites: the history of
+  # either covers both, and Miller's one position is one line.
+  for genus in ('pentacrinites', 'pentacrinus'):
+    lines = store.ancestors([genus])['rendered'].splitlines()
+    assert [line.split('›')[-1].strip() for line in lines if line.startswith('1821  Miller')] == [
+      'Pentacrinites or Pentacrinus'
+    ]
+    # A child reached under both names is listed once.
+    found = store.descendants([genus], style='json')['found']
+    assert len(found['briareus_miller.j.s_1821']) == 1
+
+
 def test_recombined_species_are_separate_rows(store):
   block = store.descendants(['pyrgocystis', 'rhenopyrgus'], style='json')
   rows = {row['combination']: row for row in block['rows'] if row['record'] == 'grayae_bather_1915'}

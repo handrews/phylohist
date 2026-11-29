@@ -241,6 +241,15 @@ def _related_key(node, axis):
   return related.taxon.key if related is not None and related.taxon is not None else None
 
 
+def _other_names_at(node, subject):
+  """The names a source prints for the position of `node` besides
+  `subject`, in file order: the node's own record and those of its named
+  `or` entries, whichever of them `subject` is not."""
+  names = [node.taxon.key] if node.taxon is not None else []
+  names += [entry.taxon.key for entry in node.related_nodes('or') if entry.taxon is not None]
+  return [key for key in dict.fromkeys(names) if key != subject]
+
+
 def _nearest_named_ancestor(node):
   ancestor = node.parent
   while ancestor is not None and ancestor.taxon is None:
@@ -462,19 +471,20 @@ class _NodeClaims:
 
     if named and node.axis == 'children':
       claim = self._placement_base()
-      ancestor = _nearest_named_ancestor(node)
-      if ancestor is not None:
-        claim['parent'] = ancestor.taxon.key
-        # A bin is not a taxon (C4): a placement under one says so.
-        if (kind := placeholder_kind(ancestor.taxon)) is not None:
-          claim['parentPlaceholder'] = kind
-        if ancestor is not node.parent:
-          claim['parentPath'] = f'{node.parent.position}{node.parent.pointer}'.rstrip('/')
-      else:
-        claim['parent'] = None
-        claim['parentPath'] = f'{node.parent.position}{node.parent.pointer}'.rstrip('/')
-      claim['position'] = node.relpath[1]
+      self._place(claim, node)
+      if others := _other_names_at(node, self.subject):
+        claim['or'] = others
       self._emit(claim, 'children')
+
+    if named and node.axis == 'or' and self.owner_key is not None and self.owner.axis == 'children':
+      # The source prints several names for one position and chooses none:
+      # each is placed there. Which name the file writes as the node is no
+      # statement of the source, so this claim reads as the node's own does.
+      claim = self._placement_base(self.owner)
+      self._place(claim, self.owner)
+      claim['via'] = 'or'
+      claim['or'] = _other_names_at(self.owner, self.subject)
+      self._emit(claim, 'or')
 
     if named and self._places_type():
       # Naming the type places it, when the tree does not list it as well.
@@ -594,7 +604,13 @@ class _NodeClaims:
           claim[name] = data[name]
     self._emit(claim, field)
 
-  def _placement_base(self):
+  def _placement_base(self, position=None):
+    """A placement claim of this node's name. `position` is the node whose
+    place in the tree the claim states when that is another node (an `or`
+    entry's owner): what the source says of the position, its flags, values
+    and alternative placements, holds for every name printed there, so the
+    entry takes them from the owner unless it writes its own. The rank is
+    always the node's own."""
     node, data = self.node, self.data
     claim = self._base('placement')
     # The rank the node sits at (`Tree.rank`): the word it writes, else
@@ -602,16 +618,41 @@ class _NodeClaims:
     claim['rank'] = node.rank
     if 'rank' in data:
       claim['rankAsPrinted'] = data['rank']
+    shared = position.data if position is not None else {}
     for flag in _PLACEMENT_FLAGS:
-      if data.get(flag):
-        claim[flag] = data[flag]
+      if value := data.get(flag, shared.get(flag)):
+        claim[flag] = value
     for name in _PLACEMENT_VALUES:
       if name in data:
         claim[name] = data[name]
-    alt = [p.taxon.key for p in node.related_nodes('altPlacements') if p.taxon is not None]
-    if alt:
-      claim['altPlacements'] = alt
+      elif name in shared:
+        claim[name] = shared[name]
+    for carrier in (node, position):
+      if carrier is None:
+        continue
+      alt = [p.taxon.key for p in carrier.related_nodes('altPlacements') if p.taxon is not None]
+      if alt:
+        claim['altPlacements'] = alt
+        break
     return claim
+
+  @staticmethod
+  def _place(claim, node):
+    """Where `node` sits: the nearest named ancestor, the path of the node
+    above when that is another node, and the index among the siblings."""
+    ancestor = _nearest_named_ancestor(node)
+    above = f'{node.parent.position}{node.parent.pointer}'.rstrip('/')
+    if ancestor is not None:
+      claim['parent'] = ancestor.taxon.key
+      # A bin is not a taxon (C4): a placement under one says so.
+      if (kind := placeholder_kind(ancestor.taxon)) is not None:
+        claim['parentPlaceholder'] = kind
+      if ancestor is not node.parent:
+        claim['parentPath'] = above
+    else:
+      claim['parent'] = None
+      claim['parentPath'] = above
+    claim['position'] = node.relpath[1]
 
   def _type_listed(self):
     """Whether a `children` node of the owner has the type's record."""
