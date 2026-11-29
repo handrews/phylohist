@@ -83,13 +83,13 @@ KINDS = (
   ),
   Kind(
     field='altRankOf',
-    relation='alt rank',
+    relation='reranked',
     borrows_name=True,
     borrows_rank=False,
     lang=None,
     suffix_checked=True,
-    words='same name at another rank as',
-    reverse='same name at another rank as',
+    words='rank changed from',
+    reverse='rank changed in',
     order=1,
   ),
 )
