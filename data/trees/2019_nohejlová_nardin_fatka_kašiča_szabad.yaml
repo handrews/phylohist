@@ -10,7 +10,28 @@ taxonomies:
   children:
   - taxon: blastozoa
     children:
-    - taxon: lepidocystoidea-family
+    - taxon: lepidocystidae
+      citedAs: Family Lepidocystoidea Durham, 1968
+      lapsus:
+        taxon: lepidocystoidea_nohejlová_nardin_fatka_kašiča_szabad_2019
+      authority:
+        source: 1968b_durham
+      emendedBy:
+      - source: 2017_nardin_lefebvre_fatka_nohejlová_kašiča_šinágl_szabad
+      rank: Family
+      editorial:
+        inferred: [lapsus]
+        basis: >-
+          Nothing else makes sense.  Nardin et al. 2017, referenced here
+          here as emending this taxon, used "Lepidocystoidae" (note "ae" ending
+          instead of "ea").  Durham 1968 established the Class Lepidocystoidea
+          (matching this taxon as written but rejected in favor of the Eocrinoid
+          Order Imbricata) and Family Lepidocystidae (matching the rank used
+          here as well as its contents, factoring in the emendations of
+          Nardin et al. 2017.  While this paper and Nardin et al. 2017
+          exclusively use "lepidocystoids" rather than "lepidocystids" in the
+          text, there is no evidence of either re-ranking Class Lepidocystoidea
+          or substuting a new name for Family Lepidocystidae.
       children:
       - taxon: vyscystis
         children:

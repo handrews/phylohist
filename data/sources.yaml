@@ -3167,184 +3167,7 @@
   - paul.c.r.c
   identifiers:
     url: https://www.biodiversitylibrary.org/page/2286554
-1967a_ubaghs:
-  title: General Characters of Echinodermata
-  book: treatise-s
-  pubDate:
-    year: 1967
-  authors:
-  - ubaghs
-  pages:
-  - S3
-  - S60
-  identifiers:
-    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
-1967a_kesling:
-  title: Cystoids
-  book: treatise-s
-  pubDate:
-    year: 1967
-  authors:
-  - kesling
-  pages:
-  - S85
-  - S267
-  identifiers:
-    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
-1967b_kesling:
-  title: Paracrinoids
-  book: treatise-s
-  pubDate:
-    year: 1967
-  authors:
-  - kesling
-  pages:
-  - S268
-  - S288
-  identifiers:
-    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
-1967a_fay:
-  title: Edrioblastoids
-  audit:
-    state: partial
-    notes: |
-      Migrated from complete: named=true open=null history=true specimens.basic=null specimens.all=null
-  book: treatise-s
-  pubDate:
-    year: 1967
-  authors:
-  - fay
-  pages:
-  - S289
-  - S292
-  identifiers:
-    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
-1967b_fay:
-  title: Parablastoids
-  audit:
-    state: partial
-    notes: |
-      Migrated from complete: named=true open=null history=null specimens.basic=null specimens.all=null
-  book: treatise-s
-  pubDate:
-    year: 1967
-  authors:
-  - fay
-  pages:
-  - S293
-  - S296
-  identifiers:
-    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
-1967_fay_wanner:
-  title: "Blastoids: Systematic Descriptions"
-  book: treatise-s
-  pubDate:
-    year: 1967
-  authors:
-  - fay
-  - wanner
-  pages:
-  - S396
-  - S455
-  identifiers:
-    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
-1967b_ubaghs:
-  title: Eocrinoidea
-  book: treatise-s
-  pubDate:
-    year: 1967
-  authors:
-  - ubaghs
-  pages:
-  - S455
-  - S495
-  identifiers:
-    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
-1967c_ubaghs:
-  title: Stylophora
-  book: treatise-s
-  pubDate:
-    year: 1967
-  authors:
-  - ubaghs
-  pages:
-  - S495
-  - S565
-  identifiers:
-    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
-1967d_ubaghs:
-  title: Homostelea
-  book: treatise-s
-  pubDate:
-    year: 1967
-  authors:
-  - ubaghs
-  pages:
-  - S565
-  - S581
-  identifiers:
-    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
-1967_caster:
-  title: Homoiostelea
-  book: treatise-s
-  pubDate:
-    year: 1967
-  authors:
-  - caster
-  pages:
-  - S581
-  - S627
-  identifiers:
-    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
-1967a_durham:
-  title: Camptostromatoids
-  audit:
-    state: partial
-    notes: |
-      Migrated from complete: named=true open=null history=true specimens.basic=null specimens.all=null
-  book: treatise-s
-  pubDate:
-    year: 1967
-  authors:
-  - durham
-  pages:
-  - S627
-  - S631
-  identifiers:
-    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
-1967b_durham:
-  title: Lepidocystoidea
-  audit:
-    state: partial
-    notes: |
-      Migrated from complete: named=true open=null history=null specimens.basic=null specimens.all=null
-  book: treatise-s
-  pubDate:
-    year: 1967
-  authors:
-  - durham
-  pages:
-  - S631
-  - S634
-  identifiers:
-    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
-1967e_ubaghs:
-  title: Cymbionites and Peridionites—Unclassified Middle Cambrian Echinoderms
-  audit:
-    state: partial
-    notes: |
-      Migrated from complete: named=true open=true history=true specimens.basic=null specimens.all=null
-  book: treatise-s
-  pubDate:
-    year: 1967
-  authors:
-  - ubaghs
-  pages:
-  - S634
-  - S637
-  identifiers:
-    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
-1967c_durham:
+1967_durham:
   title: Notes on the Helicoplacoidea and Early Echinoderms
   audit:
     state: partial
@@ -3410,6 +3233,183 @@
     year: 1968
   authors:
   - paul.c.r.c
+1968a_ubaghs:
+  title: General Characters of Echinodermata
+  book: treatise-s
+  pubDate:
+    year: 1968
+  authors:
+  - ubaghs
+  pages:
+  - S3
+  - S60
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
+1968a_kesling:
+  title: Cystoids
+  book: treatise-s
+  pubDate:
+    year: 1968
+  authors:
+  - kesling
+  pages:
+  - S85
+  - S267
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
+1968b_kesling:
+  title: Paracrinoids
+  book: treatise-s
+  pubDate:
+    year: 1968
+  authors:
+  - kesling
+  pages:
+  - S268
+  - S288
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
+1968a_fay:
+  title: Edrioblastoids
+  audit:
+    state: partial
+    notes: |
+      Migrated from complete: named=true open=null history=true specimens.basic=null specimens.all=null
+  book: treatise-s
+  pubDate:
+    year: 1968
+  authors:
+  - fay
+  pages:
+  - S289
+  - S292
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
+1968b_fay:
+  title: Parablastoids
+  audit:
+    state: partial
+    notes: |
+      Migrated from complete: named=true open=null history=null specimens.basic=null specimens.all=null
+  book: treatise-s
+  pubDate:
+    year: 1968
+  authors:
+  - fay
+  pages:
+  - S293
+  - S296
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
+1968_fay_wanner:
+  title: "Blastoids: Systematic Descriptions"
+  book: treatise-s
+  pubDate:
+    year: 1968
+  authors:
+  - fay
+  - wanner
+  pages:
+  - S396
+  - S455
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
+1968b_ubaghs:
+  title: Eocrinoidea
+  book: treatise-s
+  pubDate:
+    year: 1968
+  authors:
+  - ubaghs
+  pages:
+  - S455
+  - S495
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
+1968c_ubaghs:
+  title: Stylophora
+  book: treatise-s
+  pubDate:
+    year: 1968
+  authors:
+  - ubaghs
+  pages:
+  - S495
+  - S565
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
+1968d_ubaghs:
+  title: Homostelea
+  book: treatise-s
+  pubDate:
+    year: 1968
+  authors:
+  - ubaghs
+  pages:
+  - S565
+  - S581
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
+1968_caster:
+  title: Homoiostelea
+  book: treatise-s
+  pubDate:
+    year: 1968
+  authors:
+  - caster
+  pages:
+  - S581
+  - S627
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
+1968a_durham:
+  title: Camptostromatoids
+  audit:
+    state: partial
+    notes: |
+      Migrated from complete: named=true open=null history=true specimens.basic=null specimens.all=null
+  book: treatise-s
+  pubDate:
+    year: 1968
+  authors:
+  - durham
+  pages:
+  - S627
+  - S631
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
+1968b_durham:
+  title: Lepidocystoidea
+  audit:
+    state: partial
+    notes: |
+      Migrated from complete: named=true open=null history=null specimens.basic=null specimens.all=null
+  book: treatise-s
+  pubDate:
+    year: 1968
+  authors:
+  - durham
+  pages:
+  - S631
+  - S634
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
+1968e_ubaghs:
+  title: Cymbionites and Peridionites—Unclassified Middle Cambrian Echinoderms
+  audit:
+    state: partial
+    notes: |
+      Migrated from complete: named=true open=true history=true specimens.basic=null specimens.all=null
+  book: treatise-s
+  pubDate:
+    year: 1968
+  authors:
+  - ubaghs
+  pages:
+  - S634
+  - S637
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/519
 1968_webby:
   title: Astrocystites distans sp. nov., an edrioblastoid from the Ordovician of eastern Australia
   audit:

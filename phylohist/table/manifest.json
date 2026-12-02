@@ -10186,24 +10186,36 @@
    "material": {},
    "tree": false
   },
-  "1967_caster": {
-   "acts": {},
+  "1967_durham": {
+   "acts": {
+    "new": 8,
+    "type": 3
+   },
    "audit": {
-    "state": "unaudited"
+    "notes": "Migrated from complete: named=true open=null history=true specimens.basic=true specimens.all=true\n",
+    "state": "partial"
    },
    "citation": {
     "authors": [
-     "Caster"
+     "Durham"
     ],
-    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
+    "in": "Journal of Paleontology",
+    "number": 1,
     "pages": [
-     "S581",
-     "S627"
+     97,
+     102
     ],
-    "title": "Homoiostelea",
+    "title": "Notes on the Helicoplacoidea and Early Echinoderms",
+    "volume": 41,
     "year": 1967
    },
-   "claims": {},
+   "claims": {
+    "acceptance": 1,
+    "act": 11,
+    "material": 5,
+    "placement": 11,
+    "usage": 13
+   },
    "coverage": {
     "illustrations": null,
     "material": null,
@@ -10214,46 +10226,26 @@
     "synonymy": null,
     "types": null
    },
-   "derived": {},
-   "derivedCoverage": {},
-   "inconsistencies": [],
-   "material": {},
-   "tree": false
-  },
-  "1967_fay_wanner": {
-   "acts": {},
-   "audit": {
-    "state": "unaudited"
+   "derived": {
+    "material": 5,
+    "newTaxa": 8,
+    "skeleton": 24,
+    "synonymy": 1,
+    "types": 3
    },
-   "citation": {
-    "authors": [
-     "Fay",
-     "Wanner"
-    ],
-    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
-    "pages": [
-     "S396",
-     "S455"
-    ],
-    "title": "Blastoids: Systematic Descriptions",
-    "year": 1967
-   },
-   "claims": {},
-   "coverage": {
+   "derivedCoverage": {
     "illustrations": null,
     "material": null,
-    "newTaxa": null,
     "occurrences": null,
-    "phylogeny": null,
     "skeleton": null,
     "synonymy": null,
     "types": null
    },
-   "derived": {},
-   "derivedCoverage": {},
    "inconsistencies": [],
-   "material": {},
-   "tree": false
+   "material": {
+    "specimen": 5
+   },
+   "tree": true
   },
   "1967_jeffries_joysey_paul.c.r.c_ramsbottom": {
    "acts": {},
@@ -10351,131 +10343,22 @@
    "material": {},
    "tree": true
   },
-  "1967a_durham": {
-   "acts": {
-    "corrected": 1,
-    "new": 1,
-    "type": 1
-   },
-   "audit": {
-    "notes": "Migrated from complete: named=true open=null history=true specimens.basic=null specimens.all=null\n",
-    "state": "partial"
-   },
-   "citation": {
-    "authors": [
-     "Durham"
-    ],
-    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
-    "pages": [
-     "S627",
-     "S631"
-    ],
-    "title": "Camptostromatoids",
-    "year": 1967
-   },
-   "claims": {
-    "act": 3,
-    "editorial": 1,
-    "placement": 5,
-    "usage": 7
-   },
-   "coverage": {
-    "illustrations": null,
-    "material": null,
-    "newTaxa": null,
-    "occurrences": null,
-    "phylogeny": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "derived": {
-    "newTaxa": 1,
-    "skeleton": 11,
-    "types": 1
-   },
-   "derivedCoverage": {
-    "illustrations": null,
-    "material": null,
-    "occurrences": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "inconsistencies": [],
-   "material": {},
-   "tree": true
-  },
-  "1967a_fay": {
-   "acts": {
-    "type": 1
-   },
-   "audit": {
-    "notes": "Migrated from complete: named=true open=null history=true specimens.basic=null specimens.all=null\n",
-    "state": "partial"
-   },
-   "citation": {
-    "authors": [
-     "Fay"
-    ],
-    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
-    "pages": [
-     "S289",
-     "S292"
-    ],
-    "title": "Edrioblastoids",
-    "year": 1967
-   },
-   "claims": {
-    "acceptance": 2,
-    "act": 1,
-    "editorial": 1,
-    "placement": 6,
-    "usage": 9
-   },
-   "coverage": {
-    "illustrations": null,
-    "material": null,
-    "newTaxa": null,
-    "occurrences": null,
-    "phylogeny": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "derived": {
-    "skeleton": 14,
-    "synonymy": 2,
-    "types": 1
-   },
-   "derivedCoverage": {
-    "illustrations": null,
-    "material": null,
-    "occurrences": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "inconsistencies": [],
-   "material": {},
-   "tree": true
-  },
-  "1967a_kesling": {
+  "1968_caster": {
    "acts": {},
    "audit": {
     "state": "unaudited"
    },
    "citation": {
     "authors": [
-     "Kesling"
+     "Caster"
     ],
     "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
     "pages": [
-     "S85",
-     "S267"
+     "S581",
+     "S627"
     ],
-    "title": "Cystoids",
-    "year": 1967
+    "title": "Homoiostelea",
+    "year": 1968
    },
    "claims": {},
    "coverage": {
@@ -10494,175 +10377,23 @@
    "material": {},
    "tree": false
   },
-  "1967a_ubaghs": {
+  "1968_fay_wanner": {
    "acts": {},
    "audit": {
     "state": "unaudited"
    },
    "citation": {
     "authors": [
-     "Ubaghs"
+     "Fay",
+     "Wanner"
     ],
     "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
     "pages": [
-     "S3",
-     "S60"
+     "S396",
+     "S455"
     ],
-    "title": "General Characters of Echinodermata",
-    "year": 1967
-   },
-   "claims": {
-    "editorial": 1,
-    "placement": 25,
-    "usage": 26
-   },
-   "coverage": {
-    "illustrations": null,
-    "material": null,
-    "newTaxa": null,
-    "occurrences": null,
-    "phylogeny": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "derived": {
-    "skeleton": 51
-   },
-   "derivedCoverage": {
-    "illustrations": null,
-    "material": null,
-    "occurrences": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "inconsistencies": [],
-   "material": {},
-   "tree": true
-  },
-  "1967b_durham": {
-   "acts": {
-    "new": 2,
-    "type": 1
-   },
-   "audit": {
-    "notes": "Migrated from complete: named=true open=null history=null specimens.basic=null specimens.all=null\n",
-    "state": "partial"
-   },
-   "citation": {
-    "authors": [
-     "Durham"
-    ],
-    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
-    "pages": [
-     "S631",
-     "S634"
-    ],
-    "title": "Lepidocystoidea",
-    "year": 1967
-   },
-   "claims": {
-    "act": 3,
-    "editorial": 1,
-    "placement": 5,
-    "usage": 6
-   },
-   "coverage": {
-    "illustrations": null,
-    "material": null,
-    "newTaxa": null,
-    "occurrences": null,
-    "phylogeny": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "derived": {
-    "newTaxa": 2,
-    "skeleton": 10,
-    "types": 1
-   },
-   "derivedCoverage": {
-    "illustrations": null,
-    "material": null,
-    "occurrences": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "inconsistencies": [],
-   "material": {},
-   "tree": true
-  },
-  "1967b_fay": {
-   "acts": {
-    "type": 2
-   },
-   "audit": {
-    "notes": "Migrated from complete: named=true open=null history=null specimens.basic=null specimens.all=null\n",
-    "state": "partial"
-   },
-   "citation": {
-    "authors": [
-     "Fay"
-    ],
-    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
-    "pages": [
-     "S293",
-     "S296"
-    ],
-    "title": "Parablastoids",
-    "year": 1967
-   },
-   "claims": {
-    "act": 2,
-    "editorial": 1,
-    "placement": 7,
-    "usage": 8
-   },
-   "coverage": {
-    "illustrations": null,
-    "material": null,
-    "newTaxa": null,
-    "occurrences": null,
-    "phylogeny": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "derived": {
-    "skeleton": 14,
-    "types": 2
-   },
-   "derivedCoverage": {
-    "illustrations": null,
-    "material": null,
-    "occurrences": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "inconsistencies": [],
-   "material": {},
-   "tree": true
-  },
-  "1967b_kesling": {
-   "acts": {},
-   "audit": {
-    "state": "unaudited"
-   },
-   "citation": {
-    "authors": [
-     "Kesling"
-    ],
-    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
-    "pages": [
-     "S268",
-     "S288"
-    ],
-    "title": "Paracrinoids",
-    "year": 1967
+    "title": "Blastoids: Systematic Descriptions",
+    "year": 1968
    },
    "claims": {},
    "coverage": {
@@ -10680,223 +10411,6 @@
    "inconsistencies": [],
    "material": {},
    "tree": false
-  },
-  "1967b_ubaghs": {
-   "acts": {},
-   "audit": {
-    "state": "unaudited"
-   },
-   "citation": {
-    "authors": [
-     "Ubaghs"
-    ],
-    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
-    "pages": [
-     "S455",
-     "S495"
-    ],
-    "title": "Eocrinoidea",
-    "year": 1967
-   },
-   "claims": {},
-   "coverage": {
-    "illustrations": null,
-    "material": null,
-    "newTaxa": null,
-    "occurrences": null,
-    "phylogeny": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "derived": {},
-   "derivedCoverage": {},
-   "inconsistencies": [],
-   "material": {},
-   "tree": false
-  },
-  "1967c_durham": {
-   "acts": {
-    "new": 8,
-    "type": 3
-   },
-   "audit": {
-    "notes": "Migrated from complete: named=true open=null history=true specimens.basic=true specimens.all=true\n",
-    "state": "partial"
-   },
-   "citation": {
-    "authors": [
-     "Durham"
-    ],
-    "in": "Journal of Paleontology",
-    "number": 1,
-    "pages": [
-     97,
-     102
-    ],
-    "title": "Notes on the Helicoplacoidea and Early Echinoderms",
-    "volume": 41,
-    "year": 1967
-   },
-   "claims": {
-    "acceptance": 1,
-    "act": 11,
-    "material": 5,
-    "placement": 11,
-    "usage": 13
-   },
-   "coverage": {
-    "illustrations": null,
-    "material": null,
-    "newTaxa": null,
-    "occurrences": null,
-    "phylogeny": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "derived": {
-    "material": 5,
-    "newTaxa": 8,
-    "skeleton": 24,
-    "synonymy": 1,
-    "types": 3
-   },
-   "derivedCoverage": {
-    "illustrations": null,
-    "material": null,
-    "occurrences": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "inconsistencies": [],
-   "material": {
-    "specimen": 5
-   },
-   "tree": true
-  },
-  "1967c_ubaghs": {
-   "acts": {},
-   "audit": {
-    "state": "unaudited"
-   },
-   "citation": {
-    "authors": [
-     "Ubaghs"
-    ],
-    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
-    "pages": [
-     "S495",
-     "S565"
-    ],
-    "title": "Stylophora",
-    "year": 1967
-   },
-   "claims": {},
-   "coverage": {
-    "illustrations": null,
-    "material": null,
-    "newTaxa": null,
-    "occurrences": null,
-    "phylogeny": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "derived": {},
-   "derivedCoverage": {},
-   "inconsistencies": [],
-   "material": {},
-   "tree": false
-  },
-  "1967d_ubaghs": {
-   "acts": {},
-   "audit": {
-    "state": "unaudited"
-   },
-   "citation": {
-    "authors": [
-     "Ubaghs"
-    ],
-    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
-    "pages": [
-     "S565",
-     "S581"
-    ],
-    "title": "Homostelea",
-    "year": 1967
-   },
-   "claims": {},
-   "coverage": {
-    "illustrations": null,
-    "material": null,
-    "newTaxa": null,
-    "occurrences": null,
-    "phylogeny": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "derived": {},
-   "derivedCoverage": {},
-   "inconsistencies": [],
-   "material": {},
-   "tree": false
-  },
-  "1967e_ubaghs": {
-   "acts": {
-    "moved": 2,
-    "type": 2
-   },
-   "audit": {
-    "notes": "Migrated from complete: named=true open=true history=true specimens.basic=null specimens.all=null\n",
-    "state": "partial"
-   },
-   "citation": {
-    "authors": [
-     "Ubaghs"
-    ],
-    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
-    "pages": [
-     "S634",
-     "S637"
-    ],
-    "title": "Cymbionites and Peridionites—Unclassified Middle Cambrian Echinoderms",
-    "year": 1967
-   },
-   "claims": {
-    "act": 4,
-    "editorial": 1,
-    "placement": 5,
-    "rejection": 2,
-    "usage": 8
-   },
-   "coverage": {
-    "illustrations": null,
-    "material": null,
-    "newTaxa": null,
-    "occurrences": null,
-    "phylogeny": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "derived": {
-    "skeleton": 14,
-    "types": 2
-   },
-   "derivedCoverage": {
-    "illustrations": null,
-    "material": null,
-    "occurrences": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "inconsistencies": [],
-   "material": {},
-   "tree": true
   },
   "1968_webby": {
    "acts": {
@@ -10969,6 +10483,149 @@
    },
    "tree": true
   },
+  "1968a_durham": {
+   "acts": {
+    "corrected": 1,
+    "new": 1,
+    "type": 1
+   },
+   "audit": {
+    "notes": "Migrated from complete: named=true open=null history=true specimens.basic=null specimens.all=null\n",
+    "state": "partial"
+   },
+   "citation": {
+    "authors": [
+     "Durham"
+    ],
+    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
+    "pages": [
+     "S627",
+     "S631"
+    ],
+    "title": "Camptostromatoids",
+    "year": 1968
+   },
+   "claims": {
+    "act": 3,
+    "editorial": 1,
+    "placement": 5,
+    "usage": 7
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "newTaxa": 1,
+    "skeleton": 11,
+    "types": 1
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {},
+   "tree": true
+  },
+  "1968a_fay": {
+   "acts": {
+    "type": 1
+   },
+   "audit": {
+    "notes": "Migrated from complete: named=true open=null history=true specimens.basic=null specimens.all=null\n",
+    "state": "partial"
+   },
+   "citation": {
+    "authors": [
+     "Fay"
+    ],
+    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
+    "pages": [
+     "S289",
+     "S292"
+    ],
+    "title": "Edrioblastoids",
+    "year": 1968
+   },
+   "claims": {
+    "acceptance": 2,
+    "act": 1,
+    "editorial": 1,
+    "placement": 6,
+    "usage": 9
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "skeleton": 14,
+    "synonymy": 2,
+    "types": 1
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {},
+   "tree": true
+  },
+  "1968a_kesling": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Kesling"
+    ],
+    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
+    "pages": [
+     "S85",
+     "S267"
+    ],
+    "title": "Cystoids",
+    "year": 1968
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
   "1968a_paul.c.r.c": {
    "acts": {
     "emended": 1
@@ -11022,6 +10679,193 @@
    "material": {},
    "tree": true
   },
+  "1968a_ubaghs": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Ubaghs"
+    ],
+    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
+    "pages": [
+     "S3",
+     "S60"
+    ],
+    "title": "General Characters of Echinodermata",
+    "year": 1968
+   },
+   "claims": {
+    "editorial": 1,
+    "placement": 25,
+    "usage": 26
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "skeleton": 51
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {},
+   "tree": true
+  },
+  "1968b_durham": {
+   "acts": {
+    "new": 2,
+    "type": 1
+   },
+   "audit": {
+    "notes": "Migrated from complete: named=true open=null history=null specimens.basic=null specimens.all=null\n",
+    "state": "partial"
+   },
+   "citation": {
+    "authors": [
+     "Durham"
+    ],
+    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
+    "pages": [
+     "S631",
+     "S634"
+    ],
+    "title": "Lepidocystoidea",
+    "year": 1968
+   },
+   "claims": {
+    "act": 3,
+    "editorial": 1,
+    "placement": 5,
+    "usage": 6
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "newTaxa": 2,
+    "skeleton": 10,
+    "types": 1
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {},
+   "tree": true
+  },
+  "1968b_fay": {
+   "acts": {
+    "type": 2
+   },
+   "audit": {
+    "notes": "Migrated from complete: named=true open=null history=null specimens.basic=null specimens.all=null\n",
+    "state": "partial"
+   },
+   "citation": {
+    "authors": [
+     "Fay"
+    ],
+    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
+    "pages": [
+     "S293",
+     "S296"
+    ],
+    "title": "Parablastoids",
+    "year": 1968
+   },
+   "claims": {
+    "act": 2,
+    "editorial": 1,
+    "placement": 7,
+    "usage": 8
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "skeleton": 14,
+    "types": 2
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {},
+   "tree": true
+  },
+  "1968b_kesling": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Kesling"
+    ],
+    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
+    "pages": [
+     "S268",
+     "S288"
+    ],
+    "title": "Paracrinoids",
+    "year": 1968
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
   "1968b_paul.c.r.c": {
    "acts": {
     "emended": 3,
@@ -11067,6 +10911,162 @@
    "derived": {
     "newTaxa": 4,
     "skeleton": 187
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {},
+   "tree": true
+  },
+  "1968b_ubaghs": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Ubaghs"
+    ],
+    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
+    "pages": [
+     "S455",
+     "S495"
+    ],
+    "title": "Eocrinoidea",
+    "year": 1968
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
+  "1968c_ubaghs": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Ubaghs"
+    ],
+    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
+    "pages": [
+     "S495",
+     "S565"
+    ],
+    "title": "Stylophora",
+    "year": 1968
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
+  "1968d_ubaghs": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Ubaghs"
+    ],
+    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
+    "pages": [
+     "S565",
+     "S581"
+    ],
+    "title": "Homostelea",
+    "year": 1968
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
+  "1968e_ubaghs": {
+   "acts": {
+    "moved": 2,
+    "type": 2
+   },
+   "audit": {
+    "notes": "Migrated from complete: named=true open=true history=true specimens.basic=null specimens.all=null\n",
+    "state": "partial"
+   },
+   "citation": {
+    "authors": [
+     "Ubaghs"
+    ],
+    "in": "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1",
+    "pages": [
+     "S634",
+     "S637"
+    ],
+    "title": "Cymbionites and Peridionites—Unclassified Middle Cambrian Echinoderms",
+    "year": 1968
+   },
+   "claims": {
+    "act": 4,
+    "editorial": 1,
+    "placement": 5,
+    "rejection": 2,
+    "usage": 8
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "skeleton": 14,
+    "types": 2
    },
    "derivedCoverage": {
     "illustrations": null,
@@ -18585,6 +18585,7 @@
   },
   "2017_nardin_lefebvre_fatka_nohejlová_kašiča_šinágl_szabad": {
    "acts": {
+    "lapsus": 1,
     "new": 3,
     "type": 1
    },
@@ -18613,10 +18614,11 @@
    },
    "claims": {
     "acceptance": 3,
-    "act": 4,
+    "act": 5,
+    "editorial": 1,
     "material": 1,
     "placement": 32,
-    "usage": 30
+    "usage": 31
    },
    "coverage": {
     "illustrations": null,
@@ -18632,7 +18634,7 @@
     "illustrations": 1,
     "newTaxa": 3,
     "phylogeny": 23,
-    "skeleton": 39,
+    "skeleton": 40,
     "synonymy": 3,
     "types": 1
    },
@@ -18814,6 +18816,8 @@
   },
   "2019_nohejlová_nardin_fatka_kašiča_szabad": {
    "acts": {
+    "emended": 1,
+    "lapsus": 1,
     "type": 1
    },
    "audit": {
@@ -18838,9 +18842,10 @@
     "year": 2019
    },
    "claims": {
-    "act": 1,
+    "act": 3,
+    "editorial": 1,
     "placement": 14,
-    "usage": 15
+    "usage": 16
    },
    "coverage": {
     "illustrations": null,
@@ -18854,7 +18859,7 @@
    },
    "derived": {
     "phylogeny": 10,
-    "skeleton": 19,
+    "skeleton": 20,
     "types": 1
    },
    "derivedCoverage": {
@@ -20679,7 +20684,7 @@
   "asteroidea": [
    "1900_bather",
    "1965_fell",
-   "1967a_ubaghs",
+   "1968a_ubaghs",
    "1975_kolata",
    "1980_sprinkle"
   ],
@@ -20691,7 +20696,7 @@
   ],
   "asterozoa": [
    "1965_fell",
-   "1967a_ubaghs",
+   "1968a_ubaghs",
    "1980_sprinkle",
    "1981_derstler"
   ],
@@ -20704,8 +20709,8 @@
    "1935_bassler",
    "1936_bassler",
    "1962_fay",
-   "1967a_fay",
    "1968_webby",
+   "1968a_fay",
    "1970_mintz",
    "1973_sprinkle",
    "1980_bell.b.m",
@@ -20724,8 +20729,8 @@
   ],
   "astrocystitidae": [
    "1935_bassler",
-   "1967a_fay",
    "1968_webby",
+   "1968a_fay",
    "1970_mintz",
    "1980_bell.b.m",
    "1990_smith.a.b_jell",
@@ -21051,11 +21056,11 @@
    "2010_müller.p_hahn"
   ],
   "blastocystidae": [
-   "1967b_fay",
+   "1968b_fay",
    "1973_sprinkle"
   ],
   "blastocystis": [
-   "1967b_fay",
+   "1968b_fay",
    "1973_sprinkle"
   ],
   "blastoidea": [
@@ -21063,7 +21068,7 @@
    "1935_bassler",
    "1936_bassler",
    "1965_fell",
-   "1967a_ubaghs",
+   "1968a_ubaghs",
    "1973_sprinkle",
    "1980_sprinkle",
    "1983_jell"
@@ -21073,7 +21078,7 @@
    "1825b_sowerby.g.b"
   ],
   "blastoidocrinus": [
-   "1967b_fay",
+   "1968b_fay",
    "1973_sprinkle"
   ],
   "blastozoa": [
@@ -21417,7 +21422,7 @@
   ],
   "camptostroma": [
    "1966_durham",
-   "1967a_durham",
+   "1968a_durham",
    "1980_bell.b.m",
    "1990_smith.a.b_jell",
    "1994_guensburg_sprinkle",
@@ -21427,19 +21432,19 @@
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler"
   ],
   "camptostromatidae": [
-   "1967a_durham",
+   "1968a_durham",
    "1994_guensburg_sprinkle"
   ],
   "camptostromatoida": [
    "1994_guensburg_sprinkle"
   ],
   "camptostromatoidea": [
-   "1967a_durham",
-   "1967a_ubaghs"
+   "1968a_durham",
+   "1968a_ubaghs"
   ],
   "camptostromoidea": [
    "1966_durham",
-   "1967a_durham"
+   "1968a_durham"
   ],
   "canadensis_billings_1866": [
    "1968b_paul.c.r.c"
@@ -21513,7 +21518,7 @@
    "1976_bell.b.m"
   ],
   "carchariaedens_billings_1859": [
-   "1967b_fay"
+   "1968b_fay"
   ],
   "cardiocystites": [
    "1973_sprinkle",
@@ -22211,7 +22216,7 @@
   ],
   "craticula_whitehouse_1941": [
    "1941_whitehouse",
-   "1967e_ubaghs",
+   "1968e_ubaghs",
    "2021_jell_sprinkle"
   ],
   "cremacrinus": [
@@ -22231,7 +22236,7 @@
    "1857_billings",
    "1900_bather",
    "1965_fell",
-   "1967a_ubaghs",
+   "1968a_ubaghs",
    "1973_sprinkle",
    "1975_kolata",
    "1980_sprinkle",
@@ -22277,10 +22282,10 @@
   ],
   "crinozoa": [
    "1965_fell",
-   "1967a_fay",
-   "1967a_ubaghs",
-   "1967b_durham",
-   "1967b_fay",
+   "1968a_fay",
+   "1968a_ubaghs",
+   "1968b_durham",
+   "1968b_fay",
    "1970_mintz",
    "1973_sprinkle",
    "1975_kolata",
@@ -22419,7 +22424,7 @@
   "curtisi_durham_caster_1963": [
    "1963_durham_caster",
    "1966_durham_caster",
-   "1967c_durham"
+   "1967_durham"
   ],
   "curtobrachiolus_zhao.y.l_huang.y.z_gong.x.y_1994": [
    "2006_parsley_zhao.y.l"
@@ -22533,7 +22538,7 @@
   ],
   "cyclocystoidea": [
    "1966_kesling",
-   "1967a_ubaghs",
+   "1968a_ubaghs",
    "1975_kolata",
    "1980_sprinkle",
    "1981_derstler",
@@ -22603,13 +22608,13 @@
   ],
   "cymbionites": [
    "1941_whitehouse",
-   "1967e_ubaghs",
+   "1968e_ubaghs",
    "1982_smith.a.b",
    "2021_jell_sprinkle"
   ],
   "cymbionitidae": [
    "1941_whitehouse",
-   "1967e_ubaghs",
+   "1968e_ubaghs",
    "1982_smith.a.b",
    "2021_jell_sprinkle"
   ],
@@ -22675,7 +22680,7 @@
    "1897_whiteaves",
    "1963_brown.i.a",
    "1965_fell",
-   "1967a_ubaghs",
+   "1968a_ubaghs",
    "1975_kolata",
    "1993_dzik_orłowski",
    "1999_ubaghs"
@@ -23177,12 +23182,12 @@
    "1966_durham_caster",
    "1966_kesling",
    "1966_regnéll",
-   "1967a_durham",
-   "1967a_fay",
-   "1967a_ubaghs",
-   "1967b_durham",
-   "1967b_fay",
-   "1967e_ubaghs",
+   "1968a_durham",
+   "1968a_fay",
+   "1968a_ubaghs",
+   "1968b_durham",
+   "1968b_fay",
+   "1968e_ubaghs",
    "1969_robison_sprinkle",
    "1973_sprinkle",
    "1975_kolata",
@@ -23230,7 +23235,7 @@
    "2019_topper.t.p_guo.j.f_clausen.s_skovsted.c.b_zhang.z.f"
   ],
   "echinodermata-incertae-sedis": [
-   "1967e_ubaghs"
+   "1968e_ubaghs"
   ],
   "echinodermata-incertae-sedis_ubaghs_1999": [
    "1999_ubaghs"
@@ -23281,7 +23286,7 @@
    "1900_bather",
    "1900_clarke.j.m",
    "1965_fell",
-   "1967a_ubaghs",
+   "1968a_ubaghs",
    "1975_kolata",
    "1980_sprinkle"
   ],
@@ -23377,8 +23382,8 @@
    "1966_durham_caster",
    "1966_kesling",
    "1966_regnéll",
-   "1967a_durham",
-   "1967a_ubaghs",
+   "1968a_durham",
+   "1968a_ubaghs",
    "1973_sprinkle",
    "1980_sprinkle",
    "1981_derstler",
@@ -23526,7 +23531,7 @@
    "1962_fay",
    "1965_fell",
    "1966_regnéll",
-   "1967a_ubaghs",
+   "1968a_ubaghs",
    "1975_bell.b.m",
    "1975_kolata",
    "1976_bell.b.m",
@@ -23614,9 +23619,9 @@
   "edrioblastoidea": [
    "1962_fay",
    "1965_fell",
-   "1967a_fay",
-   "1967a_ubaghs",
    "1968_webby",
+   "1968a_fay",
+   "1968a_ubaghs",
    "1970_mintz",
    "1973_sprinkle",
    "1980_bell.b.m",
@@ -23802,7 +23807,7 @@
   ],
   "eocrinoidea": [
    "1965_fell",
-   "1967a_ubaghs",
+   "1968a_ubaghs",
    "1973_sprinkle",
    "1978_durham",
    "1980_sprinkle",
@@ -24050,7 +24055,7 @@
    "1973_sprinkle"
   ],
   "everndeni_durham_1967": [
-   "1967c_durham"
+   "1967_durham"
   ],
   "excavatus_leske_1778": [
    "1778_leske"
@@ -24175,7 +24180,7 @@
    "1982a_parsley"
   ],
   "firbyi_durham_1967": [
-   "1967c_durham"
+   "1967_durham"
   ],
   "fissiculata": [
    "1983_jell"
@@ -24402,7 +24407,7 @@
   "gilberti_durham_caster_1963": [
    "1963_durham_caster",
    "1966_durham_caster",
-   "1967c_durham"
+   "1967_durham"
   ],
   "gilcidia": [
    "1999_domínguez alonso"
@@ -24919,7 +24924,7 @@
    "2022_zamora_rahman_sumrall_gibson_thompson"
   ],
   "helicoplacida": [
-   "1967c_durham"
+   "1967_durham"
   ],
   "helicoplacidae": [
    "1966_durham_caster"
@@ -24928,8 +24933,8 @@
    "1963_durham_caster",
    "1965_fell",
    "1966_durham_caster",
-   "1967a_ubaghs",
-   "1967c_durham",
+   "1967_durham",
+   "1968a_ubaghs",
    "1980_sprinkle",
    "1981_derstler",
    "2022_zamora_rahman_sumrall_gibson_thompson"
@@ -24937,7 +24942,7 @@
   "helicoplacus": [
    "1963_durham_caster",
    "1966_durham_caster",
-   "1967c_durham",
+   "1967_durham",
    "2013_smith.a.b_zamora",
    "2022_zamora_rahman_sumrall_gibson_thompson"
   ],
@@ -25173,7 +25178,7 @@
   ],
   "holothuroidea": [
    "1965_fell",
-   "1967a_ubaghs",
+   "1968a_ubaghs",
    "1980_sprinkle",
    "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
   ],
@@ -25186,7 +25191,7 @@
   "homalozoa": [
    "1941_whitehouse",
    "1965_fell",
-   "1967a_ubaghs",
+   "1968a_ubaghs",
    "1969_robison_sprinkle",
    "1975_kolata",
    "1980_sprinkle",
@@ -25205,7 +25210,7 @@
   ],
   "homoiostelea": [
    "1960_gill_caster",
-   "1967a_ubaghs",
+   "1968a_ubaghs",
    "1975_kolata",
    "1980_sprinkle",
    "1988_ubaghs_robison",
@@ -25220,7 +25225,7 @@
   ],
   "homostelea": [
    "1960_gill_caster",
-   "1967a_ubaghs",
+   "1968a_ubaghs",
    "1980_sprinkle"
   ],
   "hudsonaster": [
@@ -25740,7 +25745,7 @@
    "1997_paul.c.r.c"
   ],
   "kilmeri_durham_1967": [
-   "1967c_durham"
+   "1967_durham"
   ],
   "kinsleyi_sumrall_1996": [
    "1996_sumrall"
@@ -25982,14 +25987,16 @@
    "1966_regnéll"
   ],
   "lepidocystidae": [
-   "1967b_durham",
+   "1968b_durham",
    "1973_sprinkle",
    "1982_broadhead",
    "1990_fatka_kordule",
+   "2017_nardin_lefebvre_fatka_nohejlová_kašiča_šinágl_szabad",
+   "2019_nohejlová_nardin_fatka_kašiča_szabad",
    "2024_wang.d.z_nohejlová_sun.z.x_zeng.h_lefebvre_yang.x.l_zhao.f.c"
   ],
   "lepidocystis": [
-   "1967b_durham",
+   "1968b_durham",
    "1973_sprinkle",
    "1982_broadhead",
    "2013_smith.a.b_zamora",
@@ -26005,11 +26012,11 @@
    "2017_nardin_lefebvre_fatka_nohejlová_kašiča_šinágl_szabad"
   ],
   "lepidocystoidea": [
-   "1967a_ubaghs",
-   "1967b_durham",
+   "1968a_ubaghs",
+   "1968b_durham",
    "1973_sprinkle"
   ],
-  "lepidocystoidea-family": [
+  "lepidocystoidea_nohejlová_nardin_fatka_kašiča_szabad_2019": [
    "2019_nohejlová_nardin_fatka_kašiča_szabad"
   ],
   "lepidodiscus": [
@@ -26974,7 +26981,7 @@
   ],
   "navicula_whitehouse_1941": [
    "1941_whitehouse",
-   "1967e_ubaghs",
+   "1968e_ubaghs",
    "2021_jell_sprinkle"
   ],
   "neglecta_hecker_1940": [
@@ -26994,7 +27001,7 @@
    "1816b_lamarck"
   ],
   "nelsoni_durham_1967": [
-   "1967c_durham"
+   "1967_durham"
   ],
   "neobothriocidaris": [
    "1975_kolata"
@@ -27203,7 +27210,7 @@
   ],
   "ophiocistioidea": [
    "1965_fell",
-   "1967a_ubaghs",
+   "1968a_ubaghs",
    "1980_sprinkle",
    "1983_jell"
   ],
@@ -27228,7 +27235,7 @@
   "ophiuroidea": [
    "1900_bather",
    "1965_fell",
-   "1967a_ubaghs",
+   "1968a_ubaghs",
    "1980_sprinkle",
    "2014_jell"
   ],
@@ -27325,8 +27332,8 @@
    "1898_whiteaves",
    "1914c_bather",
    "1962_fay",
-   "1967a_fay",
    "1968_webby",
+   "1968a_fay",
    "1970_mintz",
    "1982i_sprinkle",
    "1990_smith.a.b_jell"
@@ -27467,14 +27474,14 @@
    "1852_hall"
   ],
   "parablastoidea": [
-   "1967a_ubaghs",
-   "1967b_fay",
+   "1968a_ubaghs",
+   "1968b_fay",
    "1973_sprinkle",
    "1980_sprinkle"
   ],
   "paracrinoidea": [
    "1965_fell",
-   "1967a_ubaghs",
+   "1968a_ubaghs",
    "1973_sprinkle",
    "1980_sprinkle",
    "1982_sprinkle_parsley",
@@ -27693,7 +27700,7 @@
    "1776_müller.o.f"
   ],
   "pentacystida": [
-   "1967a_fay",
+   "1968a_fay",
    "1982i_sprinkle"
   ],
   "pentadactyla_linnaeus_1758": [
@@ -27747,13 +27754,13 @@
   ],
   "peridionites": [
    "1941_whitehouse",
-   "1967e_ubaghs",
+   "1968e_ubaghs",
    "1982_smith.a.b",
    "2021_jell_sprinkle"
   ],
   "peridionitidae": [
    "1941_whitehouse",
-   "1967e_ubaghs",
+   "1968e_ubaghs",
    "1982_smith.a.b",
    "2021_jell_sprinkle"
   ],
@@ -28071,10 +28078,10 @@
    "1837_hisinger"
   ],
   "polyplacida": [
-   "1967c_durham"
+   "1967_durham"
   ],
   "polyplacus": [
-   "1967c_durham"
+   "1967_durham"
   ],
   "polypoda_jell_1983": [
    "1983_jell"
@@ -28893,7 +28900,7 @@
   ],
   "roddyi_ruedemann_1933": [
    "1966_durham",
-   "1967a_durham",
+   "1968a_durham",
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler"
   ],
   "rosacea_lamarck_1816": [
@@ -28919,7 +28926,7 @@
    "1973_sprinkle"
   ],
   "rossica_jaekel_1918": [
-   "1967b_fay",
+   "1968b_fay",
    "1973_sprinkle"
   ],
   "rostrata_pallas_1766": [
@@ -29389,7 +29396,7 @@
   ],
   "somasteroidea": [
    "1965_fell",
-   "1967a_ubaghs"
+   "1968a_ubaghs"
   ],
   "sorex": [
    "1758_linnaeus"
@@ -29608,8 +29615,8 @@
    "1900_bather",
    "1914c_bather",
    "1935_bassler",
-   "1967a_fay",
    "1968_webby",
+   "1968a_fay",
    "1970_mintz",
    "1982i_sprinkle"
   ],
@@ -29618,8 +29625,8 @@
    "1914c_bather",
    "1935_bassler",
    "1962_fay",
-   "1967a_fay",
    "1968_webby",
+   "1968a_fay",
    "1970_mintz"
   ],
   "stellaris_billings_1859": [
@@ -29821,7 +29828,7 @@
   ],
   "stylophora": [
    "1960_gill_caster",
-   "1967a_ubaghs",
+   "1968a_ubaghs",
    "1980_sprinkle",
    "1981_derstler",
    "1987_ubaghs",
@@ -30817,7 +30824,7 @@
    "1994_guensburg_sprinkle"
   ],
   "wanneri_foerste_1938": [
-   "1967b_durham",
+   "1968b_durham",
    "1973_sprinkle",
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler"
   ],
@@ -30838,7 +30845,7 @@
    "1985_jell_burrett_banks"
   ],
   "waucobella": [
-   "1967c_durham"
+   "1967_durham"
   ],
   "westergaardi_sumrall_sprinkle_bonem_2006": [
    "2006_sumrall_sprinkle_bonem",

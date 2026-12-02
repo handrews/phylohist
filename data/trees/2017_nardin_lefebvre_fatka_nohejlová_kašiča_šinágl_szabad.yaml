@@ -1,7 +1,20 @@
 taxonomies:
 - taxon: blastozoa
   children:
-  - taxon: lepidocystoidae
+  - taxon: lepidocystidae
+    citedAs: Family Lepidocystoidae Durham, 1968
+    lapsus:
+      taxon: lepidocystoidae
+    editorial:
+      inferred: [lapsus]
+      basis: >
+        Durham 1968 established the Class Lepidocystoidea (note "ea" instead
+        of "ae") and the Family Lepidocystidae.  There is no indication that
+        this is an intentional name substitution, and the text notes that it
+        was originally assigned to the Class Lepidocystoidea, so it is not
+        a re-ranking of that taxon.  The paper uses the informal term
+        "lepidocystoids" rather than "lepidocystids" but that is also not a
+        formal renaming.
     children:
     - taxon: lepidocystis
     - taxon: kinzercystis

@@ -6895,8 +6895,9 @@
    "authors": [
     "Durham"
    ],
-   "display": "Durham 1967",
-   "year": 1967
+   "display": "Durham 1968",
+   "source": "1968a_durham",
+   "year": 1968
   },
   "folded": [
    "camptostromatidae"
@@ -14188,9 +14189,9 @@
    "authors": [
     "Ubaghs"
    ],
-   "display": "Ubaghs 1967",
-   "source": "1967e_ubaghs",
-   "year": 1967
+   "display": "Ubaghs 1968",
+   "source": "1968e_ubaghs",
+   "year": 1968
   },
   "folded": [],
   "kind": "placeholder",
@@ -17115,7 +17116,7 @@
     "Durham"
    ],
    "display": "Durham 1967",
-   "source": "1967c_durham",
+   "source": "1967_durham",
    "year": 1967
   },
   "folded": [
@@ -17714,7 +17715,7 @@
     "Durham"
    ],
    "display": "Durham 1967",
-   "source": "1967c_durham",
+   "source": "1967_durham",
    "year": 1967
   },
   "folded": [
@@ -20982,7 +20983,7 @@
     "Durham"
    ],
    "display": "Durham 1967",
-   "source": "1967c_durham",
+   "source": "1967_durham",
    "year": 1967
   },
   "folded": [
@@ -24232,7 +24233,7 @@
     "Durham"
    ],
    "display": "Durham 1967",
-   "source": "1967c_durham",
+   "source": "1967_durham",
    "year": 1967
   },
   "folded": [
@@ -25220,8 +25221,9 @@
    "authors": [
     "Durham"
    ],
-   "display": "Durham 1967",
-   "year": 1967
+   "display": "Durham 1968",
+   "source": "1968b_durham",
+   "year": 1968
   },
   "folded": [
    "lepidocystidae"
@@ -25269,8 +25271,9 @@
    "authors": [
     "Durham"
    ],
-   "display": "Durham 1967",
-   "year": 1967
+   "display": "Durham 1968",
+   "source": "1968b_durham",
+   "year": 1968
   },
   "folded": [
    "lepidocystoidae"
@@ -25285,8 +25288,9 @@
    "authors": [
     "Durham"
    ],
-   "display": "Durham 1967",
-   "year": 1967
+   "display": "Durham 1968",
+   "source": "1968b_durham",
+   "year": 1968
   },
   "folded": [
    "lepidocystoidea"
@@ -25295,22 +25299,25 @@
   "name": "Lepidocystoidea",
   "rank": "Class"
  },
- "lepidocystoidea-family": {
+ "lepidocystoidea_nohejlová_nardin_fatka_kašiča_szabad_2019": {
   "authority": {
    "authors": [
-    "Durham"
+    "Nohejlová",
+    "Nardin",
+    "Fatka",
+    "Kašiča",
+    "Szabad"
    ],
-   "display": "Durham 1967",
-   "year": 1967
+   "display": "Nohejlová, Nardin, Fatka, Kašiča, Szabad 2019",
+   "source": "2019_nohejlová_nardin_fatka_kašiča_szabad",
+   "year": 2019
   },
   "folded": [
-   "lepidocystoidea",
-   "lepidocystoideafamily"
+   "lepidocystoidea"
   ],
-  "kind": "altSpellingOf",
+  "kind": "primary",
   "name": "Lepidocystoidea",
-  "of": "lepidocystidae",
-  "rank": "Family"
+  "rank": "genus"
  },
  "lepidodiscus": {
   "authority": {
@@ -29746,7 +29753,7 @@
     "Durham"
    ],
    "display": "Durham 1967",
-   "source": "1967c_durham",
+   "source": "1967_durham",
    "year": 1967
   },
   "folded": [
@@ -34589,7 +34596,7 @@
     "Durham"
    ],
    "display": "Durham 1967",
-   "source": "1967c_durham",
+   "source": "1967_durham",
    "year": 1967
   },
   "folded": [
@@ -34605,7 +34612,7 @@
     "Durham"
    ],
    "display": "Durham 1967",
-   "source": "1967c_durham",
+   "source": "1967_durham",
    "year": 1967
   },
   "folded": [
@@ -46651,7 +46658,7 @@
     "Durham"
    ],
    "display": "Durham 1967",
-   "source": "1967c_durham",
+   "source": "1967_durham",
    "year": 1967
   },
   "folded": [
