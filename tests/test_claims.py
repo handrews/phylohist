@@ -1772,6 +1772,42 @@ def test_holotypes_tied_only_by_a_per_number_link_are_no_conflict(records):
   assert _conflicts(records, early, both) == []
 
 
+def test_a_cited_work_with_no_record_gives_its_printed_credit(records, caplog):
+  # "emended, Ubaghs (1978) and herein": the work followed has no source
+  # record, and the act carries its credit as printed, with its pages.
+  credit = {'auth': ['paul.c.r.c'], 'year': 1972}
+  root = Tree(
+    {
+      'taxon': 'rhenopyrgus',
+      'emended': True,
+      'emendedBy': [credit | {'pages': 12}, {'source': '1968b_paul.c.r.c'}],
+      'restrictedBy': [credit | {'in': ['Smith']}],
+      'type': {
+        'taxon': 'grayae_bather_1915',
+        'fixation': 'subsequentDesignation',
+        'fixedBy': credit | {'pages': 3},
+      },
+    },
+    {'source_key': '1985_jell_burrett_banks', 'type': 'taxonomy', 'position': 92},
+    corpus=records,
+  )
+  claims = extract(records, {'1985_jell_burrett_banks': [root]})['1985_jell_burrett_banks']
+  assert not [r for r in caplog.records if r.levelno >= logging.ERROR]
+  acts = [
+    (c['actKind'], c.get('by'), c.get('byPrinted'), c.get('byPages'))
+    for c in claims
+    if c['kind'] == 'act' and c['actKind'] != 'type'
+  ]
+  assert acts == [
+    ('emended', None, credit, 12),
+    ('emended', '1968b_paul.c.r.c', None, None),
+    ('emended', None, None, None),
+    ('restricted', None, credit | {'in': ['Smith']}, None),
+  ]
+  [fixed] = [c for c in claims if c.get('actKind') == 'type']
+  assert (fixed.get('fixedBy'), fixed['fixedByPrinted'], fixed['fixedByPages']) == (None, credit, 3)
+
+
 def test_auctt_cites_authors_in_place_of_a_work(records, caplog):
   # "Echinozoa auctt.": the name in the sense of authors generally, cited
   # in place of a work; "auctt. veterum" qualifies the authors.

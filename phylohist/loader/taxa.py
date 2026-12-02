@@ -685,16 +685,28 @@ class Tree:
           'only a taxon above the species says the tree stops'
         )
 
-      block = self._data.get('authority')
-      if isinstance(block, dict):
-        for field in ('auth', 'in', 'attributedTo'):
-          for author_string in block.get(field) or ():
-            if author_string.lower() != author_string:
-              check_unregistered_author(self._corpus, author_string, where=self)
+      for block in (self._data.get('authority'), *self._cited_works()):
+        if isinstance(block, dict):
+          for field in ('auth', 'in', 'attributedTo'):
+            for author_string in block.get(field) or ():
+              if author_string.lower() != author_string:
+                check_unregistered_author(self._corpus, author_string, where=self)
 
     if self._parent is None:
       self._pair_brackets()
       self._pair_sections()
+
+  def _cited_works(self):
+    """The works this node cites for an act (`$defs/citedWork`): its
+    `emendedBy` and `restrictedBy` entries, the `by` of `recombined` and
+    `translated`, and a type's `fixedBy`."""
+    data = self._data
+    works = [*(data.get('emendedBy') or ()), *(data.get('restrictedBy') or ())]
+    for field in ('recombined', 'translated'):
+      if isinstance(data.get(field), dict):
+        works.append(data[field].get('by'))
+    works.append(data.get('fixedBy'))
+    return [work for work in works if work]
 
   def _pair_brackets(self):
     """Pair the tree's bracket markers (`bracket_spans`), log what does not

@@ -904,6 +904,15 @@ def test_followed_acts_and_sensu_words(store):
   assert store.cite_work({'citesAuctt': 'veterum'}, 'citesSource') == 'auctt. veterum'
   assert store.cite_work({'citesSource': '1968b_paul.c.r.c'}, 'citesSource') == 'Paul 1968'
   assert store.cite_work({}, 'by') is None
+  # A work with no record is cited by its printed credit.
+  credit = {'auth': ['paul.c.r.c'], 'year': 1972}
+  assert store.cite_work({'byPrinted': credit}, 'by') == 'Paul, 1972'
+  assert words.act_words({'actKind': 'emended', 'byPrinted': credit, 'byPages': 12}) == (
+    'emended by Paul, 1972, p. 12'
+  )
+  assert words.fixation_words(
+    {'fixation': 'subsequentDesignation', 'fixedByPrinted': credit | {'in': ['Smith']}}
+  ).endswith('(Paul in Smith, 1972)')
   assert words.fixation_words({'fixation': 'subsequentDesignation', 'fixedByAuctt': True}).endswith(
     '(auctt.)'
   )
