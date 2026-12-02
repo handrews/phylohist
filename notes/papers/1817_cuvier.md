@@ -58,7 +58,7 @@ They are distinguished by their unique organs of movement. Their outer covering 
 
 Linnaeus describes three very natural, but quite numerous, genera, comprising species varied enough to be considered three families.
 
-The Asterias (Asterias. L.), commonly known as starfish.
+The Astéries (Asterias. L.), commonly known as starfish.
 
 In the true Asterias (Asterias. Lam.), each ray has a longitudinal groove on its underside, in which all the small holes that allow the feet to pass through are located.
 

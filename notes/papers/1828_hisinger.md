@@ -134,3 +134,74 @@ hear 1); that they occur of all sizes, from less than, to between one and two in
 In the Alunskifter and Orsten layers near southern Möckleby, no other petrifactions are known than Olenus gibbosus and Ol. Scarabæoides, and Atrypa? lenticularis Dalm. (Anomites lenticul. Wahlenb.); the latter is small and invexed in the stone, which makes it difficult to determine correctly.
 
 1) Could the articulated, Encrinite-like stems, of which impressions are often found in the uppermost slate layers of Ålleberg and several of the Vestgöta mountains, be the stems that supported Sphæronites aurantium, which occurs in these layers? A similar conjecture also holds true in regard to the peculiar bodies and stem stumps that occur in a rock type corresponding to the Vestgöta slate layer at Fangberg in Norrige, described and reproduced in Volume III of these Notes, pp. 88, 89, Tab. III.
+
+
+========
+
+
+WESTERGÖTLAND.
+
+Among the fossils in the upper shale stratum:
+fragments of *Palæader*, impressions of a
+bivalve whose external form bears a strong
+resemblance to an *Avicula* or *Meleagrina* (Lamarck);
+*Leptæna depressa* Dalm. (*Anomites*
+*rhomboid.* Wahlenb.), *Encrinites flexibilis* Wahlenb.
+
+SKÅNE
+No rock strata are exposed within a mile of Fruali,
+but at this distance, one encounters the
+limestone stratum near Kärrby—and further
+north, near Bierödslagård—following the
+gradual rise of the terrain to an elevation
+roughly equal to that of Fruali. At the latter
+location—the highest point for transitional
+limestone in the region—the stratum
+lies nearly horizontally. The limestone here
+is of a much lighter gray color than elsewhere
+and contains fossils of short *Encrinites*
+stems and *Terebratula plicatella* Wahlenb.
+The stone is very dense and solid, featuring
+cavities filled with calcite and secondary
+calcium carbonate crystals.
+According to Nilsson, *Encrinites flexibilis* Wahlenb.
+is found at Kärrby and Skartofta,
+along with *Calymene Blumenbachii*—the
+only site, apart from Gotland, where the
+latter has been discovered in a relatively
+complete state.
+
+GOTTLAND.
+Both the blue-gray granular stone and a
+whitish, denser, more argillaceous limestone
+from Klinteberg show traces of magnesia,
+though not in sufficient quantities to
+classify the rock as dolomite. At Hoburgen, a layer of dense white limestone lies at the top, underlain by a substantial bed of grayish, granular limestone—which, in the lower strata, is more or less intermixed with dark, reddish grains of calcite. Both here and at the Länna quarry near Slitö, one finds encrinite stems of a deep red color; however, their core—or central canal—is filled with a gray or greenish, marly limestone.
+
+As previously mentioned, calcite crystals occur on the walls of open fissures within the limestone, as well as in small cavities. These crystals are colorless and transparent, appearing in both dodecahedral and prismatic forms, often with various truncations. Common iron pyrites—crystallized as cubes, or as cubes with truncated corners—are also found in the clay along the seashore at Kopparviken, just south of Visby. These crystals typically grow together in small clusters or spherical aggregates.
+
+Among the organic remains—which abound in some strata, while being absent or sparse in others—none are more common than encrinites (crinoids, as defined by Miller). These are represented by crowns and, more frequently, by broken stem segments—though never by complete specimens. The largest stem fragments measure one inch in diameter and several inches in length. One also finds stems and root fragments with protruding but broken-off branches, as well as individual columnals (*trochites*) or crinoid ossicles. The stems either have smooth segments or are covered with small, wart-like elevations—characteristic of *Encrinites verrucosus* Schlotheim—and sometimes feature indented dots (*Encrinites verrucosus* var. *punctata* Schlotheim); occasionally, they exhibit small spines, resembling *Encrinites echidnoides* Schlotheim. One variety occurs in which the columnals are thin—almost like leaf blades—with incisions of varying depth, often interspersed with small, dot-like perforations. In most cases, the central canal is circular, though sometimes it is shaped like a five-lobed rosette; the flat surfaces of the columnals bear fine striations that converge toward the center. Crinoid crowns are extremely rare; from Klinteberg, there are more or less complete specimens of the lower, cup-shaped portion—composed of plates—which appear to belong to the genus *Cyathocrinites*? Miller. These exhibit various patterns, illustrated in Plate V, figures 9 and 10, as well as Plate VII, figure 1; however, all lack the upper portion, including the arms and pinnules. Other specimens resemble the genus *Apiocrinites*? Miller, represented by a small bud-like structure with an attached portion of the stem, shown on Plate... VII, fig. 2. A closed
+crown with 10 arms is shown in Plate V,
+fig. 5. Plate VII, fig. 3, displays a striated, penta-
+gonal plate—specimens of which are found loose at the top of
+Klinteberg, sometimes several joined together, forming
+indistinct fragments of a
+rounded body. The shape and markings of the plates
+correspond entirely with the pear-
+shaped *Sphæronites* described by
+Schlotheim and von Meyer, which were
+mentioned earlier in the section on Öland a).
+
+
+
+
+GOTLAND.
+Among organic remains—which abound in some strata, while in others they are absent or occur only sparingly—none are more common than encrinites (crinoids, as defined by Miller). These are found as crowns, and especially as broken stems or stalks, though never as complete specimens. The largest stem fragments measure one inch in diameter and several inches in length. One also finds main stems and root fragments with protruding but broken-off branches, as well as individual trochites (encrinite columnals). The stems either have smooth segments or are covered with small, wart-like protuberances—characteristic of *Encrinites verrucosus* (Schlotheim)—sometimes accompanied by indented dots (*Encrinites verrucosus* var. *punctata* Schloth.); occasionally, they exhibit small spines, resembling *Encrinites echidnoides* (Schlotheim). One variety occurs in which the trochites are thin—almost like leaf blades—with varying degrees of deep incision, often featuring small, dot-like perforations interspersed. In most cases, the central canal is circular, though sometimes it is shaped like a five-lobed rosette; the flat surfaces of the trochites display fine striations that converge toward the center. Encrinite crowns are extremely rare; from Klinteberg, we possess more or less complete specimens of the lower, cup-shaped portion—with its constituent plates—which appear to belong to the genus *Cyathocrinites* Miller. These exhibit various surface patterns, as illustrated in Plate V, figures 9 and 10, and Plate VII, figure 1; however, all lack the upper section, including the arms and "fingers." Other specimens resemble the genus *Apiocrinites* Miller; one such example—a small bud-like structure with an attached portion of the stem—is shown in Plate VII, figure 2. A closed crown featuring 10 arms is depicted in Plate V, figure 5. Plate VII, figure 3, shows a striated, pentagonal plate; these are found loose at the summit of Klinteberg, occasionally occurring in clusters that form indistinct fragments of a rounded body. The shape and surface markings of these plates correspond entirely to the pear-shaped *Sphæronites* described by Schlotheim and von Meyer—forms previously mentioned in the section concerning Öland (a).
+
+Alongside the Encrinites, corals are the most abundant fossils. Large and small masses of *Favosites gothlandica*, *Tubipora catenularia* Linn., *Madrepora stellaris*, and *Madrepora ananas* L.—together with small *Millepora* specimens—are the most frequently encountered types. Furthermore, the following occur: *Madrepora truncata*, *articulata*, *flexuosa*, *calycularis*, *interstincta*, and *organum* (Linn.); *Fungites patellaris*, *pileatus*, *deformis*, and *testudinarius* (Schloth.); and *Turbinolia turbinata* and *mitrata*—all of which were classified by Linnaeus under *Madrepora turbinata*. Less common are the *Porpites* (specifically *Cyclolites nummismalis* and *hæmisphæricus*), as well as *Tubipora strues*, *serpens*, *serpula*, and *fascicularis* (Wahlenb.), and *Millepora cervicornis*, *Retepora*, and *madreporiformis* (W.). 1)
+
+-----
+
+The rock formation over which the road passes between the Botarfve quarry and Wamlingbo Church should be classified as a calcareous conglomerate. It forms a horizontally level stratum of limited extent with very little soil cover—resembling an *alvar* field on the island of Öland—and lies at approximately the same elevation as the oolite stratum, which it adjoins just south of Botarfve. It continues southward for a considerable distance, reaching nearly to Wamlingbo Church, where the stratum abuts an ascending deposit of white encrinite limestone. On the northern and western sides, it is likely that the oolite partially overlies the conglomerate. The rock consists of worn, rounded fragments of dense, gray limestone—roughly the size of hazelnuts—bound together by yellowish marl and a small amount of calcite. It is easily weathered and breaks down under the influence of the elements. Fragments of encrinites and corals lie between the separated layers, though not in great quantity, and without any admixture of fragments or fossils from the oolite or sandstone strata. This layer is, therefore, an accumulation of disintegrated encrinite limestone, bound together by a marly calcareous matrix. As there are no exposures deeper than a few detached slabs, only the surface of this layer is known.
+
+The organic remains found in the sandstone and oolite formations are partly unique to them and partly shared with the encrinite limestone. In the conglomerate layer, there are no fossils that do not originate from the encrinite limestone stratum—such as *Favosites*, *Turbinolia*, *Terebratula*, etc.—a natural consequence of its origin.
