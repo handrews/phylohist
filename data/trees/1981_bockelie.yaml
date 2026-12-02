@@ -5,10 +5,19 @@ taxonomies:
     synonyms:
     - taxon: trachelocrinidae
     children:
-    - taxon: bockia_hecker_1938
+    - taxon: bockia_hecker_1940
+      authority:
+        source: 1938_hecker
       isType: true
+      editorial:
+        corrections:
+          authority:
+            source: 1940_hecker
+        basis: >
+          Bockia 1938 was a nomen nudum for lack of a type species, which was
+          corrected in 1940.
       children:
-      - taxon: neglecta_hecker_1940
+      - taxon: neglecta_hecker_1938
         isType: true
       - taxon: mirabilis_bockelie_1981
         new: true

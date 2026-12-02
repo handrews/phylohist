@@ -2810,7 +2810,7 @@
       "C. (Hemicystites) granulatus" (p. 4) and "L. (Agelacrinites) dicksoni"
       (p. 9) is a synonymy of the earlier combination and is captured; the
       two-line citation under Discocystis kaskaskiensis (p. 21) is not.
-1938_gekker:
+1938_hecker:
   title: >-
     Новые данные о роде Rhipidocystis Jkl. (отряд Digitata n. o., класс
     Carpoidea Jkl.) и новый род Bockia n. g. (подкласс Eocrinoidea Jkl.,
@@ -2824,12 +2824,25 @@
   pubDate:
     year: 1938
   authors:
-  - gekker
+  - hecker
   notes: >
     New data on the genus Rhipidocystis Jkl. (order Digitata n. o., class
     Carpoidea Jkl.) and a new genus Bockia n. g. (subclass Eocrinoidea Jkl.,
     class Crinoidea Mill.) from the Ordovician of Leningrad Province, USSR,
     and Estonia
+1940_hecker:
+  title: >-
+    _Russian title not available_ [Lower Silurian and Devonian Echinodermata]
+  journal: trudy
+  volume: 9
+  number: 4
+  pages:
+  - 1
+  - 104
+  pubDate:
+    year: 1940
+  authors:
+  - hecker
 1941_whitehouse:
   title: "The Cambrian faunas of north-eastern Australia, Part 4: Early Cambrian echinoderms similar to the larval stages of Recent forms"
   journal: mem-q

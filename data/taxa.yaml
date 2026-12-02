@@ -1818,12 +1818,18 @@ bockeliei_rozhnov_fedorov_2001:
   authority:
     source: 2001_rozhnov_fedorov
 bockia_hecker_1938:
+  name: Bockia
+  needsQualification: true
+  rank: genus
+  authority:
+    source: 1938_hecker
+  notes: Nomen nudum properly established in 1940, although then a homonym.
+bockia_hecker_1940:
   homonym: true
   name: Bockia
   rank: genus
   authority:
-    auth: [Hecker]
-    year: 1938
+    source: 1940_hecker
 bockia-sp-a_bockelie_1981:
   name: null
   rank: species
@@ -3632,11 +3638,10 @@ cucumis_barrelier_1714:
     auth: [Barrelier]
     year: 1714
   notes: This is generic description more than a proper name.
-cucumis_hecker_1940:
+cucumis_hecker_1938:
   name: cucumis
   authority:
-    auth: [Hecker]
-    year: 1940
+    source: 1938_hecker
 cuneiformis_chauvel_1941:
   name: cuneiformis
   authority:
@@ -4254,8 +4259,7 @@ digitata:
   name: Digitata
   rank: Order
   authority:
-    auth: [Hecker]
-    year: 1940
+    source: 1938_hecker
 digitata_lamarck_1816:
   name: digitata
   authority:
@@ -6489,7 +6493,7 @@ gracilis_hall_1847_poteriocrinus:
 gracilis_hecker_1939:
   name: gracilis
   authority:
-    auth: [Hecker]
+    auth: [hecker]
     year: 1939
 graffhami_sprinkle_1982:
   name: graffhami
@@ -7945,7 +7949,7 @@ krama-sp_müller.p_hahn_bohatý_2013:
 kukersiana_hecker_1940:
   name: kukersiana
   authority:
-    auth: [Hecker]
+    auth: [hecker]
     year: 1940
 kunmingeocrinus:
   name: Kunmingeocrinus
@@ -7989,11 +7993,10 @@ laevis_bather_1914:
   authority:
     auth: [bather]
     year: 1914
-laevis_hecker_1940:
+laevis_hecker_1938:
   name: laevis
   authority:
-    auth: [Hecker]
-    year: 1940
+    source: 1938_hecker
 laevis_leske_1778:
   name: laevis
   rank: variety
@@ -9650,14 +9653,14 @@ navicula_whitehouse_1941:
   name: navicula
   authority:
     source: 1941_whitehouse
-neglecta_hecker_1940:
+neglecta_hecker_1938:
   name: neglecta
+  rank: species
   authority:
-    auth: [Hecker]
-    year: 1940
-neglectus_hecker_1940:
+    source: 1938_hecker
+neglectus_hecker_1938:
   name: neglectus
-  altSpellingOf: neglecta_hecker_1940
+  altGenderOf: neglecta_hecker_1938
 neglecta_smith.a.b_1983:
   name: neglecta
   authority:
@@ -11482,7 +11485,7 @@ pulchellus_billings_1857:
 pulkovi_hecker_1939:
   name: pulkovi
   authority:
-    auth: [Hecker]
+    auth: [hecker]
     year: 1939
 pulvillus_müller.o.f_1776:
   name: pulvillus
@@ -12639,14 +12642,13 @@ scotiaecystis-sp_sumrall_sprinkle_guensburg_1997:
   rank: species
   authority:
     source: 1997_sumrall_sprinkle_guensburg
-sculpta_hecker_1940:
+sculpta_hecker_1938:
   name: sculpta
   authority:
-    auth: [Hecker]
-    year: 1940
-sculptus_hecker_1940:
+    source: 1938_hecker
+sculptus_hecker_1938:
   name: sculptus
-  altSpellingOf: sculpta_hecker_1940
+  altGenderOf: sculpta_hecker_1938
 sculptus_hall_1852:
   name: sculptus
   authority:
@@ -14852,7 +14854,7 @@ volans_linnaeus_1758:
 volborthi_hecker_1939:
   name: volborthi
   authority:
-    auth: [Hecker]
+    auth: [hecker]
     year: 1939
 voluta:
   name: Voluta

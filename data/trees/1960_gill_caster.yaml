@@ -51,6 +51,8 @@ taxonomies:
         - taxon: digitata
           citedAs: 2. Order Digitata Hecker, 1940
           rank: Order
+          authority:
+            source: 1940_hecker
           pages: 11
       - taxon: homoiostelea
         citedAs: II. Subclass HOMOIOSTELEA, new

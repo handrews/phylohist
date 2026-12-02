@@ -5521,7 +5521,24 @@
     "Hecker"
    ],
    "display": "Hecker 1938",
+   "source": "1938_hecker",
    "year": 1938
+  },
+  "folded": [
+   "bockia"
+  ],
+  "kind": "primary",
+  "name": "Bockia",
+  "rank": "genus"
+ },
+ "bockia_hecker_1940": {
+  "authority": {
+   "authors": [
+    "Hecker"
+   ],
+   "display": "Hecker 1940",
+   "source": "1940_hecker",
+   "year": 1940
   },
   "folded": [
    "bockia"
@@ -10945,13 +10962,14 @@
   "name": "Cucumis",
   "rank": "genus"
  },
- "cucumis_hecker_1940": {
+ "cucumis_hecker_1938": {
   "authority": {
    "authors": [
     "Hecker"
    ],
-   "display": "Hecker 1940",
-   "year": 1940
+   "display": "Hecker 1938",
+   "source": "1938_hecker",
+   "year": 1938
   },
   "folded": [
    "cucumis"
@@ -12984,8 +13002,9 @@
    "authors": [
     "Hecker"
    ],
-   "display": "Hecker 1940",
-   "year": 1940
+   "display": "Hecker 1938",
+   "source": "1938_hecker",
+   "year": 1938
   },
   "folded": [
    "digitata"
@@ -24601,13 +24620,14 @@
   "name": "laevis",
   "rank": "species"
  },
- "laevis_hecker_1940": {
+ "laevis_hecker_1938": {
   "authority": {
    "authors": [
     "Hecker"
    ],
-   "display": "Hecker 1940",
-   "year": 1940
+   "display": "Hecker 1938",
+   "source": "1938_hecker",
+   "year": 1938
   },
   "folded": [
    "laevis"
@@ -29670,13 +29690,14 @@
   "name": "Naïs",
   "rank": "genus"
  },
- "neglecta_hecker_1940": {
+ "neglecta_hecker_1938": {
   "authority": {
    "authors": [
     "Hecker"
    ],
-   "display": "Hecker 1940",
-   "year": 1940
+   "display": "Hecker 1938",
+   "source": "1938_hecker",
+   "year": 1938
   },
   "folded": [
    "neglecta"
@@ -29700,20 +29721,21 @@
   "name": "neglecta",
   "rank": "species"
  },
- "neglectus_hecker_1940": {
+ "neglectus_hecker_1938": {
   "authority": {
    "authors": [
     "Hecker"
    ],
-   "display": "Hecker 1940",
-   "year": 1940
+   "display": "Hecker 1938",
+   "source": "1938_hecker",
+   "year": 1938
   },
   "folded": [
    "neglectus"
   ],
-  "kind": "altSpellingOf",
+  "kind": "altGenderOf",
   "name": "neglectus",
-  "of": "neglecta_hecker_1940",
+  "of": "neglecta_hecker_1938",
   "rank": "species"
  },
  "neglectus_lamarck_1816": {
@@ -39331,13 +39353,14 @@
   "placeholder": "open",
   "rank": "species"
  },
- "sculpta_hecker_1940": {
+ "sculpta_hecker_1938": {
   "authority": {
    "authors": [
     "Hecker"
    ],
-   "display": "Hecker 1940",
-   "year": 1940
+   "display": "Hecker 1938",
+   "source": "1938_hecker",
+   "year": 1938
   },
   "folded": [
    "sculpta"
@@ -39362,20 +39385,21 @@
   "name": "sculptus",
   "rank": "species"
  },
- "sculptus_hecker_1940": {
+ "sculptus_hecker_1938": {
   "authority": {
    "authors": [
     "Hecker"
    ],
-   "display": "Hecker 1940",
-   "year": 1940
+   "display": "Hecker 1938",
+   "source": "1938_hecker",
+   "year": 1938
   },
   "folded": [
    "sculptus"
   ],
-  "kind": "altSpellingOf",
+  "kind": "altGenderOf",
   "name": "sculptus",
-  "of": "sculpta_hecker_1940",
+  "of": "sculpta_hecker_1938",
   "rank": "species"
  },
  "sculptus_lamarck_1816": {

@@ -106,7 +106,6 @@
   "garbisch": "Garbisch",
   "gegenbaur": "Gegenbaur",
   "gehling": "Gehling",
-  "gekker": "Gekker",
   "gibson": "Gibson",
   "gil cid": "Gil Cid",
   "gill": "Gill",
@@ -138,6 +137,7 @@
   "harland": "Harland",
   "hatschek": "Hatschek",
   "he.k.y": "He",
+  "hecker": "Hecker",
   "heredia": "Heredia",
   "hisinger": "Hisinger",
   "holland": "Holland",
@@ -9180,14 +9180,14 @@
    },
    "tree": true
   },
-  "1938_gekker": {
+  "1938_hecker": {
    "acts": {},
    "audit": {
     "state": "unaudited"
    },
    "citation": {
     "authors": [
-     "Gekker"
+     "Hecker"
     ],
     "in": "Doklady Akademii Nauk SSSR",
     "number": 5,
@@ -9198,6 +9198,42 @@
     "title": "Новые данные о роде Rhipidocystis Jkl. (отряд Digitata n. o., класс Carpoidea Jkl.) и новый род Bockia n. g. (подкласс Eocrinoidea Jkl., класс Crinoidea Mill.) из ордовика Ленинградской области СССР и Эстонии",
     "volume": 19,
     "year": 1938
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
+  "1940_hecker": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Hecker"
+    ],
+    "in": "Trudy Paleontologicheskogo Instituta Akademii Nauk SSSR",
+    "number": 4,
+    "pages": [
+     1,
+     104
+    ],
+    "title": "_Russian title not available_ [Lower Silurian and Devonian Echinodermata]",
+    "volume": 9,
+    "year": 1940
    },
    "claims": {},
    "coverage": {
@@ -11349,6 +11385,7 @@
     "absence": 62,
     "acceptance": 12,
     "act": 75,
+    "editorial": 1,
     "material": 580,
     "placement": 126,
     "rejection": 19,
@@ -12120,7 +12157,7 @@
    "claims": {
     "acceptance": 3,
     "act": 10,
-    "editorial": 1,
+    "editorial": 2,
     "material": 16,
     "placement": 16,
     "rejection": 1,
@@ -14206,10 +14243,10 @@
     "year": 1994
    },
    "claims": {
-    "acceptance": 1,
     "act": 11,
+    "editorial": 1,
     "placement": 20,
-    "usage": 23
+    "usage": 22
    },
    "coverage": {
     "illustrations": null,
@@ -14223,8 +14260,7 @@
    },
    "derived": {
     "newTaxa": 6,
-    "skeleton": 43,
-    "synonymy": 1,
+    "skeleton": 42,
     "types": 3
    },
    "derivedCoverage": {
@@ -17131,8 +17167,9 @@
    "claims": {
     "acceptance": 10,
     "act": 4,
+    "editorial": 5,
     "placement": 12,
-    "usage": 40
+    "usage": 41
    },
    "coverage": {
     "illustrations": null,
@@ -17146,7 +17183,7 @@
    },
    "derived": {
     "newTaxa": 2,
-    "skeleton": 52,
+    "skeleton": 53,
     "synonymy": 10,
     "types": 2
    },
@@ -21132,7 +21169,7 @@
   "bockia-sp-a_bockelie_1981": [
    "1981_bockelie"
   ],
-  "bockia_hecker_1938": [
+  "bockia_hecker_1940": [
    "1973_sprinkle",
    "1981_bockelie",
    "1994_sprinkle_wahlman",
@@ -22392,7 +22429,7 @@
   "cucumis_barrelier_1714": [
    "1766b_pallas"
   ],
-  "cucumis_hecker_1940": [
+  "cucumis_hecker_1938": [
    "2012_doweld"
   ],
   "cuneiformis_chauvel_1941": [
@@ -25833,7 +25870,7 @@
    "1843_hall",
    "1852_hall"
   ],
-  "laevis_hecker_1940": [
+  "laevis_hecker_1938": [
    "2012_doweld"
   ],
   "laevis_leske_1778": [
@@ -26984,7 +27021,7 @@
    "1968e_ubaghs",
    "2021_jell_sprinkle"
   ],
-  "neglecta_hecker_1940": [
+  "neglecta_hecker_1938": [
    "1973_sprinkle",
    "1981_bockelie",
    "1994_sprinkle_wahlman",
@@ -26994,7 +27031,7 @@
    "2000_sumrall_garbisch_pope.j.p",
    "2010_müller.p_hahn"
   ],
-  "neglectus_hecker_1940": [
+  "neglectus_hecker_1938": [
    "2012_doweld"
   ],
   "neglectus_lamarck_1816": [
@@ -29144,13 +29181,13 @@
   "scotiaecystis-sp_sumrall_sprinkle_guensburg_1997": [
    "1997_sumrall_sprinkle_guensburg"
   ],
-  "sculpta_hecker_1940": [
+  "sculpta_hecker_1938": [
    "2012_doweld"
   ],
   "sculptus_hall_1852": [
    "1852_hall"
   ],
-  "sculptus_hecker_1940": [
+  "sculptus_hecker_1938": [
    "2012_doweld"
   ],
   "sculptus_lamarck_1816": [

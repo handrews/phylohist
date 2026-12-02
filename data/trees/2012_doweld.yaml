@@ -13,55 +13,103 @@ taxonomies:
         - taxon: heckerocrinus
           new: true
           synonyms:
-          - taxon: bockia_hecker_1938
-            authority:
-              year: 1940
-            notes: Reason for erroneous year unclear.
+          - taxon: bockia_hecker_1940
             parents:
             - taxon: bockiidae
+          type:
+            taxon: neglectus_hecker_1938
+            authority:
+              source: 1940_hecker
+            editorial:
+              corrections:
+                authority:
+                  source: 1938_hecker
+              basis: >
+                While the genus Bockia was a nomen nudum in 1938 due to the
+                lack of a type species, the individual species were validly
+                established.
           children:
-          - taxon: neglectus_hecker_1940
-            isType: true
+          - taxon: neglectus_hecker_1938
+            authority:
+              source: 1940_hecker
+            editorial:
+              corrections:
+                authority:
+                  source: 1938_hecker
+              basis: >
+                While the genus Bockia was a nomen nudum in 1938 due to the
+                lack of a type species, the individual species were validly
+                established.
             synonyms:
-            - taxon: neglecta_hecker_1940
+            - taxon: neglecta_hecker_1938
               isType: true
               parents:
-              - taxon: bockia_hecker_1938
+              - taxon: bockia_hecker_1940
               - taxon: bockiidae
-          - taxon: cucumis_hecker_1940
+          - taxon: cucumis_hecker_1938
+            authority:
+              source: 1940_hecker
+            editorial:
+              corrections:
+                authority:
+                  source: 1938_hecker
+              basis: >
+                While the genus Bockia was a nomen nudum in 1938 due to the
+                lack of a type species, the individual species were validly
+                established.
             synonyms:
             - parents:
-              - taxon: bockia_hecker_1938
+              - taxon: bockia_hecker_1940
               - taxon: bockiidae
           - taxon: elpasoensis_sprinkle_wahlman_1994
             synonyms:
             - parents:
-              - taxon: bockia_hecker_1938
+              - taxon: bockia_hecker_1940
               - taxon: bockiidae
           - taxon: gravus_bockelie_1981
             synonyms:
             - taxon: grava_bockelie_1981
               parents:
-              - taxon: bockia_hecker_1938
+              - taxon: bockia_hecker_1940
               - taxon: bockiidae
           - taxon: heintzi_bockelie_1981
             synonyms:
             - parents:
-              - taxon: bockia_hecker_1938
+              - taxon: bockia_hecker_1940
               - taxon: bockiidae
-          - taxon: laevis_hecker_1940
+          - taxon: laevis_hecker_1938
+            authority:
+              source: 1940_hecker
+            editorial:
+              corrections:
+                authority:
+                  source: 1938_hecker
+              basis: >
+                While the genus Bockia was a nomen nudum in 1938 due to the
+                lack of a type species, the individual species were validly
+                established.
             synonyms:
             - parents:
-              - taxon: bockia_hecker_1938
+              - taxon: bockia_hecker_1940
               - taxon: bockiidae
           - taxon: mirabilis_bockelie_1981
             synonyms:
             - parents:
-              - taxon: bockia_hecker_1938
+              - taxon: bockia_hecker_1940
               - taxon: bockiidae
-          - taxon: sculptus_hecker_1940
+          - taxon: sculptus_hecker_1938
+            authority:
+              source: 1940_hecker
+            editorial:
+              corrections:
+                authority:
+                  source: 1938_hecker
+              basis: >
+                While the genus Bockia was a nomen nudum in 1938 due to the
+                lack of a type species, the individual species were validly
+                established.
             synonyms:
-            - taxon: sculpta_hecker_1940
+            - taxon: sculpta_hecker_1938
               parents:
-              - taxon: bockia_hecker_1938
+              - taxon: bockia_hecker_1940
               - taxon: bockiidae
