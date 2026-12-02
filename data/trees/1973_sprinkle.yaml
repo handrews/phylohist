@@ -2537,7 +2537,16 @@ taxonomies:
           occurrences: null
           ranges: null
           children:
-          - taxon: bockia_hecker_1938
+          - taxon: bockia_hecker_1940
+            authority:
+              source: 1938_hecker
+            editorial:
+              corrections:
+                authority:
+                  source: 1940_hecker
+              basis: >-
+                Bockia in Hecker, 1938 was a nomen nudum due to lack of
+                a type species.  This was corrected in 1940.
             pages: 127
             moved:
               taxon: springerocystidae
@@ -2546,7 +2555,7 @@ taxonomies:
               seriesRange: [Lower Ordovician, Middle Ordovician]
               regions: [U.S.S.R., Sweden]
             children:
-            - taxon: neglecta_hecker_1940
+            - taxon: neglecta_hecker_1938
               isType: true
               pages: 127
               material: null

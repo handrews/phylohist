@@ -76,7 +76,7 @@ taxonomies:
           new: true
     - taxon: bockiidae
       children:
-      - taxon: bockia_hecker_1938
+      - taxon: bockia_hecker_1940
   - taxon: gogiida
     children:
     - openTaxon: gogiida-indeterminate-family-1_sumrall_sprinkle_guensburg_1997

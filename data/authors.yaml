@@ -405,12 +405,6 @@ gegenbaur:
 gehling:
   surname: Gehling
   given: J. G.
-gekker:
-  surname: Gekker
-  given: Anatoly Ilyich
-  birth: 1888
-  death: 1937
-  notes: Анато́лий Ильи́ч Ге́ккер (sometimes credited as Hekker).
 gibson:
   surname: Gibson
   given: Adam P.
@@ -527,6 +521,12 @@ hatschek:
 he.k.y:
   surname: He
   given: Kai-Yue
+hecker:
+  surname: Hecker
+  given: Anatoly Ilyich
+  birth: 1888
+  death: 1937
+  notes: Анато́лий Ильи́ч Ге́ккер (sometimes credited as Hekker or Gekker).
 heredia:
   surname: Heredia
   given: S
