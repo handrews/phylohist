@@ -2259,8 +2259,7 @@ camptostromatidae:
   name: Camptostromatidae
   rank: Family
   authority:
-    auth: [durham]
-    year: 1967
+    source: 1968a_durham
 camptostromatoida:
   name: Camptostromatoida
   rank: Order
@@ -4639,7 +4638,7 @@ echinodermata-incertae-sedis:
   name: null
   rank: Class
   authority:
-    source: 1967e_ubaghs
+    source: 1968e_ubaghs
 echinodermata-incertae-sedis_ubaghs_1999:
   name: null
   rank: Class
@@ -5620,7 +5619,7 @@ eustypocystis:
 everndeni_durham_1967:
   name: everndeni
   authority:
-    source: 1967c_durham
+    source: 1967_durham
 excavatus_leske_1778:
   name: excavatus
   authority:
@@ -5802,7 +5801,7 @@ fimbriatus_bassler_1943:
 firbyi_durham_1967:
   name: firbyi
   authority:
-    source: 1967c_durham
+    source: 1967_durham
 fissiculata:
   name: Fissiculata
   rank: Order
@@ -6836,7 +6835,7 @@ helicoplacida:
   name: Helicoplacida
   rank: Subclass
   authority:
-    source: 1967c_durham
+    source: 1967_durham
 helicoplacidae:
   name: Helicoplacidae
   rank: Family
@@ -7902,7 +7901,7 @@ kildarensis_paul.c.r.c_1997:
 kilmeri_durham_1967:
   name: kilmeri
   authority:
-    source: 1967c_durham
+    source: 1967_durham
 kinsleyi_sumrall_1996:
   name: kinsleyi
   authority:
@@ -8209,29 +8208,24 @@ lepidocystidae:
   name: Lepidocystidae
   rank: Family
   authority:
-    auth: [durham]
-    year: 1967
-lepidoptera:
-  name: Lepidoptera
-  rank: Order
-  authority:
-    source: 1758_linnaeus
-    pages: 458
-  citedAs: III. LEPIDOPTERA.
+    source: 1968b_durham
 lepidocystoidae:
   name: Lepidocystoidae
   altSpellingOf: lepidocystidae
-  notes: Incorrect later spelling
+  notes: Lapsus calami for Lepidocystidae
 lepidocystoidea:
   name: Lepidocystoidea
   rank: Class
   authority:
-    auth: [durham]
-    year: 1967
-lepidocystoidea-family:
+    source: 1968b_durham
+lepidocystoidea_nohejlová_nardin_fatka_kašiča_szabad_2019:
   name: Lepidocystoidea
-  altSpellingOf: lepidocystidae
-  notes: Erroneous use of class name as family name
+  needsQualification: true
+  authority:
+    source: 2019_nohejlová_nardin_fatka_kašiča_szabad
+  notes: >
+    Appears as a lapsus calami in the indicated publication, but needs
+    its own entry as it is spelled the same as a valid taxon.
 lepidocystis:
   name: Lepidocystis
   authority:
@@ -8270,6 +8264,13 @@ lepidodiscus-sp-2_sumrall_1996:
   rank: species
   authority:
     source: 1996_sumrall
+lepidoptera:
+  name: Lepidoptera
+  rank: Order
+  authority:
+    source: 1758_linnaeus
+    pages: 458
+  citedAs: III. LEPIDOPTERA.
 lepidus_zhao.y.l_huang.y.z_gong.x.y_1994:
   name: lepidus
   authority:
@@ -9674,7 +9675,7 @@ negrina_öpik_1975:
 nelsoni_durham_1967:
   name: nelsoni
   authority:
-    source: 1967c_durham
+    source: 1967_durham
 neobothriocidaris:
   name: Neobothriocidaris
   authority:
@@ -11189,11 +11190,11 @@ polyplacida:
   name: Polyplacida
   rank: Subclass
   authority:
-    source: 1967c_durham
+    source: 1967_durham
 polyplacus:
   name: Polyplacus
   authority:
-    source: 1967c_durham
+    source: 1967_durham
 polypoda_jell_1983:
   name: polypoda
   authority:
@@ -14938,7 +14939,7 @@ watsonae_jell_burrett_banks_1985:
 waucobella:
   name: Waucobella
   authority:
-    source: 1967c_durham
+    source: 1967_durham
 westergaardi_sumrall_sprinkle_bonem_2006:
   name: westergaardi
   authority:
