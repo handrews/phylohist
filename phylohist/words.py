@@ -361,16 +361,39 @@ class Words:
     a `type` node cites a name in: the entries of its `parents`, each by
     the rank it sits at (`ClaimStore.node_rank` at `parents/N`), since the
     list runs from the nearest name outward ("subgenus, genus"; for a
-    variety "species, genus") and may go on above the genus. A subgenus
-    cited with no genus stands as the genus."""
+    variety "species, genus") and may go on above the genus. The entries
+    replace the tree's names at their own ranks only: what the chain
+    leaves out above them, up to the genus, is as the tree has it at the
+    node the entry hangs off (`_tree_chain`), as it all is for an entry
+    with no `parents`. A subgenus given alone is in the genus of that
+    node, and a species given alone in its genus and subgenus; a chain
+    with no entry of the genus or species group names no genus."""
     roles = {}
     for index, parent in enumerate(claim.get('parents') or ()):
       path = f'{claim["path"]}/parents/{index}'
       roles.setdefault(fold_rank(self.store.node_rank(claim['source'], path, parent)), parent)
-    genus, subgenus = roles.get('genus'), roles.get('subgenus')
-    if genus is None:
-      genus, subgenus = subgenus, None
-    return genus, subgenus, roles.get('species')
+    genus, subgenus, species = roles.get('genus'), roles.get('subgenus'), roles.get('species')
+    if genus is None and (subgenus or species):
+      # A chain that stops below the genus; one that gives only a taxon
+      # above it (an open form cited in its family) has no genus to fill.
+      owner = Closure.owner_path(claim['path'])
+      genus, tree_subgenus = self._tree_chain(claim['source'], owner)
+      subgenus = subgenus or tree_subgenus
+    return genus, subgenus, species
+
+  def _tree_chain(self, source_key, path):
+    """`(genus, subgenus)` as the tree has them at a node: those of the
+    node's own combination, the node itself standing as the genus or the
+    subgenus when that is the rank it sits at."""
+    here = self.combination(source_key, path)
+    genus, subgenus = here.get('genus'), here.get('subgenus')
+    record = here.get('record')
+    rank = fold_rank(self.store.node_rank(source_key, path, record)) if record else None
+    if rank == 'genus':
+      return record, None
+    if rank == 'subgenus':
+      return genus, record
+    return genus, subgenus
 
   def cited_chain_words(self, claim, rank=None):
     """The words of that combination before the name itself: the genus

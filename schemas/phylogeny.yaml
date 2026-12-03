@@ -909,7 +909,10 @@ $defs:
           outward: the genus; a subgenus, then its genus; for a variety
           its species, then the genus. An entry used as a subgenus writes
           `rank: subgenus`, since an entry that writes no rank is read as
-          a genus or a species.
+          a genus or a species. The entries replace the names the tree
+          gives at their own ranks; a chain may stop below the genus, and
+          the genus is then the one this entry sits under in the tree.
+          Nothing is implied above the genus.
         type: array
         items:
           $dynamicRef: "#tree"

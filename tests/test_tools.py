@@ -905,9 +905,21 @@ def test_a_cited_combination_reads_each_parent_by_its_rank(store):
   )
   # genus, family: what stands above the genus is no part of the name
   assert store.heading('neglecta_hecker_1940') == 'Bockia neglecta Hecker 1940'
-  # a subgenus cited with no genus stands as the genus
+  # A chain replaces the tree's names at its own ranks only. One that
+  # stops below the genus is in the genus of the node the entry hangs off:
+  # here Ewin et al.'s Rhenopyrgus coronaeformis, in the genus Rhenopyrgus.
   alone = {**claim, 'parents': ['rhenopyrgus']}
-  assert store.words.cited_chain(alone) == ('rhenopyrgus', None, None)
+  assert store.words.cited_chain(alone) == ('rhenopyrgus', 'rhenopyrgus', None)
+  assert store.words.cited_chain_words(alone) == ['Rhenopyrgus', '(Rhenopyrgus)']
+  # A species given alone, for a variety: the genus of Lamarck's node.
+  species_only = {**variety, 'parents': ['brissus_leske_1778']}
+  assert store.words.cited_chain(species_only) == (
+    'spatangus_leske_1778',
+    None,
+    'brissus_leske_1778',
+  )
+  # A chain with nothing of the genus or species group names no genus.
+  assert store.words.cited_chain({**claim, 'parents': ['rhenopyrgidae']}) == (None, None, None)
 
 
 def test_history_shows_the_name_as_used(store):

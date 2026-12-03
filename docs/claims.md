@@ -245,6 +245,12 @@ this name) and each `non` entry (the source rejects it) (B1). Fields added:
   by the rank it sits at (the `rankAsPrinted` of its own usage at
   `parents/N`, else the rank its record leaves implicit), so the genus
   is the entry at genus rank wherever it stands (`Words.cited_chain`).
+  The entries replace the tree's names at their own ranks only. What a
+  chain leaves out above them, up to the genus, is as the tree has it at
+  the node the entry hangs off, just as an entry with no `parents`
+  replaces nothing: a subgenus given alone is in that node's genus. Above
+  the genus nothing is implied either way, since higher taxa are
+  rearranged too often for a chain to vouch for them.
 - `pars`, `tentative` and `quotedParent` copied; `ownName: true` when the
   entry has no name of its own.
 - `lapsusFor`: on an entry whose own name is a lapsus, the record the slip
