@@ -48,7 +48,7 @@ even when its parent is also unreached, so read parents first.
 `data %` is the share of that container's instances carrying the
 property.
 
-### `actAndModifierFields` -- 6081 instances in `data/`
+### `actAndModifierFields` -- 6080 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -128,7 +128,7 @@ property.
 | `notes` | 4 | 0.1% |
 | `auctt` | 3 | 0.1% |
 
-### `citationFields` -- 9751 instances in `data/`
+### `citationFields` -- 9750 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -143,14 +143,14 @@ property.
 | `bootstrap` | 6 | 0.8% |
 | `data` | 0 | 0.0% |
 
-### `editorialObject` -- 117 instances in `data/`
+### `editorialObject` -- 118 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `basis` | 117 | 100.0% |
-| `inferred` | 91 | 77.8% |
-| `corrections` | 26 | 22.2% |
-| `corrections.authority` | 21 | 80.8% |
+| `basis` | 118 | 100.0% |
+| `inferred` | 91 | 77.1% |
+| `corrections` | 27 | 22.9% |
+| `corrections.authority` | 21 | 77.8% |
 | `corrections.authority.source` | 19 | 90.5% |
 | `corrections.authority.auth` | 8 | 38.1% |
 | `corrections.authority.year` | 8 | 38.1% |
@@ -182,11 +182,11 @@ property.
 | `biozones` | 0 | 0.0% |
 | `sources` | 0 | 0.0% |
 
-### `identificationFields` -- 6874 instances in `data/`
+### `identificationFields` -- 6873 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `taxon` | 6205 | 90.3% |
+| `taxon` | 6204 | 90.3% |
 | `openTaxon` | 287 | 4.2% |
 | `cf` | 16 | 0.2% |
 | `aff` | 14 | 0.2% |
@@ -240,7 +240,7 @@ property.
 | `prefix` | 29 | 48.3% |
 | `register` | 0 | 0.0% |
 
-### `locationFields` -- 6874 instances in `data/`
+### `locationFields` -- 6873 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -279,7 +279,7 @@ property.
 | `sameAs` | 0 | 0.0% |
 | `tentative` | 0 | 0.0% |
 
-### `materialsFields` -- 6081 instances in `data/`
+### `materialsFields` -- 6080 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -289,12 +289,12 @@ property.
 | `localities` | 58 | 1.0% |
 | `horizons` | 56 | 0.9% |
 
-### `metaFields` -- 6874 instances in `data/`
+### `metaFields` -- 6873 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
 | `notes` | 559 | 8.1% |
-| `editorial` | 113 | 1.6% |
+| `editorial` | 114 | 1.7% |
 
 ### `modularDate` -- 413 instances in `data/`
 
@@ -384,7 +384,7 @@ property.
 | `ranks/items.endings/items.before` | 1 | 25.0% |
 | `suffixes` | 1 | 100.0% |
 
-### `relationalFields` -- 6081 instances in `data/`
+### `relationalFields` -- 6080 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -422,7 +422,7 @@ property.
 | `/additionalProperties.notes` | 6 | 50.0% |
 | `/additionalProperties.equivalent` | 2 | 16.7% |
 
-### `sectionFields` -- 6081 instances in `data/`
+### `sectionFields` -- 6080 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -500,13 +500,13 @@ property.
 |---|---|---|
 | `by` | 1 | 6.2% |
 
-### `tree` -- 6874 instances in `data/`
+### `tree` -- 6873 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
 | `children` | 2294 | 33.4% |
 | `pages` | 1317 | 19.2% |
-| `rank` | 929 | 13.5% |
+| `rank` | 928 | 13.5% |
 | `authority` | 387 | 5.6% |
 | `parents` | 362 | 5.3% |
 | `bracketEnd` | 28 | 0.4% |
@@ -535,7 +535,7 @@ property.
 | `fixation` | 2 | 4.9% |
 | `fixedBy` | 0 | 0.0% |
 
-### `uncertaintyFields` -- 6874 instances in `data/`
+### `uncertaintyFields` -- 6873 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -699,7 +699,7 @@ property.
 
 ### `phylogeny#/$defs/rank`
 
-26 of 32 members used, 1856 occurrences.
+26 of 32 members used, 1855 occurrences.
 
 | value | count |
 |---|---|
@@ -715,7 +715,7 @@ property.
 | `'Subclass'` | 27 |
 | `'Subfamily'` | 26 |
 | `'Suborder'` | 24 |
-| `'subgenus'` | 22 |
+| `'subgenus'` | 21 |
 | `'Division'` | 15 |
 | `'Grade'` | 15 |
 | `'section'` | 14 |

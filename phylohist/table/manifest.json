@@ -9153,11 +9153,11 @@
     "absence": 11,
     "acceptance": 23,
     "act": 52,
-    "editorial": 4,
+    "editorial": 5,
     "material": 4,
     "placement": 99,
     "rejection": 1,
-    "usage": 157
+    "usage": 156
    },
    "coverage": {
     "illustrations": "none",
@@ -9172,7 +9172,7 @@
    "derived": {
     "material": 4,
     "newTaxa": 28,
-    "skeleton": 254,
+    "skeleton": 253,
     "synonymy": 23,
     "types": 21
    },
