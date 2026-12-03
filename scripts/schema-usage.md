@@ -506,7 +506,7 @@ property.
 |---|---|---|
 | `children` | 2294 | 33.4% |
 | `pages` | 1317 | 19.2% |
-| `rank` | 896 | 13.0% |
+| `rank` | 929 | 13.5% |
 | `authority` | 387 | 5.6% |
 | `parents` | 362 | 5.3% |
 | `bracketEnd` | 28 | 0.4% |
@@ -699,7 +699,7 @@ property.
 
 ### `phylogeny#/$defs/rank`
 
-26 of 32 members used, 1823 occurrences.
+26 of 32 members used, 1856 occurrences.
 
 | value | count |
 |---|---|
@@ -708,7 +708,7 @@ property.
 | `'species'` | 291 |
 | `'Family'` | 267 |
 | `'genus'` | 168 |
-| `'variety'` | 66 |
+| `'variety'` | 99 |
 | `'Phylum'` | 64 |
 | `'Subphylum'` | 56 |
 | `'Superfamily'` | 35 |
