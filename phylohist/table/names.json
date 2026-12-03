@@ -22353,6 +22353,21 @@
   "name": "inauritus",
   "rank": "species"
  },
+ "incertae-sedis_walcott_1898": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1898",
+   "source": "1898_walcott",
+   "year": 1898
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": null
+ },
  "incondita_raymond_1915": {
   "authority": {
    "authors": [
@@ -26854,6 +26869,21 @@
   "kind": "primary",
   "name": "medusa",
   "rank": "species"
+ },
+ "medusae": {
+  "authority": {
+   "authors": [
+    "Haeckel"
+   ],
+   "display": "Haeckel 1879",
+   "year": 1879
+  },
+  "folded": [
+   "medusae"
+  ],
+  "kind": "primary",
+  "name": "Medusae",
+  "rank": "Class"
  },
  "medusaires": {
   "authority": {

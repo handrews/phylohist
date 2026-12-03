@@ -13,9 +13,6 @@ bspg:
   type: institution
   place: Munich
   prefixes: [BSPG]
-cook:
-  name: Cabinet of Prof. Cook
-  type: person
 cpc:
   name: Commonwealth Palaeontological Collection
   type: institution
@@ -91,9 +88,13 @@ lsn-mainz:
   place: Mainz
   prefixes: [PWL]
   notes: LS suffix denotes silicone casts (Abgüsse); Müller & Hahn 2010.
-lyceum:
-  name: Cabinet of Troy Lyceum
+lyceum-or-cook:
+  name: Cabinet of Troy Lyceum; Cabinet of Prof. Cook
   type: person
+  notes: >
+    Two are specimens mentioned in Hall 1847, presumably one from each cabinet,
+    but there is no indication as to which is which so they are treated
+    as one repository to capture the ambiguity.
 mcz:
   name: Museum of Comparative Zoology, Harvard University
   type: institution

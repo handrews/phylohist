@@ -7305,6 +7305,11 @@ inauritus_leske_1778:
     Relationship to inauritus Gmelin unclear, particularly as
     Lamarck synonymized inauritus Gmelin and auritus Leske
     (*not* inauritus Leske) with Scutella bifissa (Gmelin).
+incertae-sedis_walcott_1898:
+  name: null
+  rank: null
+  authority:
+    source: 1898_walcott
 incondita_raymond_1915:
   name: incondita
   authority:
@@ -8773,6 +8778,13 @@ medusa:
     source: 1758_linnaeus
     pages: 659
   citedAs: 263. MEDUSA.
+medusae:
+  name: Medusae
+  rank: Class
+  authority:
+    auth: [haeckel]
+    year: 1879
+  notes: First latin use with formal rank.
 médusaires:
   name: Médusaires
   rank: Family
@@ -10385,8 +10397,8 @@ peltatum_hall_1847:
     - plate: LXXV
       figures:
       - 3
+      of: d-peltatum-whole
       depicts: specimen
-      notes: There is no indication of which specimen is depicted.
   citedAs: 335. 1. DISCOPHYLLUM PELTATUM (n. sp.)
 peltiformis_wahlenberg_1821:
   name: peltiformis
