@@ -280,9 +280,10 @@ def _text_classification(block):
   base = '  ' if block.get('cite') else ''
   for node in block['nodes']:
     indent = base + '  ' * node.get('depth', 0)
-    if (node.get('flags') or {}).get('provisional') and node.get('depth', 0):
-      indent = indent[:-2] + '? '
-    lines.append(indent + node_label(node))
+    # The mark is the placement's, so it stands before the name alone: the
+    # node's synonymy and its type are not what the source doubts.
+    doubted = (node.get('flags') or {}).get('provisional') and node.get('depth', 0)
+    lines.append((indent[:-2] + '? ' if doubted else indent) + node_label(node))
     for entry in node.get('synonymy') or ():
       lines.append(indent + '  = ' + _entry_line(entry, node.get('name')))
     if node.get('typeSpecies'):
