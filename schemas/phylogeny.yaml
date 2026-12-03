@@ -420,13 +420,15 @@ $defs:
         type: string
   citedWork:
     $comment: |
-      An authority that names a work, by `source` or `auctt`: what an act
-      is followed from (`by`, `emendedBy`, `restrictedBy`), a type's
-      `fixedBy`, an `ex`.
+      An authority that names a work, by `source`, `auctt` or the printed
+      credit (`auth` with `year`): what an act is followed from (`by`,
+      `emendedBy`, `restrictedBy`), a type's `fixedBy`, an `ex`. Locators
+      alone name none.
     $ref: "#/$defs/authority"
     anyOf:
     - required: [source]
     - required: [auctt]
+    - required: [auth, year]
   rank:
     description: |
       The rank words of `data/ranks.yaml`, in its order and casing (a test

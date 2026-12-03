@@ -588,14 +588,14 @@ class Words:
         'nomNudum': 'nomen nudum',
         'removed': f'removed from {self.store.name(claim.get("removedFrom", ""))}',
       }.get(kind, kind or '')
-    # An act the source follows rather than performs names the work, or
-    # the authors (auctt.) it follows.
-    if claim.get('by'):
-      words += f' by {self.store.cite(claim["by"])}'
+    # An act the source follows rather than performs names the work, by
+    # its record or as printed, or the authors (auctt.) it follows.
+    if claim.get('byAuctt'):
+      words += ' ' + blocks.auctt_words(claim['byAuctt'])
+    elif by := self.store.cite_work(claim, 'by'):
+      words += f' by {by}'
       if claim.get('byPages') is not None:
         words += f', p. {_range_words(claim["byPages"])}'
-    elif claim.get('byAuctt'):
-      words += ' ' + blocks.auctt_words(claim['byAuctt'])
     if claim.get('inferred'):
       basis = (claim.get('editorial') or {}).get('basis', '').strip()
       words += ' (inferred by the editor' + (f': {basis}' if basis else '') + ')'

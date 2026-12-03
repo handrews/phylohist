@@ -263,12 +263,15 @@ and it emits a `usage` claim on its axis like any cited entry. The change is
 this source's act. `emended`, `restricted`, `recombined` and `translated`
 are the acts a source may follow rather than perform: `emendedBy` and
 `restrictedBy` list the works whose emendations and restrictions it
-follows, and `by` (a cited work: `source` or `auctt`) on `recombined` and
+follows, and `by` (a cited work: `source`, `auctt` or the printed credit) on `recombined` and
 `translated` names the work that performed the act. A classification line names that work
 after the act's mark. Any of these authorities, and `fixedBy`, may be
 `auctt` in place of a work: the act then carries `byAuctt` (or
 `fixedByAuctt`) in place of `by` and `byPages`, and the mark reads
-"emend. auctt.".
+"emend. auctt.". A work with no record is cited by its printed credit
+(`auth` with `year`, and `in`): the act then carries those fields as
+`byPrinted` (or `fixedByPrinted`) in place of `by`, with `byPages` as for
+a source, and the mark reads "emend. Ubaghs, 1978".
 
 `moved` and `recombined` say different things. `moved` is a change of
 placement at any rank, often noted only in prose: the node left the group

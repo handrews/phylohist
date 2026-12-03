@@ -259,11 +259,16 @@ def _nearest_named_ancestor(node):
 
 def _cited_work(authority, field):
   """The claim fields for a work an `authority` names: its source under
-  `field`, its pages under `<field>Pages`; an `auctt` authority names no
-  work, and gives its value under `<field>Auctt`."""
+  `field`, or the printed credit of a work with no record (`auth`, `year`,
+  `in`) under `<field>Printed`, and its pages under `<field>Pages`; an
+  `auctt` authority names no work, and gives its value under
+  `<field>Auctt`."""
   if 'auctt' in authority:
     return {f'{field}Auctt': authority['auctt']}
-  fields = {field: authority['source']}
+  if 'source' in authority:
+    fields = {field: authority['source']}
+  else:
+    fields = {f'{field}Printed': {f: authority[f] for f in _PRINTED_CREDIT if f in authority}}
   if 'pages' in authority:
     fields[f'{field}Pages'] = authority['pages']
   return fields

@@ -386,12 +386,16 @@ class ClaimStore:
 
   def cite_work(self, claim, field):
     """The work a claim names under `field` ("by", "citesSource"), cited;
-    "auctt." for an `auctt` authority given under `<field>Auctt`; `None`
-    when it names neither. `citesSource` pairs with `citesAuctt`."""
+    "auctt." for an `auctt` authority given under `<field>Auctt`; the
+    printed credit of a work with no record, given under `<field>Printed`,
+    by its fields ("Ubaghs, 1978"); `None` when it names none of them.
+    `citesSource` pairs with `citesAuctt`."""
     if claim.get(field):
       return self.cite(claim[field])
-    auctt = claim.get(field.removesuffix('Source') + 'Auctt')
-    return blocks.auctt_words(auctt) if auctt else None
+    stem = field.removesuffix('Source')
+    if auctt := claim.get(stem + 'Auctt'):
+      return blocks.auctt_words(auctt)
+    return self.words.attribution_words(claim.get(stem + 'Printed') or {}) or None
 
   def name(self, key):
     """The record's name; an unnamed record's printed designation
