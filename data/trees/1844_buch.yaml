@@ -167,12 +167,39 @@ taxonomies:
   - taxon: sycocystites
     citedAs: SYCOCYSTITES
     new: true
-    notes: Unclear if actually new?
     children:
     - taxon: senckenbergii_meyer_1826
       citedAs: SYCOCYSTITES Senckenbergii Meyer
-      notes: TODO - Synonyms are hard to decipher
+      synonyms:
+      - parents:
+        - taxon: echinoencrinus
+        citedAs: >-
+          Echinoencrinus Senckenbergii Herm. von Meyer.
+          Kastner, Archiv für die Naturlehre, B. VII. 185. t. I. f. 1–5.
+        notes: Meyer actually used Echino-encrinites rather than Echinoencrins.
+      - citedAs: Bronn, Lethaea, t. I. f. I.
+        notes: >-
+          Unclear if intended to also cite Echinoencrinus as the genus, although
+          again the actual genus used in Bronn (1835-37?) is Echino-encrinites.
   - taxon: cryptocrinites
     children:
     - taxon: cerasus_buch_1840
-      notes: TODO - Synonyms are hard to decipher
+      synonyms:
+      - taxon: laevis_pander_1830
+        citedAs: Echinosphaerites laevis, Pander, p. 147. t. II f. 24, 24, 26.
+        parents:
+        - taxon: echinosphaerites
+        notes: The two "24."s in citedAs are as printed.
+      - taxon: jacksoni_austen_1843
+        citedAs: >-
+          Sycocrinites Jacksoni und anapeptamenus? Austen in
+          Annals of Nat. Hist, 1843, Vol. XI. p. 206
+        parents:
+        - taxon: sycocrinites
+      - taxon: anapeptamenus_austen_1843
+        citedAs: >-
+          Sycocrinites Jacksoni und anapeptamenus? Austen in
+          Annals of Nat. Hist, 1843, Vol. XI. p. 206
+        parents:
+        - taxon: sycocrinites
+        tentative: true

@@ -5122,11 +5122,11 @@
     "year": 1844
    },
    "claims": {
-    "acceptance": 13,
+    "acceptance": 18,
     "act": 3,
     "editorial": 1,
     "placement": 11,
-    "usage": 29
+    "usage": 38
    },
    "coverage": {
     "illustrations": null,
@@ -5140,8 +5140,8 @@
    },
    "derived": {
     "newTaxa": 2,
-    "skeleton": 40,
-    "synonymy": 13,
+    "skeleton": 49,
+    "synonymy": 18,
     "types": 1
    },
    "derivedCoverage": {
@@ -20288,6 +20288,7 @@
    "1816b_lamarck"
   ],
   "anapeptamenus_austen_1843": [
+   "1844_buch",
    "1845_buch"
   ],
   "anastatica_linnaeus_1758": [
@@ -23322,6 +23323,7 @@
    "1968b_paul.c.r.c"
   ],
   "echinoencrinus": [
+   "1844_buch",
    "1854_müller.j.p"
   ],
   "echinoidea": [
@@ -25678,6 +25680,7 @@
    "1758_linnaeus"
   ],
   "jacksoni_austen_1843": [
+   "1844_buch",
    "1845_buch"
   ],
   "jaekelocystis": [
@@ -25875,6 +25878,7 @@
    "1840_eichwald",
    "1840a_buch",
    "1840b_buch",
+   "1844_buch",
    "1845_buch",
    "1973_sprinkle",
    "1981_bockelie"
@@ -29938,6 +29942,7 @@
    "1758_linnaeus"
   ],
   "sycocrinites": [
+   "1844_buch",
    "1845_buch"
   ],
   "sycocystites": [
