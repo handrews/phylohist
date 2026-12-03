@@ -8071,7 +8071,11 @@
     "volume": 30,
     "year": 1898
    },
-   "claims": {},
+   "claims": {
+    "material": 5,
+    "placement": 3,
+    "usage": 4
+   },
    "coverage": {
     "illustrations": null,
     "material": null,
@@ -8082,11 +8086,27 @@
     "synonymy": null,
     "types": null
    },
-   "derived": {},
-   "derivedCoverage": {},
+   "derived": {
+    "illustrations": 2,
+    "material": 2,
+    "occurrences": 1,
+    "skeleton": 7
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
    "inconsistencies": [],
-   "material": {},
-   "tree": false
+   "material": {
+    "illustration": 2,
+    "occurrence": 1,
+    "specimen": 2
+   },
+   "tree": true
   },
   "1898_whiteaves": {
    "acts": {
@@ -23024,7 +23044,8 @@
    "1816a_lamarck"
   ],
   "discophyllum": [
-   "1847_hall"
+   "1847_hall",
+   "1898_walcott"
   ],
   "disparida": [
    "1975_kolata",
@@ -25409,6 +25430,9 @@
   "inauritus_leske_1778": [
    "1778_leske"
   ],
+  "incertae-sedis_walcott_1898": [
+   "1898_walcott"
+  ],
   "incondita_raymond_1915": [
    "1936_bassler",
    "1976_bell.b.m"
@@ -26545,6 +26569,9 @@
   "medusa_barrande_1887": [
    "1973_sprinkle"
   ],
+  "medusae": [
+   "1898_walcott"
+  ],
   "medusaires": [
    "1825i_gray.j.e"
   ],
@@ -27650,7 +27677,8 @@
    "1990_smith.a.b_jell"
   ],
   "peltatum_hall_1847": [
-   "1847_hall"
+   "1847_hall",
+   "1898_walcott"
   ],
   "peltiformis_wahlenberg_1821": [
    "1821_wahlenberg"

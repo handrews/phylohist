@@ -227,17 +227,24 @@ taxonomies:
       new: true
       pages: 277
       material:
-      - repository: lyceum
-        labels: lyceum
+      - repository: lyceum-or-cook
+        labels: d-peltatum-whole
         horizon: hudson-shales
         locality: nail-factory
-      - repository: cook
-        labels: cook
+        notes: >
+          Unclear if this specimen is held by Lyceum or Cook, so they
+          are treated as a joint repository.
+      - repository: lyceum-or-cook
+        labels: d-peltatum-partial
         horizon: hudson-shales
         locality: nail-factory
+        notes: >
+          Unclear if this specimen is held by Lyceum or Cook, so they
+          are treated as a joint repository.
+          This specimen is Figured in Walcott 1898 showing its partial nature.
       illustrations:
       - plate: LXXV
         figures:
         - 3
+        of: d-peltatum-whole
         depicts: specimen
-        notes: There is no indication of which specimen is depicted.

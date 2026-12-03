@@ -23,10 +23,6 @@
   ],
   "type": "institution"
  },
- "cook": {
-  "name": "Cabinet of Prof. Cook",
-  "type": "person"
- },
  "cpc": {
   "name": "Commonwealth Palaeontological Collection",
   "place": "Canberra",
@@ -148,8 +144,8 @@
   ],
   "type": "institution"
  },
- "lyceum": {
-  "name": "Cabinet of Troy Lyceum",
+ "lyceum-or-cook": {
+  "name": "Cabinet of Troy Lyceum; Cabinet of Prof. Cook",
   "type": "person"
  },
  "mcz": {

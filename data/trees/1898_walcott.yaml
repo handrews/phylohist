@@ -1,0 +1,66 @@
+notes: >
+  Only includes the incertae sedis portion, and only the genus that
+  Walcott described direction (the section also mentions another
+  genus and species described by someone else in a different publication).
+horizons:
+  hudson-shales:
+    unit:
+    - partially metamorphic arenaceous shales
+    - Hudson-river Group
+    seriesRange: [Lower Silurian, Upper Devonian]
+    notes: >
+      It is hard to tell from Hall's original 1847 account where this is in
+      the range of "Lower Silurian" (=Ordovician) to Devonian, and Walcott
+      does not provide further information.  If anything, Hall seems to lean
+      towards Devonian, but later work puts this horizon in the Ordovician.
+      Walcott does mention Discophyllum as being from the "Lorraine formation"
+      on page 2, but as that usually refers to a formation in Quebec rather
+      than New York, it seems likely to be an error.  On pages 97 and 101,
+      Walcott agrees with Hall by saying that the fossils come from the
+      "Hudson River group".
+localities:
+  nail-factory:
+    location:
+    - near the Nail Factory
+    - below Troy
+    - New York
+taxonomies:
+- taxon: medusae
+  rank: Class
+  pages: 26
+  children:
+  - openTaxon: incertae-sedis_walcott_1898
+    rank: null
+    provisional: true
+    pages: 96
+    notes: >
+      Walcott notes that it is "exceedingly difficult" to determine if
+      the fossil is the impression of a medusa.
+    children:
+    - taxon: discophyllum
+      pages: 101
+      children:
+      - taxon: peltatum_hall_1847
+        pages: 101
+        authority:
+          source: 1847_hall
+          pages: 227
+          illustrations:
+          - plate: LXXV
+            figures: 3
+        material:
+        - repository: lyceum-or-cook
+          labels: d-peltatum-whole
+          horizon: hudson-shales
+          locality: nail-factory
+        - repository: lyceum-or-cook
+          labels: d-peltatum-partial
+          horizon: hudson-shales
+          locality: nail-factory
+        illustrations:
+        - plate: XLVII
+          figures: 1
+          of: d-peltatum-whole
+        - plate: XLVII
+          figures: 2
+          of: d-peltatum-partial
