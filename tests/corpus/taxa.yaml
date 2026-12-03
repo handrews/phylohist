@@ -11334,11 +11334,6 @@ rhenopyrginae:
   altRankOf: rhenopyrgidae
 rhenopyrgus:
   name: Rhenopyrgus
-  authority:
-    auth: [Dehm]
-    year: 1961
-rhenopyrgus-subgenus:
-  name: Rhenopyrgus
   rank: subgenus
   authority:
     auth: [Dehm]

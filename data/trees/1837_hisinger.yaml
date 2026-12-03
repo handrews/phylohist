@@ -1,5 +1,14 @@
 taxonomies:
-- taxon: radiata-subkingdom  # Cuv
+- taxon: radiata
+  rank: Embranchement
+  synonyms:
+  - taxon: zoophyta
+    citedAs: Zoopnyta Cuvier
+    authority:
+      source: 1830_cuvier
+    editorial:
+      inferred: [authority]
+      basis: Assumed to be the same source as the "Cuv." notation.
   children:
   - taxon: echinodermata
     citedAs: A. ECHINODERMATA. Cuv.
@@ -7,87 +16,102 @@ taxonomies:
     authority:
       source: 1830_cuvier
     notes: >
-      "Cuv." is given as the 1829 edition of Le Règne Animal
-      in the cited authors list, although note that Echinoderms
-      were covered in Volum III which was delayed until 1830.
+      The cited authors list associates "Cuv." With Cuvier's Le Règne Animal,
+      specifically "V. Vol. Paris 1829", which I interpret as citing the
+      entire five-volume work by the year of the first volume.  Echinoderms
+      were covered in Volume III which was delayed until 1830.
     children:
-    - taxon: stelleridea # Lam
+    - taxon: stelleridea
+      citedAs: Stelleridea Lam.
+      rank: Order
+      authority:
+        source: 1816a_lamarck
+      notes: >
+        The cited authors lists associates "Lam." with Lamarck's
+        Histoire naturelle des animaux sans vertèbres, specifically
+        "VII Vol. Paris 1915", which I interpret as citing the entire
+        seven-volume work by the year of the first volume.  Echinoderms
+        were covered in Vol. II, published in  1816.
       children:
       - taxon: asterias
-    - taxon: crinoidea-family # Mil
+    - taxon: crinoidea # Mil
+      rank: Order
       children:
       - taxon: apiocrinites
       - taxon: cyathocrinites
       - taxon: actinocrinites
       - taxon: eucalyptocrinites
       - taxon: eugeniacrinites
-    - openTaxon: echinodermata-unnamed-family_hisinger_1828
-      children:
-      - taxon: sphaeronites
+      - openTaxon: echinodermata-unnamed-family_hisinger_1828
+        rank: Family
         children:
-        - taxon: pomum_gyllenhaal_1772
-          illustrations:
-          - plate: XXV
-            figures:
-            - 7
-          synonyms:
-          - authority:
-              source: 1772_gyllenhaal
-              pages: 242
-              illustrations:
-              - plate: VIII
-                figures:
-                - [1, 3]
-          - parents:
-            - taxon: echinosphaerites
-            authority:
-              source: 1821_wahlenberg
-              pages: 54
-        - taxon: citrus_hisinger_1837
-          new: true
-          illustrations:
-          - plate: XXV
-            figures:
-            - [8a, 8d]
-          synonyms:
-          - taxon: aurantium_gyllenhaal_1772
-            authority:
-              source: 1772_gyllenhaal
-              pages: 245
-              illustrations:
-              - plate: VIII
-                figures:
-                - [4, 5]
-              - plate: IX
-                figures:
-                - [6, 9]
-          - taxon: aurantium_gyllenhaal_1772
-            authority:
-              source: 1821_wahlenberg
-              pages: 52
-        - taxon: testudinarius_hisinger_1837
-          new: true
-          illustrations:
-          - plate: XXV
-            figures:
-            - [9a, 9b]
-          synonyms:
-          - taxon: granatum_wahlenberg_1821
-            authority:
-              source: 1821_wahlenberg
-              pages: 53
-          - taxon: granatum_wahlenberg_1821
-            authority:
-              source: 1828_hisinger
-              pages: 195
-              illustrations:
-              - plate: VIII
-                figures:
-                - 1
-    - taxon: echinoidea-family # [none]
+        - taxon: sphaeronites
+          children:
+          - taxon: pomum_gyllenhaal_1772
+            illustrations:
+            - plate: XXV
+              figures:
+              - 7
+            synonyms:
+            - authority:
+                source: 1772_gyllenhaal
+                pages: 242
+                illustrations:
+                - plate: VIII
+                  figures:
+                  - [1, 3]
+            - parents:
+              - taxon: echinosphaerites
+              authority:
+                source: 1821_wahlenberg
+                pages: 54
+          - taxon: citrus_hisinger_1837
+            new: true
+            illustrations:
+            - plate: XXV
+              figures:
+              - [8a, 8d]
+            synonyms:
+            - taxon: aurantium_gyllenhaal_1772
+              authority:
+                source: 1772_gyllenhaal
+                pages: 245
+                illustrations:
+                - plate: VIII
+                  figures:
+                  - [4, 5]
+                - plate: IX
+                  figures:
+                  - [6, 9]
+            - taxon: aurantium_gyllenhaal_1772
+              authority:
+                source: 1821_wahlenberg
+                pages: 52
+          - taxon: testudinarius_hisinger_1837
+            new: true
+            illustrations:
+            - plate: XXV
+              figures:
+              - [9a, 9b]
+            synonyms:
+            - taxon: granatum_wahlenberg_1821
+              authority:
+                source: 1821_wahlenberg
+                pages: 53
+            - taxon: granatum_wahlenberg_1821
+              authority:
+                source: 1828_hisinger
+                pages: 195
+                illustrations:
+                - plate: VIII
+                  figures:
+                  - 1
+    - taxon: echinoidea # [none]
+      rank: Order
       children:
       - taxon: echinus
       - taxon: clypeaster
       - taxon: ananchytes
       - taxon: spatangus
   - taxon: polypi
+    rank: Class

@@ -3,26 +3,41 @@ taxonomies:
   taxon: animaux
   children:
   - taxon: vertébrés
+    rank: Division
     children:
     - taxon: reptiles
+      rank: Class
     - taxon: poissons
+      citedAs: LA QUATRIÈME CLASSE DES VERTÉBRÉS OU, LES POISSONS.
+      rank: Class
   - taxon: mollusques
     rank: Division
-    citedAs: DEUXIEME GRANDE DIVISION DU REGNE ANIMAL. LES MOLLUSQUES (i).
+    citedAs: DEUXIÈME GRANDE DIVISION DU RÈGNE ANIMAL. LES MOLLUSQUES.
     children:
-    - taxon: céphalopodes-class
-    - taxon: ptéropodes-class
-    - taxon: gastéropodes-class
-    - taxon: acéphales-class
-    - taxon: brachiopodes-class
-      new: true
+    - taxon: céphalopodes
+      rank: Class
+    - taxon: ptéropodes
+      rank: Class
+    - taxon: gastéropodes
+      rank: Class
+    - taxon: acéphales
+      rank: Class
+    - taxon: brachiopodes
+      rank: Class
     - taxon: cirrhopodes
+      rank: Class
       new: true
   - taxon: articulés
+    citedAs: TROISIÈME GRANDE DIVISION DU RÈGNE ANIMAL.  LES ANIMAUX ARTICULÉS.
+    rank: Division
     new: true
     children:
     - taxon: annélides # Lamarck
-    - taxon: crustacés-class
+      rank: Class
+    - taxon: crustacés
+      rank: Class
       new: true
     - taxon: arachnides
+      rank: Class
     - taxon: insectes
+      rank: Class

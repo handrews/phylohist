@@ -2,21 +2,26 @@ taxonomies:
 - mergeInto: [1817a_cuvier, 0]
   taxon: animaux
   children:
-  - taxon: zoophytes-phylum
+  - taxon: zoophytes
+    rank: Phylum
     children:
-    - taxon: échinodermes-class
+    - taxon: échinodermes
+      rank: Class
       children:
-      - taxon: pédicellés-order
+      - taxon: pédicellés
+        rank: Order
         new: true
         children:
-        - taxon: asterias-family
+        - taxon: asterias
+          rank: Family
           children:
           - taxon: asterias # sensu Lamarck
           - taxon: ophiura
           - taxon: euryale
           - taxon: comatula
         - taxon: encrinus
-        - taxon: echinus-family
+        - taxon: echinus
+          rank: Family
           children:
           - taxon: echinus # sensu Lamarck
             synonyms:
@@ -35,7 +40,8 @@ taxonomies:
           - taxon: spatangus_leske_1778 # Lamarck, Klein
           - taxon: brissus # Klein
         - taxon: holothuria
-      - taxon: sans pédicellés-order
+      - taxon: sans pédicellés
+        rank: Order
         new: true
         children:
         - taxon: molpadia # Cuvier, Holothuroideans
@@ -49,5 +55,8 @@ taxonomies:
       synonyms:
       - taxon: entozoa
     - taxon: acalèphes
-    - taxon: polypes-class
-    - taxon: infusoires-class
+      rank: Class
+    - taxon: polypes
+      rank: Class
+    - taxon: infusoires
+      rank: Class

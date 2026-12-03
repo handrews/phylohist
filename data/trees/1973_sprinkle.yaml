@@ -3427,6 +3427,7 @@ taxonomies:
       asPrinted: ranging from the middle Cambrian to the Recent
     children:
     - taxon: crinoidea
+      rank: Class
       pages: 175
       illustrations:
       - textFigures: 3
@@ -3447,18 +3448,22 @@ taxonomies:
         asPrinted: Middle Cambrian(?), early Ordovician–Recent, worldwide distribution.
       children:
       - taxon: inadunata
+        rank: Subclass
         pages: 177
         occurrences: null
         ranges: null
       - taxon: camerata
+        rank: Subclass
         pages: 177
         occurrences: null
         ranges: null
       - taxon: flexibilia
+        rank: Subclass
         pages: 177
         occurrences: null
         ranges: null
       - taxon: articulata
+        rank: Subclass
         pages: 177
         occurrences: null
         ranges: null

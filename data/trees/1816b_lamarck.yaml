@@ -361,12 +361,14 @@ taxonomies:
             notes: Not entirely clear if this is correct ovatus given syn?
             synonyms:
             - taxon: unicolor_leske_1778
+              rank: variety
               parents:
               - taxon: brissus_leske_1778
               - taxon: spatangus_leske_1778
           - taxon: carinatus_leske_1778
             synonyms:
             - taxon: late carinatus_leske_1778
+              rank: variety
               parents:
               - taxon: brissus_leske_1778
               - taxon: spatangus_leske_1778
@@ -520,6 +522,7 @@ taxonomies:
             new: true
             synonyms:
             - taxon: minor_leske_1778_angulosa_leske_1778_cidaris
+              rank: variety
               parents:
               - taxon: angulosa_leske_1778_cidaris
               - taxon: cidaris
@@ -590,6 +593,7 @@ taxonomies:
             new: true
             synonyms:
             - taxon: major_leske_1778
+              rank: variety
               parents:
               - taxon: papillata_leske_1778
               - taxon: cidaris
@@ -599,6 +603,7 @@ taxonomies:
             new: true
             synonyms:
             - taxon: spinis conoideis_leske_1778
+              rank: variety
               notes: Written as C. papillata, var. 3 Leske apud Klein
               parents:
               - taxon: papillata_leske_1778
@@ -611,6 +616,7 @@ taxonomies:
             new: true
             synonyms:
             - taxon: spinis claviculatis_leske_1778
+              rank: variety
               notes: |
                 Written as C. pap., var. Leske apud Klein, assuming the
                 fourth variant as the similarly "spinis"-prefixed 3rd was
@@ -642,6 +648,7 @@ taxonomies:
           - taxon: diadema_leske_1778
             synonyms:
             - taxon: setosa_leske_1778
+              rank: variety
               notes: |
                 Given as Echinometra setosa Leske but no such taxon?
                 Assuming the Cidaris diadema variant was intended.

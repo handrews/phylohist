@@ -14,71 +14,98 @@ taxonomies:
       to change the attribution.  1854 is not otherwise mentioned in the text.
   synonyms:
   - taxon: thyroidea
+    citedAs: Thyroidea Chapman, i860
   - taxon: agelacrinoidea
+    citedAs: Agelacrinoidea S. A. Miller, 1877-1883
   - taxon: cystasteroidea
+    citedAs: Cystasteroidea Steinman, 1888
   - taxon: thecoidea
+    citedAs: Thecoidea Jaekel, 1895
   - taxon: cystostellaroidea
+    citedAs: Cystostellaroidea Steinman, 1904
   children:
   - taxon: agelacrinitidae
+    citedAs: Family AGELACRINITIDAE, new name
     corrected:
       taxon: agelacrinidae
-    citedAs: |
-      Family AGELACRINITIDAE, new name
-      (Agelacrinidae Jaekel, 1899; Thecocystidae Jaekel, 1899)
+      citedAs: Agelacrinidae Jaekel, 1899
     synonyms:
     - taxon: thecocystidae
+      citedAs: Thecocystidae Jaekel, 1899
     children:
     - taxon: stromatocystites
+      citedAs: STROMATOCYSTITES Pompeckj, 1896
       synonyms:
       - taxon: stromatocystis
+        citedAs: Stromatocystis Bather, 1900
         notes: post-dates correct Stromatocystites
+      type:
+        taxon: pentangularis_pompeckj_1896
+        citedAs: S. pentangutlaris Pompeckj, 1896
       children:
-      - taxon: pentangularis_pompeckj_1896
-        isType: true
       - taxon: balticus_jaekel_1899
+        citedAs: S. balticus Jaekel, 1899
       - taxon: walcotti_schuchert_1919
+        citedAs: S. walcotti and var. minor Schuchert, 1919
         children:
         - taxon: minor_schuchert_1919
+          rank: variety
+          citedAs: S. walcotti and var. minor Schuchert, 1919
     - taxon: walcottidiscus
+      citedAs: WALCOTTIDISCUS, n. gen.
       new: true
+      type:
+        taxon: typicalis_bassler_1935
       children:
       - taxon: typicalis_bassler_1935
-        isType: true
+        citedAs: WALCOTTIDISCUS TYPICALIS, n. sp.
         new: true
     - taxon: cystaster
+      citedAs: CYSTASTER Hall, 1871
       synonyms:
       - taxon: thecocystis
-      children:
-      - taxon: granulatus_hall_1871
-        isType: true
-        synonyms:
-        - taxon: granulatus_hall_1871
-          parents:
-          - taxon: cystaster-subgenus
-          - taxon: hemicystites
+      type:
+        taxon: granulatus_hall_1871
+        parents:
+        - taxon: cystaster
+          rank: subgenus
+        - taxon: hemicystites
+      children: null
     - taxon: cincinnatidiscus
+      citedAs: CINCINNATIDISCUS,n. gen.
       new: true
       synonyms:
       - taxon: hemicystites
+        authority:
+          auctt: true
         pars: true
         notes: given as "Hemicystites of authors not Hall"
+      non:
+      - taxon: hemicystites
+        authority:
+          auth: [hall]
+      type:
+        taxon: stellatus_hall_1866
+        citedAs: Agelacrinus (Hemicystites) stellatus Hall, 1866
+        parents:
+        - taxon: hemicystites
       children:
-      - taxon: stellatus_hall_1866
-        isType: true
-        synonyms:
-        - taxon: stellatus_hall_1866
-          parents:
-          - taxon: hemicystites-subgenus
-          - taxon: agelacrinus
       - taxon: carnensis_foerste_1914
+        citedAs: Hemicystites carnensis Foerste, 1914, belongs to this genus.
+        recombined: true
+        moved:
+          taxon: hemicystites
     - taxon: carneyella
+      citedAs: CARNEYELLA Foerste, 1916
       children:
       - taxon: pilea_hall_1866
+        citedAs: Agelacrinus (Lepidodiscus) pileus Hall, 1866.
         isType: true
         synonyms:
         - taxon: pileus_hall_1866
           parents:
-          - taxon: lepidodiscus-subgenus
+          - taxon: lepidodiscus
+            rank: subgenus
           - taxon: agelacrinus
       - taxon: vetusta_foerste_1914
       - taxon: valcourensis_clark_1920
@@ -97,7 +124,8 @@ taxonomies:
             noted as Agelacrinus (Lepidodiscus) cincinnatiensis Hall
             (not Roemer); see Isorophus cincinnatiensis for Roemer's species
           parents:
-          - taxon: lepidodiscus-subgenus
+          - taxon: lepidodiscus
+            rank: subgenus
           - taxon: agelacrinus
     - taxon: isorophus
       children:
@@ -269,25 +297,30 @@ taxonomies:
       - taxon: rhenanus_roemer_1851
     - taxon: discocystis
       synonyms:
-      - taxon: echinodiscus_worthen_miller_1883
+      - taxon: echinodiscus_worthen_miller.s.a_1883
         notes: Worthen and Miller 1883 (not Agassiz)
       - taxon: ageladiscus
       children:
-      - taxon: optatus_worthen_miller_1883
+      - taxon: optatus_worthen_miller.s.a_1883
         isType: true
         synonyms:
-        - taxon: optatus_worthen_miller_1883
+        - taxon: optatus_worthen_miller.s.a_1883
           parents:
-          - taxon: echinodiscus_worthen_miller_1883
+          - taxon: echinodiscus_worthen_miller.s.a_1883
         - taxon: kaskaskiensis_hall_1858
+          citedAs: D. (Agelacrinus) kaskaskiensis Hall, 1858
           parents:
-          - taxon: agelacrinus-subgenus_discocystis
           - taxon: discocystis
+        - taxon: kaskaskiensis_hall_1858
+          citedAs: D. (Agelacrinus) kaskaskiensis Hall, 1858
+          parents:
+          - taxon: agelacrinus
       - taxon: sampsoni_miller.s.a_1891
+        citedAs: Echinodiscus sampsoni Miller, 1891
         synonyms:
         - taxon: sampsoni_miller.s.a_1891
           parents:
-          - taxon: echinodiscus
+          - taxon: echinodiscus_worthen_miller.s.a_1883
     - taxon: cooperidiscus
       new: true
       children:
@@ -400,6 +433,7 @@ taxonomies:
         However, Bassler had previously done this in 1915.
       synonyms:
       - taxon: steganoblastus
+      children: null
   - openTaxon: edrioasteroidea-order-uncertain_bassler_1935
     notes: |
       The note "(order undertain)" is odd because no orders had been
@@ -409,5 +443,8 @@ taxonomies:
       provisional: true
       children:
       - taxon: cyclocystoides
+        children: null
       - taxon: narrawayella
+        children: null
       - taxon: savagella
+        children: null

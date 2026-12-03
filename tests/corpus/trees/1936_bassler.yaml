@@ -43,6 +43,7 @@ taxonomies:
             citedAs: C. (Hemicystites) granulatus (Hall)
             parents:
             - taxon: cystaster-subgenus
+              rank: subgenus
             - taxon: hemicystites
         - taxon: ulrichi_bassler_1936
           new: true
@@ -53,6 +54,7 @@ taxonomies:
       - taxon: cincinnatidiscus
         children:
         - taxon: hemicystites-subgenus
+          rank: subgenus
           children:
           - taxon: stellatus_hall_1866
             isType: true
@@ -65,6 +67,7 @@ taxonomies:
       - taxon: carneyella
         children:
         - taxon: agelacrinus-subgenus_carneyella
+          rank: subgenus
           children:
           - taxon: pileus_hall_1866
             isType: true
@@ -89,6 +92,7 @@ taxonomies:
       - taxon: streptaster
         children:
         - taxon: agelacrinus-subgenus_streptaster
+          rank: subgenus
           children:
           - taxon: septembrachiata_miller.s.a_dyer_1878
       - taxon: lebetodiscus
@@ -113,11 +117,13 @@ taxonomies:
         - taxon: parasiticus_hall_1852
           isType: true
         - taxon: lebetodiscus-subgenus
+          rank: subgenus
           children:
           - taxon: multibrachiatus_raymond_1915
           - taxon: chapmani_raymond_1915
           - taxon: youngi_raymond_1915
         - taxon: agelacrinites-subgenus
+          rank: subgenus
           children:
           - taxon: billingsi_chapman_1860
           - taxon: rectiradiatus_shideler_1918
@@ -148,6 +154,7 @@ taxonomies:
         - taxon: trentonensis_bassler_1936
           new: true
         - taxon: agelacrinus-subgenus_isorophus
+          rank: subgenus
           children:
           - taxon: austini_foerste_1914
           - taxon: holbrooki_james_1878
@@ -168,6 +175,7 @@ taxonomies:
         - taxon: laudoni_bassler_1936
           new: true
         - taxon: agelacrinus-subgenus_discocystis
+          rank: subgenus
           children:
           - taxon: kaskaskiensis_hall_1858
       - taxon: ulrichidiscus

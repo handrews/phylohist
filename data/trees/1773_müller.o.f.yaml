@@ -1,7 +1,11 @@
 taxonomies:
 - taxon: vermes
   children:
-  - taxon: infusoria-order
+  - taxon: infusoria
+    citedAs: Ut nomen ordinis haberem, infusoria dixi
+    rank: Order
+    new: true
+    pages: 4
     children:
     - taxon: monas
       new: true
@@ -26,7 +30,8 @@ taxonomies:
       new: true
     - taxon: vorticella
     - taxon: brachionus
-  - taxon: helminthica-order
+  - taxon: helminthica
+    rank: Order
     new: true
   - taxon: testacea
     rank: Order

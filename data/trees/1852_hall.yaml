@@ -23,6 +23,7 @@ taxonomies:
         he appears to place outside of both "true" restricted families.
     synonyms:
     - taxon: crinoideae
+      rank: Order
       notes: Alternate spelling used in text.
     children:
     - taxon: caryocrinus
@@ -315,7 +316,8 @@ taxonomies:
             - 20†
           new: true
           notes: Niagara Group.
-  - taxon: asteriadae-family
+  - taxon: asteriadae
+    rank: Family
     children:
     - taxon: palaeaster
       new: true

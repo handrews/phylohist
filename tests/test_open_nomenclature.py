@@ -313,7 +313,7 @@ def test_load_reports_nomenclature_checks_at_the_right_level(records, caplog):
     'src1 at 0/children/1: `aff` on a node that is not an `openTaxon`' in m for m in errors
   )
   assert any('src1 at 0/children/3: `quotedParent` on a node that is not' in m for m in errors)
-  assert any('src1 at 0/children/4: `cf` target "rhenopyrgus" (genus)' in m for m in errors)
+  assert any('src1 at 0/children/4: `cf` target "rhenopyrgus" (subgenus)' in m for m in errors)
   assert any('src1 at 0/children/5: material entry has `roleUncertain`' in m for m in errors)
   assert len(errors) == 4
   [conflict] = warnings

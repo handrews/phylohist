@@ -17,9 +17,11 @@ taxonomies:
     Echinoderms.
   rank: Class
   pages: 523
-  notes: >
-    At times Echinodermata is also called an Order, but as Cystideae
-    and Crinoideae are called Orders several times, Class seems most correct.
+  editorial:
+    inferred: [rank]
+    basis: >
+      At times Echinodermata is also called an Order, but as Cystideae
+      and Crinoideae are called Orders several times, Class seems most correct.
   children:
   - taxon: cystideae
     citedAs: the Cystideæ, an order of radiated animals
@@ -149,5 +151,3 @@ taxonomies:
     citedAs: The value of the true Crinoids, as a great order of Echinoderms,
     rank: Order
     pages: 526
-    synonyms:
-    - taxon: crinoidea

@@ -5,30 +5,42 @@ taxonomies:
     new: true
     children:
     - taxon: mammaux
+      rank: Class
     - taxon: oiseaux
+      rank: Class
     - taxon: reptiles
+      rank: Class
     - taxon: poissons
+      rank: Class
   - taxon: sans vertébrés
     new: true
     children:
     - taxon: mollusques
       rank: Class
-    - taxon: crustacés-order
+    - taxon: crustacés
+      rank: Class
     - taxon: arachnides
+      rank: Class
       new: true
     - taxon: insectes
+      rank: Class
     - taxon: vers
+      rank: Class
       children:
       - taxon: externes
+        rank: Order
         new: true
       - taxon: intestins
         rank: Order
     - taxon: radiares
+      rank: Class
       new: true
       children:
-      - taxon: échinodermes-order
+      - taxon: échinodermes
+        rank: Order
         children:
         - taxon: échinides
+          rank: Family
           new: true
           children:
           - taxon: echinus
@@ -72,6 +84,7 @@ taxonomies:
             - taxon: rosaceus_linnaeus_1758
             - taxon: pentaporus_gmelin_1791a
         - taxon: stellérides
+          rank: Family
           new: true
           children:
           - taxon: asterias
@@ -92,6 +105,7 @@ taxonomies:
                 parents:
                 - taxon: asterias
         - taxon: fistulides
+          rank: Family
           new: true
           children:
           - taxon: holothuria
@@ -101,14 +115,18 @@ taxonomies:
             children:
             - taxon: nudus_linnaeus_1767
       - taxon: molasses_radiares
+        rank: Order
         new: true
-    - taxon: polypes-class
-      new: true
+    - taxon: polypes
+      rank: Class
+      notes: From 1798 Cuvier?  Or possibly new?
       children:
       - taxon: rayons
+        rank: Order
         new: true
         children:
         - taxon: nus
+          rank: Family
           new: true
           children:
           - taxon: actinia
@@ -118,8 +136,10 @@ taxonomies:
           - taxon: coryne
           - taxon: pedicellaria
         - taxon: coralligènes
+          rank: Family
           synonyms:
           - taxon: zoophytes
+            rank: Family
           new: true
           children:
           - taxon: cyclolites
@@ -184,6 +204,7 @@ taxonomies:
           - taxon: spongia
           - taxon: cristatella
       - taxon: rotifères
+        rank: Order
         new: true
         children:
         - taxon: vorticella
@@ -191,6 +212,7 @@ taxonomies:
           new: true
         - taxon: brachionus
       - taxon: amorphes
+        rank: Order
         new: true
         children:
         - taxon: trichoda

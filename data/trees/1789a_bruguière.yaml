@@ -126,8 +126,8 @@ taxonomies:
       - taxon: pileus_müller.o.f_1776
       - taxon: hexagonus_modeer_1790
     - taxon: medusa
-  - taxon: échinodermes-order
-    new: true
+  - taxon: échinodermes
+    rank: Order
     children:
     - taxon: asterias
       notes: Volume 2 not available for species (filed under Étoile).

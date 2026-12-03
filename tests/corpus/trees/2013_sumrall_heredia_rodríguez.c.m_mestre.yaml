@@ -24,7 +24,8 @@ taxonomies:
                 authority:
                   pages: 773
                 parents:
-                - taxon: rhenopyrgus-subgenus
+                - taxon: rhenopyrgus
+                  rank: subgenus
                 - taxon: pyrgocystis
             - taxon: piojoensis_sumrall_heredia_rodríguez.c.m_mestre_2013
               new: true

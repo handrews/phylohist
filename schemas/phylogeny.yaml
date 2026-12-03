@@ -585,7 +585,14 @@ $defs:
         type: string
       rank:
         description: |
-          Explicit on a record that gives its protologue page
+          The rank the protologue gives the name. A named record that
+          writes none is a genus, or a species when its name is lower
+          case. A name published as a subgenus or a variety says so
+          here and keeps the one record when later sources use it as a
+          genus or a species: their nodes write no rank, and the nodes
+          that use it as published write `rank: subgenus` or
+          `rank: variety`. Explicit on a record that gives its
+          protologue page
           (`authority.pages`), where the tree node leaves a genus or
           species implicit; `null` says the protologue prints no rank word
           for the taxon, and the loader reads it as no rank (a printed
@@ -593,7 +600,8 @@ $defs:
           is `term`, on a tree node). An unnamed record
           spells its rank, and a node under a genus, subgenus or species
           is at a rank below its parent's, each at the word it writes,
-          else at its record's; a node written `rank: null` stands outside
+          else at the genus or species its record leaves implicit, else
+          at its record's; a node written `rank: null` stands outside
           that order (the loader checks this). A record with
           `mineral: true` writes `rank: null`:
           a mineral formation's name has no rank.
@@ -839,8 +847,13 @@ $defs:
           The rank this source places the taxon at, over the record's,
           wherever a node's rank matters: the placement claim, the rank
           order under a genus or species, the open-nomenclature checks,
-          the listings and the history. A node that writes none sits at
-          its record's rank. `null`: the source prints no rank word for the
+          the listings and the history. A node that writes none leaves
+          a genus or a species implicit: it is a genus when its record
+          is a named one of the genus group and a species when it is one
+          of the species group, whatever rank the name was published at,
+          so a subgenus, a subspecies or a variety is always written
+          here. A node of any other record that writes none sits at its
+          record's rank. `null`: the source prints no rank word for the
           taxon (a printed "Unranked" is the rank `Unranked`; a cladistic
           term it prints is `term`).
         oneOf:
@@ -891,6 +904,15 @@ $defs:
         items:
           $dynamicRef: "#tree"
       parents:
+        description: |
+          The combination a cited name is given in, from the nearest name
+          outward: the genus; a subgenus, then its genus; for a variety
+          its species, then the genus. An entry used as a subgenus writes
+          `rank: subgenus`, since an entry that writes no rank is read as
+          a genus or a species. The entries replace the names the tree
+          gives at their own ranks; a chain may stop below the genus, and
+          the genus is then the one this entry sits under in the tree.
+          Nothing is implied above the genus.
         type: array
         items:
           $dynamicRef: "#tree"

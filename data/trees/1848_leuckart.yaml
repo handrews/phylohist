@@ -10,10 +10,16 @@ taxonomies:
     - taxon: crinoidea
       rank: Order
   - taxon: actinozoa
+    rank: Class
     children:
-    - taxon: echinoidea-order
-    - taxon: asteroidea-order
+    - taxon: echinoidea
+      rank: Order
+    - taxon: asteroidea
+      rank: Order
   - taxon: scytodermata
+    rank: Class
     children:
-    - taxon: holothuria-order
-    - taxon: sipunculida-order
+    - taxon: holothuria
+      rank: Order
+    - taxon: sipunculida
+      rank: Order

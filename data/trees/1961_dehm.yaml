@@ -82,17 +82,17 @@ taxonomies:
     occurrences:
     - horizon: greywacke-slates
       locality: bornich
-  - taxon: rhenopyrgus-subgenus
+  - taxon: rhenopyrgus
+    rank: subgenus
     new: true
     citedAs: Rhenopyrgus nov. subgen.
     pages: 16
-    # typeTaxon:
-    #   taxon: coronaeformis_rievers_1961
-    #   parents:
-    #   - taxon: pyrgocystis
+    type:
+      taxon: coronaeformis_rievers_1961
+      parents:
+      - taxon: pyrgocystis
     children:
     - taxon: coronaeformis_rievers_1961
-      isType: true
       illustrations:
       - plate: 1
         figures:

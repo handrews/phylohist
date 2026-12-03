@@ -28,6 +28,34 @@ def test_classification_text_and_markdown(store):
   assert 'rendered' not in block
 
 
+def test_the_provisional_mark_stands_before_the_name_alone():
+  # The source doubts the placement of the genus. Its synonymy and its type
+  # are under the genus, and a type is never doubtfully of its genus, so
+  # their lines carry no mark.
+  block = {
+    'type': 'classification',
+    'cite': 'Bassler 1936',
+    'nodes': [
+      {'name': 'Edrioasteridae', 'rankWord': 'Family', 'depth': 0},
+      {
+        'name': 'Dinocystis',
+        'rankWord': 'Genus',
+        'depth': 1,
+        'flags': {'provisional': True},
+        'synonymy': [{'year': 1899, 'name': 'Dinocystites', 'stance': 'accepts'}],
+        'typeSpecies': {'word': 'Type species', 'label': 'Dinocystis barroisi'},
+      },
+    ],
+  }
+  assert render.render(block, 'text').splitlines() == [
+    'Bassler 1936',
+    '  Family Edrioasteridae',
+    '  ? Genus Dinocystis',
+    '      = 1899 Dinocystites',
+    '      Type species. Dinocystis barroisi',
+  ]
+
+
 def test_provisional_and_placeholder_marks(store):
   bassler = store.contents('1935_bassler', 'astrocystitidae', style='json')[0]
   # The marks come from the recorded acts, never from the printed heading.

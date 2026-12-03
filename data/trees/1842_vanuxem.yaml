@@ -5,7 +5,8 @@ taxonomies:
     authority info for possible species Pentacrinites hamptonii,
     Encrinites lævis, or E. triciclas; Echinus drydenensis was tentatively
     proposed but seems to have been a nomen nudum.
-  taxon: crinoidea-family
+  taxon: crinoidea
+  rank: Family
   children:
   - taxon: agelacrinites
     new: true

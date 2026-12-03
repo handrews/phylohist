@@ -598,10 +598,11 @@ class _NodeClaims:
       claim['sensu'] = data['sensu']
     if 'designation' in data:
       claim['designation'] = data['designation']
-    # A root has no placement claim to carry `rankAsPrinted`; its usage
-    # carries the rank the root writes, a word or the null that says the
-    # source prints none.
-    if node.axis == 'root' and 'rank' in data:
+    # Only a `children` node has a placement claim to carry
+    # `rankAsPrinted`; on any other (a root, an entry of a synonymy or of
+    # a `parents` chain, a `type`) the usage carries the rank the node
+    # writes, a word or the null that says the source prints none.
+    if node.axis != 'children' and 'rank' in data:
       claim['rankAsPrinted'] = data['rank']
     if node.axis == 'root':
       for name in _PLACEMENT_VALUES:
@@ -618,7 +619,8 @@ class _NodeClaims:
     always the node's own."""
     node, data = self.node, self.data
     claim = self._base('placement')
-    # The rank the node sits at (`Tree.rank`): the word it writes, else
+    # The rank the node sits at (`Tree.rank`): the word it writes, else the
+    # genus or species its record leaves implicit, else
     # its record's; `rankAsPrinted` marks one the node wrote.
     claim['rank'] = node.rank
     if 'rank' in data:

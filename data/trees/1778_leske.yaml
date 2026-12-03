@@ -31,16 +31,21 @@ taxonomies:
     - taxon: esculenta_linnaeus_1758
       children:
       - taxon: sulcis brevibus_leske_1778
+        rank: variety
         new: true
       - taxon: sulcis longis_leske_1778
+        rank: variety
         new: true
       - taxon: topasina_leske_1778
+        rank: variety
         new: true
       - taxon: decem radiata_leske_1778
+        rank: variety
         new: true
     - taxon: saxatilis_linnaeus_1758
       children:
       - taxon: basteri_leske_1778
+        rank: variety
         new: true
     - taxon: hemisphaerica_leske_1778
       new: true
@@ -48,6 +53,7 @@ taxonomies:
       new: true
       children:
       - taxon: minor_leske_1778_angulosa_leske_1778_cidaris
+        rank: variety
         new: true
     - taxon: excavatus_leske_1778
       new: true
@@ -73,10 +79,13 @@ taxonomies:
       new: true
       children:
       - taxon: viridi flava_leske_1778
+        rank: variety
         new: true
       - taxon: setosa_leske_1778
+        rank: variety
         new: true
       - taxon: nigra_leske_1778
+        rank: variety
         new: true
     - taxon: ovarius_leske_1778
       new: true
@@ -117,12 +126,16 @@ taxonomies:
       new: true
       children:
       - taxon: major_leske_1778
+        rank: variety
         new: true
       - taxon: minor_leske_1778_papillata_leske_1778
+        rank: variety
         new: true
       - taxon: spinis conoideis_leske_1778
+        rank: variety
         new: true
       - taxon: spinis claviculatis_leske_1778
+        rank: variety
         new: true
     - taxon: corollaris_leske_1778
       new: true
@@ -224,10 +237,13 @@ taxonomies:
       new: true
       children:
       - taxon: papillosa_leske_1778
+        rank: variety
         new: true
       - taxon: vudosa_leske_1778
+        rank: variety
         new: true
       - taxon: laevis_leske_1778
+        rank: variety
         new: true
     - openTaxon: echinocorys-sp_leske_1778
       notes: species dubia
@@ -238,6 +254,7 @@ taxonomies:
       new: true
       children:
       - taxon: petalis acutis_leske_1778
+        rank: variety
         new: true
     - taxon: altus_leske_1778
       new: true
@@ -282,6 +299,7 @@ taxonomies:
       new: true
       children:
       - taxon: minor_leske_1778_dentatus_leske_1778
+        rank: variety
         new: true
   - taxon: echinocyamus
     notes: |
@@ -327,10 +345,13 @@ taxonomies:
       new: true
       children:
       - taxon: anglicum_leske_1778
+        rank: variety
         new: true
       - taxon: sucis crispis_leske_1778
+        rank: variety
         new: true
       - taxon: norvagicum_leske_1778
+        rank: variety
         new: true
     - taxon: lacunosus_linnaeus_1758
       notes: possibly a distinct species to be credited to Leske?
@@ -354,12 +375,16 @@ taxonomies:
       new: true
       children:
       - taxon: maculosus_leske_1778
+        rank: variety
         new: true
       - taxon: unicolor_leske_1778
+        rank: variety
         new: true
       - taxon: ovatus_leske_1778_brissus_leske_1778
+        rank: variety
         new: true
       - taxon: late carinatus_leske_1778
+        rank: variety
         new: true
     - taxon: brissoides_leske_1778
       new: true

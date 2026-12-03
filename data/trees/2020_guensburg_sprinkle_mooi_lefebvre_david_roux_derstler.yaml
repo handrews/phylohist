@@ -3,10 +3,13 @@ prefixes:
   USNM: usnm
 taxonomies:
 - taxon: crinoidea
+  rank: Class
   children:
   - taxon: disparida
+    rank: Subclass
     children:
     - taxon: athenacrinidae
+      rank: Family
       new: true
       children:
       - taxon: athenacrinus

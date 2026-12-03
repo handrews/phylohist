@@ -1,34 +1,51 @@
 taxonomies:
 - taxon: blastozoa
+  rank: Subphylum
+  pages: 327
   children:
   - taxon: rhombifera_zittel_1879
     rank: Class
-    emended: true
-    authority:
-      source: 1968b_paul.c.r.c
+    emendedBy:
+    - source: 1968b_paul.c.r.c
+    pages: 327
     children:
     - taxon: dichoporita
-      emended: true
-      authority:
-        source: 1968b_paul.c.r.c
+      rank: Order
+      emendedBy:
+      - source: 1968b_paul.c.r.c
+      pages: 327
       children:
       - taxon: glyptocystitida
+        rank: Superfamily
+        pages: 327
         children:
         - taxon: cuniculocystidae
+          rank: Family
+          pages: 327
           provisional: true
           new: true
           children:
           - taxon: cuniculocystis
+            pages: 327
             new: true
+            type:
+              taxon: floweri_sprinkle_wahlman_1994
             children:
             - taxon: floweri_sprinkle_wahlman_1994
-              isType: true
+              pages: 327
               new: true
   - taxon: eocrinoidea
+    rank: Class
+    pages: 330
     children:
     - openTaxon: eocrinoidea-indeterminate-order_sprinkle_wahlman_1994
+      rank: Order
+      new: true
+      pages: 330
       children:
       - taxon: bockiidae
+        rank: Family
+        pages: 330
         children:
         - taxon: bockia_hecker_1940
           citedAs: Genus BOCKIA Hecker, 1938
@@ -54,22 +71,39 @@ taxonomies:
             provisional: true
             new: true
 - taxon: crinozoa
+  rank: Subphylum
+  pages: 332
   children:
   - taxon: crinoidea
+    rank: Class
+    pages: 331
     children:
     - taxon: inadunata
+      rank: Subclass
+      pages: 331
       children:
       - taxon: cladida
+        rank: Order
+        pages: 331
         children:
         - taxon: dendrocrinina
+          rank: Suborder
+          pages: 331
           children:
           - taxon: dendrocrinacea
+            rank: Superfamily
+            pages: 331
             children:
             - taxon: dendrocrinidae
+              rank: Family
+              pages: 331
               children:
               - taxon: elpasocrinus
+                pages: 331
                 new: true
+                type:
+                  taxon: radiatus_sprinkle_wahlman_1994
                 children:
                 - taxon: radiatus_sprinkle_wahlman_1994
-                  isType: true
+                  pages: 331
                   new: true

@@ -79,11 +79,13 @@ def test_resolve_folds_variation(store, query, expected):
 def test_resolve_ranks_and_kinds(store):
   genus = store.resolve_name('Rhenopyrgus', rank='genus')
   subgenus = store.resolve_name('Rhenopyrgus', rank='subgenus')
+  # One record, at the rank it was published at; it is found at that rank
+  # and at the rank later papers use it at.
   assert [c['key'] for c in genus] == ['rhenopyrgus']
-  assert [c['key'] for c in subgenus] == ['rhenopyrgus-subgenus']
+  assert [c['key'] for c in subgenus] == ['rhenopyrgus']
+  assert store.resolve_name('Rhenopyrgus', rank='Family') == []
   both = store.resolve_name('Rhenopyrgus')
-  assert both[0]['key'] == 'rhenopyrgus', 'the most cited primary record first'
-  assert both[0]['variants'] == ['rhenopyrgus-subgenus']
+  assert [(c['key'], c['rank'], c['variants']) for c in both] == [('rhenopyrgus', 'subgenus', [])]
   assert 'sourcesWithStatements' in both[0] and 'sources' not in both[0]
   spelling = next(c for c in store.resolve_name('Agelacrinidae') if c['key'] == 'agelacrinidae')
   assert spelling['kind'] == 'altSpellingOf' and spelling['of'] == 'agelacrinitidae'
@@ -125,9 +127,9 @@ def test_combinations_resolve(store):
     'Rhenopyrgus Coronaeformis',
   ):
     assert [c['key'] for c in store.resolve_name(query)] == ['coronaeformis_rievers_1961'], query
-  assert [c['key'] for c in store.resolve_name('Pyrgocystis (Rhenopyrgus)')] == [
-    'rhenopyrgus-subgenus'
-  ]
+  assert [c['key'] for c in store.resolve_name('Pyrgocystis (Rhenopyrgus)')] == ['rhenopyrgus']
+  # Only a genus some source places it in as a subgenus.
+  assert store.resolve_name('Cystaster (Rhenopyrgus)') == []
   assert store.resolve_name('Astrocystites coronaeformis') == []
 
 
@@ -138,7 +140,7 @@ def test_names_accepted_where_keys_are(store):
   )
   assert (
     store.descendants(['Pyrgocystis (Rhenopyrgus)'], style='json')['blockId']
-    == store.descendants(['rhenopyrgus-subgenus'], style='json')['blockId']
+    == store.descendants(['rhenopyrgus'], style='json')['blockId']
   )
   # A bare epithet two species share cannot name one record; a genus name
   # that is itself a key (case aside) is not ambiguous.
@@ -232,8 +234,14 @@ def test_history_order_and_measurement(store):
     == 'in Rhenopyrgidae / Rhenopyrginae since 1983 (5 papers), in Pyrgocystis 1961–1966 (2 papers)'
   )
   assert lines[4] == '1961  Dehm                  Pyrgocystis (Rhenopyrgus); named as new (p. 16)'
+  # The subgenus of 1961 and the genus of 1983 are one record, so the
+  # record alone has them both.
   alone = store.history('rhenopyrgus', include_related=False, style='json')
-  assert '1961_dehm' not in [e['source'] for e in alone['entries']]
+  assert [e['source'] for e in alone['entries']][:3] == [
+    '1961_dehm',
+    '1966_regnéll',
+    '1983_holloway_jell',
+  ]
 
 
 def test_contents_of_a_family_in_a_source(store):
@@ -574,7 +582,10 @@ def test_headings_name_the_combination_asked_for(store):
     store.heading('grayae_bather_1915', 'Rhenopyrgus grayae') == 'Rhenopyrgus grayae (Bather 1915)'
   )
   assert store.heading('grayae_bather_1915', 'grayae') == 'grayae Bather 1915'
-  assert store.heading('rhenopyrgus-subgenus') == 'Pyrgocystis (Rhenopyrgus) Dehm 1961'
+  # A name published as a subgenus and used as a genus since is headed as
+  # the genus; one no source uses as a genus keeps "Genus (Subgenus)".
+  assert store.heading('rhenopyrgus') == 'Rhenopyrgus Dehm 1961'
+  assert store.heading('hemicystites-subgenus') == 'Cincinnatidiscus (Hemicystites) Hall 1852'
   assert store.heading('edrioasteroidea-order-uncertain_holloway_jell_1983') == 'Order uncertain'
   assert store.original_combination('coronaeformis_rievers_1961') == 'Pyrgocystis coronaeformis'
   assert (
@@ -785,9 +796,138 @@ def test_recombined_species_are_separate_rows(store):
     store.gap()
 
 
+def test_a_name_published_as_a_subgenus_is_a_genus_where_a_source_uses_it_as_one(store):
+  # `rhenopyrgus` is one record at the rank of its protologue, a subgenus.
+  # Dehm 1961 and Regnéll 1966 write that rank on their nodes; from 1983 the
+  # nodes write none, and so sit at genus rank.
+  assert store.rank('rhenopyrgus') == 'subgenus'
+  assert store.ranks_used('rhenopyrgus') == {'genus', 'subgenus'}
+  ranks = {
+    c['source']: (c['rank'], c.get('rankAsPrinted', 'unwritten'))
+    for c in store.by_subject['rhenopyrgus']
+    if c['kind'] == 'placement' and c['tree'] == 'taxonomy'
+  }
+  assert ranks['1961_dehm'] == ('subgenus', 'subgenus')
+  assert ranks['1983_holloway_jell'] == ('genus', 'unwritten')
+  # The listing heads each node at its rank and combines the species with it.
+  assert store.contents('Dehm 1961', 'rhenopyrgus')[0]['rendered'].splitlines()[1:] == [
+    '  Subgenus Pyrgocystis (Rhenopyrgus) subgen. nov.',
+    '    Type species. Pyrgocystis (Rhenopyrgus) coronaeformis',
+    '    Pyrgocystis (Rhenopyrgus) coronaeformis',
+  ]
+  assert store.contents('1983_holloway_jell', 'rhenopyrgus')[0]['rendered'].splitlines()[1:] == [
+    '  Genus Rhenopyrgus',
+    '    Type species. Rhenopyrgus coronaeformis',
+    '    Rhenopyrgus coronaeformis',
+    '    Rhenopyrgus grayae',
+    '    Rhenopyrgus whitei sp. nov.',
+  ]
+  # A table has a row for each use of the name, at the rank of that use.
+  rows = store.placements(['rhenopyrgus'], style='json')['rows']
+  assert [(r['combination'], r['cells'][1][0]['value']) for r in rows] == [
+    ('Pyrgocystis (Rhenopyrgus)', 'subgenus'),
+    ('Rhenopyrgus', 'genus'),
+  ]
+  under_family = store.descendants(['rhenopyrgidae'], style='json')['rows']
+  assert ('Rhenopyrgus', 'genus') in [
+    (r['combination'], r['cells'][1][0]['value']) for r in under_family
+  ]
+  # A placement names its parent as that source uses it.
+  placed = store.statements('coronaeformis_rievers_1961', kind='placement')['rendered']
+  placed = [' '.join(line.split()) for line in placed.splitlines()]
+  under_subgenus = (
+    'Pyrgocystis (Rhenopyrgus) coronaeformis: places it under Pyrgocystis (Rhenopyrgus)'
+  )
+  assert f'1961 Dehm {under_subgenus}' in placed
+  assert '1983 Holloway & Jell Rhenopyrgus coronaeformis: places it under Rhenopyrgus' in placed
+  # With no node in view the name is the genus it has become; a name no
+  # source uses as a genus stays a subgenus.
+  assert store.printed_forms('rhenopyrgus')['rendered'].splitlines()[0] == 'Rhenopyrgus (genus)'
+  assert store.shown_rank('hemicystites-subgenus') == 'subgenus'
+  assert store.ancestors(['rhenopyrgus'])['rendered'].splitlines()[-1].endswith('› Rhenopyrgus')
+
+
+def test_a_cited_entry_keeps_the_rank_it_writes(store):
+  # Only a `children` node has a placement claim; the rank written on an
+  # entry of a `parents` chain or a synonymy rides on its usage, which is
+  # how the subgenus of an original combination is known for one.
+  written = {
+    (c['source'], c['axis']): c['rankAsPrinted']
+    for c in store.by_subject['rhenopyrgus']
+    if c['kind'] == 'usage' and 'rankAsPrinted' in c
+  }
+  assert written == {
+    ('2013_sumrall_heredia_rodríguez.c.m_mestre', 'parents'): 'subgenus',
+    ('2020_ewin_martin.m_isotalo_zamora', 'parents'): 'subgenus',
+  }
+  [claim] = [
+    c
+    for c in store.by_subject['rhenopyrgus']
+    if c['kind'] == 'usage' and c['source'].startswith('2020_') and c['axis'] == 'parents'
+  ]
+  assert store.node_rank(claim['source'], claim['path'], 'rhenopyrgus') == 'subgenus'
+  # A node of the record that writes nothing, anywhere, is a genus.
+  assert store.node_rank('1983_holloway_jell', 'no/such/path', 'rhenopyrgus') == 'genus'
+  assert store.unwritten_rank('rhenopyrgidae') == 'Family'
+
+
+def test_a_cited_combination_reads_each_parent_by_its_rank(store):
+  # A `parents` chain runs from the nearest name outward, so the genus is
+  # the entry at genus rank, wherever it stands in the list.
+  def synonymy(record, source):
+    [block] = store.synonymy(record, source=source)
+    return [' '.join(line.split()) for line in block['rendered'].splitlines()]
+
+  # subgenus, genus
+  assert synonymy('coronaeformis_rievers_1961', 'Ewin et al. 2020')[1] == (
+    'Pyrgocystis (Rhenopyrgus) coronaeformis'
+  )
+  [claim] = [
+    c
+    for c in store.by_subject['coronaeformis_rievers_1961']
+    if c['kind'] == 'acceptance' and c['source'].startswith('2020_')
+  ]
+  assert claim['parents'] == ['rhenopyrgus', 'pyrgocystis']
+  assert store.words.cited_chain(claim) == ('pyrgocystis', 'rhenopyrgus', None)
+  assert store.words.combination(claim['source'], claim['path'])['label'] == (
+    'Pyrgocystis (Rhenopyrgus) coronaeformis'
+  )
+  # species, genus: a variety in the species it was named in
+  [variety] = [
+    c
+    for c in store.by_subject['unicolor_leske_1778']
+    if c['kind'] == 'acceptance' and c['source'] == '1816b_lamarck'
+  ]
+  assert store.words.cited_chain(variety) == ('spatangus_leske_1778', None, 'brissus_leske_1778')
+  assert store.words.cited_chain_words(variety, 'variety') == ['Spatangus', 'brissus', 'var.']
+  assert store.words.display('unicolor_leske_1778', variety['source'], variety['path']) == (
+    'Spatangus brissus var. unicolor'
+  )
+  # genus, family: what stands above the genus is no part of the name
+  assert store.heading('neglecta_hecker_1940') == 'Bockia neglecta Hecker 1940'
+  # A chain replaces the tree's names at its own ranks only. One that
+  # stops below the genus is in the genus of the node the entry hangs off:
+  # here Ewin et al.'s Rhenopyrgus coronaeformis, in the genus Rhenopyrgus.
+  alone = {**claim, 'parents': ['rhenopyrgus']}
+  assert store.words.cited_chain(alone) == ('rhenopyrgus', 'rhenopyrgus', None)
+  assert store.words.cited_chain_words(alone) == ['Rhenopyrgus', '(Rhenopyrgus)']
+  # A species given alone, for a variety: the genus of Lamarck's node.
+  species_only = {**variety, 'parents': ['brissus_leske_1778']}
+  assert store.words.cited_chain(species_only) == (
+    'spatangus_leske_1778',
+    None,
+    'brissus_leske_1778',
+  )
+  # A chain with nothing of the genus or species group names no genus.
+  assert store.words.cited_chain({**claim, 'parents': ['rhenopyrgidae']}) == (None, None, None)
+
+
 def test_history_shows_the_name_as_used(store):
-  block = store.history('rhenopyrgus-subgenus', include_related=False, style='json')
-  assert all(e['line'].startswith('Pyrgocystis (Rhenopyrgus)') for e in block['entries'])
+  block = store.history('rhenopyrgus', include_related=False, style='json')
+  as_used = {e['source']: e['line'] for e in block['entries']}
+  assert as_used['1961_dehm'].startswith('Pyrgocystis (Rhenopyrgus);')
+  assert as_used['1966_regnéll'].startswith('Pyrgocystis (Rhenopyrgus),')
+  assert as_used['1983_holloway_jell'].startswith('Rhenopyrgus, in Rhenopyrgidae')
   grayae = store.history('grayae_bather_1915', style='json')
   assert grayae['title'] == 'Pyrgocystis grayae Bather 1915'
   assert (
@@ -849,14 +989,14 @@ def test_printed_forms_fall_back_to_the_heading(store):
     '(the heading as entered; no verbatim form is recorded)'
     in store.printed_forms('rhenopyrginae', source='Guensburg & Sprinkle 1994')['rendered']
   )
-  verbatim = store.printed_forms('rhenopyrgus-subgenus', source='Dehm 1961', style='json')
+  verbatim = store.printed_forms('rhenopyrgus', source='Dehm 1961', style='json')
   assert all(e.get('kind') != 'heading' for e in verbatim['entries'])
 
 
 def test_type_species_marks_the_editor(store):
   listing = store.contents('1962_fay', 'astrocystites')[0]
   assert '  Type species. Astrocystites ottawaensis (editor)' in listing['rendered']
-  fixed = store.contents('Dehm 1961', 'rhenopyrgus-subgenus')[0]
+  fixed = store.contents('Dehm 1961', 'rhenopyrgus')[0]
   assert 'Type species. ' in fixed['rendered'] and '(editor)' not in fixed['rendered']
 
 
@@ -1247,9 +1387,9 @@ def test_absence_words_and_not_figured_in_statements(store):
   every = store.statements('neglecta_hecker_1940', kind='absence')
   assert every['type'] == 'list'
   assert [line.rsplit('  ', 1)[-1] for line in _rendered_lines(every)[1:]] == [
-    'Bockia neglecta: no specimens cited (p. 127)',
-    'Bockia neglecta: no locality or range given (p. 127)',
-    'Bockia neglecta: not figured (p. 127)',
+    'no specimens cited (p. 127)',
+    'no locality or range given (p. 127)',
+    'not figured (p. 127)',
   ]
   for kind, words in (
     ('occurrences', 'no locality or range given'),
@@ -2246,8 +2386,10 @@ def test_printed_forms_list_the_spelling_variants(store):
   }
   assert from_variant == spellings
   assert '"Agelacrinus" Bassler 1935' in store.printed_forms('agelacrinites')['rendered']
-  # A rank variant is the same spelling, so it adds no form.
-  assert store.printed_forms('rhenopyrgus', style='json')['entries'] == []
+  # A rank variant is the same spelling, so it adds no form: the suborder
+  # has a printed heading, the class of the same name none.
+  assert store.printed_forms('edrioblastoidina', style='json')['entries']
+  assert store.printed_forms('edrioblastoidea', style='json')['entries'] == []
 
 
 def test_printed_attribution_joins_the_author_names(store):

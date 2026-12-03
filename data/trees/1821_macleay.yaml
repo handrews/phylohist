@@ -1,59 +1,96 @@
 taxonomies:
 - taxon: animalia
+  rank: Kingdom
   children:
   - taxon: acrita
+    rank: null
     new: true
     children:
     - taxon: agastria
+      rank: Class
       new: true
-      synonyms:
-      - taxon: infusoria-class
+      or:
+      - taxon: infusoria
+        rank: Class
     - taxon: intestina
       rank: Class
-    - taxon: natantes-class
-    - taxon: vaginati-class
-    - taxon: rudes-class
+    - taxon: natantes
+      rank: Class
+    - taxon: vaginati
+      rank: Class
+    - taxon: rudes
+      rank: Class
       new: true
   - taxon: zoanthida
+    rank: null
     provisional: true
     new: true
-  - taxon: radiata-phylum
+  - taxon: radiata
+    rank: null
     children:
     - taxon: echinida
+      rank: Class
     - taxon: stellerida
+      rank: Class
     - taxon: medusida
-      new: true
+      rank: Class
     - taxon: acalephida
-    - taxon: fistulida-class
+      rank: Class
+    - taxon: fistulida
+      rank: Class
   - taxon: cirripeda
+    authority:
+      auth: [Leach]
+      year: 1817
+    rank: null
     new: true
   - taxon: annulosa
+    rank: null
     new: true
     children:
     - taxon: ametabola
+      rank: Class
       new: true
     - taxon: crustacea
+      rank: Class
     - taxon: arachnida
+      rank: Class
     - taxon: haustellata
+      rank: Class
       new: true
     - taxon: mandibulata
+      rank: Class
       new: true
-  - taxon: annelida-class
+  - taxon: annelida
+    rank: null
   - taxon: vertebrata
+    rank: null
     children:
     - taxon: reptilia
+      rank: Class
     - taxon: aves
+      rank: Class
     - taxon: mammalia
+      rank: Class
     - taxon: pisces
+      rank: Class
     - taxon: amphibia
-  - taxon: cephalopoda-class
+      rank: Class
+  - taxon: cephalopoda
+    rank: null
   - taxon: mollusca
-    rank: Order
+    rank: null
     children:
-    - taxon: acephala-class
-    - taxon: brachiopoda-class
+    - taxon: acephala
+      rank: Class
+    - taxon: brachiopoda
+      rank: Class
       provisional: true
-    - taxon: pteropoda-class
+    - taxon: pteropoda
+      rank: Class
     - openTaxon: mollusca-unknown-class-1_macleay_1821
+      rank: Class
     - openTaxon: mollusca-unknown-class-2_macleay_1821
+      rank: Class
   - taxon: tunicata
+    rank: null

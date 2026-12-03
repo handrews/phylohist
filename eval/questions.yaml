@@ -541,12 +541,12 @@
   question: How did Dehm (1961) style the new subgenus name Rhenopyrgus, and how do Sumrall et al. (2013)
     cite the type species using that name?
   scope:
-    taxon: rhenopyrgus-subgenus
+    taxon: rhenopyrgus
     source: 1961_dehm
   expected:
     blocks:
     - tool: printed_forms
-      parameters: {record: rhenopyrgus-subgenus, source: 1961_dehm}
+      parameters: {record: rhenopyrgus, source: 1961_dehm}
     - tool: printed_forms
       parameters: {record: coronaeformis_rievers_1961, source: 2013_sumrall_heredia_rodríguez.c.m_mestre}
     shows:

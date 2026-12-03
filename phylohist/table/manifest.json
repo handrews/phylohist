@@ -1374,7 +1374,7 @@
   },
   "1773_müller.o.f": {
    "acts": {
-    "new": 11
+    "new": 12
    },
    "audit": {
     "state": "unaudited"
@@ -1390,7 +1390,7 @@
     "year": 1773
    },
    "claims": {
-    "act": 11,
+    "act": 12,
     "placement": 16,
     "usage": 17
    },
@@ -1405,7 +1405,7 @@
     "types": null
    },
    "derived": {
-    "newTaxa": 11,
+    "newTaxa": 12,
     "skeleton": 33
    },
    "derivedCoverage": {
@@ -1610,6 +1610,7 @@
    "claims": {
     "acceptance": 2,
     "act": 49,
+    "editorial": 1,
     "placement": 145,
     "section": 3,
     "usage": 149
@@ -1625,7 +1626,7 @@
     "types": null
    },
    "derived": {
-    "newTaxa": 49,
+    "newTaxa": 48,
     "skeleton": 294,
     "synonymy": 2
    },
@@ -2026,7 +2027,7 @@
   },
   "1789a_bruguière": {
    "acts": {
-    "new": 11
+    "new": 10
    },
    "audit": {
     "state": "unaudited"
@@ -2043,7 +2044,7 @@
    },
    "claims": {
     "acceptance": 1,
-    "act": 11,
+    "act": 10,
     "placement": 119,
     "usage": 121
    },
@@ -2058,7 +2059,7 @@
     "types": null
    },
    "derived": {
-    "newTaxa": 11,
+    "newTaxa": 10,
     "skeleton": 240,
     "synonymy": 1
    },
@@ -2450,6 +2451,7 @@
    },
    "claims": {
     "act": 11,
+    "editorial": 1,
     "placement": 93,
     "usage": 94
    },
@@ -2464,7 +2466,7 @@
     "types": null
    },
    "derived": {
-    "newTaxa": 11,
+    "newTaxa": 10,
     "skeleton": 187
    },
    "derivedCoverage": {
@@ -2481,7 +2483,7 @@
   },
   "1801_lamarck": {
    "acts": {
-    "new": 47
+    "new": 46
    },
    "audit": {
     "state": "unaudited"
@@ -2496,7 +2498,7 @@
    },
    "claims": {
     "acceptance": 4,
-    "act": 47,
+    "act": 46,
     "placement": 108,
     "usage": 116
    },
@@ -2511,7 +2513,7 @@
     "types": null
    },
    "derived": {
-    "newTaxa": 47,
+    "newTaxa": 46,
     "skeleton": 224,
     "synonymy": 4
    },
@@ -2927,7 +2929,7 @@
   },
   "1817b_cuvier": {
    "acts": {
-    "new": 4
+    "new": 3
    },
    "audit": {
     "state": "unaudited"
@@ -2942,7 +2944,7 @@
     "year": 1817
    },
    "claims": {
-    "act": 4,
+    "act": 3,
     "placement": 15,
     "usage": 16
    },
@@ -2957,7 +2959,7 @@
     "types": null
    },
    "derived": {
-    "newTaxa": 4,
+    "newTaxa": 3,
     "skeleton": 31
    },
    "derivedCoverage": {
@@ -3310,7 +3312,7 @@
   },
   "1821_macleay": {
    "acts": {
-    "new": 10
+    "new": 9
    },
    "audit": {
     "state": "unaudited"
@@ -3326,9 +3328,8 @@
     "year": 1821
    },
    "claims": {
-    "acceptance": 1,
-    "act": 10,
-    "placement": 35,
+    "act": 9,
+    "placement": 36,
     "usage": 37
    },
    "coverage": {
@@ -3342,9 +3343,8 @@
     "types": null
    },
    "derived": {
-    "newTaxa": 10,
-    "skeleton": 72,
-    "synonymy": 1
+    "newTaxa": 9,
+    "skeleton": 73
    },
    "derivedCoverage": {
     "illustrations": null,
@@ -4074,8 +4074,8 @@
   },
   "1828_hisinger": {
    "acts": {
-    "new": 1,
-    "placeholder": 1
+    "new": 2,
+    "substituted": 1
    },
    "audit": {
     "state": "unaudited"
@@ -4090,12 +4090,13 @@
     "year": 1828
    },
    "claims": {
+    "absence": 3,
     "acceptance": 7,
-    "act": 2,
-    "editorial": 1,
+    "act": 3,
+    "editorial": 2,
     "material": 2,
-    "placement": 16,
-    "usage": 27
+    "placement": 12,
+    "usage": 24
    },
    "coverage": {
     "illustrations": null,
@@ -4103,21 +4104,21 @@
     "newTaxa": null,
     "occurrences": null,
     "phylogeny": null,
-    "skeleton": null,
+    "skeleton": "partly",
     "synonymy": null,
     "types": null
    },
    "derived": {
     "illustrations": 2,
     "newTaxa": 2,
-    "skeleton": 43,
+    "skeleton": 34,
     "synonymy": 7
    },
    "derivedCoverage": {
     "illustrations": null,
     "material": null,
     "occurrences": null,
-    "skeleton": null,
+    "skeleton": "partly",
     "synonymy": null,
     "types": null
    },
@@ -4428,11 +4429,12 @@
     "year": 1837
    },
    "claims": {
-    "acceptance": 6,
+    "acceptance": 7,
     "act": 2,
+    "editorial": 1,
     "material": 3,
     "placement": 20,
-    "usage": 28
+    "usage": 29
    },
    "coverage": {
     "illustrations": null,
@@ -4447,8 +4449,8 @@
    "derived": {
     "illustrations": 3,
     "newTaxa": 2,
-    "skeleton": 48,
-    "synonymy": 6
+    "skeleton": 49,
+    "synonymy": 7
    },
    "derivedCoverage": {
     "illustrations": null,
@@ -5677,10 +5679,11 @@
     "year": 1848
    },
    "claims": {
-    "acceptance": 17,
+    "acceptance": 16,
     "act": 17,
+    "editorial": 1,
     "placement": 34,
-    "usage": 62
+    "usage": 61
    },
    "coverage": {
     "illustrations": "none",
@@ -5694,8 +5697,8 @@
    },
    "derived": {
     "newTaxa": 16,
-    "skeleton": 96,
-    "synonymy": 17
+    "skeleton": 95,
+    "synonymy": 16
    },
    "derivedCoverage": {
     "illustrations": null,
@@ -9049,7 +9052,9 @@
   },
   "1935_bassler": {
    "acts": {
+    "combNov": 1,
     "corrected": 2,
+    "moved": 1,
     "new": 10,
     "type": 22
    },
@@ -9060,7 +9065,6 @@
      "newTaxa": "partly",
      "occurrences": "none",
      "phylogeny": "na",
-     "skeleton": "all",
      "synonymy": "partly",
      "types": "all"
     },
@@ -9078,11 +9082,13 @@
     "year": 1935
    },
    "claims": {
+    "absence": 5,
     "acceptance": 59,
-    "act": 34,
+    "act": 36,
     "editorial": 1,
     "placement": 98,
-    "usage": 203
+    "rejection": 1,
+    "usage": 204
    },
    "coverage": {
     "illustrations": "none",
@@ -9096,7 +9102,7 @@
    },
    "derived": {
     "newTaxa": 10,
-    "skeleton": 301,
+    "skeleton": 303,
     "synonymy": 59,
     "types": 22
    },
@@ -9104,7 +9110,7 @@
     "illustrations": null,
     "material": null,
     "occurrences": null,
-    "skeleton": null,
+    "skeleton": "all",
     "synonymy": null,
     "types": null
    },
@@ -9114,8 +9120,11 @@
   },
   "1936_bassler": {
    "acts": {
+    "combNov": 1,
+    "moved": 1,
     "new": 28,
-    "type": 7
+    "restricted": 1,
+    "type": 21
    },
    "audit": {
     "coverage": {
@@ -9124,7 +9133,6 @@
      "newTaxa": "partly",
      "occurrences": "none",
      "phylogeny": "na",
-     "skeleton": "all",
      "synonymy": "partly",
      "types": "all"
     },
@@ -9142,12 +9150,14 @@
     "year": 1936
    },
    "claims": {
-    "acceptance": 2,
-    "act": 35,
-    "editorial": 1,
+    "absence": 11,
+    "acceptance": 22,
+    "act": 52,
+    "editorial": 5,
     "material": 4,
-    "placement": 84,
-    "usage": 92
+    "placement": 99,
+    "rejection": 1,
+    "usage": 155
    },
    "coverage": {
     "illustrations": "none",
@@ -9162,15 +9172,15 @@
    "derived": {
     "material": 4,
     "newTaxa": 28,
-    "skeleton": 176,
-    "synonymy": 2,
-    "types": 7
+    "skeleton": 252,
+    "synonymy": 22,
+    "types": 21
    },
    "derivedCoverage": {
     "illustrations": null,
     "material": null,
     "occurrences": null,
-    "skeleton": null,
+    "skeleton": "all",
     "synonymy": null,
     "types": null
    },
@@ -9512,7 +9522,7 @@
     "act": 3,
     "material": 11,
     "placement": 11,
-    "usage": 14
+    "usage": 16
    },
    "coverage": {
     "illustrations": "partly",
@@ -9528,7 +9538,7 @@
     "illustrations": 1,
     "newTaxa": 1,
     "occurrences": 10,
-    "skeleton": 25,
+    "skeleton": 27,
     "synonymy": 1,
     "types": 2
    },
@@ -14222,6 +14232,7 @@
    "acts": {
     "emended": 2,
     "new": 6,
+    "placeholder": 1,
     "type": 3
    },
    "audit": {
@@ -14243,10 +14254,10 @@
     "year": 1994
    },
    "claims": {
-    "act": 11,
+    "act": 12,
     "editorial": 1,
     "placement": 20,
-    "usage": 22
+    "usage": 24
    },
    "coverage": {
     "illustrations": null,
@@ -14259,8 +14270,8 @@
     "types": null
    },
    "derived": {
-    "newTaxa": 6,
-    "skeleton": 42,
+    "newTaxa": 7,
+    "skeleton": 44,
     "types": 3
    },
    "derivedCoverage": {
@@ -15392,6 +15403,7 @@
   },
   "2003_guensburg_sprinkle": {
    "acts": {
+    "emended": 1,
     "new": 16,
     "placeholder": 2,
     "type": 6
@@ -15410,7 +15422,7 @@
     "year": 2003
    },
    "claims": {
-    "act": 24,
+    "act": 25,
     "placement": 54,
     "usage": 44
    },
@@ -16432,8 +16444,9 @@
   },
   "2009_guensburg_sprinkle": {
    "acts": {
-    "emended": 1,
+    "emended": 2,
     "new": 3,
+    "placeholder": 1,
     "type": 2
    },
    "audit": {
@@ -16455,7 +16468,7 @@
     "year": 2009
    },
    "claims": {
-    "act": 6,
+    "act": 8,
     "material": 10,
     "placement": 15,
     "usage": 16
@@ -16472,7 +16485,7 @@
    },
    "derived": {
     "illustrations": 10,
-    "newTaxa": 3,
+    "newTaxa": 4,
     "phylogeny": 10,
     "skeleton": 21,
     "types": 2
@@ -19874,7 +19887,7 @@
   "accipitres": [
    "1758_linnaeus"
   ],
-  "acephala-class": [
+  "acephala": [
    "1821_macleay"
   ],
   "acrita": [
@@ -19949,7 +19962,7 @@
   "acutus_lamarck_1816": [
    "1816b_lamarck"
   ],
-  "acéphales-class": [
+  "acéphales": [
    "1817b_cuvier"
   ],
   "adami_gehling_1987": [
@@ -20030,9 +20043,6 @@
    "1848b_forbes",
    "1935_bassler"
   ],
-  "agelacrinites-subgenus": [
-   "1936_bassler"
-  ],
   "agelacrinitidae": [
    "1935_bassler",
    "1936_bassler",
@@ -20074,21 +20084,9 @@
   ],
   "agelacrinus": [
    "1935_bassler",
+   "1936_bassler",
    "1976_bell.b.m",
    "1983_holloway_jell"
-  ],
-  "agelacrinus-subgenus_carneyella": [
-   "1936_bassler"
-  ],
-  "agelacrinus-subgenus_discocystis": [
-   "1935_bassler",
-   "1936_bassler"
-  ],
-  "agelacrinus-subgenus_isorophus": [
-   "1936_bassler"
-  ],
-  "agelacrinus-subgenus_streptaster": [
-   "1936_bassler"
   ],
   "agelacystis": [
    "1935_bassler"
@@ -20113,7 +20111,7 @@
    "2000_sumrall_garbisch_pope.j.p",
    "2010_müller.p_hahn"
   ],
-  "alanisicystis-subgenus": [
+  "alanisicystis": [
    "1990_ubaghs_vizcaïno"
   ],
   "alba_forsskål_1775": [
@@ -20141,6 +20139,7 @@
   ],
   "alleganius_clarke_1901": [
    "1935_bassler",
+   "1936_bassler",
    "1966_regnéll",
    "1976_bell.b.m"
   ],
@@ -20359,7 +20358,7 @@
   "anitae_guensburg_sprinkle_1994": [
    "1994_guensburg_sprinkle"
   ],
-  "annelida-class": [
+  "annelida": [
    "1821_macleay"
   ],
   "annulifera_lamarck_1816": [
@@ -20585,10 +20584,8 @@
    "2010_liu.q_hu.s.x_zhang.z_cuevas-castell_gong.y.m_tao.j.l"
   ],
   "articulata": [
+   "1821_miller.j.s",
    "1973_sprinkle"
-  ],
-  "articulata-division": [
-   "1821_miller.j.s"
   ],
   "articulés": [
    "1817b_cuvier"
@@ -20670,9 +20667,12 @@
    "1801_lamarck",
    "1816a_lamarck"
   ],
-  "asteriadae-family": [
+  "asteriadae": [
    "1825b_sowerby.g.b",
-   "1852_hall"
+   "1852_hall",
+   "1857_billings",
+   "1858_salter_billings",
+   "1858b_billings"
   ],
   "asteriadae-gen-sp_sowerby.g.b_1825": [
    "1825b_sowerby.g.b",
@@ -20683,11 +20683,6 @@
    "1825b_sowerby.g.b",
    "1845_buch",
    "1848b_forbes"
-  ],
-  "asteriadae-order": [
-   "1857_billings",
-   "1858_salter_billings",
-   "1858b_billings"
   ],
   "asterias": [
    "1758_linnaeus",
@@ -20705,10 +20700,6 @@
    "1837_hisinger",
    "1847_hall"
   ],
-  "asterias-family": [
-   "1817d_cuvier",
-   "1828_hisinger"
-  ],
   "asterias-sp_hall_1847": [
    "1847_hall"
   ],
@@ -20719,14 +20710,12 @@
    "1840_eichwald"
   ],
   "asteroidea": [
+   "1848_leuckart",
    "1900_bather",
    "1965_fell",
    "1968a_ubaghs",
    "1975_kolata",
    "1980_sprinkle"
-  ],
-  "asteroidea-order": [
-   "1848_leuckart"
   ],
   "asteroids": [
    "1990_smith.a.b_jell"
@@ -20924,6 +20913,7 @@
   ],
   "barroisi_bather_1898": [
    "1935_bassler",
+   "1936_bassler",
    "1966_regnéll"
   ],
   "barroubiocystidae": [
@@ -20960,7 +20950,8 @@
    "2020_zamora_sprinkle_sumrall"
   ],
   "beecheri_clarke_1901": [
-   "1935_bassler"
+   "1935_bassler",
+   "1936_bassler"
   ],
   "belemnocystitidae": [
    "1975_kolata"
@@ -21052,6 +21043,7 @@
    "1857_billings",
    "1858b_billings",
    "1935_bassler",
+   "1936_bassler",
    "1966_regnéll",
    "1975_kolata",
    "1976_bell.b.m"
@@ -21089,7 +21081,8 @@
   "bistomiacystis": [
    "1982_sprinkle_parsley"
   ],
-  "blairi_miller_1894": [
+  "blairi_miller.s.a_1894": [
+   "1936_bassler",
    "2010_müller.p_hahn"
   ],
   "blastocystidae": [
@@ -21101,6 +21094,8 @@
    "1973_sprinkle"
   ],
   "blastoidea": [
+   "1825a_say",
+   "1825b_sowerby.g.b",
    "1900_bather",
    "1935_bassler",
    "1936_bassler",
@@ -21109,10 +21104,6 @@
    "1973_sprinkle",
    "1980_sprinkle",
    "1983_jell"
-  ],
-  "blastoidea-family": [
-   "1825a_say",
-   "1825b_sowerby.g.b"
   ],
   "blastoidocrinus": [
    "1968b_fay",
@@ -21264,12 +21255,10 @@
    "1801_lamarck"
   ],
   "brachiopoda": [
+   "1821_macleay",
    "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
   ],
-  "brachiopoda-class": [
-   "1821_macleay"
-  ],
-  "brachiopodes-class": [
+  "brachiopodes": [
    "1817b_cuvier"
   ],
   "bradypus": [
@@ -21350,7 +21339,8 @@
    "1789a_bruguière"
   ],
   "buttsi_clarke_1901": [
-   "1935_bassler"
+   "1935_bassler",
+   "1936_bassler"
   ],
   "caelatus_hall_1843": [
    "1843_hall",
@@ -21716,7 +21706,7 @@
    "1767_linnaeus",
    "1801_lamarck"
   ],
-  "cellulana-order": [
+  "cellulana": [
    "1776_müller.o.f"
   ],
   "cellularia": [
@@ -21729,7 +21719,7 @@
   "centronia": [
    "1766b_pallas"
   ],
-  "cephalopoda-class": [
+  "cephalopoda": [
    "1821_macleay"
   ],
   "cephus_linnaeus_1758": [
@@ -21886,6 +21876,7 @@
   ],
   "cincinnatiensis_roemer_1851": [
    "1935_bassler",
+   "1936_bassler",
    "1966_regnéll",
    "1976_bell.b.m",
    "1983_holloway_jell"
@@ -22152,6 +22143,7 @@
    "1801_lamarck"
   ],
   "corallum_jaekel_1918": [
+   "1936_bassler",
    "1975_bell.b.m"
   ],
   "cordata_lamarck_1816": [
@@ -22266,9 +22258,19 @@
    "1816b_lamarck"
   ],
   "crinoidea": [
+   "1821_miller.j.s",
+   "1825a_say",
+   "1825b_sowerby.g.b",
+   "1837_hisinger",
+   "1839_murchison",
+   "1840a_buch",
+   "1840b_buch",
+   "1842_conrad.t.a",
+   "1842_vanuxem",
+   "1842_volborth",
+   "1843_hall",
    "1847_hall",
    "1848_leuckart",
-   "1848b_forbes",
    "1852_hall",
    "1857_billings",
    "1900_bather",
@@ -22284,19 +22286,6 @@
    "2009_guensburg_sprinkle",
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler",
    "2022_zamora_rahman_sumrall_gibson_thompson"
-  ],
-  "crinoidea-family": [
-   "1821_miller.j.s",
-   "1825a_say",
-   "1825b_sowerby.g.b",
-   "1837_hisinger",
-   "1839_murchison",
-   "1840a_buch",
-   "1840b_buch",
-   "1842_conrad.t.a",
-   "1842_vanuxem",
-   "1842_volborth",
-   "1843_hall"
   ],
   "crinoidea-genus-a_guensburg_sprinkle_2003": [
    "2003_guensburg_sprinkle"
@@ -22316,6 +22305,9 @@
   ],
   "crinoiden": [
    "1854_müller.j.p"
+  ],
+  "crinoider": [
+   "1828_hisinger"
   ],
   "crinozoa": [
    "1965_fell",
@@ -22351,11 +22343,9 @@
   "crustacea": [
    "1821_macleay"
   ],
-  "crustacés-class": [
+  "crustacés": [
+   "1801_lamarck",
    "1817b_cuvier"
-  ],
-  "crustacés-order": [
-   "1801_lamarck"
   ],
   "crux andraae_lamarck_1816": [
    "1816b_lamarck"
@@ -22546,6 +22536,7 @@
   ],
   "cyathotheca": [
    "1935_bassler",
+   "1936_bassler",
    "1966_regnéll",
    "1975_bell.b.m",
    "1980_bell.b.m",
@@ -22672,10 +22663,6 @@
    "1994_guensburg_sprinkle",
    "2011_sumrall_zamora"
   ],
-  "cystaster-subgenus": [
-   "1935_bassler",
-   "1936_bassler"
-  ],
   "cystasteroidea": [
    "1900_bather",
    "1935_bassler"
@@ -22725,7 +22712,7 @@
   "cystostellaroidea": [
    "1935_bassler"
   ],
-  "céphalopodes-class": [
+  "céphalopodes": [
    "1817b_cuvier"
   ],
   "cératophytes": [
@@ -22952,7 +22939,7 @@
   "diktyotos_guensburg_1988": [
    "1988_guensburg"
   ],
-  "dimerocrinites-subgenus": [
+  "dimerocrinites": [
    "1839_murchison"
   ],
   "dinocystis": [
@@ -23129,19 +23116,17 @@
   ],
   "echinida": [
    "1821_macleay",
+   "1825b_sowerby.g.b",
    "1825i_gray.j.e"
-  ],
-  "echinida-family": [
-   "1825b_sowerby.g.b"
   ],
   "echinidae": [
    "1825i_gray.j.e"
   ],
-  "echinidea-family": [
+  "echinidea": [
    "1825a_say"
   ],
-  "echinides": [
-   "1825i_gray.j.e"
+  "echiniter": [
+   "1828_hisinger"
   ],
   "echinites": [
    "1778_leske",
@@ -23284,7 +23269,6 @@
    "2019_topper.t.p_guo.j.f_clausen.s_skovsted.c.b_zhang.z.f"
   ],
   "echinodermata-unnamed-family_hisinger_1828": [
-   "1828_hisinger",
    "1837_hisinger"
   ],
   "echinodermen": [
@@ -23294,12 +23278,12 @@
    "1778_leske",
    "1816b_lamarck",
    "1825i_gray.j.e",
-   "1935_bassler",
    "1976_bell.b.m",
    "1996_sumrall"
   ],
-  "echinodiscus_worthen_miller_1883": [
-   "1935_bassler"
+  "echinodiscus_worthen_miller.s.a_1883": [
+   "1935_bassler",
+   "1936_bassler"
   ],
   "echinoencrininae": [
    "1900_bather"
@@ -23320,18 +23304,14 @@
    "1854_müller.j.p"
   ],
   "echinoidea": [
+   "1837_hisinger",
+   "1848_leuckart",
    "1900_bather",
    "1900_clarke.j.m",
    "1965_fell",
    "1968a_ubaghs",
    "1975_kolata",
    "1980_sprinkle"
-  ],
-  "echinoidea-family": [
-   "1837_hisinger"
-  ],
-  "echinoidea-order": [
-   "1848_leuckart"
   ],
   "echinolampas": [
    "1825i_gray.j.e"
@@ -23406,9 +23386,6 @@
   "echinosphaerites-sp_paul.c.r.c_1997": [
    "1997_paul.c.r.c"
   ],
-  "echinosphaerites-subgenus": [
-   "1997_paul.c.r.c"
-  ],
   "echinosphaeritidae": [
    "1997_paul.c.r.c"
   ],
@@ -23457,10 +23434,6 @@
    "1840a_buch",
    "1845_buch",
    "1848b_forbes"
-  ],
-  "echinus-family": [
-   "1817d_cuvier",
-   "1828_hisinger"
   ],
   "echinus-sp_hisinger_1802": [
    "1802_hisinger",
@@ -23783,6 +23756,9 @@
    "1776_müller.o.f",
    "1789a_bruguière"
   ],
+  "encriniter": [
+   "1828_hisinger"
+  ],
   "encrinites": [
    "1821_miller.j.s",
    "1825a_say"
@@ -23791,8 +23767,7 @@
    "1766b_pallas",
    "1801_lamarck",
    "1816a_lamarck",
-   "1817d_cuvier",
-   "1828_hisinger"
+   "1817d_cuvier"
   ],
   "encrinus_linnaeus_1758": [
    "1758_linnaeus"
@@ -24228,7 +24203,7 @@
   "fistularia_forsskål_1775": [
    "1816b_lamarck"
   ],
-  "fistulida-class": [
+  "fistulida": [
    "1821_macleay",
    "1825i_gray.j.e"
   ],
@@ -24374,7 +24349,7 @@
   "gasterocomacea": [
    "1975_kolata"
   ],
-  "gastéropodes-class": [
+  "gastéropodes": [
    "1817b_cuvier"
   ],
   "gebhardi_conrad.t.a_1840": [
@@ -24658,7 +24633,7 @@
   "gogiida-sp-2_sumrall_sprinkle_guensburg_1997": [
    "1997_sumrall_sprinkle_guensburg"
   ],
-  "gogiida-subclass": [
+  "gogiida_parsley_2021": [
    "2021_parsley"
   ],
   "gomphocystidae": [
@@ -24747,6 +24722,7 @@
   ],
   "grandis_bassler_1935": [
    "1935_bassler",
+   "1936_bassler",
    "1966_regnéll",
    "1976_bell.b.m"
   ],
@@ -24901,6 +24877,7 @@
    "1842_vanuxem",
    "1848b_forbes",
    "1935_bassler",
+   "1936_bassler",
    "1966_regnéll",
    "1976_bell.b.m",
    "2000_sumrall_garbisch_pope.j.p",
@@ -24913,10 +24890,12 @@
    "1935_bassler"
   ],
   "haplocystis": [
-   "1935_bassler"
+   "1935_bassler",
+   "1936_bassler"
   ],
   "haplocystites": [
-   "1935_bassler"
+   "1935_bassler",
+   "1936_bassler"
   ],
   "haplosphaeronis": [
    "1997_paul.c.r.c"
@@ -25010,7 +24989,7 @@
    "1774b_müller.o.f",
    "1776_müller.o.f"
   ],
-  "helminthica-order": [
+  "helminthica": [
    "1773_müller.o.f",
    "1774a_müller.o.f",
    "1774b_müller.o.f",
@@ -25061,10 +25040,6 @@
   ],
   "hemicystites-questionable_bell.b.m_1976": [
    "1976_bell.b.m"
-  ],
-  "hemicystites-subgenus": [
-   "1935_bassler",
-   "1936_bassler"
   ],
   "hemicystitidae": [
    "1936_bassler",
@@ -25202,9 +25177,6 @@
    "1801_lamarck",
    "1816b_lamarck",
    "1817d_cuvier",
-   "1828_hisinger"
-  ],
-  "holothuria-order": [
    "1848_leuckart"
   ],
   "holothuria_linnaeus_1758": [
@@ -25438,6 +25410,7 @@
    "1778_leske"
   ],
   "incondita_raymond_1915": [
+   "1936_bassler",
    "1976_bell.b.m"
   ],
   "inconditus_raymond_1915": [
@@ -25468,24 +25441,18 @@
   ],
   "infusoires": [
    "1789a_bruguière",
+   "1798_cuvier",
    "1815_lamarck",
-   "1816a_lamarck"
-  ],
-  "infusoires-class": [
+   "1816a_lamarck",
    "1817d_cuvier"
   ],
-  "infusoires-section": [
-   "1798_cuvier"
-  ],
-  "infusoria-class": [
-   "1821_macleay"
-  ],
-  "infusoria-order": [
+  "infusoria": [
    "1773_müller.o.f",
    "1774a_müller.o.f",
    "1774b_müller.o.f",
    "1776_müller.o.f",
-   "1791_bruguière"
+   "1791_bruguière",
+   "1821_macleay"
   ],
   "inhaerens_müller.o.f_1776": [
    "1776_müller.o.f",
@@ -25978,17 +25945,16 @@
    "1994_guensburg_sprinkle",
    "2011_sumrall_zamora"
   ],
-  "lebetodiscus-subgenus": [
-   "1936_bassler"
-  ],
   "lebouri_sladen_1879": [
-   "1935_bassler"
+   "1935_bassler",
+   "1936_bassler"
   ],
   "lecanocrinus": [
    "1852_hall",
    "1857_billings"
   ],
   "legrandensis_miller.s.a_gurley_1894": [
+   "1936_bassler",
    "1976_bell.b.m",
    "1976_bell.b.m_petersen.m.s",
    "2000_sumrall_garbisch_pope.j.p",
@@ -26073,10 +26039,6 @@
   ],
   "lepidodiscus-sp-2_sumrall_1996": [
    "1996_sumrall"
-  ],
-  "lepidodiscus-subgenus": [
-   "1935_bassler",
-   "1976_bell.b.m"
   ],
   "lepidoptera": [
    "1758_linnaeus"
@@ -26695,7 +26657,8 @@
    "1816a_lamarck"
   ],
   "milleri_sharman_newton_1892": [
-   "1935_bassler"
+   "1935_bassler",
+   "1936_bassler"
   ],
   "mimocystites": [
    "1968a_paul.c.r.c"
@@ -27003,9 +26966,7 @@
    "1975_kolata"
   ],
   "natantes": [
-   "1816a_lamarck"
-  ],
-  "natantes-class": [
+   "1816a_lamarck",
    "1821_macleay"
   ],
   "natus_strimple_1953": [
@@ -27256,7 +27217,6 @@
    "1816a_lamarck",
    "1817d_cuvier",
    "1821_miller.j.s",
-   "1828_hisinger",
    "1840_eichwald"
   ],
   "ophiura-aff-schlotheimii_eichwald_1840": [
@@ -27282,8 +27242,9 @@
   "ophiuroids": [
    "1990_smith.a.b_jell"
   ],
-  "optatus_worthen_miller_1883": [
+  "optatus_worthen_miller.s.a_1883": [
    "1935_bassler",
+   "1936_bassler",
    "1976_bell.b.m"
   ],
   "orbicularis_leske_1778": [
@@ -27804,7 +27765,7 @@
   "perishoechinoidea": [
    "1975_kolata"
   ],
-  "peritaphros-subgenus": [
+  "peritaphros": [
    "1997_paul.c.r.c"
   ],
   "perittocrinus": [
@@ -28014,6 +27975,7 @@
    "1976_bell.b.m"
   ],
   "plautinae_schmidt.c.f_1879": [
+   "1936_bassler",
    "1966_regnéll",
    "1975_bell.b.m",
    "1983_bockelie_paul.c.r.c"
@@ -28099,14 +28061,12 @@
   "polydactylus_miller.j.s_1821": [
    "1821_miller.j.s"
   ],
-  "polypes-class": [
+  "polypes": [
+   "1798_cuvier",
    "1801_lamarck",
    "1815_lamarck",
    "1816a_lamarck",
    "1817d_cuvier"
-  ],
-  "polypes-section": [
-   "1798_cuvier"
   ],
   "polyphemi_leske_1778": [
    "1778_leske"
@@ -28358,14 +28318,15 @@
   "pseudogranatus_paul.c.r.c_1997": [
    "1997_paul.c.r.c"
   ],
-  "pteropoda-class": [
+  "pteropoda": [
    "1821_macleay"
   ],
-  "ptéropodes-class": [
+  "ptéropodes": [
    "1817b_cuvier"
   ],
   "pulaskiensis_miller.s.a_gurley_1894": [
    "1935_bassler",
+   "1936_bassler",
    "1966_regnéll",
    "1976_bell.b.m"
   ],
@@ -28489,9 +28450,6 @@
   "pyrgocystis-sp_vizcaïno_álvaro_lefebvre_2001": [
    "2020_ewin_martin.m_isotalo_zamora"
   ],
-  "pyrgocystis-subgenus": [
-   "1966_regnéll"
-  ],
   "pyrgopostibulla": [
    "2006_sumrall_brett_cornell",
    "2010_müller.p_hahn"
@@ -28529,9 +28487,8 @@
   "pyriformis_say_1825": [
    "1825a_say"
   ],
-  "pédicellés-order": [
-   "1817d_cuvier",
-   "1828_hisinger"
+  "pédicellés": [
+   "1817d_cuvier"
   ],
   "quadrangularis_bruguière_1798": [
    "1816b_lamarck"
@@ -28588,15 +28545,11 @@
    "1825b_sowerby.g.b"
   ],
   "radiata": [
+   "1821_macleay",
    "1825i_gray.j.e",
+   "1837_hisinger",
    "1857_billings",
    "1881b_metschnikoff"
-  ],
-  "radiata-phylum": [
-   "1821_macleay"
-  ],
-  "radiata-subkingdom": [
-   "1837_hisinger"
   ],
   "radiata_leske_1778": [
    "1778_leske",
@@ -28633,6 +28586,7 @@
   ],
   "ramosus_foerste_1914": [
    "1935_bassler",
+   "1936_bassler",
    "1966_regnéll",
    "2006_sumrall_gahn"
   ],
@@ -28763,11 +28717,15 @@
   "retusus_lamarck_1816": [
    "1816b_lamarck"
   ],
+  "reversata_foerste_1914": [
+   "1936_bassler"
+  ],
   "reversatus_foerste_1914": [
    "1935_bassler"
   ],
   "rhenanus_roemer_1851": [
    "1935_bassler",
+   "1936_bassler",
    "2010_müller.p_hahn"
   ],
   "rhenocystidae": [
@@ -28792,6 +28750,8 @@
    "2000_grigo"
   ],
   "rhenopyrgus": [
+   "1961_dehm",
+   "1966_regnéll",
    "1983_holloway_jell",
    "1990_smith.a.b_jell",
    "1994_guensburg_sprinkle",
@@ -28815,12 +28775,6 @@
    "2000_grigo",
    "2020_ewin_martin.m_isotalo_zamora"
   ],
-  "rhenopyrgus-subgenus": [
-   "1961_dehm",
-   "1966_regnéll",
-   "2013_sumrall_heredia_rodríguez.c.m_mestre",
-   "2020_ewin_martin.m_isotalo_zamora"
-  ],
   "rhinoceros": [
    "1758_linnaeus"
   ],
@@ -28838,6 +28792,7 @@
    "2020_zamora_sprinkle_sumrall"
   ],
   "rhizophora_schmidt.c.f_1879": [
+   "1936_bassler",
    "1975_bell.b.m"
   ],
   "rhizophysa": [
@@ -28846,7 +28801,7 @@
   "rhodocrinites": [
    "1821_miller.j.s"
   ],
-  "rhodocrinus-subgenus": [
+  "rhodocrinus": [
    "1857_billings"
   ],
   "rhombifera": [
@@ -29006,7 +28961,7 @@
   "rubra_forsskål_1775": [
    "1816b_lamarck"
   ],
-  "rudes-class": [
+  "rudes": [
    "1821_macleay"
   ],
   "rufa_müller.o.f_1776": [
@@ -29069,6 +29024,7 @@
   ],
   "sampsoni_miller.s.a_1891": [
    "1935_bassler",
+   "1936_bassler",
    "1976_bell.b.m",
    "1996_sumrall"
   ],
@@ -29084,7 +29040,7 @@
   "sanguisuga": [
    "1789a_bruguière"
   ],
-  "sans pédicellés-order": [
+  "sans pédicellés": [
    "1817d_cuvier"
   ],
   "sans vertébrés": [
@@ -29392,7 +29348,7 @@
    "1778_leske",
    "1816b_lamarck"
   ],
-  "sipunculida-order": [
+  "sipunculida": [
    "1848_leuckart"
   ],
   "sipunculus": [
@@ -29624,6 +29580,7 @@
   ],
   "squamosus_meek_worthen_1868": [
    "1935_bassler",
+   "1936_bassler",
    "1966_regnéll",
    "1976_bell.b.m",
    "1993_sumrall",
@@ -29696,9 +29653,6 @@
   "stelleridea": [
    "1837_hisinger"
   ],
-  "stellerides": [
-   "1825i_gray.j.e"
-  ],
   "stelleridica": [
    "1825a_say"
   ],
@@ -29712,7 +29666,8 @@
   ],
   "stellérides": [
    "1801_lamarck",
-   "1816a_lamarck"
+   "1816a_lamarck",
+   "1825i_gray.j.e"
   ],
   "stenaster": [
    "1858b_billings"
@@ -29775,7 +29730,7 @@
   "striato-radiatus_leske_1778": [
    "1816b_lamarck"
   ],
-  "striatosphaerites-subgenus": [
+  "striatosphaerites": [
    "1997_paul.c.r.c"
   ],
   "striatus_miller.j.s_1821": [
@@ -29923,6 +29878,7 @@
   ],
   "suecica_jaekel_1927": [
    "1935_bassler",
+   "1936_bassler",
    "1966_regnéll",
    "1975_bell.b.m",
    "1983_bockelie_paul.c.r.c"
@@ -30554,9 +30510,7 @@
    "2004_parsley_prokop"
   ],
   "vaginati": [
-   "1816a_lamarck"
-  ],
-  "vaginati-class": [
+   "1816a_lamarck",
    "1821_macleay"
   ],
   "valcourensis_clark_1920": [
@@ -30972,32 +30926,25 @@
    "1761_linnaeus",
    "1767_linnaeus",
    "1791_bruguière",
+   "1837_hisinger",
    "1847_hall"
   ],
   "zoophytes": [
    "1798_cuvier",
-   "1801_lamarck"
-  ],
-  "zoophytes-class": [
-   "1798_cuvier"
-  ],
-  "zoophytes-phylum": [
+   "1801_lamarck",
    "1817d_cuvier"
   ],
   "échinides": [
    "1801_lamarck",
-   "1816b_lamarck"
+   "1816b_lamarck",
+   "1825i_gray.j.e"
   ],
   "échinodermes": [
-   "1798_cuvier"
-  ],
-  "échinodermes-class": [
-   "1817d_cuvier"
-  ],
-  "échinodermes-order": [
    "1789a_bruguière",
+   "1798_cuvier",
    "1801_lamarck",
-   "1816a_lamarck"
+   "1816a_lamarck",
+   "1817d_cuvier"
   ],
   "α_linnaeus_1758_orbiculus_linnaeus_1758": [
    "1758_linnaeus",

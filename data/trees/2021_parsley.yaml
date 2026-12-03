@@ -3,11 +3,14 @@ taxonomies:
   children:
   - taxon: eocrinoidea
     children:
-    - taxon: gogiida-subclass
+    - taxon: gogiida_parsley_2021
+      rank: Subclass
       notes: |
         "This is not a comprehensive listing of the probable orders to be
         included in this sub class and those listed below and includes only
         those whose representatives were part of this study."
+        Note that this subclass has an identical name to the contained
+        order, but due to the nesting they are distinct taxa.
       new: true
       children:
       - taxon: gogiida

@@ -256,10 +256,12 @@ class Words:
     """The name a source uses at a node: for a species-group record the
     nearest genus up the chain, a subgenus between in parentheses, the
     species above a variety, then the epithet; for a subgenus "Genus
-    (Subgenus)"; otherwise the record's name. Where the chain gives no
-    genus the printed form is used, else the epithet alone. A `type` node
-    reads in the combination the source cites it in, whether or not it is
-    also a placement (`_type_genus`)."""
+    (Subgenus)"; otherwise the record's name. Each name is read at the
+    rank its node sits at (`ClaimStore.node_rank`), so a name published
+    as a subgenus is a genus where a source uses it as one. Where the
+    chain gives no genus the printed form is used, else the epithet
+    alone. A `type` node reads in the combination the source cites it in,
+    whether or not it is also a placement (`_type_genus`)."""
     cached = self.store._combinations_at.get((source_key, path))
     if cached is not None:
       return cached
@@ -271,7 +273,7 @@ class Words:
     result = None
     if base is not None:
       key = base['subject']
-      rank = self.store._rank_of(key)
+      rank = fold_rank(self.store.node_rank(source_key, path, key))
       genus = subgenus = species = None
       # The genus is printed in quotes in this combination.
       quote_genus = bool((placement or acceptance or {}).get('quotedParent'))
@@ -281,7 +283,7 @@ class Words:
         node = placement
         while node is not None and node.get('parent') and genus is None:
           parent = node['parent']
-          parent_rank = self.store._rank_of(parent)
+          parent_rank = self.store.parent_rank(node)
           if (self.store.names.get(parent) or {}).get('placeholder'):
             # A bin above the species is not a genus; the name falls back
             # to the printed form or the epithet.
@@ -296,10 +298,8 @@ class Words:
       elif acceptance is not None and '/' in path:
         # A cited name: the original combination when the entry gives it,
         # else the genus of the node it sits under.
-        parents = acceptance.get('parents') or []
-        if parents:
-          genus = parents[0]
-          subgenus = parents[1] if len(parents) > 1 else None
+        if acceptance.get('parents'):
+          genus, subgenus, species = self.cited_chain(acceptance)
         elif not self.store.names[key].get('placeholder'):
           owner = self.combination(source_key, Closure.owner_path(path))
           genus, subgenus = owner.get('genus'), owner.get('subgenus')
@@ -356,33 +356,101 @@ class Words:
     self.store._combinations_at[(source_key, path)] = result or {}
     return result or {}
 
+  def cited_chain(self, claim):
+    """`(genus, subgenus, species)` of the combination a synonymy entry or
+    a `type` node cites a name in: the entries of its `parents`, each by
+    the rank it sits at (`ClaimStore.node_rank` at `parents/N`), since the
+    list runs from the nearest name outward ("subgenus, genus"; for a
+    variety "species, genus") and may go on above the genus. The entries
+    replace the tree's names at their own ranks only: what the chain
+    leaves out above them, up to the genus, is as the tree has it at the
+    node the entry hangs off (`_tree_chain`), as it all is for an entry
+    with no `parents`. A subgenus given alone is in the genus of that
+    node, and a species given alone in its genus and subgenus; a chain
+    with no entry of the genus or species group names no genus."""
+    roles = {}
+    for index, parent in enumerate(claim.get('parents') or ()):
+      path = f'{claim["path"]}/parents/{index}'
+      roles.setdefault(fold_rank(self.store.node_rank(claim['source'], path, parent)), parent)
+    genus, subgenus, species = roles.get('genus'), roles.get('subgenus'), roles.get('species')
+    if genus is None and (subgenus or species):
+      # A chain that stops below the genus; one that gives only a taxon
+      # above it (an open form cited in its family) has no genus to fill.
+      owner = Closure.owner_path(claim['path'])
+      genus, tree_subgenus = self._tree_chain(claim['source'], owner)
+      subgenus = subgenus or tree_subgenus
+    return genus, subgenus, species
+
+  def _tree_chain(self, source_key, path):
+    """`(genus, subgenus)` as the tree has them at a node: those of the
+    node's own combination, the node itself standing as the genus or the
+    subgenus when that is the rank it sits at."""
+    here = self.combination(source_key, path)
+    genus, subgenus = here.get('genus'), here.get('subgenus')
+    record = here.get('record')
+    rank = fold_rank(self.store.node_rank(source_key, path, record)) if record else None
+    if rank == 'genus':
+      return record, None
+    if rank == 'subgenus':
+      return genus, record
+    return genus, subgenus
+
+  def cited_chain_words(self, claim, rank=None):
+    """The words of that combination before the name itself: the genus
+    (quoted where the entry prints it so), the subgenus in parentheses,
+    and for a name below the species the species, with "var." before a
+    variety."""
+    genus, subgenus, species = self.cited_chain(claim)
+    words = []
+    if genus:
+      name = self.store.name(genus)
+      words.append(f'"{name}"' if claim.get('quotedParent') else name)
+    if subgenus:
+      words.append(f'({self.store.name(subgenus)})')
+    if species:
+      words.append(self.store.name(species))
+    if fold_rank(rank) == 'variety':
+      words.append('var.')
+    return words
+
   def _type_genus(self, source_key, path, key, at):
     """`(genus, subgenus)` for the type at a `type` node: the genus the
-    node cites it under (its `parents`, the genus first), else the genus
+    node cites it under (its `parents`, `cited_chain`), else the genus
     the node it types is (a subgenus gives its genus and itself). None when
     the type is not a species-level name: a type genus prints by its name."""
     act = next((c for c in at if c['kind'] == 'act' and c['actKind'] == 'type'), None)
-    parents = (act or {}).get('parents') or []
-    if parents:
-      return parents[0], parents[1] if len(parents) > 1 else None
+    if (act or {}).get('parents'):
+      return self.cited_chain(act)[:2]
     if self.store._rank_of(key) not in SPECIES_GROUP:
       return None, None
-    owner = self.combination(source_key, Closure.owner_path(path))
-    owner_rank = self.store._rank_of(owner.get('record'))
+    owner_path = Closure.owner_path(path)
+    owner = self.combination(source_key, owner_path)
+    owner_rank = fold_rank(self.store.node_rank(source_key, owner_path, owner.get('record')))
     if owner_rank == 'genus':
       return owner['record'], None
     if owner_rank == 'subgenus':
       return owner.get('genus'), owner['record']
     return None, None
 
-  def _genus_of_subgenus(self, key):
-    """The genus a subgenus sits in, from its own placements, for the
-    places a subgenus is cited without its chain."""
+  def genera_of_subgenus(self, key):
+    """The genera a name sits in as a subgenus, each with the number of
+    its placements there: the placements that put it at subgenus rank
+    under a node at genus rank."""
     counts = collections.Counter()
     for claim in self.store.closure.placements_of.get(key, ()):
       parent = claim.get('parent')
-      if parent and self.store._rank_of(parent) == 'genus':
+      if (
+        parent
+        and fold_rank(claim.get('rank')) == 'subgenus'
+        and fold_rank(self.store.parent_rank(claim)) == 'genus'
+      ):
         counts[parent] += 1
+    return counts
+
+  def _genus_of_subgenus(self, key):
+    """The genus a subgenus sits in, from its own placements, for the
+    places a subgenus is cited without its chain."""
+    counts = self.genera_of_subgenus(key)
     return counts.most_common(1)[0][0] if counts else None
 
   def combinations(self, key):
@@ -414,7 +482,8 @@ class Words:
   def display(self, key, source=None, path=None):
     """How a name is shown: the combination at a node when the node is
     known; a species-group record's combinations joined when it is not;
-    the name otherwise."""
+    "Genus (Subgenus)" for a name no source uses as a genus; the name
+    otherwise."""
     if (self.store.names.get(key) or {}).get('placeholder') and self.store._rank_of(
       key
     ) not in SPECIES_GROUP:
@@ -436,7 +505,9 @@ class Words:
         return ' / '.join(c['label'] for c in combos)
       if (self.store.names.get(key) or {}).get('placeholder'):
         return self.placeholder_words(key)
-    if self.store._rank_of(key) == 'subgenus':
+    if self.store._rank_of(key) == 'subgenus' and 'genus' not in self.store.ranks_used(key):
+      # A name published as a subgenus and used as a genus since reads as
+      # the genus it is.
       genus = self._genus_of_subgenus(key)
       if genus:
         return f'{self.store.name(genus)} ({self.store.name(key)})'
@@ -498,12 +569,11 @@ class Words:
     for c in self.store.by_subject.get(key, ()):
       # A synonymy entry or a `type` node cites the name in a combination.
       cites = c['kind'] == 'acceptance' or (c['kind'] == 'act' and c['actKind'] == 'type')
-      parents = c.get('parents') if cites else None
-      if parents:
-        parts = [self.store.name(parents[0])]
-        if len(parents) > 1:
-          parts.append(f'({self.store.name(parents[1])})')
-        return ' '.join(parts + [self.store.name(key)])
+      if cites and c.get('parents'):
+        rank = self.store.node_rank(c['source'], c['path'], key)
+        chain = self.cited_chain_words({**c, 'quotedParent': False}, rank)
+        if chain:
+          return ' '.join(chain + [self.store.name(key)])
     original = row.get('originalParent')
     if original:
       genus = self.store.name(original) if original in self.store.names else original
@@ -655,7 +725,15 @@ class Words:
       return words + self.error_words(claim)
     if kind == 'placement':
       parent = claim.get('parent')
-      where = self.display(parent) if parent else 'an unnamed group'
+      if not parent:
+        where = 'an unnamed group'
+      elif self.store._rank_of(parent) in GENUS_GROUP and 'path' in claim:
+        # A genus-group parent as this source uses it: "Pyrgocystis
+        # (Rhenopyrgus)" where it is a subgenus there, "Rhenopyrgus" where
+        # it is a genus.
+        where = self.display(parent, claim['source'], Closure.parent_path(claim))
+      else:
+        where = self.display(parent)
       flags = [f for f in ('provisional', 'questionable', 'quoted') if claim.get(f)]
       if claim.get('quotedParent'):
         flags.append('genus in quotes')
@@ -962,7 +1040,7 @@ class Words:
 
   def rank_lines(self, m):
     """The ranks a history's papers used the name at, each paper at the
-    rank its node writes, else the record's, with its span and count;
+    rank its node sits at, with its span and count;
     `None` when there is only one."""
     rows = m['ranks']
     if len(rows) < 2:

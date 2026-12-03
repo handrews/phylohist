@@ -75,8 +75,8 @@ taxonomies:
         new: true
       - taxon: gordius
         notes: XV
-  - taxon: zoophytes-class
-    notes: zoophyta-class
+  - taxon: zoophytes
+    rank: Class
     children:
     - taxon: échinodermes
       rank: Order
@@ -160,8 +160,14 @@ taxonomies:
               the water, swimming in a rotating motion. They are
               phosphorescent and emit a bright glow at night.
         - taxon: actinia
-      - taxon: polypes-section
-        new: true  # Probably.  If this is even really a taxon.
+      - taxon: polypes
+        rank: section
+        new: true
+        editorial:
+          inferred: [new]
+          basis: >
+            Seems to be first use, although unclear if actually a taxon
+            or merely an organizational section.  Needs revisiting.
         notes: |
           B. Ceux qui n’ont qu’un corps gelatineux, sans orgurisaiton
           apparente, et croissent par bourgeons, vulgairement POLYPES.
@@ -181,7 +187,8 @@ taxonomies:
         - taxon: cristatella
           new: true
         - taxon: vorticella
-      - taxon: infusoires-section
+      - taxon: infusoires
+        rank: section
         notes: |
           Les trèspetits isolés, appelés vulgairement ANIMAUX INFUSOIRES.
           (These very small, isolated organisms are commonly called

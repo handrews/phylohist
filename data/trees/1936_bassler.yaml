@@ -16,194 +16,451 @@ taxonomies:
       to change the attribution.  1854 is not otherwise mentioned in the text.
   children:
   - taxon: stromatocystitidae
+    citedAs: Family STROMATOCYSTITIDAE, new family
     new: true
     children:
     - taxon: walcottidiscus
+      citedAs: WALCOTTIDISCUS Bassler, 1935
+      type:
+        taxon: typicalis_bassler_1935
+        citedAs: W. typicalis Bassler
       children:
-      - taxon: typicalis_bassler_1935
-        isType: true
       - taxon: magister_bassler_1936
+        citedAs: WALCOTTIDISCUS MAGISTER, n. sp.
         new: true
         material:
         - prefix: USNM
           numbers: [90755]
           role: holotype
     - taxon: stromatocystites
-      children:
-      - taxon: pentangularis_pompeckj_1896
-        isType: true
+      citedAs: STROMATOCYSTITES Pompeckj, 1896
+      type:
+        taxon: pentangularis_pompeckj_1896
+        citedAs: S. pentangularis Pompeckj
+      children: null
     - taxon: xenocystites
+      citedAs: XENOCYSTITES,n. gen.
       new: true
+      type:
+        taxon: carteri_bassler_1936
       children:
       - taxon: carteri_bassler_1936
-        isType: true
+        citedAs: XENOCYSTITES CARTERI,n. sp.
         new: true
         material:
         - count: 1
           role: holotype
           repository: nysm
   - taxon: hemicystitidae
+    citedAs: Family HEMICYSTITIDAE. new family
     new: true
     children:
     - taxon: cystaster
+      citedAs: CYSTASTER Hall, 1871
+      type:
+        taxon: granulatus_hall_1871
+        citedAs: C. (Hemicystites) granulatus (Hall)
+        notes: >
+          Parentheses indicate that Hall originally placed granulatus
+          under Hemicystites, although he actually placed it under
+          a subgenus Cystaster (see editorial correction note).
+        parents:
+        - taxon: hemicystites
+        editorial:
+          corrections:
+            parents:
+            - taxon: cystaster
+              rank: subgenus
+            - taxon: hemicystites
+          basis: >
+            Hall placed this new species in the equally new subgenus
+            Cystaster, which Bassler acknowledged in his 1935 work
+            but not here.
       children:
-      - taxon: granulatus_hall_1871
-        synonyms:
-        - taxon: granulatus_hall_1871
-          citedAs: C. (Hemicystites) granulatus (Hall)
-          parents:
-          - taxon: cystaster-subgenus
-          - taxon: hemicystites
       - taxon: ulrichi_bassler_1936
+        citedAs: CYSTASTER ULRICHI, n. sp.
         new: true
         material:
         - prefix: USNM
           numbers: [42138]
           role: holotype
     - taxon: cincinnatidiscus
+      type:
+        taxon: stellatus_hall_1866
+        parents:
+        - taxon: hemicystites
       children:
-      - taxon: hemicystites-subgenus
-        children:
+      - taxon: stellatus_hall_1866
+        citedAs: CINCINNATIDISCUS (HEMICYSTITES) STELLATUS (Hall), 1856
+        notes: Parentheses indicate former parent, not subgenus.
+        synonyms:
         - taxon: stellatus_hall_1866
-          isType: true
-          citedAs: CINCINNATIDISCUS (HEMICYSTITES) STELLATUS (Hall), 1856
-        - taxon: carnensis_foerste_1914
+          parents:
+          - taxon: hemicystites
+      - taxon: carnensis_foerste_1914
+        citedAs: CINCINNATIDISCUS (HEMICYSTITES) CARNENSIS (Foerste), 1914
+        notes: Parentheses indicate former parent, not subgenus.
+        synonyms:
+        - taxon: stellatus_hall_1866
+          parents:
+          - taxon: hemicystites
       - taxon: turgidus_bassler_1936
+        citedAs: CINCINNATIDISCUS TURGIDUS, n. sp.
         new: true
       - taxon: edenensis_bassler_1936
+        citedAs: CINCINNATIDISCUS EDENENSIS, n. sp.
         new: true
     - taxon: carneyella
+      citedAs: CARNEYELLA Foerste, 1916
+      type:
+        taxon: pileus_hall_1866
+        citedAs: C. (Agelacrinus) pileus (Hall)
+        parents:
+        - taxon: agelacrinus
       children:
-      - taxon: agelacrinus-subgenus_carneyella
-        children:
-        - taxon: pileus_hall_1866
-          isType: true
-        - taxon: vetusta_foerste_1914
-        - taxon: faberi_miller.s.a_1894
+      - taxon: vetusta_foerste_1914
+        citedAs: CARNEYELLA (AGELACRINUS) VETUSTA (Foerste), 1914
+        notes: Parentheses indicate former parent, not subgenus.
+        synonyms:
+        - parents:
+          - taxon: agelacrinus
       - taxon: nicklesi_bassler_1936
+        citedAs: CARNEYELLA NICKLESI, n. sp.
         new: true
       - taxon: ulrichi_bassler_shideler_1936
+        citedAs: CARNEYELLA ULRICHI, n. sp. (Bassler and Shideler)
         new: true
         authority:
           auth: [bassler, Shideler]
-        citedAs: 'n. sp. (Bassler and Shideler)'
       - taxon: foerstei_bassler_shideler_1936
+        citedAs: CARNEYELLA FOERSTEI,n. sp. (Bassler and Shideler)
         new: true
         authority:
           auth: [bassler, Shideler]
-        citedAs: 'n. sp. (Bassler and Shideler)'
         material:
         - prefix: USNM
           numbers: [S-3965]
           role: holotype
-    - taxon: streptaster
-      children:
-      - taxon: agelacrinus-subgenus_streptaster
-        children:
-        - taxon: septembrachiata_miller.s.a_dyer_1878
-    - taxon: lebetodiscus
-      children:
-      - taxon: dicksoni_billings_1857
-        isType: true
+      - taxon: faberi_miller.s.a_1894
+        citedAs: CARNEYELLA (AGELACRINUS) FABERI (Miller), 1894
         synonyms:
-        - taxon: dicksoni_billings_1857
-          citedAs: 'L. (Agelacrinites) dicksoni (Billings), 1857'
-          parents:
-          - taxon: agelacrinites
+        - parents:
+          - taxon: agelacrinus
+      - taxon: reversata_foerste_1914
+        citedAs: S. reversata Foerste
+        provisional: true
+        recombined: true
+        moved:
+          taxon: streptaster
+        editorial:
+          inferred: true
+          basis: >
+            On page 9 under Streptaster: "Specimens of S. reversata Foerste,
+            more complete than the original, which has one ray reversed,
+            will probably show it to be better placed in Carneyella."
+            This species does not otherwise appear in any tree.
+    - taxon: streptaster
+      citedAs: STREPTASTER Hall, 1872
+      type:
+        taxon: septembrachiata_miller.s.a_dyer_1878
+        citedAs: S. (Agelacrinus) septembrachiata (Miller and Dyer)
+        notes: Parentheses indicate former parent, not subgenus.
+        parents:
+          - taxon: agelacrinus
+      children: null
+    - taxon: lebetodiscus
+      citedAs: LEBETODISCUS Bather, 1908
+      type:
+        taxon: dicksoni_billings_1857
+        citedAs: L. (Agelacrinites) dicksoni (Billings), 1857
+        notes: Parentheses indicate former parent, not subgenus.
+        parents:
+        - taxon: agelacrinites
+      children:
       - taxon: loriformis_raymond_1915
+        citedAs: LEBETODISCUS LORIFORMIS Raymond, 1915
     - taxon: foerstediscus
+      citedAs: FOERSTEDISCUS Bassler, 1935
+      type:
+        taxon: grandis_bassler_1935
+        citedAs: F. grandis Bassler, 1935
       children:
       - taxon: splendens_bassler_1936
+        citedAs: FOERSTEDISCUS SPLENDENS,n. sp.
         new: true
       - taxon: parvus_bassler_1936
+        citedAs: FOERSTEDISCUS PARVUS,n. sp.
         new: true
     - taxon: pyrgocystis
+      citedAs: PYRGOCYSTIS Bather, 1915
+      notes: Included "for sake of completeness", described in Bassler 1935.
+      children: null
     - taxon: hemicystites
+      citedAs: HEMICYSTITES Hall, 1852
+      type:
+        taxon: parasiticus_hall_1852
       children:
       - taxon: parasiticus_hall_1852
-        isType: true
-      - taxon: lebetodiscus-subgenus
-        children:
-        - taxon: multibrachiatus_raymond_1915
-        - taxon: chapmani_raymond_1915
-        - taxon: youngi_raymond_1915
-      - taxon: agelacrinites-subgenus
-        children:
-        - taxon: billingsi_chapman.e.j_1860
-        - taxon: rectiradiatus_shideler_1918
+        citedAs: HEMICYSTITES PARASITICUS Hall, 1852
+      - taxon: multibrachiatus_raymond_1915
+        citedAs: HEMICYSTITES (LEBETODISCUS) MULTIBRACHIATUS (Raymond), 1915
+        notes: Parentheses indicate former parent, not subgenus.
+        synonyms:
+        - parents:
+          - taxon: lebetodiscus
+      - taxon: chapmani_raymond_1915
+        citedAs: HEMICYSTITES (LEBETODISCUS) CHAPMANI (Raymond), 1915
+        notes: Parentheses indicate former parent, not subgenus.
+        synonyms:
+        - parents:
+          - taxon: lebetodiscus
+      - taxon: youngi_raymond_1915
+        citedAs: HEMICYSTITES (LEBETODISCUS) YOUNGI (Raymond), 1915
+        notes: Parentheses indicate former parent, not subgenus.
+        synonyms:
+        - parents:
+          - taxon: lebetodiscus
+      - taxon: billingsi_chapman.e.j_1860
+        citedAs: HEMICYSTITES (AGELACRINUS) BILLINGSI (Chapman), 1860
+        notes: Parentheses indicate former parent, not subgenus.
+        synonyms:
+        - parents:
+          - taxon: agelacrinus
       - taxon: curtus_bassler_1936
+        citedAs: HEMICYSTITES CURTUS, n. sp.
         new: true
       - taxon: germanus_bassler_1936_hemicystites
+        citedAs: HEMICYSTITES GERMANUS, n. sp.
         new: true
       - taxon: paulianus_bassler_1936
+        citedAs: HEMICYSTITES PAULIANUS, n. sp.
         new: true
       - taxon: richmondensis_bassler_1936
+        citedAs: HEMICYSTITES RICHMONDENSIS, n. sp.
         new: true
+      - taxon: rectiradiatus_shideler_1918
+        citedAs: HEMICYSTITES (AGELACRINITES) RECTIRADIATUS (Shideler), 1918
+        notes: Parentheses indicate former parent, not subgenus.
+        synonyms:
+        - parents:
+          - taxon: agelacrinites
       - taxon: devonicus_bassler_1936
+        citedAs: HEMICYSTITES DEVONICUS, n. sp.
         new: true
       - taxon: carbonarius_bassler_1936
+        citedAs: HEMICYSTITES (?) CARBONARIUS, n. sp.
         provisional: true
         new: true
   - taxon: agelacrinitidae
+    citedAs: Family AGELACRINITIDAE Bassler, 1935
+    restricted: true
+    notes: >
+      The genera below "are placed in this family as restricted" compared
+      to the more expansive contents in Bassler 1935.
     children:
     - taxon: thresherodiscus
+      citedAs: THRESHERODISCUS Foerste, 1914
+      type:
+        taxon: ramosus_foerste_1914
+        citedAs: T. ramosus Foerste
+      children: null
     - taxon: agelacrinites
+      citedAs: AGELACRINITES Vanuxem, 1842
+      synonyms:
+      - taxon: haplocystites
+      - taxon: haplocystis
+      type:
+        taxon: hamiltonensis_vanuxem_1842
+        citedAs: A. hamiltonensis
+        synonyms:
+        - taxon: rhenanus_roemer_1851
+          citedAs: A. rhenanus Roemer, 1851
+          parents:
+          - taxon: haplocystites
+        - taxon: rhenanus_roemer_1851
+          citedAs: A. rhenanus Roemer, 1851
+          parents:
+          - taxon: haplocystis
+        - taxon: blairi_miller.s.a_1894
+          citedAs: A. blairi Miller, 1894
+        - taxon: legrandensis_miller.s.a_gurley_1894
+          citedAs: A. legrandensis Miller and Gurley, 1894
       children:
       - taxon: southworthi_bassler_1936
+        citedAs: AGELACRINITES SOUTHWORTHI, n. sp.
         new: true
     - taxon: isorophus
+      citedAs: ISOROPHUS Foerste, 1916
+      type:
+        taxon: cincinnatiensis_roemer_1851
+        citedAs: I. (Agelacrinus) cincinnatiensis (Roemer)
+        parents:
+        - taxon: agelacrinus
       children:
       - taxon: tennesseensis_bassler_1936
+        citedAs: ISOROPHUS TENNESSEENSIS, n. sp.
         new: true
       - taxon: trentonensis_bassler_1936
+        citedAs: ISOROPHUS TRENTONENSIS, n. sp.
         new: true
-      - taxon: agelacrinus-subgenus_isorophus
-        children:
-        - taxon: austini_foerste_1914
-        - taxon: holbrooki_james_1878
-        - taxon: warrenensis_james_1883
+      - taxon: austini_foerste_1914
+        citedAs: ISOROPHUS (AGELACRINUS) AUSTINI (Foerste), 1914
+        notes: Parentheses indicate former parent, not subgenus.
+        synonyms:
+        - parents:
+          - taxon: agelacrinus
+      - taxon: holbrooki_james_1878
+        citedAs: ISOROPHUS (AGELACRINUS) HOLBROOKI (James), 1878
+        notes: Parentheses indicate former parent, not subgenus.
+        synonyms:
+        - parents:
+          - taxon: agelacrinus
       - taxon: germanus_bassler_1936_isorophus
+        citedAs: ISOROPHUS GERMANUS, n. sp.
         new: true
       - taxon: kentuckyensis_bassler_1936
+        citedAs: ISOROPHUS ICENTUCKYENSIS, n. sp.
         new: true
       - taxon: shideleri_bassler_1936
+        citedAs: ISOROPHUS SHIDELERI, n. sp.
         new: true
+      - taxon: warrenensis_james_1883
+        citedAs: ISOROPHUS (AGELACRINUS) WARRENENSIS (James), 1883
+        notes: Parentheses indicate former parent, not subgenus.
+        synonyms:
+        - parents:
+          - taxon: agelacrinus
     - taxon: isorophusella
+      citedAs: ISOROPHUSELLA Bassler, 1935
+      type:
+        taxon: incondita_raymond_1915
+        citedAs: >-
+          I. (Lebetodiscus) incondita (Raymond)
+        synonyms:
+        - parents:
+          - taxon: lebetodiscus
+      children: null
     - taxon: lepidodiscus
+      type:
+        taxon: squamosus_meek_worthen_1868
+        citedAs: L. (Agelacrinites) squamosus (Meek and Worthen)
+        parents:
+        - taxon: agelacrinites
       children:
+      - taxon: beecheri_clarke_1901
+        citedAs: L. (Agelacrinites) beecheri (Clarke)
+      - taxon: buttsi_clarke_1901
+        citedAs: L. (Agelacrinites) buttsi (Clarke)
+      - taxon: lebouri_sladen_1879
+        citedAs: L. (Agelacrinites) lebouri (Sladen)
+      - taxon: milleri_sharman_newton_1892
+        citedAs: L. milleri Sharman and Newton
       - taxon: alpenensis_bassler_1936
+        citedAs: LEPIDODISCUS ALPENENSIS,n. sp.
         new: true
     - taxon: discocystis
+      citedAs: DISCOCYSTIS Gregory, 1897
+      type:
+        taxon: optatus_worthen_miller.s.a_1883
+        citedAs: Echinodiscus optatus Worthen and Miller
+        parents:
+        - taxon: echinodiscus_worthen_miller.s.a_1883
       children:
+      - taxon: sampsoni_miller.s.a_1891
+        citedAs: D. (Echinodiscus) sampsoni (Miller), 1891
+        synonyms:
+        - parents:
+          - taxon: echinodiscus_worthen_miller.s.a_1883
       - taxon: laudoni_bassler_1936
+        citedAs: DISCOCYSTIS LAUDONI,n. sp.
         new: true
-      - taxon: agelacrinus-subgenus_discocystis
-        children:
-        - taxon: kaskaskiensis_hall_1858
+      - taxon: kaskaskiensis_hall_1858
+        citedAs: DISCOCYSTIS (AGELACRINUS) KASKASKIENSIS (Hall), 1858
+        synonyms:
+        - parents:
+          - taxon: agelacrinus
     - taxon: ulrichidiscus
+      citedAs: ULRICHIDISCUS Bassler, 1935
+      type:
+        taxon: pulaskiensis_miller.s.a_gurley_1894
+        citedAs: U. (Agelacrinus) pulaskiensis (Miller and Gurley)
+        parents:
+        - taxon: agelacrinus
+      children: null
     - taxon: cooperidiscus
+      citedAs: COOPERIDISCUS Bassler, 1935
+      type:
+        taxon: alleganius_clarke_1901
+        citedAs: C. (Lepidodiscus) alleganius (Clarke)
+      children: null
   - taxon: edrioasteridae
     citedAs: Family EDRIOASTERIDAE Bather
     rank: Family
     pages: 22
     children:
     - taxon: edrioaster
+      citedAs: Edrioaster Billings, 1858
+      type:
+        taxon: bigsbyi_billings_1857
+        citedAs: Edrioaster bigsbyi Billings
+        notes: Species name only given in the plate descriptions.
+      children: null
     - taxon: dinocystis
       provisional: true
+      type:
+        taxon: barroisi_bather_1898
+        citedAs: Dinocystis barroisi Bather
+        notes: Species name only given in the plate descriptions.
+      children: null
   - taxon: cyathocystidae
+    citedAs: Family CYATHOCYSTIDAE Bassler
     children:
     - taxon: cyathocystis
+      citedAs: Cyathocystis Schmidt, 1880
+      type:
+        taxon: plautinae_schmidt.c.f_1879
+        citedAs: C. plautinae Schmidt, 1880
+        authority:
+          source: 1880_schmidt.c.f
+        editorial:
+          corrections:
+            authority:
+              source: 1879_schmidt.c.f
+          basis: There was a pre-print in 1879 which is the correct authority.
       children:
+      - taxon: rhizophora_schmidt.c.f_1879
+        citedAs: C. rhizophora Schmidt, 1880
+        authority:
+          source: 1880_schmidt.c.f
+        editorial:
+          corrections:
+            authority:
+              source: 1879_schmidt.c.f
+          basis: There was a pre-print in 1879 which is the correct authority.
       - taxon: americanus_bassler_1936
+        citedAs: CYATHOCYSTIS AMERICANUS,n. sp.
         new: true
+    - taxon: cyathotheca
+      citedAs: Cyathotheca Jaekel, 1927
+      notes: No indication of which of the two species is the type.
+      children:
+      - taxon: suecica_jaekel_1927
+        citedAs: Cyathotheca suecica Jaekel, 1927
+      - taxon: corallum_jaekel_1918
+        citedAs: C. (Cyathocystis) corallum (Jaekel) 1918
+        synonyms:
+        - parents:
+          - taxon: cyathocystis
 - taxon: blastoidea
   children:
   - taxon: protoblastoidea
     children:
     - taxon: astrocystites
       provisional: true
+      children: null
 - openTaxon: pelmatozoa-uncertain-order_bassler_1936
   children:
   - taxon: cyclocystoididae
     children:
     - taxon: cyclocystoides
+      children: null

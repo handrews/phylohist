@@ -2,6 +2,10 @@ taxonomies:
 - taxon: animaux
   children:
   - taxon: infusoires
-  - taxon: polypes-class
+    rank: Class
+  - taxon: polypes
+    rank: Class
   - taxon: radiares
+    rank: Class
   - taxon: vers
+    rank: Class

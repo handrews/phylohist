@@ -45,7 +45,7 @@ taxonomies:
 #               authority:
 #                 source: 1961_rievers
 #               parents:
-#               - taxon: rhenopyrgus-subgenus
+#               - taxon: rhenopyrgus
 #               - taxon: pyrgocystis
 #               occurrences:
 #               - unit:
@@ -59,7 +59,8 @@ taxonomies:
               synonyms:
               - taxon: coronaeformis_rievers_1961
                 parents:
-                - taxon: rhenopyrgus-subgenus
+                - taxon: rhenopyrgus
+                  rank: subgenus
                 - taxon: pyrgocystis
               horizons:
                 hunsruck-slate:

@@ -1,5 +1,6 @@
 taxonomies:
-- taxon: crinoidea-family
+- taxon: crinoidea
+  rank: Family
   children:
   - taxon: cyathocrinites
     children:
@@ -41,7 +42,8 @@ taxonomies:
     - taxon: retiarius_phillips.j_1839
       provisional: true
       new: true
-    - taxon: dimerocrinites-subgenus
+    - taxon: dimerocrinites
+      rank: subgenus
       new: true
       children:
       - taxon: decadactylus_phillips.j_1839

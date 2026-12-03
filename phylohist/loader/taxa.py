@@ -3,7 +3,7 @@ import logging
 from functools import cached_property, reduce
 
 from ..derivatives import kind_of
-from ..ranks import SPECIES_GROUP, fold_rank, implied_rank
+from ..ranks import SPECIES_GROUP, fold_rank, implied_rank, unwritten_rank
 from .io import fail
 from .research import check_unregistered_author, resolve_authors
 
@@ -918,10 +918,16 @@ class Tree:
   def rank(self):
     """The rank the node sits at: the word it writes, `None` when it
     writes `rank: null` (the source prints no rank word and no cladistic
-    term), else its record's; `None` on a node with no record."""
+    term); else the rank its record leaves implicit
+    (`ranks.unwritten_rank`: a genus for a named record of the genus
+    group, a species for one of the species group, whatever rank the
+    protologue gave it, and the record's own rank otherwise); `None` on a
+    node with no record."""
     if 'rank' in self._data:
       return self._data['rank']
-    return self._taxon.rank if self._taxon is not None else None
+    if self._taxon is None:
+      return None
+    return unwritten_rank(self._taxon.rank, named=self._taxon.name is not None)
 
   @property
   def _path_list(self):

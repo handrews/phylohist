@@ -90,11 +90,13 @@ taxonomies:
         - taxon: pyrgocystis
           children:
           - taxon: pyrgocystis-subgenus
+            rank: subgenus
             children:
             - taxon: sardesoni_bather_1915
               isType: true
             - taxon: sulcata_aurivillius_1892
-          - taxon: rhenopyrgus-subgenus
+          - taxon: rhenopyrgus
+            rank: subgenus
             children:
             - taxon: coronaeformis_rievers_1961
               isType: true
