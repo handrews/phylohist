@@ -61,23 +61,21 @@ taxonomies:
         taxon: granulatus_hall_1871
         citedAs: C. (Hemicystites) granulatus (Hall)
         notes: >
-          Parentheses indicate that Hall placed granulatus under Hemicystites,
-          although notably he established the subgenus Cystaster for that
-          species at the time.
-        synonyms:
-        - taxon: granulatus_hall_1871
-          parents:
-          - taxon: hemicystites
-          editorial:
-            corrections:
-              parents:
-              - taxon: cystaster
-                rank: subgenus
-              - taxon: hemicystites
-            basis: >
-              Hall placed this new species in the equally new subgenus
-              Cystaster, which Bassler acknowledged in his 1935 work
-              but not here.
+          Parentheses indicate that Hall originally placed granulatus
+          under Hemicystites, although he actually placed it under
+          a subgenus Cystaster (see editorial correction note).
+        parents:
+        - taxon: hemicystites
+        editorial:
+          corrections:
+            parents:
+            - taxon: cystaster
+              rank: subgenus
+            - taxon: hemicystites
+          basis: >
+            Hall placed this new species in the equally new subgenus
+            Cystaster, which Bassler acknowledged in his 1935 work
+            but not here.
       children:
       - taxon: ulrichi_bassler_1936
         citedAs: CYSTASTER ULRICHI, n. sp.

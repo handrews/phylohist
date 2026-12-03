@@ -48,7 +48,7 @@ even when its parent is also unreached, so read parents first.
 `data %` is the share of that container's instances carrying the
 property.
 
-### `actAndModifierFields` -- 6080 instances in `data/`
+### `actAndModifierFields` -- 6079 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -128,7 +128,7 @@ property.
 | `notes` | 4 | 0.1% |
 | `auctt` | 3 | 0.1% |
 
-### `citationFields` -- 9750 instances in `data/`
+### `citationFields` -- 9749 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -182,11 +182,11 @@ property.
 | `biozones` | 0 | 0.0% |
 | `sources` | 0 | 0.0% |
 
-### `identificationFields` -- 6873 instances in `data/`
+### `identificationFields` -- 6872 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `taxon` | 6204 | 90.3% |
+| `taxon` | 6203 | 90.3% |
 | `openTaxon` | 287 | 4.2% |
 | `cf` | 16 | 0.2% |
 | `aff` | 14 | 0.2% |
@@ -240,7 +240,7 @@ property.
 | `prefix` | 29 | 48.3% |
 | `register` | 0 | 0.0% |
 
-### `locationFields` -- 6873 instances in `data/`
+### `locationFields` -- 6872 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -279,7 +279,7 @@ property.
 | `sameAs` | 0 | 0.0% |
 | `tentative` | 0 | 0.0% |
 
-### `materialsFields` -- 6080 instances in `data/`
+### `materialsFields` -- 6079 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -289,7 +289,7 @@ property.
 | `localities` | 58 | 1.0% |
 | `horizons` | 56 | 0.9% |
 
-### `metaFields` -- 6873 instances in `data/`
+### `metaFields` -- 6872 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -384,11 +384,11 @@ property.
 | `ranks/items.endings/items.before` | 1 | 25.0% |
 | `suffixes` | 1 | 100.0% |
 
-### `relationalFields` -- 6080 instances in `data/`
+### `relationalFields` -- 6079 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `synonyms` | 390 | 6.4% |
+| `synonyms` | 389 | 6.4% |
 | `moved` | 83 | 1.4% |
 | `type` | 41 | 0.7% |
 | `lapsus` | 7 | 0.1% |
@@ -422,7 +422,7 @@ property.
 | `/additionalProperties.notes` | 6 | 50.0% |
 | `/additionalProperties.equivalent` | 2 | 16.7% |
 
-### `sectionFields` -- 6080 instances in `data/`
+### `sectionFields` -- 6079 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -500,7 +500,7 @@ property.
 |---|---|---|
 | `by` | 1 | 6.2% |
 
-### `tree` -- 6873 instances in `data/`
+### `tree` -- 6872 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -535,7 +535,7 @@ property.
 | `fixation` | 2 | 4.9% |
 | `fixedBy` | 0 | 0.0% |
 
-### `uncertaintyFields` -- 6873 instances in `data/`
+### `uncertaintyFields` -- 6872 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -911,7 +911,7 @@ Tests whether each multi-type declaration is actually needed.
 | `phylogeny#/$defs/person/properties/death` | integer/null | intx113, nullx1 | - | - |
 | `phylogeny#/$defs/phylogeny/properties/characteristics/items/additionalProperties/additionalProperties` | integer/string | intx40 | - | string |
 | `phylogeny#/$defs/printedNumber` | string/integer | intx691, strx497 | `HS81`, `Ech-04-009`, `Ech-04-008`, `Ech-04-007` | - |
-| `phylogeny#/$defs/relationalFields/properties/synonyms` | array/null | listx390 | - | null |
+| `phylogeny#/$defs/relationalFields/properties/synonyms` | array/null | listx389 | - | null |
 | `phylogeny#/$defs/sectionRecord/properties/name` | string/null | strx11, nullx3 | `Stellatae`, `Radiatae`, `Multivalvia`, `Lunatae` | - |
 | `phylogeny#/$defs/taxonRecord/properties/holotype/additionalProperties/items` | array/string/integer | strx1 | `E23470` | array, integer |
 | `phylogeny#/$defs/taxonRecord/properties/name` | string/null | strx2621, nullx256 | `Zoophyta`, `Zoophytes`, `Zoophites`, `Zoanthida` | - |

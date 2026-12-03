@@ -9151,13 +9151,13 @@
    },
    "claims": {
     "absence": 11,
-    "acceptance": 23,
+    "acceptance": 22,
     "act": 52,
     "editorial": 5,
     "material": 4,
     "placement": 99,
     "rejection": 1,
-    "usage": 156
+    "usage": 155
    },
    "coverage": {
     "illustrations": "none",
@@ -9172,8 +9172,8 @@
    "derived": {
     "material": 4,
     "newTaxa": 28,
-    "skeleton": 253,
-    "synonymy": 23,
+    "skeleton": 252,
+    "synonymy": 22,
     "types": 21
    },
    "derivedCoverage": {
