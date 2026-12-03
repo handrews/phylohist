@@ -66,3 +66,7 @@ def main():
     for script, *args in STEPS
   ]
   return 1 if any(statuses) else 0
+
+
+if __name__ == '__main__':
+  sys.exit(main())
