@@ -1,0 +1,3 @@
+# Page 26
+
+The genus *Holothuria*, as compiled by Linnaeus in the final edition of his *Systema*—in a truly extraordinary manner that bears no relation to nature—might well appear to be boundless. I am all the more astonished at this lack of rigor on the part of such an illustrious man; for it ought to be as clear as the midday sun—even to a beginner in the study of Mollusks—that *Holothuria frondosa*, *Phantapus*, the *Hydra* of Bohadsch, and *Holothuria pentactes* are closely related to the *Actiniae* of Brown (a genus also adopted by Linnaeus, and a highly natural one at that). Indeed, I had long ago assigned most of these creatures—which Linnaeus now labels *Holothuria*—to that very group in my *Miscellanea Zoologica* (p. 153).

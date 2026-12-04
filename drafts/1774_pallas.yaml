@@ -1,0 +1,807 @@
+# DRAFT -- for human audit only, not ready to commit.
+#
+# Read from page images of two scans, neither with a usable text layer:
+# pp. 3-7 and 10-41 from the fascicle alone
+# (archive.org/details/spicilegiazoolog110pall, which lacks pp. 8-9), and
+# pp. 8-9 from the collected copy (archive.org/details/spicilegiazoolog914pall,
+# PDF pages 114-115). The collected copy also has Tab. I and Tab. IV of
+# this fascicle (PDF pages 108 and 151), looked at only to settle the
+# figure of Botryllus conglomeratus; Tab. II and Tab. III and the index
+# were not seen. Every other figure number is the one the text prints.
+#
+# NEW TAXON RECORDS NEEDED (authority 1774_pallas unless stated):
+#   echiurus_pallas_1766       species; 1766b_pallas (this paper says it
+#                              repeats the Miscellanea description; no page)
+#   oxyurus_pallas_1766        species; 1766b_pallas, p. 147 as cited here
+#   thalassema_pallas_1774     species (Lumbricus)
+#   thalassema                 genus; Gaertner in litt. in 1774_pallas
+#   neptuni_gaertner_1774      species; Gaertner in litt. in 1774_pallas
+#   phalloides_pallas_1774     species (Lumbricus)
+#   ventricosa_pallas_1774     species (Fasciola)
+#   lanceolatus_pallas_1774    species (Limax)
+#   quadrangularis_pallas_1774 species (Fasciola)
+#   fusca_pallas_1774          species (Fasciola)
+#   distomus                   genus; Gaertner in litt. in 1774_pallas
+#   mammillaris_gaertner_1774  species; Gaertner in litt. (see below)
+#   clavata_pallas_1774        species (Ascidia)
+#   pedunculatus_russell       species; Russell, no year printed here
+#   zonarium_pallas_1774       species (Holothurium)
+#   clione                     genus
+#   borealis_pallas_1774       species (Clione)
+#   frondosa_pallas_1774       species (Medusa)
+#   geversianum_pallas_1774    species (Buccinum)
+#   monodon_pallas_1774        species (Buccinum)
+#   principalis_pallas_1774    species (Turbo)
+#   lyonetianum_pallas_1774    species (Helix), ending as printed
+#   echinus-minutus-sp-1_pallas_1774, echinus-minutus-sp-2_pallas_1774
+#                              open, unnamed
+#   tubularia-coryne-affine-sp_pallas_1774   open, unnamed
+#   cernuus_pallas_1774        species (Brachionus)
+#   schlosseri_pallas_1766     species; 1766a_pallas, "n. 208" as cited here
+#   variolosus_gaertner_1774   species; Gaertner in litt. in 1774_pallas
+#   ascidioides_pallas_1774    species (Alcyonium)
+#   pusilla_gaertner_1774      species; Gaertner in litt. in 1774_pallas
+#   coryne_pallas_1774         species (Tubularia)
+#
+# EXISTING RECORDS TO LOOK AT:
+#   mammillaris_pallas_1774    is an altSpellingOf mamillaris_pallas_1774,
+#                              "Misspelled in 1789a_bruguière". This paper
+#                              prints "mammillarem" itself (p. 24), as the
+#                              name Gaertner gave in Distomus.
+#   conglomeratus_gaertner_1774 has `auth: [gaertner], year: 1774`, where
+#                              stellatus_gaertner_1774 has `attributedTo`
+#                              with `source: 1774_pallas`.
+#   edulis_pallas_1774, mamillaris_pallas_1774, calamaris_pallas_1774
+#                              have no page: 10, 24 and 31.
+#
+# AUTHORS WITH NO RECORD, in notes or a capitalised `auth` only: Russell
+# (printed "RVSSELIO"), Edwards ("EDWARSIO"), Martens ("FRIDERICO
+# MARTENS"), Borlase ("BORLACE"), Camelli ("CAMELLIUS"), Gronovius,
+# Plancus. Persons named as suppliers of specimens or drawings: Drury,
+# Schlosser, Gevers, Lyonet, Boddaert.
+#
+# AUTHORITIES. Where the paper prints a credit it is kept verbatim in
+# `citedAs`. An `authority` block is written where the credit names a work
+# with a record, or differs from the taxon record's; the names credited
+# "GAERTNERI in Litter." carry `attributedTo: [gaertner]` with this paper
+# as `source`, the form the existing `botryllus` and
+# `stellatus_gaertner_1774` records use. Species numbers in a cited work
+# ("sp. 9", "n. 208") have no field and stay in `citedAs` or `notes`.
+#
+# OPEN POINTS:
+#   - The paper prints no classification above the genus apart from the two
+#     collective headings "TESTACEA QUAEDAM RARIORA" (p. 32) and "ZOOPHYTA
+#     QUAEDAM MINUTA" (p. 34); the genera are top nodes in printed order,
+#     so Fasciola and Echinus each appear twice.
+#   - Clione (p. 28): entered as a new genus. The text says only that the
+#     animal is given a name of its own "duce Illustrissimo LINNAEO"; the
+#     auditor should decide whether "CLIONE", genitive "CLIONES", is
+#     Linnaeus's Clio in another declension.
+#   - Holothurium (p. 26): entered under `holothuria_linnaeus_1758`,
+#     because the text accepts the genus of the tenth edition and rejects
+#     that of the twelfth.
+#   - The numbered entries I-IV (pp. 37-41) are headed by Gaertner's
+#     names, each with Pallas's own name on the second line. The heading
+#     is the node and the second line a synonym, although the text argues
+#     for the second-line name in III and IV (pp. 35-36).
+#   - Distomus is a synonym on the `ascidia` node (pp. 24, 35) and also a
+#     heading name under Zoophyta (p. 40); both are printed.
+#   - Ascidia clavata (p. 25): the relation between the new Kamchatka
+#     species, Russell's "Priapus pedunculatus" and the "Ascidium clavatum"
+#     of the same paragraph is not clear to me; see the node.
+#   - "Tab. III. Fig. 6." for Botryllus conglomeratus (p. 39) is kept as
+#     printed, with an editorial correction to Tab. IIII: fig. 6 of Tab.
+#     III is Turbo principalis (p. 33), and the plate engraved "Tab. IV."
+#     carries a Fig. 6 with an enlarged "A", two bodies on a piece of
+#     Fucus. The text prints "Tab. IIII."; the plate is engraved "Tab. IV."
+
+notes: |
+  Fasciculus X of the Spicilegia zoologica, pp. 3-41: descriptions of
+  marine and freshwater invertebrates, several communicated by Joseph
+  Gaertner from the coast of Cornwall and printed in his words. Printed
+  pp. 8-9 are missing from the scan of the fascicle alone and were read
+  from the collected copy.
+
+localities:
+  littus-belgicum:
+    location:
+    - in littore belgico
+  cornubia:
+    location:
+    - in Cornubia
+  pensantia:
+    location:
+    - ad Pensantiam
+    - in Cornubiensi littore
+    notes: >
+      Where Gaertner collected the minute Zoophyta in 1760 (p. 34).
+  batavia:
+    location:
+    - in littore fabuloso meridionali portus Batauiae
+  granada:
+    location:
+    - e fabuloso littore Granadae Insulae
+  sussexia:
+    location:
+    - in Sussexiae littore
+  amboyna:
+    location:
+    - Amboyna
+  zorgvliet:
+    location:
+    - in fossis circa Zorgvliet
+    - prope Hagam Comitum
+  europa:
+    location:
+    - In aquis stagnantibus herbosis Europae
+  aquae-belgii:
+    location:
+    - in Aquis Belgii
+  kamtschatka:
+    location:
+    - inter Fucos siccatos Kamtschaticos
+  antigua:
+    location:
+    - ex Antigua insula
+  mare-hyperboreum:
+    location:
+    - e Maris hyperborei oris
+  archipelagus-caribaeus:
+    location:
+    - ex Archipelago Caribaeo
+  india-orientalis:
+    location:
+    - India orientalis
+  arena-belgica:
+    location:
+    - inter minuta testacea arenae Belgicae
+  harvicum:
+    location:
+    - Harvici
+  holsatia:
+    location:
+    - ad Holsatiae littora
+
+taxonomies:
+- taxon: lumbricus
+  citedAs: LUMBRICUS
+  pages: 3
+  notes: >
+    "Lumbricorum genus multo numerosius est, quam ab Ill. LINNAEO traditur,
+    etiamsi sipunculos ab Illo distincte nominatos conjungas, uti vere
+    conjunxit Natura" (p. 3).
+  synonyms:
+  - taxon: sipunculus
+    citedAs: sipunculos
+    authority:
+      source: 1767_linnaeus
+  children:
+  - taxon: echiurus_pallas_1766
+    citedAs: LUMBRICUS ECHIURUS.
+    pages: 3
+    authority:
+      source: 1766b_pallas
+    notes: >
+      "cujus icones & accuratam descriptionem e Miscellaneis Zoologicis hic
+      repeto" (p. 3); no page of that work is cited. Description headed
+      "LUMBRICI ECHIURI." on p. 5.
+    illustrations:
+    - plate: I
+      figures:
+      - [1, 5]
+    occurrences:
+    - locality: littus-belgicum
+  - taxon: thalassema_pallas_1774
+    citedAs: LUMBRICUS THALASSEMA.
+    new: true
+    pages: 8
+    notes: >
+      Description in Gaertner's words, headed "LUMBRICI THALASSEMATIS."
+      Pallas took Gaertner's generic name as the species name: "Thalassema
+      Neptuni nomen huic vermiculo fecit GAERTNERUS noster; Eumque generis
+      ad quod mihi pertinere visus est denominationi, pro distinguenda
+      specie, adjeci" (p. 8).
+    synonyms:
+    - taxon: neptuni_gaertner_1774
+      citedAs: Thalassema Neptuni
+      parents:
+      - taxon: thalassema
+      authority:
+        attributedTo: [gaertner]
+        source: 1774_pallas
+    illustrations:
+    - plate: I
+      figures: 6
+    occurrences:
+    - locality: cornubia
+  - taxon: edulis_pallas_1774
+    citedAs: LUMBRICUS EDULIS.
+    new: true
+    pages: 10
+    notes: >
+      Pallas hardly doubts that this, or a species near it, is the worm
+      "Tambiloc Indorum" that Camelli lists among the animals of the
+      Philippine Islands and calls a species of Teredo ("Act. anglic. vol.
+      26. No. 318. p. 248.", p. 11). Description headed "LUMBRICI EDULIS."
+      on p. 11.
+    illustrations:
+    - plate: I
+      figures: 7
+    material:
+    - labels: the specimen sent from Batavia with the letter (p. 10)
+      locality: batavia
+    occurrences:
+    - locality: batavia
+  - taxon: phalloides_pallas_1774
+    citedAs: LUMBRICUS PHALLOIDES.
+    new: true
+    pages: 12
+    notes: >
+      "Hunc pro Americano accepi" (p. 12). Said to be nearer still to the
+      Syrinx of Bohadsch, "quam alteram Sipunculi speciem fecit LINNAEUS",
+      yet distinct from it (p. 12).
+    synonyms:
+    - taxon: saccatus_linnaeus_1767
+      citedAs: sipunculum saccatum
+      tentative: true
+      parents:
+      - taxon: sipunculus
+      authority:
+        source: 1767_linnaeus
+        pages: 1078
+      notes: >
+        "LINNAEUS sipunculum saccatum suum, qui forte hic ipse noster
+        Lumbricus phalloides est, indutum esse dicit Syst. Ed. XII. p.
+        1078. sp. 7." (pp. 13-14).
+    illustrations:
+    - plate: I
+      figures: 8
+    material:
+    - labels: the specimen described, dug from the sandy shore of Grenada and sent by a friend (p. 12)
+      locality: granada
+    occurrences:
+    - locality: granada
+  - taxon: priapus_linnaeus_1767
+    citedAs: Holothuria Priapus LINNAEI
+    pages: 12
+    provisional: true
+    moved:
+      taxon: holothuria
+    authority:
+      source: 1767_linnaeus
+      pages: 1091
+    notes: >
+      "Holothuria Priapus LINNAEI (Syst. Nat. Ed. XII. p. 1091. sp. 9.)
+      non multum a Lumbrici nostri phalloidis structura abludit. Saltem
+      Lumbricorum potius, quam Holothuriorum e genere dici meretur"
+      (p. 12).
+  - taxon: oxyurus_pallas_1766
+    citedAs: LUMBRICUS OXYURUS.
+    pages: 16
+    authority:
+      source: 1766b_pallas
+      pages: 147
+    notes: >
+      "Hujus speciei tantum imperfectam dedi in Miscellaneis Zoologicis p.
+      147. descriptionem" (p. 16). Found in 1762. No figure is cited.
+    occurrences:
+    - locality: sussexia
+- taxon: fasciola
+  citedAs: FASCIOLA
+  pages: 17
+  children:
+  - taxon: ventricosa_pallas_1774
+    citedAs: FASCIOLA VENTRICOSA.
+    new: true
+    pages: 17
+    notes: >
+      The description is headed "FASCICOLAE VENTRICOSAE." (p. 17).
+    illustrations:
+    - plate: I
+      figures: [9, 10]
+    occurrences:
+    - locality: amboyna
+- taxon: limax
+  citedAs: LIMAX
+  pages: 19
+  notes: >
+    "Sub Limacum genere comprehendi vellem animalcula mollusca omnia, quae
+    plano seu pede suctorio carnoso incedunt aut corpus firmant" (p. 19),
+    naming the genera entered as synonyms.
+  synonyms:
+  - taxon: doris
+    citedAs: Doride
+  - taxon: laplysia
+    citedAs: Lepore marino s. Laplysia LINNAEI
+    authority:
+      source: 1767_linnaeus
+  - taxon: argus_bohadsch_1761
+    citedAs: Argo BOHADSCHII
+    authority:
+      source: 1761_bohadsch
+  - taxon: scyllaea
+    citedAs: Scillaea LINNAEI
+    notes: The spelling of the scan is hard to read here.
+  children:
+  - taxon: lanceolatus_pallas_1774
+    citedAs: LIMAX LANCEOLATUS.
+    new: true
+    pages: 19
+    notes: >
+      The description is headed "LIMACIS LANCEOLARIS." (p. 19). Received
+      preserved in liquor "e Mari Cornubiam adluente".
+    illustrations:
+    - plate: I
+      figures: 11
+    occurrences:
+    - locality: cornubia
+- taxon: fasciola
+  citedAs: FASCIOLA
+  pages: 20
+  children:
+  - taxon: quadrangularis_pallas_1774
+    citedAs: FASCIOLA QUADRANGULARIS.
+    new: true
+    pages: 20
+    illustrations:
+    - plate: I
+      figures: 12
+      notes: a. b. c. d. e.
+    occurrences:
+    - locality: zorgvliet
+  - taxon: fusca_pallas_1774
+    citedAs: FASCIOLA FUSCA.
+    new: true
+    pages: 21
+    notes: >
+      A similar, milk-white species of purer waters is mentioned without a
+      name on p. 22, with the remark that Pallas had always believed it
+      the same as the Fasciola hepatica of animals.
+    illustrations:
+    - plate: I
+      figures: 13
+      notes: a. b.
+    occurrences:
+    - locality: europa
+  - taxon: punctata_pallas_1774
+    citedAs: FASCIOLA PUNCTATA.
+    new: true
+    pages: 23
+    illustrations:
+    - plate: I
+      figures: 14
+      notes: a. b.
+    occurrences:
+    - locality: aquae-belgii
+- taxon: ascidia
+  citedAs: ASCIDIA
+  pages: 24
+  notes: >
+    "peculiare genus constituere jam docui in Miscellaneis Zoologicis p.
+    74. In novissimo systemate hocce genus adoptavit quoque LINNAEUS,
+    pluresque descripsit species, quam apud BOHADSCHIUM & PLANCUM
+    Tethyorum nomine, aliosque extabant" (p. 24). Gaertner's name for the
+    genus is Distomus: "quod Distomum (uti hoc genus vocare amat)" (p.
+    24); "per Ascidia BASTERI seu Priapos, quos GAERTNERUS in genere
+    Distomos vocare amavit" (p. 35).
+  synonyms:
+  - taxon: tethyum
+    citedAs: Tethyorum
+    notes: Credited to Bohadsch and Plancus together.
+  - taxon: distomus
+    citedAs: Distomum
+    authority:
+      attributedTo: [gaertner]
+      source: 1774_pallas
+  children:
+  - taxon: mamillaris_pallas_1774
+    citedAs: ASCIDIA MAMILLARIS.
+    new: true
+    pages: 24
+    notes: >
+      Figure and description communicated by Gaertner and printed in his
+      words; the description is headed "ASCIDII MAMILLARIS." (p. 24).
+    synonyms:
+    - taxon: mammillaris_gaertner_1774
+      citedAs: Distomum ... mammillarem
+      parents:
+      - taxon: distomus
+      authority:
+        attributedTo: [gaertner]
+        source: 1774_pallas
+    illustrations:
+    - plate: I
+      figures: 15
+    occurrences:
+    - locality: cornubia
+      notes: '"in Cornubiensi salo" (p. 24).'
+  - taxon: clavata_pallas_1774
+    citedAs: ASCIDIA CLAUATA.
+    new: true
+    pages: 25
+    notes: >
+      "Descriptio, quam hic dabo Ascidiae clauatae, inter Fucos siccatos
+      Kamtschaticos a me inventae & maceratione restitutae, dubium de
+      Ascidii clauati genere omne poterit eximere. Intermedia enim quasi
+      est species inter hanc & Ascidia reliqua" (p. 25). Whether "Ascidii
+      clauati" is Russell's animal (the next node) under a name given in
+      the Miscellanea, or this species, is for the auditor.
+    illustrations:
+    - plate: I
+      figures: 16
+    occurrences:
+    - locality: kamtschatka
+  - taxon: pedunculatus_russell
+    citedAs: Priapi pedunculati
+    pages: 25
+    authority:
+      auth: [Russell]
+    moved:
+      taxon: vorticella
+      authority:
+        source: 1767_linnaeus
+        pages: 1319
+    notes: >
+      "ad Ascidias vel Distomos evidenter pertinere rarissimum Molluscum a
+      RVSSELIO in Actis anglicis sub Priapi pedunculati titulo, & ab
+      EDWARSIO deinde in ultimo Ornithographici operis volumine
+      delineatum", which Linnaeus "in Syst. ed. XII. p. 1319. inter
+      Vorticellas seu Brachionos ... collocaret" (p. 25). The name
+      Linnaeus uses is not printed. Pallas says he made the same point in
+      a note on p. 74 of the Miscellanea.
+- taxon: holothuria_linnaeus_1758
+  citedAs: HOLOTHURIUM
+  pages: 26
+  notes: >
+    "Holothuriorum genus a LINNAEO ultima in editione systematis miro modo
+    compilatum & a natura alienum factum est, quum tamen illud in Editione
+    decima systematis satis bene institutum videretur" (p. 26).
+  children:
+  - taxon: zonarium_pallas_1774
+    citedAs: HOLOTHURIUM ZONARIUM.
+    new: true
+    pages: 26
+    provisional: true
+    notes: >
+      "Minus a Naturae ordine alienum fore puto, si ad Holothuria retulero
+      mirum simplicissimae compagis animalculum"; nearest the "Thaliis
+      BROWNII", which no one doubts are congeneric with "Physalo" (p. 26).
+      Sent to Drury in London and brought to Pallas in some quantity.
+      Description headed "HOLOTHURII ZONARII." on p. 27.
+    illustrations:
+    - plate: I
+      figures: 17
+      notes: A. B. C.
+    occurrences:
+    - locality: antigua
+- taxon: actinia_browne.p_1756
+  citedAs: Actiniis BROWNII
+  pages: 26
+  notes: >
+    "affinitas Holothurii frondosi, Phantapodis, Hydrae BOHADSCHII, atque
+    Hol. pentactis (Syst. ed. XII. p. 1089. 1090. 1091. sp. 1. 2. 3. 8.)
+    cum Actiniis BROWNII, (genere etiam a LINNAEO adoptato, maximeque
+    naturali,) ad quod istas Holothurias Linnaeo nunc dictas plerasque
+    dudum retuli in Miscellaneis Zoologicis. p. 153." (p. 26). The pages
+    and species numbers of the twelfth edition are printed for the four
+    together.
+  children:
+  - taxon: frondosa_gunnerus_1767
+    citedAs: Holothurii frondosi
+    authority:
+      source: 1767_linnaeus
+    moved:
+      taxon: holothuria
+  - taxon: phantapus_strussenfelt_1765
+    citedAs: Phantapodis
+    authority:
+      source: 1767_linnaeus
+    moved:
+      taxon: holothuria
+  - openTaxon: hydra-sp_bohadsch_1761
+    citedAs: Hydrae BOHADSCHII
+    moved:
+      taxon: holothuria
+  - taxon: pentactes_linnaeus_1767
+    citedAs: Hol. pentactis
+    moved:
+      taxon: holothuria
+- taxon: clione
+  citedAs: CLIONE
+  new: true
+  pages: 28
+  notes: >
+    "ad Lerneas forsitan referri poterit, quando plures miro hoc in genere
+    species innotuerint. Imo volui Lerneam papilionaceam appellare; sed ob
+    priuam & plane singularem structuram duce Illustrissimo LINNAEO
+    peculiari nomine insignire melius esse putaui, donec affinitas ejus
+    cum Lernearum genere aliave oceani progenie adinventis intermediis
+    speciebus illustrabitur" (p. 28). Genitive "CLIONES", accusative
+    "Clionem".
+  children:
+  - taxon: borealis_pallas_1774
+    citedAs: CLIONE BOREALIS.
+    new: true
+    pages: 28
+    notes: >
+      Brought to Pallas under the name "Escae Balaenarum"; mentioned and
+      figured before only by Friderich Martens (p. 28). "Lerneam
+      papilionaceam" is a name considered and not adopted.
+    illustrations:
+    - plate: I
+      figures: [18, 19]
+    occurrences:
+    - locality: mare-hyperboreum
+- taxon: medusa
+  citedAs: MEDUSA
+  pages: 29
+  children:
+  - taxon: frondosa_pallas_1774
+    citedAs: MEDUSA FRONDOSA.
+    new: true
+    pages: 29
+    notes: >
+      Called the sister of a Medusa of the sea between England and Belgium
+      first figured by Borlase (p. 29), which is "Medusa octopedia
+      belgica" on p. 31. Specimens communicated by Drury of London.
+      Description headed "MEDUSAE FRONDOSAE." on p. 30.
+    illustrations:
+    - plate: II
+      figures: [1, 2, 3]
+    occurrences:
+    - locality: archipelagus-caribaeus
+- taxon: echinus
+  citedAs: ECHINUS
+  pages: 31
+  children:
+  - taxon: calamaris_pallas_1774
+    citedAs: ECHINUS CALAMARIS.
+    new: true
+    pages: 31
+    illustrations:
+    - plate: II
+      figures:
+      - [4, 7]
+    - plate: II
+      figures: 8
+      notes: >
+        Spines and setae (A. a., B. b.), cited in the description on p. 32
+        and not in its heading.
+    material:
+    - labels: the specimen with spines lent for description by Schlosser (p. 31)
+      holder: Schlosser
+      locality: india-orientalis
+    - labels: the second specimen seen with its spines (p. 31)
+      locality: india-orientalis
+    occurrences:
+    - locality: india-orientalis
+- taxon: testacea
+  citedAs: TESTACEA QUAEDAM RARIORA.
+  pages: 32
+  notes: >
+    A plate of drawings made from the collection of A. Gevers of
+    Rotterdam; Pallas says he cannot add descriptions, having neglected to
+    describe the specimens while they were before him (pp. 32-33).
+  children:
+  - taxon: buccinum
+    citedAs: BUCCINUM
+    pages: 33
+    children:
+    - taxon: geversianum_pallas_1774
+      citedAs: BUCCINUM quod Geuersianum appellabo
+      new: true
+      pages: 33
+      notes: >
+        Sold in Belgium as "Harpae nobilis (Edele Harp.)". Said to be of
+        American origin, in the entry for the next species.
+      illustrations:
+      - plate: III
+        figures: [1, 2]
+    - taxon: monodon_pallas_1774
+      citedAs: BUCCINUM monodon
+      new: true
+      pages: 33
+      notes: >
+        First known from France, "& Americanae originis, uti Buccinum
+        Geuersianum, esse fertur"; the French "Monocerotem appellarunt (la
+        Licorne)". Compared with "Buccino persico".
+      illustrations:
+      - plate: III
+        figures: [3, 4]
+  - taxon: turbo
+    citedAs: TURBO
+    pages: 33
+    children:
+    - taxon: principalis_pallas_1774
+      citedAs: TURBO principalis
+      new: true
+      pages: 33
+      notes: '"affinis Turbini scalari".'
+      illustrations:
+      - plate: III
+        figures: [5, 6]
+  - taxon: helix
+    citedAs: HELICEM
+    pages: 33
+    children:
+    - taxon: lyonetianum_pallas_1774
+      citedAs: HELICEM Lyonetianum
+      new: true
+      pages: 33
+      notes: >
+        "quod HELICEM Lyonetianum ex nomine ... P. LYONET appellare
+        liceat. Etenim in ejus solum & GEVERSIANO museis ditissimis
+        exstare vidi."
+      illustrations:
+      - plate: III
+        figures: [7, 8]
+- taxon: echinus
+  citedAs: ECHINOS minutos
+  pages: 34
+  notes: >
+    Two unnamed forms added to Tab. I, noticed in the last paragraph under
+    the Testacea heading. "Ambulacra, ut in Echino placenta, superius
+    tantum apparent" is said of the second, or of both.
+  children:
+  - openTaxon: echinus-minutus-sp-1_pallas_1774
+    designation: Priore icone expressus, subglobosus
+    pages: 34
+    illustrations:
+    - plate: I
+      figures: 24
+    occurrences:
+    - locality: india-orientalis
+      notes: '"ex Orientali India crebro adfertur".'
+  - openTaxon: echinus-minutus-sp-2_pallas_1774
+    designation: Alter maximopere affinis & similis
+    pages: 34
+    illustrations:
+    - plate: I
+      figures: 25
+    occurrences:
+    - locality: arena-belgica
+- taxon: zoophyta
+  citedAs: ZOOPHYTA QUAEDAM MINUTA.
+  pages: 34
+  notes: >
+    Gaertner's observations on minute Zoophyta collected on the Cornish
+    coast at Penzance in 1760, numbered I-IV and printed in his words (pp.
+    37-41), preceded by Pallas's remarks (pp. 34-37), in which two further
+    forms are described.
+  children:
+  - taxon: tubularia
+    citedAs: Tubulariis
+    pages: 36
+    children:
+    - openTaxon: tubularia-coryne-affine-sp_pallas_1774
+      designation: Zoophyton minutum, Corynae simillimum
+      pages: 36
+      notes: >
+        "Etiam haec Tubulariis adnumerari debent Zoophyta" (p. 36);
+        "Corynes affine Zoophyton" in the explanation of the figure (p.
+        41). The figure is cited on p. 36 as "fig. g. d." of Tab. IIII and
+        on p. 41 as "Fig. 9."
+      illustrations:
+      - plate: IIII
+        figures: 9
+        notes: D. d., E. F.
+      occurrences:
+      - locality: harvicum
+      - locality: holsatia
+  - taxon: brachionus
+    citedAs: Brachioni
+    pages: 37
+    children:
+    - taxon: cernuus_pallas_1774
+      citedAs: B. cernuum
+      new: true
+      pages: 37
+      notes: >
+        Named conditionally: "Haec species, quam B. cernuum vocarem" (p.
+        37); "quam B. cernuum vocare posses" (p. 41). A marine species
+        "nondum descriptam", found on a branch of "Cellulariae
+        salicorniae".
+      illustrations:
+      - plate: IIII
+        figures: 10
+        notes: h., H.
+  - taxon: botryllus
+    citedAs: BOTRYLLUS
+    new: true
+    pages: 37
+    notes: >
+      "(uti forsan rectius GAERTNERUS, genere, ob miram structuram,
+      distincto, nouoque nomine appellat,)" (p. 35).
+    children:
+    - taxon: stellatus_gaertner_1774
+      citedAs: I. BOTRYLLUS stellatus GAERTNERI in Litter.
+      new: true
+      pages: 37
+      synonyms:
+      - taxon: schlosseri_pallas_1766
+        citedAs: Alcyonium Schlosseri. El. Zooph. n. 208.
+        parents:
+        - taxon: alcyonium_pallas_1766
+        authority:
+          source: 1766a_pallas
+      illustrations:
+      - plate: IIII
+        figures:
+        - [1, 5]
+      occurrences:
+      - locality: pensantia
+    - taxon: conglomeratus_gaertner_1774
+      citedAs: II. BOTRYLLUS conglomeratus GAERTNER. in Litt.
+      new: true
+      pages: 39
+      illustrations:
+      - plate: III
+        figures: 6
+        notes: With "A.", the structure enlarged.
+      editorial:
+        corrections:
+          illustrations:
+          - plate: IIII
+            figures: 6
+            notes: With "A.", the structure enlarged.
+        basis: >
+          "Tab. III. Fig. 6." is printed on p. 39. Fig. 6 of Tab. III is
+          Turbo principalis (p. 33); the plate engraved "Tab. IV." has a
+          Fig. 6 with an enlarged "A" showing two bodies on a piece of
+          Fucus, as the explanation on p. 39 describes.
+      occurrences:
+      - locality: pensantia
+  - taxon: distomus
+    citedAs: DISTOMUS
+    new: true
+    pages: 40
+    children:
+    - taxon: variolosus_gaertner_1774
+      citedAs: III. DISTOMUS variolosus GAERTNER. in Litter.
+      new: true
+      pages: 40
+      notes: >
+        "Alcyonium ascidioides, seu Distomus variolosus GAERTNERI, nouam
+        indicat, & perficit affinitatis seriem inter Zoophyta & testacea
+        biualuia" (p. 35).
+      synonyms:
+      - taxon: ascidioides_pallas_1774
+        citedAs: Alcyonium ascidioides.
+        new: true
+        parents:
+        - taxon: alcyonium_pallas_1766
+      illustrations:
+      - plate: IIII
+        figures: 7
+        notes: With "A.", a papilla enlarged.
+      occurrences:
+      - locality: pensantia
+  - taxon: coryne
+    citedAs: CORYNE
+    new: true
+    pages: 40
+    notes: >
+      "Corynem GAERTNERI ... vix a Tubulariis genere distingui debere
+      arbitror" (p. 36). Gaertner's reply, that it differs from Tubularia,
+      is printed on p. 41.
+    children:
+    - taxon: pusilla_gaertner_1774
+      citedAs: IV. CORYNE pusilla GAERTNER. in Litteris.
+      new: true
+      pages: 40
+      synonyms:
+      - taxon: coryne_pallas_1774
+        citedAs: Tubularia Coryne.
+        new: true
+        parents:
+        - taxon: tubularia
+      illustrations:
+      - plate: IIII
+        figures: 8
+        notes: a. a. a., A., B. b.
+      occurrences:
+      - locality: pensantia
+      - locality: littus-belgicum
+        notes: >
+          "quam in littore Belgico aliquoties inveni ipse" (p. 36); fig.
+          8 B. b. is from there (p. 41).
