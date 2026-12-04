@@ -116,6 +116,7 @@
   "gong.y.m": "Gong",
   "gozalo": "Gozalo",
   "grant": "Grant",
+  "grant.r.e": "Grant",
   "gravenhorst": "Gravenhorst",
   "gray.g.r": "Gray",
   "gray.j.e": "Gray",
@@ -297,6 +298,7 @@
   "thompson": "Thompson",
   "tilas": "Tilas",
   "topper.t.p": "Topper",
+  "troschel": "Troschel",
   "ubaghs": "Ubaghs",
   "ulrich": "Ulrich",
   "van phelsum": "van Phelsum",
@@ -4502,7 +4504,7 @@
    "material": {},
    "tree": false
   },
-  "1837c_burmeister": {
+  "1837b_burmeister": {
    "acts": {},
    "audit": {
     "state": "unaudited"
@@ -4901,6 +4903,54 @@
     "material": null,
     "occurrences": null,
     "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {},
+   "tree": true
+  },
+  "1842_müller.j.p_troschel": {
+   "acts": {
+    "new": 6
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Müller",
+     "Troschel"
+    ],
+    "in": "System der Asteriden",
+    "title": null,
+    "year": 1842
+   },
+   "claims": {
+    "absence": 3,
+    "act": 6,
+    "placement": 8,
+    "usage": 9
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": "partly",
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "newTaxa": 6,
+    "skeleton": 17
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": "partly",
     "synonymy": null,
     "types": null
    },
@@ -5529,7 +5579,9 @@
   },
   "1848_leuckart": {
    "acts": {
-    "new": 1
+    "emended": 1,
+    "new": 1,
+    "removed": 1
    },
    "audit": {
     "state": "unaudited"
@@ -5543,9 +5595,12 @@
     "year": 1848
    },
    "claims": {
-    "act": 1,
-    "placement": 9,
-    "usage": 10
+    "acceptance": 1,
+    "act": 3,
+    "editorial": 2,
+    "placement": 15,
+    "rejection": 1,
+    "usage": 18
    },
    "coverage": {
     "illustrations": null,
@@ -5559,7 +5614,8 @@
    },
    "derived": {
     "newTaxa": 1,
-    "skeleton": 19
+    "skeleton": 34,
+    "synonymy": 1
    },
    "derivedCoverage": {
     "illustrations": null,
@@ -5774,7 +5830,7 @@
    "claims": {
     "acceptance": 10,
     "act": 41,
-    "editorial": 5,
+    "editorial": 6,
     "material": 4,
     "placement": 67,
     "usage": 83
@@ -6278,6 +6334,7 @@
    "claims": {
     "acceptance": 3,
     "act": 6,
+    "editorial": 1,
     "material": 2,
     "placement": 12,
     "usage": 18
@@ -20404,6 +20461,7 @@
    "1776_müller.o.f",
    "1798_cuvier",
    "1821_macleay",
+   "1848_leuckart",
    "1900_bather"
   ],
   "animaux": [
@@ -20632,6 +20690,7 @@
    "1839_murchison"
   ],
   "arthropoda": [
+   "1848_leuckart",
    "2010_liu.q_hu.s.x_zhang.z_cuevas-castell_gong.y.m_tao.j.l"
   ],
   "arthropoda-class-uncertain_liu.q_hu.s.x_zhang.z_cuevas-castell_gong.y.m_tao.j.l_2010": [
@@ -20744,6 +20803,9 @@
    "1845_buch",
    "1848b_forbes"
   ],
+  "asteriae": [
+   "1842_müller.j.p_troschel"
+  ],
   "asterias": [
    "1758_linnaeus",
    "1761_linnaeus",
@@ -20763,6 +20825,12 @@
   "asterias-sp_hall_1847": [
    "1847_hall"
   ],
+  "asterida": [
+   "1842_müller.j.p_troschel"
+  ],
+  "asteriden": [
+   "1848_leuckart"
+  ],
   "asterizans_leske_1778": [
    "1778_leske"
   ],
@@ -20770,7 +20838,6 @@
    "1840_eichwald"
   ],
   "asteroidea": [
-   "1848_leuckart",
    "1900_bather",
    "1965_fell",
    "1968a_ubaghs",
@@ -22035,6 +22102,9 @@
   "coelentera": [
    "1900_bather"
   ],
+  "coelenterata": [
+   "1848_leuckart"
+  ],
   "coelomata": [
    "1900_bather"
   ],
@@ -22326,11 +22396,11 @@
    "1840a_buch",
    "1840b_buch",
    "1842_conrad.t.a",
+   "1842_müller.j.p_troschel",
    "1842_vanuxem",
    "1842_volborth",
    "1843_hall",
    "1847_hall",
-   "1848_leuckart",
    "1852_hall",
    "1857_billings",
    "1900_bather",
@@ -22361,7 +22431,8 @@
    "1852_hall"
   ],
   "crinoideen": [
-   "1840_eichwald"
+   "1840_eichwald",
+   "1848_leuckart"
   ],
   "crinoiden": [
    "1854_müller.j.p"
@@ -22756,10 +22827,10 @@
    "1844_buch",
    "1845_buch",
    "1846a_buch",
+   "1848_leuckart",
    "1854_müller.j.p"
   ],
   "cystoidea": [
-   "1848_leuckart",
    "1896_pompeckj",
    "1897_whiteaves",
    "1963_brown.i.a",
@@ -23175,6 +23246,9 @@
    "1776_müller.o.f",
    "1789a_bruguière"
   ],
+  "echini": [
+   "1842_müller.j.p_troschel"
+  ],
   "echinida": [
    "1821_macleay",
    "1825b_sowerby.g.b",
@@ -23185,6 +23259,9 @@
   ],
   "echinidea": [
    "1825a_say"
+  ],
+  "echiniden": [
+   "1848_leuckart"
   ],
   "echiniter": [
    "1828_hisinger"
@@ -23333,6 +23410,7 @@
    "1837_hisinger"
   ],
   "echinodermen": [
+   "1842_müller.j.p_troschel",
    "1854_müller.j.p"
   ],
   "echinodiscus": [
@@ -23367,7 +23445,6 @@
   ],
   "echinoidea": [
    "1837_hisinger",
-   "1848_leuckart",
    "1900_bather",
    "1900_clarke.j.m",
    "1965_fell",
@@ -24112,6 +24189,9 @@
   ],
   "europaeus_linnaeus_1758": [
    "1758_linnaeus"
+  ],
+  "euryalae": [
+   "1842_müller.j.p_troschel"
   ],
   "euryale": [
    "1816a_lamarck",
@@ -25238,11 +25318,14 @@
    "1798_cuvier",
    "1801_lamarck",
    "1816b_lamarck",
-   "1817d_cuvier",
-   "1848_leuckart"
+   "1817d_cuvier"
   ],
   "holothuria_linnaeus_1758": [
    "1758_linnaeus"
+  ],
+  "holothuriae": [
+   "1842_müller.j.p_troschel",
+   "1848_leuckart"
   ],
   "holothurioidea": [
    "1900_bather"
@@ -25518,6 +25601,9 @@
    "1776_müller.o.f",
    "1791_bruguière",
    "1821_macleay"
+  ],
+  "infusorien": [
+   "1848_leuckart"
   ],
   "inhaerens_müller.o.f_1776": [
    "1776_müller.o.f",
@@ -26830,7 +26916,8 @@
    "1776_müller.o.f",
    "1791_bruguière",
    "1798_cuvier",
-   "1821_macleay"
+   "1821_macleay",
+   "1848_leuckart"
   ],
   "mollusca-order-1_pallas_1766": [
    "1766b_pallas"
@@ -27298,6 +27385,12 @@
    "1767_linnaeus",
    "1776_müller.o.f",
    "1801_lamarck"
+  ],
+  "ophiurae": [
+   "1842_müller.j.p_troschel"
+  ],
+  "ophiuriae": [
+   "1842_müller.j.p_troschel"
   ],
   "ophiuroidea": [
    "1900_bather",
@@ -30656,7 +30749,8 @@
    "1774b_müller.o.f",
    "1776_müller.o.f",
    "1791_bruguière",
-   "1821_wahlenberg"
+   "1821_wahlenberg",
+   "1848_leuckart"
   ],
   "vernicina_lamarck_1816": [
    "1816a_lamarck"
@@ -30675,7 +30769,8 @@
    "1816b_lamarck"
   ],
   "vertebrata": [
-   "1821_macleay"
+   "1821_macleay",
+   "1848_leuckart"
   ],
   "verticecentrali_leske_1778": [
    "1778_leske"

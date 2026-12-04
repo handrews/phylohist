@@ -3429,7 +3429,7 @@
   ],
   "kind": "primary",
   "name": "Asteriadae",
-  "rank": "Order"
+  "rank": "Family"
  },
  "asteriadae-gen-sp_sowerby.g.b_1825": {
   "authority": {
@@ -3461,6 +3461,23 @@
   "placeholder": "open",
   "rank": "genus"
  },
+ "asteriae": {
+  "authority": {
+   "authors": [
+    "Müller",
+    "Troschel"
+   ],
+   "display": "Müller, Troschel 1842",
+   "source": "1842_müller.j.p_troschel",
+   "year": 1842
+  },
+  "folded": [
+   "asteriae"
+  ],
+  "kind": "primary",
+  "name": "Asteriae",
+  "rank": null
+ },
  "asterias": {
   "authority": {
    "authors": [
@@ -3491,6 +3508,38 @@
   "name": null,
   "placeholder": "open",
   "rank": "species"
+ },
+ "asterida": {
+  "authority": {
+   "authors": [
+    "Grant"
+   ],
+   "display": "Grant 1835",
+   "year": 1835
+  },
+  "folded": [
+   "asterida"
+  ],
+  "kind": "primary",
+  "name": "Asterida",
+  "rank": "Order"
+ },
+ "asteriden": {
+  "authority": {
+   "authors": [
+    "Grant"
+   ],
+   "display": "Grant 1835",
+   "year": 1835
+  },
+  "folded": [
+   "asteriden"
+  ],
+  "kind": "vulgarSpellingOf",
+  "lang": "DE",
+  "name": "Asteriden",
+  "of": "asterida",
+  "rank": "Order"
  },
  "asterizans_leske_1778": {
   "authority": {
@@ -8830,18 +8879,41 @@
  "coelentera": {
   "authority": {
    "authors": [
+    "Leuckart"
+   ],
+   "display": "Leuckart in Frey, Leuckart 1847",
+   "in": [
     "Frey",
     "Leuckart"
    ],
-   "display": "Frey, Leuckart 1847",
    "year": 1847
   },
   "folded": [
    "coelentera"
   ],
-  "kind": "primary",
+  "kind": "altSpellingOf",
   "name": "Coelentera",
-  "rank": "Phylum"
+  "of": "coelenterata",
+  "rank": "Division"
+ },
+ "coelenterata": {
+  "authority": {
+   "authors": [
+    "Leuckart"
+   ],
+   "display": "Leuckart in Frey, Leuckart 1847",
+   "in": [
+    "Frey",
+    "Leuckart"
+   ],
+   "year": 1847
+  },
+  "folded": [
+   "coelenterata"
+  ],
+  "kind": "primary",
+  "name": "Coelenterata",
+  "rank": "Division"
  },
  "coelomata": {
   "folded": [
@@ -13430,6 +13502,23 @@
   "name": "echinata",
   "rank": "species"
  },
+ "echini": {
+  "authority": {
+   "authors": [
+    "Müller",
+    "Troschel"
+   ],
+   "display": "Müller, Troschel 1842",
+   "source": "1842_müller.j.p_troschel",
+   "year": 1842
+  },
+  "folded": [
+   "echini"
+  ],
+  "kind": "primary",
+  "name": "Echini",
+  "rank": "Order"
+ },
  "echinida": {
   "authority": {
    "authors": [
@@ -13478,6 +13567,24 @@
   "kind": "latinSpellingOf",
   "name": "Echinidea",
   "of": "échinides",
+  "rank": "Family"
+ },
+ "echiniden": {
+  "authority": {
+   "authors": [
+    "Lamarck"
+   ],
+   "display": "Lamarck 1801",
+   "source": "1801_lamarck",
+   "year": 1801
+  },
+  "folded": [
+   "echiniden"
+  ],
+  "kind": "vulgarSpellingOf",
+  "lang": "DE",
+  "name": "Echiniden",
+  "of": "echinida",
   "rank": "Family"
  },
  "echiniter": {
@@ -16536,6 +16643,23 @@
   "kind": "primary",
   "name": "europaeus",
   "rank": "variety"
+ },
+ "euryalae": {
+  "authority": {
+   "authors": [
+    "Müller",
+    "Troschel"
+   ],
+   "display": "Müller, Troschel 1842",
+   "source": "1842_müller.j.p_troschel",
+   "year": 1842
+  },
+  "folded": [
+   "euryalae"
+  ],
+  "kind": "primary",
+  "name": "Euryalae",
+  "rank": "Division"
  },
  "euryale": {
   "authority": {
@@ -21405,6 +21529,23 @@
   "name": "Holothuria",
   "rank": "genus"
  },
+ "holothuriae": {
+  "authority": {
+   "authors": [
+    "Müller",
+    "Troschel"
+   ],
+   "display": "Müller, Troschel 1842",
+   "source": "1842_müller.j.p_troschel",
+   "year": 1842
+  },
+  "folded": [
+   "holothuriae"
+  ],
+  "kind": "primary",
+  "name": "Holothuriae",
+  "rank": "Order"
+ },
  "holothurioidea": {
   "authority": {
    "authors": [
@@ -22591,6 +22732,24 @@
   ],
   "kind": "primary",
   "name": "Infusoria",
+  "rank": "Order"
+ },
+ "infusorien": {
+  "authority": {
+   "authors": [
+    "Müller"
+   ],
+   "display": "Müller 1773",
+   "source": "1773_müller.o.f",
+   "year": 1773
+  },
+  "folded": [
+   "infusorien"
+  ],
+  "kind": "vulgarSpellingOf",
+  "lang": "DE",
+  "name": "Infusorien",
+  "of": "infusoria",
   "rank": "Order"
  },
  "inhaerens_müller.o.f_1776": {
@@ -30119,6 +30278,40 @@
   "kind": "primary",
   "name": "ophiura",
   "rank": "species"
+ },
+ "ophiurae": {
+  "authority": {
+   "authors": [
+    "Müller",
+    "Troschel"
+   ],
+   "display": "Müller, Troschel 1842",
+   "source": "1842_müller.j.p_troschel",
+   "year": 1842
+  },
+  "folded": [
+   "ophiurae"
+  ],
+  "kind": "primary",
+  "name": "Ophiurae",
+  "rank": "Division"
+ },
+ "ophiuriae": {
+  "authority": {
+   "authors": [
+    "Müller",
+    "Troschel"
+   ],
+   "display": "Müller, Troschel 1842",
+   "source": "1842_müller.j.p_troschel",
+   "year": 1842
+  },
+  "folded": [
+   "ophiuriae"
+  ],
+  "kind": "primary",
+  "name": "Ophiuriae",
+  "rank": null
  },
  "ophiuroidea": {
   "authority": {
