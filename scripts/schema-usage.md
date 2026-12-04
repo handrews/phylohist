@@ -48,7 +48,7 @@ even when its parent is also unreached, so read parents first.
 `data %` is the share of that container's instances carrying the
 property.
 
-### `actAndModifierFields` -- 6113 instances in `data/`
+### `actAndModifierFields` -- 6110 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -113,22 +113,22 @@ property.
 | `quotes` | 1 | 0.2% |
 | `reading` | 0 | 0.0% |
 
-### `authority` -- 3047 instances in `data/`
+### `authority` -- 3049 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `source` | 2181 | 71.6% |
-| `auth` | 843 | 27.7% |
-| `year` | 837 | 27.5% |
-| `pages` | 463 | 15.2% |
+| `source` | 2185 | 71.7% |
+| `auth` | 841 | 27.6% |
+| `year` | 835 | 27.4% |
+| `pages` | 464 | 15.2% |
 | `illustrations` | 105 | 3.4% |
+| `attributedTo` | 30 | 1.0% |
 | `in` | 29 | 1.0% |
-| `attributedTo` | 28 | 0.9% |
 | `ex` | 15 | 0.5% |
 | `notes` | 4 | 0.1% |
 | `auctt` | 3 | 0.1% |
 
-### `citationFields` -- 9802 instances in `data/`
+### `citationFields` -- 9801 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -182,11 +182,11 @@ property.
 | `biozones` | 0 | 0.0% |
 | `sources` | 0 | 0.0% |
 
-### `identificationFields` -- 6906 instances in `data/`
+### `identificationFields` -- 6903 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `taxon` | 6232 | 90.2% |
+| `taxon` | 6229 | 90.2% |
 | `openTaxon` | 289 | 4.2% |
 | `cf` | 16 | 0.2% |
 | `aff` | 15 | 0.2% |
@@ -240,7 +240,7 @@ property.
 | `prefix` | 29 | 48.3% |
 | `register` | 0 | 0.0% |
 
-### `locationFields` -- 6906 instances in `data/`
+### `locationFields` -- 6903 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -279,7 +279,7 @@ property.
 | `sameAs` | 0 | 0.0% |
 | `tentative` | 0 | 0.0% |
 
-### `materialsFields` -- 6113 instances in `data/`
+### `materialsFields` -- 6110 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -289,11 +289,11 @@ property.
 | `localities` | 58 | 0.9% |
 | `horizons` | 56 | 0.9% |
 
-### `metaFields` -- 6906 instances in `data/`
+### `metaFields` -- 6903 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `notes` | 569 | 8.2% |
+| `notes` | 570 | 8.3% |
 | `editorial` | 120 | 1.7% |
 
 ### `modularDate` -- 416 instances in `data/`
@@ -384,7 +384,7 @@ property.
 | `ranks/items.endings/items.before` | 1 | 25.0% |
 | `suffixes` | 1 | 100.0% |
 
-### `relationalFields` -- 6113 instances in `data/`
+### `relationalFields` -- 6110 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -422,7 +422,7 @@ property.
 | `/additionalProperties.notes` | 6 | 50.0% |
 | `/additionalProperties.equivalent` | 2 | 16.7% |
 
-### `sectionFields` -- 6113 instances in `data/`
+### `sectionFields` -- 6110 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -454,15 +454,15 @@ property.
 |---|---|---|
 | `aliasOf` | 4 | 100.0% |
 
-### `taxonRecord` -- 2896 instances in `data/`
+### `taxonRecord` -- 2898 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `name` | 2896 | 100.0% |
-| `authority` | 2695 | 93.1% |
-| `/if.authority` | 2694 | 100.0% |
-| `rank` | 1037 | 35.8% |
-| `notes` | 263 | 9.1% |
+| `name` | 2898 | 100.0% |
+| `authority` | 2697 | 93.1% |
+| `/if.authority` | 2696 | 100.0% |
+| `rank` | 1039 | 35.9% |
+| `notes` | 264 | 9.1% |
 | `altSpellingOf` | 144 | 5.0% |
 | `lang` | 75 | 2.6% |
 | `originalParent` | 67 | 2.3% |
@@ -500,18 +500,18 @@ property.
 |---|---|---|
 | `by` | 1 | 6.2% |
 
-### `tree` -- 6906 instances in `data/`
+### `tree` -- 6903 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
 | `children` | 2306 | 33.4% |
-| `pages` | 1348 | 19.5% |
-| `rank` | 950 | 13.8% |
+| `pages` | 1349 | 19.5% |
+| `rank` | 947 | 13.7% |
 | `authority` | 393 | 5.7% |
 | `parents` | 366 | 5.3% |
 | `bracketEnd` | 28 | 0.4% |
 | `bracketStart` | 28 | 0.4% |
-| `mergeInto` | 14 | 0.2% |
+| `mergeInto` | 16 | 0.2% |
 | `altPlacements` | 6 | 0.1% |
 
 ### `treeDocument` -- 238 instances in `data/`
@@ -535,7 +535,7 @@ property.
 | `fixation` | 2 | 4.9% |
 | `fixedBy` | 0 | 0.0% |
 
-### `uncertaintyFields` -- 6906 instances in `data/`
+### `uncertaintyFields` -- 6903 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -699,13 +699,13 @@ property.
 
 ### `phylogeny#/$defs/rank`
 
-26 of 32 members used, 1884 occurrences.
+26 of 32 members used, 1883 occurrences.
 
 | value | count |
 |---|---|
-| `'Order'` | 354 |
 | `'Class'` | 353 |
-| `'species'` | 293 |
+| `'Order'` | 351 |
+| `'species'` | 295 |
 | `'Family'` | 268 |
 | `'genus'` | 170 |
 | `'variety'` | 103 |
@@ -899,7 +899,7 @@ Tests whether each multi-type declaration is actually needed.
 | `phylogeny#/$defs/article/properties/plates/items` | integer/string | intx33, strx17 | `II`, `I`, `XXXVII`, `VI` | - |
 | `phylogeny#/$defs/article/properties/series` | integer/string | intx10, strx4 | `A`, `New Series` | - |
 | `phylogeny#/$defs/article/properties/volume` | integer/string | intx301, strx26 | `New Series`, `3: Echinoderms: Notes fo...`, `Report of the 68th Meeti...`, `Eighty-Three Plates to A...` | - |
-| `phylogeny#/$defs/citationNumber` | integer/string | intx3108, strx474 | `5f`, `3g`, `3d`, `3f` | - |
+| `phylogeny#/$defs/citationNumber` | integer/string | intx3110, strx474 | `5f`, `3g`, `3d`, `3f` | - |
 | `phylogeny#/$defs/cladisticFields/properties/matrix/items` | integer/string | intx139, strx5 | `?` | - |
 | `phylogeny#/$defs/editorialObject/properties/corrections/properties/authority/properties/auth` | array/null | nullx7, listx1 | - | - |
 | `phylogeny#/$defs/editorialObject/properties/inferred` | boolean/array | boolx50, listx46 | - | - |
@@ -913,6 +913,6 @@ Tests whether each multi-type declaration is actually needed.
 | `phylogeny#/$defs/relationalFields/properties/synonyms` | array/null | listx391 | - | null |
 | `phylogeny#/$defs/sectionRecord/properties/name` | string/null | strx11, nullx3 | `Stellatae`, `Radiatae`, `Multivalvia`, `Lunatae` | - |
 | `phylogeny#/$defs/taxonRecord/properties/holotype/additionalProperties/items` | array/string/integer | strx1 | `E23470` | array, integer |
-| `phylogeny#/$defs/taxonRecord/properties/name` | string/null | strx2637, nullx259 | `Zoophyta`, `Zoophytes`, `Zoophites`, `Zoanthida` | - |
+| `phylogeny#/$defs/taxonRecord/properties/name` | string/null | strx2639, nullx259 | `Zoophyta`, `Zoophytes`, `Zoophites`, `Zoanthida` | - |
 | `tree#/properties/children` | array/null | listx2271, nullx35 | - | - |
 

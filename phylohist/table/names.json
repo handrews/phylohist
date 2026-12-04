@@ -5650,7 +5650,11 @@
    "authors": [
     "Gaertner"
    ],
-   "display": "Gaertner 1774",
+   "display": "Gaertner in Pallas 1774",
+   "in": [
+    "Pallas"
+   ],
+   "source": "1774_pallas",
    "year": 1774
   },
   "folded": [
@@ -20816,9 +20820,9 @@
    "authors": [
     "Müller"
    ],
-   "display": "Müller 1773",
-   "source": "1773_müller.o.f",
-   "year": 1773
+   "display": "Müller 1774",
+   "source": "1774a_müller.o.f",
+   "year": 1774
   },
   "folded": [
    "helminthica"
@@ -35284,6 +35288,38 @@
   "name": "punctata",
   "rank": "species"
  },
+ "punctata_müller.o.f_1773": {
+  "authority": {
+   "authors": [
+    "Müller"
+   ],
+   "display": "Müller 1773",
+   "source": "1773_müller.o.f",
+   "year": 1773
+  },
+  "folded": [
+   "punctata"
+  ],
+  "kind": "primary",
+  "name": "punctata",
+  "rank": "species"
+ },
+ "punctata_pallas_1774": {
+  "authority": {
+   "authors": [
+    "Pallas"
+   ],
+   "display": "Pallas 1774",
+   "source": "1774_pallas",
+   "year": 1774
+  },
+  "folded": [
+   "punctata"
+  ],
+  "kind": "primary",
+  "name": "punctata",
+  "rank": "species"
+ },
  "punctatus_billings_1854": {
   "authority": {
    "authors": [
@@ -40852,7 +40888,11 @@
    "authors": [
     "Gaertner"
    ],
-   "display": "Gaertner 1774",
+   "display": "Gaertner in Pallas 1774",
+   "in": [
+    "Pallas"
+   ],
+   "source": "1774_pallas",
    "year": 1774
   },
   "folded": [
