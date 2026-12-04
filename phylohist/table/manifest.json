@@ -452,6 +452,7 @@
     "year": 1741
    },
    "claims": {
+    "editorial": 1,
     "material": 1,
     "placement": 1,
     "usage": 2
@@ -783,6 +784,52 @@
    "material": {
     "illustration": 5
    },
+   "tree": true
+  },
+  "1763_andreae": {
+   "acts": {
+    "new": 4
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Andreae"
+    ],
+    "in": "Hannoverisches Magazin",
+    "title": "Briefe aus der Schweiz nach Hannover geschrieben, in dem Jahre 1763: Brief I & II,\n",
+    "year": 1763
+   },
+   "claims": {
+    "act": 4,
+    "placement": 3,
+    "usage": 4
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "newTaxa": 4,
+    "skeleton": 7
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {},
    "tree": true
   },
   "1766_linnaeus": {
@@ -22233,6 +22280,9 @@
    "1766b_pallas",
    "1767_linnaeus"
   ],
+  "convergentes_andreae_1763": [
+   "1763_andreae"
+  ],
   "convolutus_hall_1852": [
    "1852_hall"
   ],
@@ -22271,6 +22321,9 @@
   ],
   "corallium": [
    "1801_lamarck"
+  ],
+  "coralloides_andreae_1763": [
+   "1763_andreae"
   ],
   "corallum_jaekel_1918": [
    "1936_bassler",
@@ -23171,6 +23224,9 @@
   "disterminus_briggs.d.e.g_siveter.de.j_siveter.da.j_sutton.m.d_rahman_2017": [
    "2017_briggs.d.e.g_siveter.de.j_siveter.da.j_sutton.m.d_rahman"
   ],
+  "divergentes_andreae_1763": [
+   "1763_andreae"
+  ],
   "dizonida": [
    "1999_domínguez alonso"
   ],
@@ -23549,7 +23605,6 @@
    "2021_jell_sprinkle"
   ],
   "echinus": [
-   "1741_linnaeus",
    "1758_linnaeus",
    "1761_linnaeus",
    "1766b_pallas",
@@ -23579,7 +23634,6 @@
    "1821_wahlenberg"
   ],
   "echinus-sp_linnaeus_1741": [
-   "1741_linnaeus",
    "1821_wahlenberg",
    "1826_schlotheim"
   ],
@@ -23903,10 +23957,13 @@
    "1825a_say"
   ],
   "encrinus": [
-   "1766b_pallas",
    "1801_lamarck",
    "1816a_lamarck",
    "1817d_cuvier"
+  ],
+  "encrinus_andreae_1763": [
+   "1763_andreae",
+   "1766b_pallas"
   ],
   "encrinus_linnaeus_1758": [
    "1758_linnaeus"
@@ -30641,6 +30698,12 @@
   "unicolor_leske_1778": [
    "1778_leske",
    "1816b_lamarck"
+  ],
+  "unnamed-genus_linnaeus_1741": [
+   "1741_linnaeus"
+  ],
+  "unnamed-sp_linnaeus_1741": [
+   "1741_linnaeus"
   ],
   "uractinina": [
    "1975_kolata"
