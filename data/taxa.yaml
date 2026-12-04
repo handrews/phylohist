@@ -2121,8 +2121,10 @@ camarocystites:
 cambraster:
   name: Cambraster
   authority:
-    auth: [jaekel]
-    year: 1923
+    source: 1958_cabibel_termier.h_termier.g
+  notes: >
+    Jaekel 1923 sometimes cited, but without figures, a full description,
+    or a species name, it is considered a nomen nudum.
 cambraster-cf-tastudorum_jell_burrett_banks_1985:
   name: null
   rank: species
@@ -2196,22 +2198,16 @@ camptostromatidae:
 camptostromatoida:
   name: Camptostromatoida
   rank: Order
-  authority:
-    auth: [durham]
-    year: 1966
+  altRankOf: camptostromatoidea
 camptostromatoidea:
   name: Camptostromatoidea
-  rank: Class
-  authority:
-    auth: [durham]
-    year: 1966
+  altSpellingOf: camptostromoidea
 camptostromoidea:
   name: Camptostromoidea
   rank: Class
   authority:
-    auth: [durham]
-    year: 1966
-  altSpellingOf: camptostromatoidea
+    source: 1966_durham
+  notes: Original invalid spelling.
 canadensis_billings_1866:
   name: canadensis
   authority:
@@ -4694,7 +4690,8 @@ echinozoa:
   name: Echinozoa
   rank: Subphylum
   authority:
-    auth: [zittel]
+    auth: [haeckel]
+    in: [zittel]
     year: 1895
 echinus:
   name: Echinus
@@ -4900,8 +4897,7 @@ edriocystis:
 edriodiscus:
   name: Edriodiscus
   authority:
-    auth: [jell, burrett, banks]
-    year: 1985
+    source: 1985_jell_burrett_banks
 edriophus:
   name: Edriophus
   authority:

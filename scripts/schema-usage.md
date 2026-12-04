@@ -65,22 +65,22 @@ property.
 | `restricted` | 2 | 0.0% |
 | `restrictedBy` | 0 | 0.0% |
 
-### `article` -- 414 instances in `data/`
+### `article` -- 415 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `authors` | 414 | 100.0% |
-| `pubDate` | 413 | 99.8% |
-| `volume` | 326 | 78.7% |
-| `title` | 298 | 72.0% |
-| `identifiers` | 294 | 71.0% |
-| `pages` | 267 | 64.5% |
-| `journal` | 255 | 61.6% |
-| `number` | 208 | 50.2% |
+| `authors` | 415 | 100.0% |
+| `pubDate` | 414 | 99.8% |
+| `volume` | 327 | 78.8% |
+| `title` | 299 | 72.0% |
+| `identifiers` | 294 | 70.8% |
+| `pages` | 268 | 64.6% |
+| `journal` | 256 | 61.7% |
+| `number` | 208 | 50.1% |
 | `identifiers.url` | 203 | 69.0% |
-| `book` | 158 | 38.2% |
+| `book` | 158 | 38.1% |
 | `processDates` | 104 | 25.1% |
-| `notes` | 72 | 17.4% |
+| `notes` | 72 | 17.3% |
 | `identifiers.doi` | 70 | 23.8% |
 | `processDates.accepted` | 66 | 63.5% |
 | `processDates.received` | 55 | 52.9% |
@@ -117,13 +117,13 @@ property.
 
 | property | data | data % |
 |---|---|---|
-| `source` | 2160 | 71.3% |
-| `auth` | 847 | 28.0% |
-| `year` | 841 | 27.8% |
+| `source` | 2165 | 71.5% |
+| `auth` | 842 | 27.8% |
+| `year` | 836 | 27.6% |
 | `pages` | 455 | 15.0% |
 | `illustrations` | 104 | 3.4% |
 | `attributedTo` | 28 | 0.9% |
-| `in` | 27 | 0.9% |
+| `in` | 28 | 0.9% |
 | `ex` | 15 | 0.5% |
 | `notes` | 4 | 0.1% |
 | `auctt` | 3 | 0.1% |
@@ -143,17 +143,17 @@ property.
 | `bootstrap` | 6 | 0.8% |
 | `data` | 0 | 0.0% |
 
-### `editorialObject` -- 118 instances in `data/`
+### `editorialObject` -- 119 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `basis` | 118 | 100.0% |
-| `inferred` | 91 | 77.1% |
-| `corrections` | 27 | 22.9% |
-| `corrections.authority` | 21 | 77.8% |
-| `corrections.authority.source` | 19 | 90.5% |
-| `corrections.authority.auth` | 8 | 38.1% |
-| `corrections.authority.year` | 8 | 38.1% |
+| `basis` | 119 | 100.0% |
+| `inferred` | 91 | 76.5% |
+| `corrections` | 28 | 23.5% |
+| `corrections.authority` | 22 | 78.6% |
+| `corrections.authority.source` | 20 | 90.9% |
+| `corrections.authority.auth` | 8 | 36.4% |
+| `corrections.authority.year` | 8 | 36.4% |
 | `corrections.authority.in` | 0 | 0.0% |
 
 ### `figureLocatorFields` -- 686 instances in `data/`
@@ -294,20 +294,20 @@ property.
 | property | data | data % |
 |---|---|---|
 | `notes` | 560 | 8.1% |
-| `editorial` | 114 | 1.7% |
+| `editorial` | 115 | 1.7% |
 
-### `modularDate` -- 413 instances in `data/`
+### `modularDate` -- 414 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `year` | 413 | 100.0% |
-| `month` | 97 | 23.5% |
+| `year` | 414 | 100.0% |
+| `month` | 97 | 23.4% |
 | `day` | 38 | 9.2% |
 | `/then/oneOf/2.day` | 23 | 100.0% |
 | `/then/oneOf/2.month` | 23 | 100.0% |
 | `/then/oneOf/1.day` | 13 | 100.0% |
 | `/then/oneOf/1.month` | 13 | 100.0% |
-| `months` | 6 | 1.5% |
+| `months` | 6 | 1.4% |
 | `/then/oneOf/0.day` | 2 | 100.0% |
 | `/then/oneOf/0.month` | 2 | 100.0% |
 | `season` | 1 | 0.2% |
@@ -321,14 +321,14 @@ property.
 | `notes` | 0 | 0.0% |
 | `tentative` | 0 | 0.0% |
 
-### `person` -- 347 instances in `data/`
+### `person` -- 348 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `given` | 347 | 100.0% |
-| `surname` | 347 | 100.0% |
-| `birth` | 116 | 33.4% |
-| `death` | 114 | 32.9% |
+| `given` | 348 | 100.0% |
+| `surname` | 348 | 100.0% |
+| `birth` | 118 | 33.9% |
+| `death` | 116 | 33.3% |
 | `suffix` | 0 | 0.0% |
 
 ### `phylogeny` -- 36 instances in `data/`
@@ -459,17 +459,17 @@ property.
 | property | data | data % |
 |---|---|---|
 | `name` | 2879 | 100.0% |
-| `authority` | 2684 | 93.2% |
-| `/if.authority` | 2683 | 100.0% |
-| `rank` | 1026 | 35.6% |
-| `notes` | 253 | 8.8% |
+| `authority` | 2682 | 93.2% |
+| `/if.authority` | 2681 | 100.0% |
+| `rank` | 1025 | 35.6% |
+| `notes` | 255 | 8.9% |
 | `altSpellingOf` | 143 | 5.0% |
 | `lang` | 72 | 2.5% |
 | `originalParent` | 67 | 2.3% |
 | `vulgarSpellingOf` | 34 | 1.2% |
 | `homonym` | 20 | 0.7% |
 | `needsQualification` | 20 | 0.7% |
-| `altRankOf` | 18 | 0.6% |
+| `altRankOf` | 19 | 0.7% |
 | `latinSpellingOf` | 15 | 0.5% |
 | `bracket` | 9 | 0.3% |
 | `designation` | 6 | 0.2% |
@@ -507,7 +507,7 @@ property.
 | `children` | 2297 | 33.4% |
 | `pages` | 1321 | 19.2% |
 | `rank` | 930 | 13.5% |
-| `authority` | 388 | 5.6% |
+| `authority` | 390 | 5.7% |
 | `parents` | 366 | 5.3% |
 | `bracketEnd` | 28 | 0.4% |
 | `bracketStart` | 28 | 0.4% |
@@ -699,11 +699,11 @@ property.
 
 ### `phylogeny#/$defs/rank`
 
-26 of 32 members used, 1857 occurrences.
+26 of 32 members used, 1856 occurrences.
 
 | value | count |
 |---|---|
-| `'Class'` | 352 |
+| `'Class'` | 351 |
 | `'Order'` | 348 |
 | `'species'` | 291 |
 | `'Family'` | 267 |
@@ -896,10 +896,10 @@ Tests whether each multi-type declaration is actually needed.
 | `phylogeny#/$defs/article/properties/articleNumber` | integer/string | intx6, strx2 | `e1465`, `e38296` | - |
 | `phylogeny#/$defs/article/properties/chapter` | integer/string | strx2 | `III. Stamm. Echinodermat...`, `Report of E. Billings, E...` | integer |
 | `phylogeny#/$defs/article/properties/number` | integer/string | intx195, strx13 | `Supplement`, `1/2`, `Part 4, No. 220`, `Adv. Pr.` | - |
-| `phylogeny#/$defs/article/properties/pages/items` | integer/string | intx500, strx48 | `supplementary 17`, `supplementary 1`, `S637`, `S634` | - |
+| `phylogeny#/$defs/article/properties/pages/items` | integer/string | intx502, strx48 | `supplementary 17`, `supplementary 1`, `S637`, `S634` | - |
 | `phylogeny#/$defs/article/properties/plates/items` | integer/string | intx33, strx17 | `II`, `I`, `XXXVII`, `VI` | - |
 | `phylogeny#/$defs/article/properties/series` | integer/string | intx10, strx4 | `A`, `New Series` | - |
-| `phylogeny#/$defs/article/properties/volume` | integer/string | intx300, strx26 | `New Series`, `3: Echinoderms: Notes fo...`, `Report of the 68th Meeti...`, `Eighty-Three Plates to A...` | - |
+| `phylogeny#/$defs/article/properties/volume` | integer/string | intx301, strx26 | `New Series`, `3: Echinoderms: Notes fo...`, `Report of the 68th Meeti...`, `Eighty-Three Plates to A...` | - |
 | `phylogeny#/$defs/citationNumber` | integer/string | intx3072, strx474 | `5f`, `3g`, `3d`, `3f` | - |
 | `phylogeny#/$defs/cladisticFields/properties/matrix/items` | integer/string | intx139, strx5 | `?` | - |
 | `phylogeny#/$defs/editorialObject/properties/corrections/properties/authority/properties/auth` | array/null | nullx7, listx1 | - | - |
@@ -908,7 +908,7 @@ Tests whether each multi-type declaration is actually needed.
 | `phylogeny#/$defs/materialsFields/properties/material` | array/null | listx134, nullx9 | - | - |
 | `phylogeny#/$defs/materialsFields/properties/occurrences` | array/null | nullx41, listx28 | - | - |
 | `phylogeny#/$defs/materialsFields/properties/ranges` | array/null | listx72, nullx41 | - | - |
-| `phylogeny#/$defs/person/properties/death` | integer/null | intx113, nullx1 | - | - |
+| `phylogeny#/$defs/person/properties/death` | integer/null | intx115, nullx1 | - | - |
 | `phylogeny#/$defs/phylogeny/properties/characteristics/items/additionalProperties/additionalProperties` | integer/string | intx40 | - | string |
 | `phylogeny#/$defs/printedNumber` | string/integer | intx691, strx501 | `HS81`, `Ech-04-009`, `Ech-04-008`, `Ech-04-007` | - |
 | `phylogeny#/$defs/relationalFields/properties/synonyms` | array/null | listx391 | - | null |

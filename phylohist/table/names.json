@@ -6417,10 +6417,13 @@
  "cambraster": {
   "authority": {
    "authors": [
-    "Jaekel"
+    "Cabibel",
+    "Termier",
+    "Termier"
    ],
-   "display": "Jaekel 1923",
-   "year": 1923
+   "display": "Cabibel, Termier, Termier 1958",
+   "source": "1958_cabibel_termier.h_termier.g",
+   "year": 1958
   },
   "folded": [
    "cambraster"
@@ -6663,13 +6666,15 @@
     "Durham"
    ],
    "display": "Durham 1966",
+   "source": "1966_durham",
    "year": 1966
   },
   "folded": [
    "camptostromatoida"
   ],
-  "kind": "primary",
+  "kind": "altRankOf",
   "name": "Camptostromatoida",
+  "of": "camptostromatoidea",
   "rank": "Order"
  },
  "camptostromatoidea": {
@@ -6678,13 +6683,15 @@
     "Durham"
    ],
    "display": "Durham 1966",
+   "source": "1966_durham",
    "year": 1966
   },
   "folded": [
    "camptostromatoidea"
   ],
-  "kind": "primary",
+  "kind": "altSpellingOf",
   "name": "Camptostromatoidea",
+  "of": "camptostromoidea",
   "rank": "Class"
  },
  "camptostromoidea": {
@@ -6693,14 +6700,14 @@
     "Durham"
    ],
    "display": "Durham 1966",
+   "source": "1966_durham",
    "year": 1966
   },
   "folded": [
    "camptostromoidea"
   ],
-  "kind": "altSpellingOf",
+  "kind": "primary",
   "name": "Camptostromoidea",
-  "of": "camptostromatoidea",
   "rank": "Class"
  },
  "canadensis_billings_1866": {
@@ -14293,9 +14300,12 @@
  "echinozoa": {
   "authority": {
    "authors": [
+    "Haeckel"
+   ],
+   "display": "Haeckel in Zittel 1895",
+   "in": [
     "Zittel"
    ],
-   "display": "Zittel 1895",
    "year": 1895
   },
   "folded": [
@@ -14931,6 +14941,7 @@
     "Banks"
    ],
    "display": "Jell, Burrett, Banks 1985",
+   "source": "1985_jell_burrett_banks",
    "year": 1985
   },
   "folded": [
