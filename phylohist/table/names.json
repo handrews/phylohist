@@ -9508,6 +9508,22 @@
   "name": "Conus",
   "rank": "genus"
  },
+ "convergentes_andreae_1763": {
+  "authority": {
+   "authors": [
+    "Andreae"
+   ],
+   "display": "Andreae 1763",
+   "source": "1763_andreae",
+   "year": 1763
+  },
+  "folded": [
+   "convergentes"
+  ],
+  "kind": "primary",
+  "name": "convergentes",
+  "rank": "variety"
+ },
  "convolutus_hall_1852": {
   "authority": {
    "authors": [
@@ -9651,6 +9667,22 @@
   "kind": "primary",
   "name": "Corallium",
   "rank": "genus"
+ },
+ "coralloides_andreae_1763": {
+  "authority": {
+   "authors": [
+    "Andreae"
+   ],
+   "display": "Andreae 1763",
+   "source": "1763_andreae",
+   "year": 1763
+  },
+  "folded": [
+   "coralloides"
+  ],
+  "kind": "primary",
+  "name": "coralloides",
+  "rank": "species"
  },
  "corallum_jaekel_1918": {
   "authority": {
@@ -13145,6 +13177,22 @@
   "name": "disterminus",
   "rank": "species"
  },
+ "divergentes_andreae_1763": {
+  "authority": {
+   "authors": [
+    "Andreae"
+   ],
+   "display": "Andreae 1763",
+   "source": "1763_andreae",
+   "year": 1763
+  },
+  "folded": [
+   "divergentes"
+  ],
+  "kind": "primary",
+  "name": "divergentes",
+  "rank": "variety"
+ },
  "dizonida": {
   "authority": {
    "authors": [
@@ -15546,18 +15594,33 @@
   "name": "Encrinus",
   "rank": "genus"
  },
- "encrinus_andreae_1764": {
+ "encrinus_andreae_1763": {
   "authority": {
    "authors": [
     "Andreae"
    ],
-   "display": "Andreae 1764",
-   "year": 1764
+   "display": "Andreae 1763",
+   "source": "1763_andreae",
+   "year": 1763
   },
   "folded": [
    "encrinus"
   ],
-  "homonym": true,
+  "kind": "primary",
+  "name": "Encrinus",
+  "rank": "genus"
+ },
+ "encrinus_andreae_1776": {
+  "authority": {
+   "authors": [
+    "Andreae"
+   ],
+   "display": "Andreae 1776",
+   "year": 1776
+  },
+  "folded": [
+   "encrinus"
+  ],
   "kind": "primary",
   "name": "Encrinus",
   "rank": "genus"
@@ -44422,6 +44485,36 @@
   "kind": "primary",
   "name": "unicolor",
   "rank": "variety"
+ },
+ "unnamed-genus_linnaeus_1741": {
+  "authority": {
+   "authors": [
+    "Linnaeus"
+   ],
+   "display": "Linnaeus 1741",
+   "source": "1741_linnaeus",
+   "year": 1741
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "genus"
+ },
+ "unnamed-sp_linnaeus_1741": {
+  "authority": {
+   "authors": [
+    "Linnaeus"
+   ],
+   "display": "Linnaeus 1741",
+   "source": "1741_linnaeus",
+   "year": 1741
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
  },
  "uractinina": {
   "authority": {
