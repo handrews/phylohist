@@ -1,6 +1,9 @@
 taxonomies:
 - taxon: asteriadae
   rank: Order
+  editorial:
+    inferred: [rank]
+    basis: Edrioasteridae is later proposed as a sub-order of Asteridae
   children:
   - taxon: palasterina
     notes: As defined by Mr. Salter, 1857

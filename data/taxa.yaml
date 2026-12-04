@@ -1177,14 +1177,32 @@ asterias-sp_hall_1847:
     source: 1847_hall
 asteriadae:
   name: Asteriadae
-  rank: Order
+  rank: Family
   authority:
     auth: [Gray]
     year: 1840
-  notes: |
-    There is some confusion about this taxon as order vs family, and whether
-    it was re-ranked to the modern similarly-spelled family, or re-spelled
-    to Asteroidea, although that is always credited to blainville.
+  notes: >
+    Gray published many papers in 1840; the relevant one here is
+    Synopsis of the Contents of the British Museum, 42nd edition
+asterida:
+  name: Asterida
+  rank: Order
+  authority:
+    auth: [grant.r.e]
+    year: 1835
+  notes: >
+    1835 Tabular view of the primary divisions of the animal kingdom
+    but this might not be the earliest usage by Grant?
+asteriae:
+  name: Asteriae
+  rank: null
+  authority:
+    source: 1842_müller.j.p_troschel
+    pages: 7
+asteriden:
+  name: Asteriden
+  vulgarSpellingOf: asterida
+  lang: DE
 asteriadae-gen_sowerby.g.b_1825:
   name: null
   rank: genus
@@ -2931,11 +2949,14 @@ codyensis_sumrall_sprinkle_guensburg_1997:
     source: 1997_sumrall_sprinkle_guensburg
 coelentera:
   name: Coelentera
-  rank: Phylum
+  altSpellingOf: coelenterata
+coelenterata:
+  name: Coelenterata
+  rank: Division
   authority:
-    auth: [Frey, leuckart]
+    auth: [leuckart]
+    in: [Frey, leuckart]
     year: 1847
-  notes: Original rank unclear
 coelomata:
   name: Coelomata
   rank: Grade
@@ -4410,9 +4431,19 @@ echinata_linnaeus_1767:
   authority:
     source: 1767_linnaeus
   notes: Ascidian
+echini:
+  name: Echini
+  rank: Order
+  authority:
+    source: 1842_müller.j.p_troschel
+    pages: 1
 echinida:
   name: Echinida
   latinSpellingOf: échinides
+echiniden:
+  name: Echiniden
+  vulgarSpellingOf: echinida
+  lang: DE
 echinidae:
   name: Echinidae
   rank: Family
@@ -5446,6 +5477,13 @@ europaeus_linnaeus_1758:
     source: 1758_linnaeus
     pages: 21
   citedAs: Europæus. β.
+euryalae:
+  name: Euryalae
+  rank: Division
+  authority:
+    source: 1842_müller.j.p_troschel
+    pages: 119
+  notes: The rank in German is "Abtheilung" and is between Order and Family
 euryale:
   name: Euryale
   authority:
@@ -6987,6 +7025,12 @@ holothuroidea:
   authority:
     auth: [blainville]
     year: 1834
+holothuriae:
+  name: Holothuriae
+  rank: Order
+  authority:
+    source: 1842_müller.j.p_troschel
+    pages: 1
 holothuroidea-genus_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y_1999:
   name: null
   rank: genus
@@ -7358,7 +7402,14 @@ infusoria:
   authority:
     source: 1773_müller.o.f
   notes: >
-    Term used by Ledermüller 1763 but apparently not formalized.
+    Term used in the form infusionthierchen ("little infusion animals")
+    by Ledermüller in 1760 or 1763 and in the Latin phrase "animacula infusoria"
+    by Heinrich August Wrisberg in 1765, but purely descriptively.
+    Müller formalied Wrisberg's descriptive usage.
+infusorien:
+  name: Infusorien
+  vulgarSpellingOf: infusoria
+  lang: DE
 infusoires:
   name: Infusoires
   vulgarSpellingOf: infusoria
@@ -9803,6 +9854,20 @@ ophiura_linnaeus_1758:
     source: 1758_linnaeus
     pages: 662
   citedAs: ophiura. 9.
+ophiurae:
+  name: Ophiurae
+  rank: Division
+  authority:
+    source: 1842_müller.j.p_troschel
+    pages: 83
+  notes: >
+    The rank in German is "Abtheilung" and is between Order and Family
+ophiuriae:
+  name: Ophiuriae
+  rank: null
+  authority:
+    source: 1842_müller.j.p_troschel
+    pages: 79
 ophiuroidea:
   name: Ophiuroidea
   rank: Class

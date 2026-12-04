@@ -439,6 +439,11 @@ gozalo:
 grant:
   surname: Grant
   given: J. A.
+grant.r.e:
+  surname: Grant
+  given: Robert Edmond
+  birth: 1793
+  death: 1874
 gravenhorst:
   surname: Gravenhorst
   given: Johann Ludwig Christian
@@ -1123,6 +1128,11 @@ tilas:
 topper.t.p:
   surname: Topper
   given: Timothy P
+troschel:
+  surname: Troschel
+  given: Franz Hermann
+  birth: 1810
+  death: 1882
 ubaghs:
   surname: Ubaghs
   given: Georges

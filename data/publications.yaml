@@ -380,7 +380,11 @@ spicilegia:
 stamm:
   name: Stammesgeschichte der Pelmatozoen
 strati:
-  name:  STRATI 2013 First International Congress on Stratigraphy At the Cutting Edge of Stratigraphy
+  name: >-
+    STRATI 2013 First International Congress on Stratigraphy
+    At the Cutting Edge of Stratigraphy
+syst-asteriden:
+  name: System der Asteriden
 systema-naturae-10th-ed:
   name: Systema Naturæ, Editio Decima, reformata
 systema-naturae-11th-ed:
@@ -392,7 +396,10 @@ systema-naturae-13th-ed:
 systeme-sans-vertebres:
   name: Systéme des Animaux sans Vertèbres
 tableau:
-  name: Tableau Encyclopédique et Méthodique des Trois Règnes de la Nature. Contenant l’Helminthologie, ou les Vers Infusoires, les Vers Intestins, les Vers Mollusques
+  name: >-
+    Tableau Encyclopédique et Méthodique des Trois Règnes de la Nature.
+    Contenant l’Helminthologie, ou les Vers Infusoires, les Vers Intestins,
+    les Vers Mollusques
 tableau-cuvier:
   name: Tableau élémentaire de l'histoire naturelle des animaux
 tohoku:
