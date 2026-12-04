@@ -1897,8 +1897,8 @@ botryoides_leske_1778:
 botryllus:
   name: Botryllus
   authority:
-    auth: [gaertner]
-    year: 1774
+    attributedTo: [gaertner]
+    source: 1774_pallas
 brachiatus_hall_1852_glyptaster:
   name: brachiatus
   originalParent: glyptaster
@@ -6791,8 +6791,7 @@ helminthica:
   name: Helminthica
   rank: Order
   authority:
-    source: 1773_müller.o.f
-  notes: Authority uncertain
+    source: 1774a_müller.o.f
 hemicosmites:
   name: Hemicosmites
   authority:
@@ -11384,6 +11383,19 @@ punctata_lamarck_1816:
   authority:
     source: 1816a_lamarck
   notes: Asterias
+punctata_müller.o.f_1773:
+  name: punctata
+  rank: species
+  authority:
+    source: 1773_müller.o.f
+  notes: Fasciola, but not the same as Fasciola punctata Pallas 1774.
+punctata_pallas_1774:
+  name: punctata
+  rank: species
+  authority:
+    source: 1774_pallas
+    pages: 23
+  notes: Fasciola, but not the same as Fasciola punctata Müller 1773.
 punctatus_billings_1854:
   name: punctatus
   altSpellingOf: punctuatus_billings_1854
@@ -13135,8 +13147,8 @@ stellata_leske_1778:
 stellatus_gaertner_1774:
   name: stellatus
   authority:
-    auth: [gaertner]
-    year: 1774
+    attributedTo: [gaertner]
+    source: 1774_pallas
 stellatus_hall_1866:
   name: stellatus
   authority:

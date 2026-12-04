@@ -1424,7 +1424,7 @@
   },
   "1773_müller.o.f": {
    "acts": {
-    "new": 12
+    "new": 11
    },
    "audit": {
     "state": "unaudited"
@@ -1440,9 +1440,9 @@
     "year": 1773
    },
    "claims": {
-    "act": 12,
-    "placement": 16,
-    "usage": 17
+    "act": 11,
+    "placement": 14,
+    "usage": 15
    },
    "coverage": {
     "illustrations": null,
@@ -1455,8 +1455,8 @@
     "types": null
    },
    "derived": {
-    "newTaxa": 12,
-    "skeleton": 33
+    "newTaxa": 11,
+    "skeleton": 29
    },
    "derivedCoverage": {
     "illustrations": null,
@@ -1549,7 +1549,7 @@
   },
   "1774a_müller.o.f": {
    "acts": {
-    "new": 1
+    "new": 2
    },
    "audit": {
     "state": "unaudited"
@@ -1565,9 +1565,9 @@
     "year": 1774
    },
    "claims": {
-    "act": 1,
-    "placement": 11,
-    "usage": 12
+    "act": 2,
+    "placement": 10,
+    "usage": 11
    },
    "coverage": {
     "illustrations": null,
@@ -1580,8 +1580,8 @@
     "types": null
    },
    "derived": {
-    "newTaxa": 1,
-    "skeleton": 23
+    "newTaxa": 2,
+    "skeleton": 21
    },
    "derivedCoverage": {
     "illustrations": null,
@@ -25189,7 +25189,6 @@
    "1776_müller.o.f"
   ],
   "helminthica": [
-   "1773_müller.o.f",
    "1774a_müller.o.f",
    "1774b_müller.o.f",
    "1776_müller.o.f"
@@ -30267,8 +30266,6 @@
    "1761_linnaeus",
    "1766b_pallas",
    "1767_linnaeus",
-   "1773_müller.o.f",
-   "1774a_müller.o.f",
    "1774b_müller.o.f",
    "1776_müller.o.f",
    "1791_bruguière"
