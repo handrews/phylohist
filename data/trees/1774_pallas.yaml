@@ -1,0 +1,172 @@
+taxonomies:
+- taxon: lumbricus
+  pages: 3
+  children:
+  - taxon: echiurus_pallas_1766
+    pages: 3
+  - taxon: edulis_pallas_1774
+    new: true
+    pages: 10
+  - taxon: phalloides_pallas_1774
+    new: true
+    pages: 12
+  - taxon: oxyurus_pallas_1774
+    new: true
+    pages: 15
+- taxon: fasciola
+  pages: 17
+  children:
+  - taxon: ventricosa_pallas_1774
+    new: true
+    pages: 17
+  - taxon: quadrangularis_pallas_1774
+    new: true
+    pages: 20
+  - taxon: fusca_pallas_1774
+    new: true
+    pages: 21
+  - taxon: punctatus_pallas_1774
+    new: true
+    pages: 23
+- taxon: limax
+  pages: 19
+  children:
+  - taxon: lanceolatus_pallas_1774
+    new: true
+    pages: 19
+    notes: First described lancelet
+- taxon: ascidia
+  pages: 24
+  children:
+  - taxon: mamillaris_pallas_1774
+    new: true
+    pages: 24
+  - taxon: clauata_pallas_1774
+    new: true
+    pages: 25
+- taxon: holothurium
+  pages: 26
+  children:
+  - taxon: zonarium_pallas_1774
+    new: true
+    pages: 26
+    notes: A salp
+- taxon: clione
+  pages: 28
+  children:
+  - taxon: borealis_pallas_1774
+    new: true
+    pages: 28
+- taxon: medusa
+  pages: 29
+  children:
+  - taxon: frondosa_pallas_1774
+    new: true
+    pages: 29
+- taxon: echinus
+  pages: 31
+  children:
+  - taxon: calamaris_pallas_1774
+    new: true
+    pages: 31
+- taxon: buccinum
+  pages: 33
+  children:
+  - taxon: geuersianum_pallas_1774
+    new: true
+    pages: 33
+    illustrations:
+    - plate: III
+      figures: [1, 2]
+  - taxon: monodon_pallas_1774
+    new: true
+    pages: 33
+    illustrations:
+    - plate: III
+      figures: [3, 4]
+- taxon: turbo
+  pages: 33
+  children:
+  - taxon: principalis_pallas_1774
+    new: true
+    pages: 33
+    illustrations:
+    - plate: III
+      figures: [5, 6]
+- openTaxon: testacea-indeterminate-genus_pallas_1774
+  new: true
+  pages: 34
+  children:
+  - openTaxon: testacea-indeterminate-sp_pallas_1774
+    new: true
+    pages: 34
+    illustrations:
+    - plate: I
+      figures: [24, 25]
+- taxon: botryllus
+  citedAs: Botryllus
+  authority:
+    attributedTo: [gaertner]
+  new: true
+  pages: 35
+  notes: >
+    Pallas notes that (unlike his own proposal of Alcyonium schlosseri),
+    Gaertner assigned the same organism to a distinct genus "on account
+    of its remarkable structure").
+  children:
+  - taxon: stellatus_gaertner_1774
+    citedAs: BOTRYLLUS ſtellatus GAERTNERI in Litter.
+    authority:
+      attributedTo: [gaertner]
+    new: true
+    pages: 37
+    synonyms:
+    - taxon: schlosseri_pallas_1766
+      citedAs: Alcyonium Schlofferi. El. Zooph. n. 208.
+      authority:
+        source: 1766a_pallas
+        pages: 208
+- taxon: distomus
+  citedAs: Diſtomus
+  authority:
+    attributedTo: [gaertner]
+  new: true
+  pages: 35
+  children:
+  - taxon: variolosus_gaertner_1774
+    citedAs: Diſtomus varioloſus GAERTNERI
+    authority:
+      attributedTo: [gaertner]
+    new: true
+    pages: 35
+- taxon: coryne
+  citedAs: Coryne
+  authority:
+    attributedTo: [gaertner]
+  notes: >
+    Figure 8.B.b. is mentioned, probably meaning plate IV although while there
+    are two drawings labeled 8, the right is labeled A and the left is
+    unlabeled except for several lower-case a (but not b) letters.
+  new: true
+  pages: 36
+  children:
+  - taxon: 
+
+- taxon: alcyonium
+  pages: 35
+  children:
+  - taxon: schlosseri_pallas_1766
+    citedAs: Alcyonium Schloſſeri
+    pages: 35
+    synonyms:
+    - taxon: stellatus_gaernter_1774
+      parents:
+      - taxon: botryllus
+  - taxon: ascidioides
+    citedAs: Alcyonium aſcidioides
+    new: true
+    pages: 35
+    synonyms:
+    - taxon: variolosus_gaertner_1774
+      parents:
+      - taxon: distomus
