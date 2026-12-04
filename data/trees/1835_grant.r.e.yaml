@@ -1,0 +1,48 @@
+taxonomies:
+- taxon: animalia
+  rank: Kingdom
+  children:
+  - taxon: vertebrata
+    rank: Subkingdom
+    or:
+    - taxon: encephalia
+      rank: Subkingdom
+      new: true
+  - taxon: mollusca
+    or:
+    - taxon: cyclohangliata
+      new: true
+  - taxon: entomoida
+    new: true
+    or:
+    - taxon: diplogangliata
+      new: true
+  - taxon: helminthoidea
+    new: true
+    or:
+    - taxon: diploneura
+      new: true
+  - taxon: radiata
+    or:
+    - taxon: cyclyneura
+    children:
+    - taxon: echinodermata
+      rank: Class
+      children:
+      - taxon: holothurida
+        new: true
+      - taxon: echinida
+        new: true
+      - taxon: asterida
+        new: true
+      - taxon: crinoida
+        new: true
+    - taxon: acalepha
+      rank: Class
+    - taxon: polypiphera
+      rank: Class
+      new: true
+  - taxon: protozoa
+    or:
+    - taxon: acrintoneura
+      new: true

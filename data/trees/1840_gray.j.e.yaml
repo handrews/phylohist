@@ -1,0 +1,122 @@
+taxonomies:
+- taxon: centroniae
+  rank: Subkingdom
+  children:
+  - taxon: echinodermata
+    rank: section
+    children:
+    - taxon: ditremata
+      rank: Class
+      children:
+      - taxon: echinida
+        rank: Order
+        children:
+        - taxon: cidaridae
+          rank: Family
+        - taxon: echinidae
+          rank: Family
+        - taxon: scutellidae
+          rank: Family
+        - taxon: galeritidae
+          rank: Family
+        - taxon: spatangidae
+          rank: Family
+      - taxon: holothurida
+        rank: Order
+        children:
+        - taxon: holothuridae
+          rank: Family
+        - taxon: cuvieriadae
+          rank: Family
+        - taxon: synaptidae
+          rank: Family
+        - taxon: pentactidae
+          rank: Family
+        - taxon: siphunculidae
+          rank: Family
+    - taxon: hypostomata
+      rank: Class
+      children:
+      - taxon: asteroida
+        rank: Order
+        children:
+        - taxon: asteriadae
+          rank: Family
+        - taxon: astropectinidae
+          rank: Family
+        - taxon: pentaceridae
+          rank: Family
+        - taxon: asterinidae
+          rank: Family
+      - taxon: ophiurida
+        rank: Order
+        children:
+        - taxon: ophiuridae
+          rank: Family
+        - taxon: euryalidae
+          rank: Family
+    - taxon: blasteroida
+      rank: Class
+      children:
+      - taxon: pentrimitidae
+        rank: Family
+        children:
+        - taxon: pentremites
+        - taxon: orbitremites
+    - taxon: sphaeronoidea
+      rank: Class
+      children:
+      - taxon: sphaeronites
+      - taxon: hemicosmites
+      - taxon: cryptocrinites
+    - taxon: crinoidea
+      rank: Class
+      children:
+      - taxon: pentacrinitidae
+        rank: Family
+      - taxon: apiocrinitidae
+        rank: Family
+      - taxon: cyathocrinitidae
+        rank: Family
+      - taxon: asterocomidae
+        rank: Family
+  - taxon: leiodermata
+    rank: section
+    children:
+    - taxon: acalepha
+      rank: Class
+    - taxon: zoophyta
+      rank: Class
+    - taxon: polyzoa
+      rank: Class
+- taxon: annulosa
+  rank: Subkingdom
+  children:
+  - taxon: ptilota
+    rank: Class
+  - taxon: arachnida
+    rank: Class
+  - taxon: myriapoda
+    rank: Class
+  - taxon: Crustacea
+    rank: Class
+-
+  children:
+  - 
+  - taxon: aves
+    rank: Class
+  - taxon: reptillia
+    rank: Class
+- taxon: mollusca
+  rank: Subkingdom
+  children:
+  - taxon: gasteropoda
+    rank: Class
+  - taxon: conchifera
+    rank: Class
+  - taxon: brachiopoda
+    rank: Class
+  - taxon: pteropoda
+    rank: Class
+  - taxon: cephalopoda
+    rank: Class

@@ -1250,6 +1250,13 @@
   - eichwald
   identifiers:
     url: biodiversitylibrary.org/item/253802
+1840_gray.j.e:
+  journal: synop-br-museum
+  volume: 42nd Edition
+  pubDate:
+    year: 1840
+  authors:
+  - gray.j.e
 1841_buch:
   title: Beiträge zur Bestimmung der Oebirgsformationen in Russland
   journal: arch-min-geo
