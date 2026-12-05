@@ -1949,6 +1949,19 @@ branchiostegi:
     source: 1758_linnaeus
     pages: 327
   citedAs: V. BRANCHIOSTEGI.
+brevis_luo.h.l_hu.s.x_1999:
+  name: brevis
+  rank: species
+  authority:
+    auth: [luo.h.l, hu.s.x]
+    in: [luo.h.l, hu.s.x, chen.l.z, zhang.s.s, tao.y.h]
+    year: 1999
+    pages: 89
+    illustrations:
+    - plate: 23
+      figures: [2, 3]
+    - textFigures: 38
+    notes: Page and figure information from Hou et al. 2006.
 briareus_barrande_1887:
   name: briareus
   authority:
@@ -2191,6 +2204,17 @@ cambrocystitidae:
   name: Cambrocystitidae
   altSpellingOf: cambrocrinidae
   notes: Introduced in 2021_parsley in error
+cambroernida:
+  name: Cambroernida
+  latinSpellingOf: cambroernids
+cambroernids:
+  name: Cambroernids
+  rank: Unranked
+  authority:
+    source: 2010_caron_conway morris_shu.d
+    pages: 2
+  lang: EN
+  citedAs: Unranked stem-group. Cambroernids
 camelus:
   name: Camelus
   rank: genus
@@ -2989,6 +3013,56 @@ collaspididae:
   authority:
     auth: [haeckel]
     year: 1889
+collinsi_caron_conway morris_shu.d_2010:
+  name: collinsi
+  rank: species
+  authority:
+    source: 2010_caron_conway morris_shu.d
+    pages: 2
+    illustrations:
+    - page: 5
+      figures: [3a, 3b]
+      of: 58051
+      depicts: specimen
+    - page: 5
+      figures: 3c
+      of: 58051
+      depicts: drawing
+    - page: 5
+      figures: 3d
+      of: 58046
+      depicts: specimen
+    - page: 5
+      figures: 3e
+      of: 58039
+      depicts: specimen
+    - page: 5
+      figures: [3f, 3g]
+      of: 58037
+      depicts: specimen
+    - page: 5
+      figures: [3h, 3i]
+      of: 58047
+      depicts: specimen
+    - page: 6
+      figures: 4
+      depicts: drawing
+    - page: S1
+      figures: S1a
+      of: 58051
+      depicts: drawing
+    - page: S2
+      figures:
+      - [S2a, S2d]
+      of: 58084
+      depicts: specimen
+    - page: S2
+      figures:
+      - [S2e, S2f]
+      of: 58058
+      depicts: specimen
+  citedAs: Herpetogaster collinsi gen. et sp. nov.
+  notes: urn:lsid:zoobank.org:act:2759BD4E-6ACA-4C5D-92A2-29DF511E3071
 colodon_ubaghs_robison_1988:
   name: colodon
   authority:
@@ -3096,6 +3170,18 @@ conglomeratus_gaertner_1774:
   authority:
     auth: [gaertner]
     year: 1774
+conicula:
+  name: Conicula
+  rank: genus
+  authority:
+    auth: [luo.h.l, hu.s.x]
+    in: [luo.h.l, hu.s.x, chen.l.z, zhang.s.s, tao.y.h]
+    year: 1999
+    pages: 87
+    notes: >-
+      Early Cambrian Chengjiang Fauna from Kunming Region, China
+      (昆明地区早寒武世澄江动物群)
+      Page information from Zhao et al. 2023 Palaeontology e12637
 conicus_billings_1857_hybocrinus:
   originalParent: hybocrinus
   name: conicus
@@ -3157,6 +3243,7 @@ constricta_walcott_1911:
     illustrations:
     - plate: 21
       figures: [5, 6]
+      depicts: specimen
   citedAs: BANFFIA CONSTRICTA, new species
 convergentes_andreae_1763:
   name: convergentes
@@ -3986,6 +4073,13 @@ democratica_forsskål_1775:
   authority:
     auth: [forsskål]
     year: 1775
+dendrobrachia:
+  name: Dendrobrachia
+  rank: Phylum
+  authority:
+    source: 2006_hou.x.g_bergstrom.j_ma.x.y_zhao.jie
+    pages: 47
+  citedAs: PHYLUM DENDROBRACHIA, NEW PHYLUM
 dendrocrinacea:
   name: Dendrocrinacea
   rank: Superfamily
@@ -4981,6 +5075,24 @@ eknomocrinus:
   name: Eknomocrinus
   authority:
     source: 2003_guensburg_sprinkle
+eldonia:
+  name: Eldonia
+  rank: genus
+  authority:
+    source: 1911b_walcott
+    pages: 45
+  citedAs: Genus ELDONIA, new genus
+eldoniidae:
+  name: Eldoniidae
+  rank: Family
+  authority:
+    source: 1911b_walcott
+    pages: 45
+  citedAs: Family ELDONIIDAE, new family
+eldoniids:
+  name: Eldoniids
+  vulgarSpellingOf: eldoniidae
+  lang: EN
 elegans_billings_1857_lecanocrinus:
   name: elegans
   originalParent: lecanocrinus
@@ -5010,6 +5122,20 @@ elephas:
     source: 1758_linnaeus
     pages: 33
   citedAs: 5. ELEPHAS.
+eleganta_sun.w.g_hou.x.g_1987:
+  name: eleganta
+  rank: species
+  authority:
+    auth: [sun.w.g, hou.x.g]
+    year: 1987
+    pages: 266
+    illustrations:
+    - plate: 6
+      figures: [1, 2]
+    - textFigures: 7
+    notes: >-
+      Pages and illustrations from Chen, Zhu, and Zhou 1995; note that
+      the similar line in Zhu, Zhao, and Chen 2002 has errors.
 eleutherozoa:
   name: Eleutherozoa
   rank: Subphylum
@@ -5506,6 +5632,25 @@ eumorphocystoidea:
   rank: Superfamily
   altRankOf: eumorphocystidae
   notes: nom. transl., possibly in 1982_sprinkle(ed)?
+eumorphus_sun.w.g_hou.x.g_1987:
+  name: eumorphus
+  rank: species
+  authority:
+    auth: [sun.w.g, hou.x.g]
+    year: 1987
+    pages: 264
+    illustrations:
+    - plate: 4
+      figures:
+      - [1, 6]
+    - plate: 5
+      figures:
+      - [1a, 1f]
+      - [2a, 2b]
+    notes: Pages and illustrations from Chen, Zhu, and Zhou 1995
+eumorpha_sun.w.g_hou.x.g_1987:
+  name: eumorpha
+  altGenderOf: eumorphus_sun.w.g_hou.x.g_1987
 europaeus_linnaeus_1758:
   name: europaeus
   rank: variety
@@ -6451,6 +6596,12 @@ grandis_chauvel_1971:
   authority:
     auth: [Chauvel]
     year: 1971
+grandis_sun.w.g_hou.x.g_1987:
+  name: grandis
+  rank: species
+  authority:
+    auth: [sun.w.g, hou.x.g]
+    year: 1987
 granifera_lamarck_1816:
   name: granifera
   authority:
@@ -6888,6 +7039,13 @@ heropyrgus:
   name: Heropyrgus
   authority:
     source: 2017_briggs.d.e.g_siveter.de.j_siveter.da.j_sutton.m.d_rahman
+herpetogaster:
+  name: Herpetogaster
+  rank: genus
+  authority:
+    source: 2010_caron_conway morris_shu.d
+    pages: 2
+  citedAs: Herpetogaster gen. nov.
 hesperocystis:
   name: Hesperocystis
   authority:
@@ -8403,6 +8561,19 @@ longipeda_lamarck_1816:
   name: longipeda
   authority:
     source: 1816a_lamarck
+longus_luo.h.l_hu.s.x_1999:
+  name: longus
+  rank: species
+  authority:
+    auth: [luo.h.l, hu.s.x]
+    in: [luo.h.l, hu.s.x, chen.l.z, zhang.s.s, tao.y.h]
+    year: 1999
+    pages: 89
+    illustrations:
+    - plate: 23
+      figures: 1
+    - textFigures: 37
+    notes: Page and figure information from Hou et al. 2006.
 longus_zhao.y.l_huang.y.z_gong.x.y_1994:
   name: longus
   authority:
@@ -8460,6 +8631,36 @@ lucunter_linnaeus_1758:
     source: 1758_linnaeus
     pages: 665
   citedAs: Lucunter. 10.
+ludwigi_walcott_1911:
+  name: ludwigi
+  authority:
+    source: 1911b_walcott
+    pages: 46
+    illustrations:
+    - page: 47
+      textFigures: 5
+      depicts: specimen
+    - plate: 8
+      figures: 3
+      depicts: specimen
+    - plate: 9
+      figures:
+      - [1, 5]
+      depicts: specimen
+    - plate: 10
+      figures:
+      - [1, 3]
+      depicts: specimen
+    - plate: 11
+      figures:
+      - [1, 3]
+      depicts: specimen
+    - plate: 12
+      figures:
+      - [1, 3]
+      depicts: specimen
+  rank: species
+  citedAs: ELDONIA LUDWIGI, new species
 luhocrinus:
   name: Luhocrinus
   authority:
@@ -10689,6 +10890,29 @@ phantapus_strussenfelt_1765:
   authority:
     auth: [Strussenfelt]
     year: 1765
+phlogites:
+  name: Phlogites
+  rank: genus
+  authority:
+    auth: [luo.h.l, hu.s.x]
+    in: [luo.h.l, hu.s.x, chen.l.z, zhang.s.s, tao.y.h]
+    year: 1999
+    pages: 89
+    notes: >-
+      Early Cambrian Chengjiang Fauna from Kunming Region, China
+      (昆明地区早寒武世澄江动物群)
+      Page information from Hou et al. 2006.
+phlogitidae:
+  name: Phlogitidae
+  rank: Family
+  authority:
+    source: 2006_hou.x.g_bergstrom.j_ma.x.y_zhao.jie
+    pages: 47
+  citedAs: FAMILY PHLOGITIDAE FAM. NOV.
+phlogitids:
+  name: Phlogitids
+  vulgarSpellingOf: phlogitidae
+  lang: EN
 phoca:
   name: Phoca
   rank: genus
@@ -12191,6 +12415,12 @@ rostrata_pallas_1766:
       figures:
       - [14, 18]
   citedAs: 7. APHRODITA ROSTRATA.
+rotadiscus:
+  name: Rotadiscus
+  rank: genus
+  authority:
+    auth: [sun.w.g, hou.x.g]
+    year: 1987
 rotalaria_lamarck_1816:
   name: rotalaria
   authority:
@@ -13184,6 +13414,14 @@ stelliferus_lamarck_1816:
   name: stelliferus
   authority:
     source: 1816b_lamarck
+stellostomites:
+  name: Stellostomites
+  rank: genus
+  authority:
+    auth: [sun.w.g, hou.x.g]
+    year: 1987
+    pages: 264
+    notes: Pages from Chen, Zhu, and Zhou 1995
 stenaster:
   name: Stenaster
   authority:
@@ -13252,6 +13490,19 @@ striata_lamarck_1816_asterias:
   originalParent: asterias
   authority:
     source: 1816a_lamarck
+striata_luo.h.l_hu.s.x_1999:
+  name: striata
+  rank: species
+  authority:
+    auth: [luo.h.l, hu.s.x]
+    in: [luo.h.l, hu.s.x, chen.l.z, zhang.s.s, tao.y.h]
+    year: 1999
+    pages: 87
+    illustrations:
+    - plate: 22
+      figures: [5a, 5b]
+    - textFigures: 35
+    notes: Page information from Zhao et al. 2023 Palaeontology e12637
 striata_pander_1830:
   name: striata
   authority:
@@ -14940,6 +15191,14 @@ yuknessia-sp_guo.j.f_li.y_han.j_zhang.x.l_zhang.z.f_ou.q_liu.j.n_shu.d_maruyama.
       of: HS81
       depicts: specimen
   citedAs: '?Yuknessia sp.'
+yunnanomedusa:
+  name: Yunnanomedusa
+  rank: genus
+  authority:
+    auth: [sun.w.g, hou.x.g]
+    year: 1987
+    pages: 266
+    notes: Pages from Chen, Zhu, and Zhou 1995
 ###################### Z
 zagoraensis_chauvel_1971:
   name: zagoraensis

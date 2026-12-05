@@ -5842,6 +5842,29 @@
   "name": "Branchiostegi",
   "rank": "Order"
  },
+ "brevis_luo.h.l_hu.s.x_1999": {
+  "authority": {
+   "authors": [
+    "Luo",
+    "Hu"
+   ],
+   "display": "Luo, Hu in Luo, Hu, Chen, Zhang, Tao 1999",
+   "in": [
+    "Luo",
+    "Hu",
+    "Chen",
+    "Zhang",
+    "Tao"
+   ],
+   "year": 1999
+  },
+  "folded": [
+   "brevis"
+  ],
+  "kind": "primary",
+  "name": "brevis",
+  "rank": "species"
+ },
  "briareus_barrande_1887": {
   "authority": {
    "authors": [
@@ -6648,6 +6671,44 @@
   "name": "Cambrocystitidae",
   "of": "cambrocrinidae",
   "rank": "Family"
+ },
+ "cambroernida": {
+  "authority": {
+   "authors": [
+    "Caron",
+    "Conway Morris",
+    "Shu"
+   ],
+   "display": "Caron, Conway Morris, Shu 2010",
+   "source": "2010_caron_conway morris_shu.d",
+   "year": 2010
+  },
+  "folded": [
+   "cambroernida"
+  ],
+  "kind": "latinSpellingOf",
+  "name": "Cambroernida",
+  "of": "cambroernids",
+  "rank": "Unranked"
+ },
+ "cambroernids": {
+  "authority": {
+   "authors": [
+    "Caron",
+    "Conway Morris",
+    "Shu"
+   ],
+   "display": "Caron, Conway Morris, Shu 2010",
+   "source": "2010_caron_conway morris_shu.d",
+   "year": 2010
+  },
+  "folded": [
+   "cambroernids"
+  ],
+  "kind": "primary",
+  "lang": "EN",
+  "name": "Cambroernids",
+  "rank": "Unranked"
  },
  "camelus": {
   "authority": {
@@ -8989,6 +9050,24 @@
   "name": "Collaspididae",
   "rank": "Family"
  },
+ "collinsi_caron_conway morris_shu.d_2010": {
+  "authority": {
+   "authors": [
+    "Caron",
+    "Conway Morris",
+    "Shu"
+   ],
+   "display": "Caron, Conway Morris, Shu 2010",
+   "source": "2010_caron_conway morris_shu.d",
+   "year": 2010
+  },
+  "folded": [
+   "collinsi"
+  ],
+  "kind": "primary",
+  "name": "collinsi",
+  "rank": "species"
+ },
  "colodon_ubaghs_robison_1988": {
   "authority": {
    "authors": [
@@ -9336,6 +9415,29 @@
   "kind": "primary",
   "name": "conglomeratus",
   "rank": "species"
+ },
+ "conicula": {
+  "authority": {
+   "authors": [
+    "Luo",
+    "Hu"
+   ],
+   "display": "Luo, Hu in Luo, Hu, Chen, Zhang, Tao 1999",
+   "in": [
+    "Luo",
+    "Hu",
+    "Chen",
+    "Zhang",
+    "Tao"
+   ],
+   "year": 1999
+  },
+  "folded": [
+   "conicula"
+  ],
+  "kind": "primary",
+  "name": "Conicula",
+  "rank": "genus"
  },
  "conicus_billings_1857_hybocrinus": {
   "authority": {
@@ -12138,6 +12240,25 @@
   "kind": "primary",
   "name": "democratica",
   "rank": "species"
+ },
+ "dendrobrachia": {
+  "authority": {
+   "authors": [
+    "Hou",
+    "Bergstrom",
+    "Ma",
+    "Zhao"
+   ],
+   "display": "Hou, Bergstrom, Ma, Zhao 2006",
+   "source": "2006_hou.x.g_bergstrom.j_ma.x.y_zhao.jie",
+   "year": 2006
+  },
+  "folded": [
+   "dendrobrachia"
+  ],
+  "kind": "primary",
+  "name": "Dendrobrachia",
+  "rank": "Phylum"
  },
  "dendrocrinacea": {
   "authority": {
@@ -15225,6 +15346,56 @@
   "name": "Eknomocrinus",
   "rank": "genus"
  },
+ "eldonia": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911b_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "eldonia"
+  ],
+  "kind": "primary",
+  "name": "Eldonia",
+  "rank": "genus"
+ },
+ "eldoniidae": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911b_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "eldoniidae"
+  ],
+  "kind": "primary",
+  "name": "Eldoniidae",
+  "rank": "Family"
+ },
+ "eldoniids": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911b_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "eldoniids"
+  ],
+  "kind": "vulgarSpellingOf",
+  "lang": "EN",
+  "name": "Eldoniids",
+  "of": "eldoniidae",
+  "rank": "Family"
+ },
  "elegans_billings_1857_lecanocrinus": {
   "authority": {
    "authors": [
@@ -15305,6 +15476,22 @@
   ],
   "kind": "primary",
   "name": "elegans",
+  "rank": "species"
+ },
+ "eleganta_sun.w.g_hou.x.g_1987": {
+  "authority": {
+   "authors": [
+    "Sun",
+    "Hou"
+   ],
+   "display": "Sun, Hou 1987",
+   "year": 1987
+  },
+  "folded": [
+   "eleganta"
+  ],
+  "kind": "primary",
+  "name": "eleganta",
   "rank": "species"
  },
  "elephas": {
@@ -16646,6 +16833,23 @@
   "name": "Euhydrodiskos",
   "rank": "genus"
  },
+ "eumorpha_sun.w.g_hou.x.g_1987": {
+  "authority": {
+   "authors": [
+    "Sun",
+    "Hou"
+   ],
+   "display": "Sun, Hou 1987",
+   "year": 1987
+  },
+  "folded": [
+   "eumorpha"
+  ],
+  "kind": "altGenderOf",
+  "name": "eumorpha",
+  "of": "eumorphus_sun.w.g_hou.x.g_1987",
+  "rank": "species"
+ },
  "eumorphocystidae": {
   "authority": {
    "authors": [
@@ -16694,6 +16898,22 @@
   "name": "Eumorphocystoidea",
   "of": "eumorphocystidae",
   "rank": "Superfamily"
+ },
+ "eumorphus_sun.w.g_hou.x.g_1987": {
+  "authority": {
+   "authors": [
+    "Sun",
+    "Hou"
+   ],
+   "display": "Sun, Hou 1987",
+   "year": 1987
+  },
+  "folded": [
+   "eumorphus"
+  ],
+  "kind": "primary",
+  "name": "eumorphus",
+  "rank": "species"
  },
  "europaeus_linnaeus_1758": {
   "authority": {
@@ -19681,6 +19901,22 @@
   "name": "grandis",
   "rank": "species"
  },
+ "grandis_sun.w.g_hou.x.g_1987": {
+  "authority": {
+   "authors": [
+    "Sun",
+    "Hou"
+   ],
+   "display": "Sun, Hou 1987",
+   "year": 1987
+  },
+  "folded": [
+   "grandis"
+  ],
+  "kind": "primary",
+  "name": "grandis",
+  "rank": "species"
+ },
  "granifera_lamarck_1816": {
   "authority": {
    "authors": [
@@ -21133,6 +21369,24 @@
   ],
   "kind": "primary",
   "name": "Heropyrgus",
+  "rank": "genus"
+ },
+ "herpetogaster": {
+  "authority": {
+   "authors": [
+    "Caron",
+    "Conway Morris",
+    "Shu"
+   ],
+   "display": "Caron, Conway Morris, Shu 2010",
+   "source": "2010_caron_conway morris_shu.d",
+   "year": 2010
+  },
+  "folded": [
+   "herpetogaster"
+  ],
+  "kind": "primary",
+  "name": "Herpetogaster",
   "rank": "genus"
  },
  "hesperocystis": {
@@ -25747,6 +26001,29 @@
   "name": "longipeda",
   "rank": "species"
  },
+ "longus_luo.h.l_hu.s.x_1999": {
+  "authority": {
+   "authors": [
+    "Luo",
+    "Hu"
+   ],
+   "display": "Luo, Hu in Luo, Hu, Chen, Zhang, Tao 1999",
+   "in": [
+    "Luo",
+    "Hu",
+    "Chen",
+    "Zhang",
+    "Tao"
+   ],
+   "year": 1999
+  },
+  "folded": [
+   "longus"
+  ],
+  "kind": "primary",
+  "name": "longus",
+  "rank": "species"
+ },
  "longus_zhao.y.l_huang.y.z_gong.x.y_1994": {
   "authority": {
    "authors": [
@@ -25928,6 +26205,22 @@
   ],
   "kind": "primary",
   "name": "lucunter",
+  "rank": "species"
+ },
+ "ludwigi_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911b_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "ludwigi"
+  ],
+  "kind": "primary",
+  "name": "ludwigi",
   "rank": "species"
  },
  "luhocrinus": {
@@ -32966,6 +33259,69 @@
   "name": "phantapus",
   "rank": "species"
  },
+ "phlogites": {
+  "authority": {
+   "authors": [
+    "Luo",
+    "Hu"
+   ],
+   "display": "Luo, Hu in Luo, Hu, Chen, Zhang, Tao 1999",
+   "in": [
+    "Luo",
+    "Hu",
+    "Chen",
+    "Zhang",
+    "Tao"
+   ],
+   "year": 1999
+  },
+  "folded": [
+   "phlogites"
+  ],
+  "kind": "primary",
+  "name": "Phlogites",
+  "rank": "genus"
+ },
+ "phlogitidae": {
+  "authority": {
+   "authors": [
+    "Hou",
+    "Bergstrom",
+    "Ma",
+    "Zhao"
+   ],
+   "display": "Hou, Bergstrom, Ma, Zhao 2006",
+   "source": "2006_hou.x.g_bergstrom.j_ma.x.y_zhao.jie",
+   "year": 2006
+  },
+  "folded": [
+   "phlogitidae"
+  ],
+  "kind": "primary",
+  "name": "Phlogitidae",
+  "rank": "Family"
+ },
+ "phlogitids": {
+  "authority": {
+   "authors": [
+    "Hou",
+    "Bergstrom",
+    "Ma",
+    "Zhao"
+   ],
+   "display": "Hou, Bergstrom, Ma, Zhao 2006",
+   "source": "2006_hou.x.g_bergstrom.j_ma.x.y_zhao.jie",
+   "year": 2006
+  },
+  "folded": [
+   "phlogitids"
+  ],
+  "kind": "vulgarSpellingOf",
+  "lang": "EN",
+  "name": "Phlogitids",
+  "of": "phlogitidae",
+  "rank": "Family"
+ },
  "phoca": {
   "authority": {
    "authors": [
@@ -37790,6 +38146,22 @@
   "name": "rostrata",
   "rank": "species"
  },
+ "rotadiscus": {
+  "authority": {
+   "authors": [
+    "Sun",
+    "Hou"
+   ],
+   "display": "Sun, Hou 1987",
+   "year": 1987
+  },
+  "folded": [
+   "rotadiscus"
+  ],
+  "kind": "primary",
+  "name": "Rotadiscus",
+  "rank": "genus"
+ },
  "rotalaria_lamarck_1816": {
   "authority": {
    "authors": [
@@ -41019,6 +41391,22 @@
   "name": "stelliferus",
   "rank": "species"
  },
+ "stellostomites": {
+  "authority": {
+   "authors": [
+    "Sun",
+    "Hou"
+   ],
+   "display": "Sun, Hou 1987",
+   "year": 1987
+  },
+  "folded": [
+   "stellostomites"
+  ],
+  "kind": "primary",
+  "name": "Stellostomites",
+  "rank": "genus"
+ },
  "stellérides": {
   "authority": {
    "authors": [
@@ -41261,6 +41649,29 @@
   "kind": "primary",
   "name": "striata",
   "originalParent": "asterias",
+  "rank": "species"
+ },
+ "striata_luo.h.l_hu.s.x_1999": {
+  "authority": {
+   "authors": [
+    "Luo",
+    "Hu"
+   ],
+   "display": "Luo, Hu in Luo, Hu, Chen, Zhang, Tao 1999",
+   "in": [
+    "Luo",
+    "Hu",
+    "Chen",
+    "Zhang",
+    "Tao"
+   ],
+   "year": 1999
+  },
+  "folded": [
+   "striata"
+  ],
+  "kind": "primary",
+  "name": "striata",
   "rank": "species"
  },
  "striata_pander_1830": {
@@ -46538,6 +46949,22 @@
   "name": null,
   "placeholder": "open",
   "rank": "species"
+ },
+ "yunnanomedusa": {
+  "authority": {
+   "authors": [
+    "Sun",
+    "Hou"
+   ],
+   "display": "Sun, Hou 1987",
+   "year": 1987
+  },
+  "folded": [
+   "yunnanomedusa"
+  ],
+  "kind": "primary",
+  "name": "Yunnanomedusa",
+  "rank": "genus"
  },
  "zagoraensis_chauvel_1971": {
   "authority": {
