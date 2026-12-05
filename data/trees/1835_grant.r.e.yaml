@@ -4,45 +4,279 @@ taxonomies:
   children:
   - taxon: vertebrata
     rank: Subkingdom
+    authority:
+      auth: [cuvier]
+    pages: 10
     or:
     - taxon: encephalia
       rank: Subkingdom
-      new: true
+      authority:
+        auth: [grant.r.e]
+      pages: 10
+    children:
+    - taxon: mammalia
+      rank: Class
+      authority:
+        auth: [linnaeus]
+      pages: 10
+    - taxon: aves
+      rank: Class
+      authority: null
+      pages: 23
+    - taxon: reptillia
+      rank: Class
+      authority: null
+      pages: 27
+    - taxon: amphibia
+      rank: Class
+      authority: null
+      pages: 28
+    - taxon: pisces
+      rank: Class
+      authority: null
+      pages: 29
   - taxon: mollusca
+    rank: Subkingdom
+    authority:
+      auth: [cuvier]
+    pages: 33
     or:
-    - taxon: cyclohangliata
-      new: true
+    - taxon: cyclogangliata
+      rank: Subkingdom
+      authority:
+        auth: [grant.r.e]
+      pages: 33
+    children:
+    - taxon: cephalopoda
+      rank: Class
+      authority:
+        auth: [cuvier]
+      pages: 34
+    - taxon: pteropoda
+      rank: Class
+      authority:
+        auth: [cuvier]
+      pages: 35
+    - taxon: gasteropoda
+      rank: Class
+      authority:
+        auth: [cuvier]
+      pages: 35
+    - taxon: lamellibranchiata
+      rank: Class
+      authority:
+        auth: [blainville]
+      pages: 38
+      synonyms:
+      - taxon: conchifera
+        authority:
+          auth: [lamarck]
+      - taxon: lamellibranches
+      - taxon: acephalophores
+      - taxon: acephala testacea
+      - taxon: bivalvia
+    - taxon: palliobranchiata
+      rank: Class
+      authority:
+        auth: [blainville]
+      pages: 40
+      synonyms:
+      - taxon: polymyaria
+        authority:
+          auth: [Deshayes]
+      - taxon: brachiopoda
+        authority:
+          auth: [cuvier]
+      - taxon: palliobranches
+        authority:
+          auth: [blainville]
+    - taxon: heterobranchia
+      rank: Class
+      authority:
+        auth: [blainville]
+      pages: 41
+      synonyms:
+      - taxon: tunicata
+        authority:
+          auth: [lamarck]
+      - taxon: ascidies
+        authority:
+          auth: [Sav.]
+      - taxon: acephala nuda
+        authority:
+          auth: [cuvier]
+      - taxon: heterobranches
+        authority:
+          auth: [blainville]
   - taxon: entomoida
-    new: true
+    rank: Subkingdom
+    authority:
+      auth: [grant.r.e]
+    pages: 42
     or:
     - taxon: diplogangliata
-      new: true
+      rank: Subkingdom
+      authority:
+        auth: [grant.r.e]
+      pages: 42
+    synonyms:
+    - taxon: articulata
+      authority:
+        auth: [cuvier]
+    - taxon: arthropoda
+      authority:
+        auth: [gegenbaur]
+    - taxon: insecta
+      authority:
+        auth: [linnaeus]
+    children:
+    - taxon: crustacea
+      rank: Class
+      authority:
+        auth: [Brisson]
+      pages: 43
+    - taxon: arachnida
+      rank: Class
+      authority: null
+      pages: 48
+    - taxon: insecta
+      rank: Class
+      authority: null
+      pages: 49
+    - taxon: myriapoda
+      rank: Class
+      authority:
+        auth: [Leach]
+      pages: 54
+      synonyms:
+      - taxon: insecta myriapoda
+        authority:
+          auth: [latrielle]
   - taxon: helminthoidea
-    new: true
+    rank: Subkingdom
+    authority:
+      auth: [grant.r.e]
+    pages: 56
     or:
     - taxon: diploneura
-      new: true
+      rank: Subkingdom
+      authority:
+        auth: [grant.r.e]
+      pages: 56
+    synonyms:
+    - taxon: elminthoida
+      authority:
+        auth: [latrielle]
+    - taxon: vermes
+      authority:
+        auth: [linnaeus]
+    children:
+    - taxon: annulata
+      rank: Class
+      authority: null
+      pages: 57
+      synonyms:
+      - taxon: annulida
+      - taxon: annulosa
+      - taxon: annelides
+      - taxon: anulati
+    - taxon: suctoria
+      rank: Class
+      authority:
+        auth: [goldfuss]
+      pages: 58
+      synonyms:
+      - taxon: entozoa
+        authority:
+          auth: [Rud.]
+      - taxon: cotylides
+        authority:
+          auth: [Van Beneden]
+    - taxon: turbellaria
+      rank: Class
+      authority:
+        auth: [Ehr.]
+      pages: 60
   - taxon: radiata
+    rank: Subkingdom
+    authority:
+      auth: [cuvier]
+    pages: 62
     or:
-    - taxon: cyclyneura
+    - taxon: cycloneura
+      rank: Subkingdom
+      authority:
+        auth: [grant.r.e]
+      pages: 62
     children:
     - taxon: echinodermata
       rank: Class
+      authority:
+        auth: [cuvier]
+      pages: 63
       children:
       - taxon: holothurida
-        new: true
+        authority:
+          auth: [grant.r.e]
+        pages: 64
       - taxon: echinida
-        new: true
+        authority:
+          auth: [grant.r.e]
+        pages: 64
       - taxon: asterida
-        new: true
+        authority:
+          auth: [grant.r.e]
+        pages: 64
       - taxon: crinoida
-        new: true
+        authority:
+          auth: [grant.r.e]
+        pages: 65
     - taxon: acalepha
       rank: Class
+      authority: null
+      pages: 65
+      synonyms:
+      - taxon: medusa
+        authority:
+          auth: [linnaeus]
+      - taxon: arachnoderma
+        authority:
+          auth: [blainville]
     - taxon: polypiphera
       rank: Class
-      new: true
+      authority:
+        auth: [grant.r.e]
+      pages: 67
   - taxon: protozoa
+    rank: Subkingdom
+    authority:
+      auth: [siebold]
+    pages: 70
     or:
-    - taxon: acrintoneura
-      new: true
+    - taxon: acritoneura
+      rank: Subkingdom
+      authority:
+        auth: [grant.r.e]
+      pages: 70
+    children:
+    - taxon: epitricha
+      rank: Class
+      authority:
+        auth: [Ehr.]
+      synonyms:
+      - authority:
+          auth: [Van der Hoever]
+      - taxon: ciliata
+        authority:
+          auth: [Perty]
+      - taxon: ciliata
+        authority:
+          auth: [Claparède]
+      - taxon: infusoria
+        pars: true
+        authority:
+          auth: [müller.o.f]
+    - taxon: porifera
+      rank: Class
+      authority:
+        auth: [grant.r.e]
