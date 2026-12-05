@@ -1144,6 +1144,7 @@
   - münster
   identifiers:
     url: https://www.biodiversitylibrary.org/bibliography/115962
+1835_grant.r.e:
 1836_burmeister:
   book: handbuch-nat
   volume: 1
@@ -1204,7 +1205,8 @@
     year: 1838
   authors:
   - grant.r.e
-  notes: The proper year might be 1839 for the actual publication.
+  identifiers:
+    url: https://babel.hathitrust.org/cgi/pt?id=nyp.33433110011743&seq=284
 1839_murchison:
   title: Organic Remains
   book: silurian-system

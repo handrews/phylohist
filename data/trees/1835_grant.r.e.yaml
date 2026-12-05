@@ -1,0 +1,115 @@
+notes: >
+  This may be the same outline to Class level as the 1833-published
+  Lecture III. On the classification of the animal kingdom
+
+  UNIVERSITY OF LONDON.: LECTURES ON COMPARATIVE ANATOMY AND ANIMAL PHYSIOLOGY,,
+  The Lancet,
+  Volume 21, Issue 530,
+  1833,
+  Pages 155-159,
+  ISSN 0140-6736,
+  https://doi.org/10.1016/S0140-6736(01)17999-7.
+  (https://www.sciencedirect.com/science/article/pii/S0140673601179997)
+
+  The folios involved in this publication (not the Lancet lectures):
+  1 - 300   Part I
+       65 "PART 1.        F"
+       81 "PART 1.        G"
+       99 "               H 2"
+      113 "PART 1.        I"
+      115 "               I 2"
+      129 "PART 1.        K"
+      131 "               K 2"
+  ------
+      145 "PART II.        "
+  ------
+      225 "PART III.       "
+  301 – 656 Part II
+  ------
+      353 "PART IV.      AA"
+  ------
+      433 "PART V.       GG"
+  ------
+      513 "PART VI.      LL"
+  ------
+      625 "PART VII.     SS"
+  1 - 12    publisher's back matter
+
+taxonomies:
+- taxon: animalia
+  rank: Kingdom
+  children:
+  - citedAs: the Radiated, or Cycto-neurose Classes
+    pages: [ , 130]
+    children:
+    - taxon: polygastrica
+    - taxon: poriphera
+    - taxon: polypiphera
+    - taxon: acalepha
+    - taxon: echinoderma
+      pages: 16
+      children:
+      - taxon: stellerida
+        pages: 16
+        notes: >
+          Includes asterias, ophiura, euryale, comatula; on page 327 also
+          includes encrinus and pentacrinus despite mention of "crinoid
+          animals" which sometimes seem separate and sometimes not.
+      - taxon: echinida
+        pages: 16
+        notes: >
+          Includes scutellum, clypeaster, spatangus, echinus; on page 329
+          cidaris is also included.
+          The holothuriae are mentioned on page 22 after the discussion
+          of the echinida any "holothurida" or similar mentioned in this
+          section, however see below.
+      - taxon: holothurida
+        pages: 328
+        notes: >
+          Not mentioned near page 16 but on pages 328 and 433.  Includes
+          holothuria, fistularia, priapulus, and sipunculus.
+  - citedAs: the Diplo-neurose, or Articulated Classes.
+    pages: [22, 135]
+    children:
+    - taxon: entozoa
+      pages: 23
+    - taxon: rotifera
+      pages: 26
+    - taxon: cirrhopoda
+      pages: 28
+    - taxon: annelida
+      pages: 31
+    - taxon: myriapoda
+      pages: 33
+    - taxon: insecta
+      pages: 34
+    - taxon: arachnida
+      pages: 38
+    - taxon: crustacea
+      pages: 39
+  - citedAs: the Cyclo-Gangliated or Molluscous Classes.
+    pages: [42, 141]
+    children:
+    - taxon: tunicata
+      pages: 42
+    - taxon: conchifera
+      pages: 43
+    - taxon: gasteropoda
+      pages: 47
+    - taxon: pteropoda
+      pages: 51
+    - taxon: cephalopoda
+      pages: 52
+  - citedAs: the Spini-Cerebrated or Vertebrated Classes.
+    pages: [56, 150]
+    - taxon: pisces
+      pages: 60
+    - taxon: amphibia
+      pages: 68
+    - taxon: reptillia
+      pages: 73
+    - taxon: aves
+      pages: 85
+    - taxon: mammalia
+      pages: 96
+
