@@ -1144,12 +1144,6 @@
   - münster
   identifiers:
     url: https://www.biodiversitylibrary.org/bibliography/115962
-1835_grant.r.e:
-  book: tab-view
-  pubDate:
-    year: 1835
-  authors:
-  - grant.r.e
 1836_burmeister:
   book: handbuch-nat
   volume: 1
@@ -1876,6 +1870,12 @@
   - chapman.e.j
   identifiers:
     url: http://www.biodiversitylibrary.org/page/30850886
+1861_grant.r.e:
+  book: tab-view
+  pubDate:
+    year: 1861
+  authors:
+  - grant.r.e
 1865_norman:
   title: On the genera and species of British Echinodermata
   journal: annals-and-mag
