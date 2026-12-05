@@ -100,9 +100,19 @@ taxonomies:
     rank: Class
   - taxon: Crustacea
     rank: Class
--
+- taxon: vertebrata
+  rank: Subkingdom
+  editorial:
+    inferred: true
+    basis: Typical parent of aves, reptillia; "vertebrata" mentioned on page 38.
   children:
-  - 
+  - taxon: mammalia
+    rank: Class
+    editorial:
+      inferred: true
+      basis: >
+        Traditional first class of Vertebrata, Aves given here as the 2nd class,
+        Reptillia as the 3rd.
   - taxon: aves
     rank: Class
   - taxon: reptillia

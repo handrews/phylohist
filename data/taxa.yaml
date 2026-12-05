@@ -4460,7 +4460,8 @@ echini:
     pages: 1
 echinida:
   name: Echinida
-  latinSpellingOf: échinides
+  authority:
+    source: 1835_grant.r.e
 echiniden:
   name: Echiniden
   vulgarSpellingOf: echinida

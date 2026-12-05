@@ -385,6 +385,8 @@ strati:
   name: >-
     STRATI 2013 First International Congress on Stratigraphy
     At the Cutting Edge of Stratigraphy
+synop-br-museum-42nd:
+  name: Synopsis of the Contents of the British Museum, Forty-Second Edition
 syst-asteriden:
   name: System der Asteriden
 systema-naturae-10th-ed:
@@ -404,6 +406,8 @@ tableau:
     les Vers Mollusques
 tableau-cuvier:
   name: Tableau élémentaire de l'histoire naturelle des animaux
+tab-view:
+  name: Tabular View of the Primary Divisions of the Animal Kingdom
 tohoku:
   name: Tohoku Imperial University.Science Reports, 2nd Series, (geology)
 trans-r-soc-ed-earth:

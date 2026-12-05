@@ -1144,6 +1144,12 @@
   - münster
   identifiers:
     url: https://www.biodiversitylibrary.org/bibliography/115962
+1835_grant.r.e:
+  book: tab-view
+  pubDate:
+    year: 1835
+  authors:
+  - grant.r.e
 1836_burmeister:
   book: handbuch-nat
   volume: 1
@@ -1251,8 +1257,7 @@
   identifiers:
     url: biodiversitylibrary.org/item/253802
 1840_gray.j.e:
-  journal: synop-br-museum
-  volume: 42nd Edition
+  book: synop-br-museum-42nd
   pubDate:
     year: 1840
   authors:
