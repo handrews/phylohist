@@ -1,0 +1,340 @@
+taxonomies:
+- taxon: animalia
+  rank: Kingdom
+  children:
+  - taxon: cycloneura
+    citedAs: CYCLO-NEURA
+    rank: Subkingdom
+    notes: No hyphen in the Latin table on page 308
+    or:
+    - taxon: radiata
+      rank: Subkingdom
+    children:
+    - taxon: poriphera
+      rank: Class
+      children:
+      - taxon: halinida
+        rank: Order
+      - taxon: leuconida
+        rank: Order
+      - taxon: keratosa
+        rank: Order
+    - taxon: polypiphera
+      rank: Class
+      children:
+      - taxon: cannosa
+        rank: Order
+      - taxon: vaginata
+        rank: Order
+      - taxon: retiformia
+        rank: Order
+      - taxon: lamellifera
+        rank: Order
+      - taxon: corticifera
+        rank: Order
+    - taxon: malactinia
+      rank: Class
+      children:
+      - taxon: ciliograda
+        rank: Order
+      - taxon: physograda
+        rank: Order
+      - taxon: palliograda
+        rank: Order
+    - taxon: echinodermata
+      rank: Class
+      children:
+      - taxon: crinoida
+        rank: Order
+      - taxon: asterida
+        rank: Order
+      - taxon: echinida
+        rank: Order
+      - taxon: holothurida
+        rank: Order
+  - taxon: diploneura
+    citedAs: DIPLO-NEURA
+    notes: No hyphen in the Latin table on page 308
+    rank: Subkingdom
+    pages: 272
+    or:
+    - taxon: helminthoida
+      rank: Subkingdom
+      pages: 272
+    children:
+    - taxon: polygastrica
+      rank: Class
+      pages: 274
+      children:
+      - taxon: anentera
+        rank: Order
+        pages: 274
+      - taxon: cyclocoela
+        citedAs: CYCLO-CŒLA
+        rank: Order
+        pages: 274
+        notes: No hyphen in the Latin table on page 308
+      - taxon: diacoela
+        citedAs: DIA-CŒLA
+        rank: Order
+        pages: 274
+        notes: No hyphen in the Latin table on page 308
+    - taxon: rotifera
+      rank: Class
+      pages: 275
+      children:
+      - taxon: loricata
+        rank: Order
+        pages: 275
+      - taxon: nuda_rotifera
+        rank: Order
+        pages: 275
+    - taxon: suctoria
+      rank: Class
+      pages: 275
+      children:
+      - taxon: cystica
+        rank: Order
+        pages: 276
+      - taxon: cestoidea
+        rank: Order
+        pages: 276
+      - taxon: tremadota
+        rank: Order
+        pages: 276
+      - taxon: acanthocephala
+        rank: Order
+        pages: 277
+      - taxon: nematoidea
+        rank: Order
+        pages: 277
+      - taxon: epizoa
+        rank: Order
+        pages: 278
+    - taxon: cirrhopoda
+      rank: Class
+      pages: 278
+      children:
+      - taxon: balanida
+        rank: Order
+        pages: 279
+      - taxon: anatifida
+        rank: Order
+        pages: 279
+    - taxon: annulida
+      rank: Class
+      notes: Initially written Annelida but in formal section Annulida
+      pages: 279
+      children:
+      - taxon: apneumata
+        rank: Order
+        pages: 280
+      - taxon: cephalobranchia
+        rank: Order
+        pages: 280
+      - taxon: dorsibranchia
+        rank: Order
+        pages: 280
+      - taxon: pulmonata_annulida
+        rank: Order
+        pages: 280
+  - taxon: diplogangliata
+    rank: Subkingdom
+    or:
+    - taxon: entomoida
+      rank: Subkingdom
+    children:
+    - taxon: myriapoda
+      rank: Class
+      children:
+      - taxon: chilognatha
+        rank: Order
+      - taxon: chilopoda
+        rank: Order
+    - taxon: insecta
+      rank: Class
+      children:
+      - taxon: thysanoura
+        rank: Order
+      - taxon: parasita
+        rank: Order
+      - taxon: syphonaptera
+        rank: Order
+      - taxon: diptera
+        rank: Order
+      - taxon: rhipiptera
+        rank: Order
+      - taxon: lepidoptera
+        rank: Order
+      - taxon: hymenoptera
+        rank: Order
+      - taxon: neuroptera
+        rank: Order
+      - taxon: hemiptera
+        rank: Order
+      - taxon: orthoptera
+        rank: Order
+      - taxon: dermaptera
+        rank: Order
+      - taxon: coleoptera
+        rank: Order
+    - taxon: arachnida
+      rank: Class
+      children:
+      - taxon: tracheata
+        rank: Order
+      - taxon: pulmonata_arachnida
+        rank: Order
+    - taxon: crustacea
+      rank: Class
+      children:
+      - taxon: paecilopoda
+        citedAs: PÆCILOPODA
+        rank: Order
+      - taxon: branchiopoda
+        rank: Order
+      - taxon: isopoda
+        rank: Order
+      - taxon: laemodipoda
+        citedAs: LÆMODIPODA
+        rank: Order
+      - taxon: amphipoda
+        rank: Order
+      - taxon: stomapoda
+        rank: Order
+      - taxon: decapoda
+        rank: Order
+    - taxon: cyclogangliata
+      rank: Subkingdom
+      or:
+      - taxon: mollusca
+        rank: Subkingdom
+      children:
+      - taxon: tunicata
+        rank: Class
+        children:
+        - taxon: salparia
+          rank: Order
+        - taxon: ascidiaria
+          rank: Order
+      - taxon: conchifera
+        rank: Class
+        children:
+        - taxon: monomyaria
+          rank: Order
+        - taxon: dimyaria
+          rank: Order
+      - taxon: gasteropoda
+        rank: Class
+        children:
+        - taxon: nudibranchia
+        - taxon: teetibranchia
+        - taxon: pulmonata_gasteropoda
+      - taxon: pteropoda
+        children:
+        - taxon: thecosomata
+        - taxon: gymnosomata
+      - taxon: cephalopoda
+        children:
+        - taxon: foraminifera_cephalopoda
+        - taxon: syphonifera
+        - taxon: cryptodibranchia
+  - taxon: encephalata
+    rank: Subkingdom
+    or:
+    - taxon: vertebrata
+      rank: Subkingdom
+    children:
+    - taxon: pisces
+      rank: Class
+      children:
+      - taxon: cyclostomi
+        rank: Order
+      - taxon: plectognathi
+        rank: Order
+      - taxon: lophobranchii
+        rank: Order
+      - taxon: malacopterygii
+        rank: Order
+      - taxon: acanthopterygii
+        rank: Order
+      - taxon: plagiostomi
+        rank: Order
+    - taxon: amphibia
+      rank: Class
+      children:
+      - taxon: perennibranchia
+        rank: Order
+      - taxon: caducibranchia
+        rank: Order
+    - taxon: reptillia
+      rank: Class
+      children:
+      - taxon: ophida
+        rank: Order
+      - taxon: sauria
+        rank: Order
+      - taxon: chelonia
+        rank: Order
+    - taxon: aves
+      rank: Class
+      children:
+      - taxon: palmipedes
+        rank: Order
+      - taxon: pinnatipedes
+        rank: Order
+      - taxon: grallatores
+        rank: Order
+      - taxon: alectorides
+        rank: Order
+      - taxon: rapaces
+        rank: Order
+      - taxon: omnivorae
+        citedAs: OMNIVORÆ
+        rank: Order
+      - taxon: insectivorae
+        citedAs: INSECTIVORÆ
+        rank: Order
+      - taxon: granivorae
+        citedAs: GRANIVORÆ
+        rank: Order
+      - taxon: chelidones
+        rank: Order
+      - taxon: alcyones
+        rank: Order
+      - taxon: anisodactyli
+        rank: Order
+      - taxon: zygodactyli
+        rank: Order
+      - taxon: gallinae
+        citedAs: GALLINÆ
+        rank: Order
+      - taxon: cursores
+        rank: Order
+    - taxon: mammalia
+      rank: Class
+      children:
+      - taxon: cetacea
+        rank: Order
+      - taxon: ruminantia
+        rank: Order
+      - taxon: pachyderma
+        rank: Order
+      - taxon: monotremata
+        rank: Order
+      - taxon: edentata
+        rank: Order
+      - taxon: rodentata
+        rank: Order
+      - taxon: marsupialia
+        rank: Order
+      - taxon: carnivora
+        rank: Order
+      - taxon: insectivora
+        rank: Order
+      - taxon: chiroptera
+        rank: Order
+      - taxon: quadrumana
+        rank: Order
+      - taxon: bimana
+        rank: Order

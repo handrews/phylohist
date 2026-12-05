@@ -1191,6 +1191,20 @@
     year: 1837
   identifiers:
     url: https://www.google.com/books/edition/Lethaea_Suecica/M19aAAAAYAAJ?hl=en
+1838_grant.r.e:
+  title: >-
+    On the Principles of Classification as applied to the primary divisions
+    of the animal kingdom
+  journal: british-annual
+  number: for 1838
+  pages:
+  - 262
+  - 310
+  pubDate:
+    year: 1838
+  authors:
+  - grant.r.e
+  notes: The proper year might be 1839 for the actual publication.
 1839_murchison:
   title: Organic Remains
   book: silurian-system
