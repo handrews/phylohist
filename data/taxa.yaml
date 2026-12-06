@@ -609,6 +609,18 @@ ancarpa_guo.j.f_li.y_han.h.p_ou.q_zhou.j.r_zheng.y.j_2012:
       figures: 3a
       of: HS7A
       depicts: drawing
+ancestralis_shu.d_chen.l_han.j_zhang.x.l_2001:
+  name: ancestralis
+  rank: species
+  authority:
+    source: 2001_shu.d_chen.l_han.j_zhang.x.l
+    pages: 472
+    illustrations:
+    - page: 472
+      figures: 1
+      of: "0000195"
+      depicts: specimen
+  citedAs: Cheungkongella ancestralis gen. et sp. nov.
 ancylus:
   name: Ancylus
   authority:
@@ -641,6 +653,52 @@ anglidiscus:
   authority:
     auth: [regnéll]
     year: 1950
+anningense_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m_2003:
+  name: anningense
+  rank: species
+  authority:
+    source: 2003_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m
+    pages: 8317
+    illustrations:
+    - page: 8315
+      figures:
+      - [1a, 1d]
+      of: SK01001
+      depicts: specimen
+    - page: 8315
+      figures: 1e
+      of: SK01002
+      depicts: specimen
+    - page: 8315
+      figures: 1f
+      of: SK01004
+      depicts: specimen
+    - page: 8315
+      figures: 1g
+      of: SK01005
+      depicts: specimen
+    - page: 8315
+      figures: 1h
+      of: SK01003
+      depicts: specimen
+    - page: 8316
+      figures: [2a, 2b]
+      of: SK01001
+      depicts: drawing
+    - page: 8316
+      figures: 2c
+      of: SK01002
+    - page: 8316
+      figures: 2d
+      of: SK01004
+      depicts: drawing
+    - page: 8316
+      figures: 2e
+      of: SK01003
+    - page: 8316
+      figures: 3
+      depicts: reconstruction
+  citedAs: Shankouclava anningense gen. et sp. nov.
 anomia:
   name: Anomia
   rank: genus
@@ -1085,6 +1143,12 @@ ascidia_baster_1760:
     auth: [baster]
     year: 1760
   notes: Sea squirt, but does not fully use binomial nomenclature.
+ascidiacea:
+  name: Ascidiacea
+  rank: Family
+  authority:
+    auth: [blainville]
+    year: 1824
 ascidiastella:
   name: Ascidiastella
   authority:
@@ -1953,9 +2017,8 @@ brevis_luo.h.l_hu.s.x_1999:
   name: brevis
   rank: species
   authority:
-    auth: [luo.h.l, hu.s.x]
-    in: [luo.h.l, hu.s.x, chen.l.z, zhang.s.s, tao.y.h]
-    year: 1999
+    attributedTo: [luo.h.l, hu.s.x]
+    source: 1999_luo.h.l_hu.s.x_chen.l.z_zhang.s.s_tao.y.h
     pages: 89
     illustrations:
     - plate: 23
@@ -2739,9 +2802,30 @@ cheirocystis:
   authority:
     auth: [paul.c.r.c]
     year: 1972
+cheungkongella:
+  name: Cheungkongella
+  rank: genus
+  authority:
+    source: 2001_shu.d_chen.l_han.j_zhang.x.l
+    pages: 472
+  citedAs: Cheungkongella ancestralis gen. et sp. nov.
 chirocrinidae:
   name: Chirocrinidae
   altSpellingOf: cheirocrinidae
+chordata:
+  name: Chordata
+  latinSpellingOf: chordathiere
+chordathiere:
+  name: Chordathiere
+  rank: null
+  lang: DE
+  authority:
+    auth: [haeckel]
+    year: 1874
+chordonia:
+  name: Chordonia
+  latinSpellingOf: chordathiere
+  notes: Given as an alternative to Chordathiere when it is introduced.
 chrysalis_schuchert_1904:
   name: chrysalis
   authority:
@@ -3046,7 +3130,7 @@ collinsi_caron_conway morris_shu.d_2010:
       depicts: specimen
     - page: 6
       figures: 4
-      depicts: drawing
+      depicts: reconstruction
     - page: S1
       figures: S1a
       of: 58051
@@ -3174,9 +3258,8 @@ conicula:
   name: Conicula
   rank: genus
   authority:
-    auth: [luo.h.l, hu.s.x]
-    in: [luo.h.l, hu.s.x, chen.l.z, zhang.s.s, tao.y.h]
-    year: 1999
+    attributedTo: [luo.h.l, hu.s.x]
+    source: 1999_luo.h.l_hu.s.x_chen.l.z_zhang.s.s_tao.y.h
     pages: 87
     notes: >-
       Early Cambrian Chengjiang Fauna from Kunming Region, China
@@ -7793,6 +7876,12 @@ jacksoni_austen_1843:
   authority:
     auth: [Austen]
     year: 1843
+jaekelocarpus:
+  name: Jaekelocarpus
+  rank: genus
+  authority:
+    auth: [kolata, frest, Mapes]
+    year: 2001
 jaekelocystis:
   name: Jaekelocystis
   authority:
@@ -8565,9 +8654,8 @@ longus_luo.h.l_hu.s.x_1999:
   name: longus
   rank: species
   authority:
-    auth: [luo.h.l, hu.s.x]
-    in: [luo.h.l, hu.s.x, chen.l.z, zhang.s.s, tao.y.h]
-    year: 1999
+    attributedTo: [luo.h.l, hu.s.x]
+    source: 1999_luo.h.l_hu.s.x_chen.l.z_zhang.s.s_tao.y.h
     pages: 89
     illustrations:
     - plate: 23
@@ -10894,14 +10982,28 @@ phlogites:
   name: Phlogites
   rank: genus
   authority:
-    auth: [luo.h.l, hu.s.x]
-    in: [luo.h.l, hu.s.x, chen.l.z, zhang.s.s, tao.y.h]
-    year: 1999
+    attributedTo: [luo.h.l, hu.s.x]
+    source: 1999_luo.h.l_hu.s.x_chen.l.z_zhang.s.s_tao.y.h
     pages: 89
     notes: >-
       Early Cambrian Chengjiang Fauna from Kunming Region, China
       (昆明地区早寒武世澄江动物群)
       Page information from Hou et al. 2006.
+phlogites-indeterminate-sp_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m_2003:
+  name: null
+  rank: species
+  authority:
+    source: 2003_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m
+    pages: 3815
+    illustrations:
+    - page: 3815
+      figures: [1i, 1j]
+      of: EC01001
+      depicts: specimen
+    - page: 3815
+      figures: 1k
+      of: EC01002
+      depicts: specimen
 phlogitidae:
   name: Phlogitidae
   rank: Family
@@ -12934,6 +13036,21 @@ sexies perforatus_leske_1778:
   name: sexies perforatus
   authority:
     source: 1778_leske
+shankouclava:
+  name: Shankouclava
+  rank: genus
+  authority:
+    source: 2003_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m
+    pages: 8317
+  citedAs: Shankouclava gen. nov.
+shankouense_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m_2003:
+  name: shankouense
+  rank: species
+  authority:
+    source: 2003_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m
+    pages: 8317
+  citedAs: Shankouclava shankouense gen. et sp. nov.
+  notes: Lapsus for anningense in figure captions and some text.
 shideleri_bassler_1936:
   name: shideleri
   authority:
@@ -13494,9 +13611,8 @@ striata_luo.h.l_hu.s.x_1999:
   name: striata
   rank: species
   authority:
-    auth: [luo.h.l, hu.s.x]
-    in: [luo.h.l, hu.s.x, chen.l.z, zhang.s.s, tao.y.h]
-    year: 1999
+    attributedTo: [luo.h.l, hu.s.x]
+    source: 1999_luo.h.l_hu.s.x_chen.l.z_zhang.s.s_tao.y.h
     pages: 87
     illustrations:
     - plate: 22
@@ -14582,6 +14698,11 @@ urceolaria_lamarck_1801:
   homonym: true
   authority:
     source: 1801_lamarck
+urochordata:
+  name: Urochordata
+  authority:
+    auth: [lankester]
+    year: 1877
 ursina_linnaeus_1758:
   name: ursina
   rank: species

@@ -1711,6 +1711,25 @@
   "name": "ancarpa",
   "rank": "species"
  },
+ "ancestralis_shu.d_chen.l_han.j_zhang.x.l_2001": {
+  "authority": {
+   "authors": [
+    "Shu",
+    "Chen",
+    "Han",
+    "Zhang"
+   ],
+   "display": "Shu, Chen, Han, Zhang 2001",
+   "source": "2001_shu.d_chen.l_han.j_zhang.x.l",
+   "year": 2001
+  },
+  "folded": [
+   "ancestralis"
+  ],
+  "kind": "primary",
+  "name": "ancestralis",
+  "rank": "species"
+ },
  "ancylus": {
   "authority": {
    "authors": [
@@ -2019,6 +2038,27 @@
   "name": "Annelida",
   "of": "annélides",
   "rank": "Class"
+ },
+ "anningense_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m_2003": {
+  "authority": {
+   "authors": [
+    "Chen",
+    "Huang",
+    "Peng",
+    "Chi",
+    "Wang",
+    "Feng"
+   ],
+   "display": "Chen, Huang, Peng, Chi, Wang, Feng 2003",
+   "source": "2003_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m",
+   "year": 2003
+  },
+  "folded": [
+   "anningense"
+  ],
+  "kind": "primary",
+  "name": "anningense",
+  "rank": "species"
  },
  "annulifera_lamarck_1816": {
   "authority": {
@@ -3172,6 +3212,21 @@
   "kind": "primary",
   "name": "Ascidia",
   "rank": "genus"
+ },
+ "ascidiacea": {
+  "authority": {
+   "authors": [
+    "Blainville"
+   ],
+   "display": "Blainville 1824",
+   "year": 1824
+  },
+  "folded": [
+   "ascidiacea"
+  ],
+  "kind": "primary",
+  "name": "Ascidiacea",
+  "rank": "Family"
  },
  "ascidiastella": {
   "authority": {
@@ -5856,6 +5911,7 @@
     "Zhang",
     "Tao"
    ],
+   "source": "1999_luo.h.l_hu.s.x_chen.l.z_zhang.s.s_tao.y.h",
    "year": 1999
   },
   "folded": [
@@ -8201,6 +8257,25 @@
   "name": "Cheirocystis",
   "rank": "genus"
  },
+ "cheungkongella": {
+  "authority": {
+   "authors": [
+    "Shu",
+    "Chen",
+    "Han",
+    "Zhang"
+   ],
+   "display": "Shu, Chen, Han, Zhang 2001",
+   "source": "2001_shu.d_chen.l_han.j_zhang.x.l",
+   "year": 2001
+  },
+  "folded": [
+   "cheungkongella"
+  ],
+  "kind": "primary",
+  "name": "Cheungkongella",
+  "rank": "genus"
+ },
  "chinensis_zhao.y.l_sumrall_parsley_peng.j_2010": {
   "authority": {
    "authors": [
@@ -8250,6 +8325,54 @@
   "kind": "primary",
   "name": "Chiton",
   "rank": "genus"
+ },
+ "chordata": {
+  "authority": {
+   "authors": [
+    "Haeckel"
+   ],
+   "display": "Haeckel 1874",
+   "year": 1874
+  },
+  "folded": [
+   "chordata"
+  ],
+  "kind": "latinSpellingOf",
+  "name": "Chordata",
+  "of": "chordathiere",
+  "rank": null
+ },
+ "chordathiere": {
+  "authority": {
+   "authors": [
+    "Haeckel"
+   ],
+   "display": "Haeckel 1874",
+   "year": 1874
+  },
+  "folded": [
+   "chordathiere"
+  ],
+  "kind": "primary",
+  "lang": "DE",
+  "name": "Chordathiere",
+  "rank": null
+ },
+ "chordonia": {
+  "authority": {
+   "authors": [
+    "Haeckel"
+   ],
+   "display": "Haeckel 1874",
+   "year": 1874
+  },
+  "folded": [
+   "chordonia"
+  ],
+  "kind": "latinSpellingOf",
+  "name": "Chordonia",
+  "of": "chordathiere",
+  "rank": null
  },
  "chrysalis_schuchert_1904": {
   "authority": {
@@ -9430,6 +9553,7 @@
     "Zhang",
     "Tao"
    ],
+   "source": "1999_luo.h.l_hu.s.x_chen.l.z_zhang.s.s_tao.y.h",
    "year": 1999
   },
   "folded": [
@@ -23666,6 +23790,23 @@
   "name": "jacksoni",
   "rank": "species"
  },
+ "jaekelocarpus": {
+  "authority": {
+   "authors": [
+    "Kolata",
+    "Frest",
+    "Mapes"
+   ],
+   "display": "Kolata, Frest, Mapes 2001",
+   "year": 2001
+  },
+  "folded": [
+   "jaekelocarpus"
+  ],
+  "kind": "primary",
+  "name": "Jaekelocarpus",
+  "rank": "genus"
+ },
  "jaekelocystis": {
   "authority": {
    "authors": [
@@ -26015,6 +26156,7 @@
     "Zhang",
     "Tao"
    ],
+   "source": "1999_luo.h.l_hu.s.x_chen.l.z_zhang.s.s_tao.y.h",
    "year": 1999
   },
   "folded": [
@@ -33273,6 +33415,7 @@
     "Zhang",
     "Tao"
    ],
+   "source": "1999_luo.h.l_hu.s.x_chen.l.z_zhang.s.s_tao.y.h",
    "year": 1999
   },
   "folded": [
@@ -33281,6 +33424,26 @@
   "kind": "primary",
   "name": "Phlogites",
   "rank": "genus"
+ },
+ "phlogites-indeterminate-sp_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m_2003": {
+  "authority": {
+   "authors": [
+    "Chen",
+    "Huang",
+    "Peng",
+    "Chi",
+    "Wang",
+    "Feng"
+   ],
+   "display": "Chen, Huang, Peng, Chi, Wang, Feng 2003",
+   "source": "2003_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m",
+   "year": 2003
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "uncertain",
+  "rank": "species"
  },
  "phlogitidae": {
   "authority": {
@@ -39807,6 +39970,48 @@
   "name": "sexies perforatus",
   "rank": "species"
  },
+ "shankouclava": {
+  "authority": {
+   "authors": [
+    "Chen",
+    "Huang",
+    "Peng",
+    "Chi",
+    "Wang",
+    "Feng"
+   ],
+   "display": "Chen, Huang, Peng, Chi, Wang, Feng 2003",
+   "source": "2003_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m",
+   "year": 2003
+  },
+  "folded": [
+   "shankouclava"
+  ],
+  "kind": "primary",
+  "name": "Shankouclava",
+  "rank": "genus"
+ },
+ "shankouense_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m_2003": {
+  "authority": {
+   "authors": [
+    "Chen",
+    "Huang",
+    "Peng",
+    "Chi",
+    "Wang",
+    "Feng"
+   ],
+   "display": "Chen, Huang, Peng, Chi, Wang, Feng 2003",
+   "source": "2003_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m",
+   "year": 2003
+  },
+  "folded": [
+   "shankouense"
+  ],
+  "kind": "primary",
+  "name": "shankouense",
+  "rank": "species"
+ },
  "shideleri_bassler_1936": {
   "authority": {
    "authors": [
@@ -41665,6 +41870,7 @@
     "Zhang",
     "Tao"
    ],
+   "source": "1999_luo.h.l_hu.s.x_chen.l.z_zhang.s.s_tao.y.h",
    "year": 1999
   },
   "folded": [
@@ -45043,6 +45249,21 @@
   "homonym": true,
   "kind": "primary",
   "name": "Urceolaria",
+  "rank": "genus"
+ },
+ "urochordata": {
+  "authority": {
+   "authors": [
+    "Lankester"
+   ],
+   "display": "Lankester 1877",
+   "year": 1877
+  },
+  "folded": [
+   "urochordata"
+  ],
+  "kind": "primary",
+  "name": "Urochordata",
   "rank": "genus"
  },
  "ursina_linnaeus_1758": {
