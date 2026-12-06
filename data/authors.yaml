@@ -188,6 +188,7 @@ chapman.f:
 chen.a:
   surname: Chen
   given: Ailin
+  notes: Chen Ailin seems to always treat his given name as a single unit.
 chen.g.y:
   surname: Chen
   given: G.-Y.
@@ -206,6 +207,9 @@ chen.m.g:
 cheng.m.r:
   surname: Cheng
   given: Mei-Rong
+chi.h.m:
+  surname: Chi
+  given: Hui-Mei
 clark.a.h:
   surname: Clark
   given: Austin Hobart
@@ -351,6 +355,9 @@ fell:
   given: H. Barraclough
   birth: 1917
   death: 1994
+feng.m:
+  surname: Feng
+  given: Man
 ferhi:
   surname: Ferhi
   given: Mohamed
@@ -567,6 +574,9 @@ house:
 hu.s.x:
   surname: Hu
   given: Shi-Xue
+huang.d.y:
+  surname: Huang
+  given: Di-Ying
 huang.y.l:
   surname: Huang
   given: Y.-L.
@@ -606,6 +616,9 @@ jeffries:
 jell:
   surname: Jell
   given: P. A.
+jiang.z.w:
+  surname: Jiang
+  given: Zhi-Wen
 joysey:
   surname: Joysey
   given: K. A.
@@ -674,6 +687,9 @@ leuckart:
 lewis.r.d:
   surname: Lewis
   given: Ronald D.
+li.f:
+  surname: Li
+  given: Feng
 li.f.j:
   surname: Li
   given: Feng-Jun
@@ -911,6 +927,9 @@ pawson:
 peng.j:
   surname: Peng
   given: Jin
+peng.q.q:
+  surname: Peng
+  given: Qing-Qing
 petersen.m.s:
   surname: Petersen
   given: Morris S.
@@ -1209,6 +1228,9 @@ walcott:
 wang.d.z:
   surname: Wang
   given: De-Zhi
+wang.x.q:
+  surname: Wang
+  given: Xiu-Qiang
 wanner:
   surname: Wanner
   given: Johannes
@@ -1260,6 +1282,9 @@ wu.m.y:
 wu.y.s:
   surname: Wu
   given: Yi-Shan
+wu.z.l:
+  surname: Wu
+  given: Zhi-Liang
 xiao.z.z:
   surname: Xiao
   given: Z.-Z.
@@ -1272,6 +1297,9 @@ yang.x.l:
 yang.z.c:
   surname: Yang
   given: Zai-Chun
+yin.j.y:
+  surname: Yin
+  given: Ji-Yun
 young.t.p:
   surname: Young
   given: Timothy P.

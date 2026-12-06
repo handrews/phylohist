@@ -104,6 +104,10 @@ die-klassen:
 doklady:
   name: Doklady Akademii Nauk SSSR
   notes: Proceedings of the Academy of Sciences of the USSR
+early-cambrian-kunming:
+  name: Early Cambrian Chengjiang fauna from Kunming region, China. Kunming
+early-cambrian-yunnan:
+  name: Early Cambrian Chengjiang fauna in eastern Yunnan, China
 e-research-1998:
   name: Echinoderm Research 1998
   notes: Conference proceedings
@@ -336,6 +340,10 @@ plos-one:
   name: PLoS ONE
 ppp:
   name: Palaeogeography, Palaeoclimatology, Palaeoecology
+proc-usa:
+  name: >-
+    Proceedings of the National Academy of Sciences
+    of the United States of America
 procrsocb:
   name: Proceedings of the Royal Society B
 proclinn-nsw:

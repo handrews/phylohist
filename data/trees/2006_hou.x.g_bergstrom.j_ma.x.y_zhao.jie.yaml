@@ -1,0 +1,197 @@
+prefixes:
+  YKLP: yklp
+horizons:
+  heilinpu:
+    unit:
+    - Yuʼanshan Member
+    - Heilinpu (formerly Qiongzhusi) Formation
+    biozone: Eoredlichia
+    series: Lower Cambrian
+localities:
+  ercaicun:
+    location:
+    - Ercaicun Section
+    - Haikou
+    - Kunming
+    - Yunnan Province
+taxonomies:
+- taxon: dendrobrachia
+  citedAs: PHYLUM DENDROBRACHIA, NEW PHYLUM
+  rank: Phylum
+  pages: 47
+  new: true
+  children:
+  - taxon: phlogitidae
+    citedAs: FAMILY PHLOGITIDAE FAM. NOV.
+    rank: Family
+    pages: 47
+    new: true
+    children:
+    - taxon: phlogites
+      citedAs: Phlogites Luo & Hu, in Luo et al. 1999
+      pages: 47
+      children:
+      - taxon: longus_luo.h.l_hu.s.x_1999
+        citedAs: Phlogites longus Luo & Hu in Luo et al. 1999
+        pages: 47
+        synonyms:
+        - citedAs: >-
+            1999 Phlogites longus Luo & Hu, in Luo et al. p. 89, pl. 23, fig.  1, textfig. 37.
+          authority:
+            attributedTo: [luo.h.l, hu.s.x]
+            source: 1999_luo.h.l_hu.s.x_chen.l.z_zhang.s.s_tao.y.h
+            pages: 89
+            illustrations:
+            - plate: 23
+              figures: 1
+            - textFigures: 37
+        - taxon: brevis_luo.h.l_hu.s.x_1999
+          citedAs: >-
+            1999 Phlogites brevis Luo & Hu, in Luo et al. p. 89,
+            pl. 23, figs. 2, 3, textfig. 38.
+          authority:
+            attributedTo: [luo.h.l, hu.s.x]
+            source: 1999_luo.h.l_hu.s.x_chen.l.z_zhang.s.s_tao.y.h
+            pages: 89
+            illustrations:
+            - plate: 23
+              figures: [2, 3]
+            - textFigures: 38
+        - taxon: ancestralis_shu.d_chen.l_han.j_zhang.x.l_2001
+          parents:
+          - taxon: cheungkongella
+          citedAs: 2001 Cheungkongella ancestralis Shu, Chen, Han & Zhang, p. 472, fig. 1.
+          authority:
+            source: 2001_shu.d_chen.l_han.j_zhang.x.l
+            pages: 472
+            illustrations:
+            - figures: 1
+        - citedAs: 2002 Phlogites longus Luo & Hu – Chen, Luo et al. p. 195, fig. 3.
+          authority:
+            source: 2002_chen.l.z_luo.h.l_hu.s.x_yin.j.y_jiang.z.w_wu.z.l_li.f_chen.a
+            pages: 195
+            illustrations:
+            - figures: 3
+        - taxon: brevis_luo.h.l_hu.s.x_1999
+          citedAs: 2002 Phlogites brevis Luo & Hu – Chen, Luo et al. p. 196, fig. 4.
+          authority:
+            source: 2002_chen.l.z_luo.h.l_hu.s.x_yin.j.y_jiang.z.w_wu.z.l_li.f_chen.a
+            pages: 196
+            illustrations:
+            - figures: 4
+        - citedAs: 2003 Phlogites – Chen et al. p. 8315, fig. 1I–K.
+          openTaxon: phlogites-indeterminate-sp_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m_2003
+          authority:
+            source: 2003_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m
+            pages: 8315
+            illustrations:
+            - figures:
+              - [1i, 1k]
+        - citedAs: >-
+            2004 Phlogites longus Shu, Chen & Zhang 2001 – Chen, p. 224–225, figs. 344–345.
+          emendedBy:
+          - auth: [Shu, Chen, Zhang]
+            year: 2001
+          authority:
+            auth: [chen.j.y]
+            year: 2004
+        material:
+        - prefix: YKLP
+          numbers:
+          - [10388, 10390]
+          horizon: heilinpu
+          locality: ercaicun
+        - prefix: YKLP
+          numbers:
+          - [10392, 10402]
+          horizon: heilinpu
+          locality: ercaicun
+        - repository: yklp
+          count: 6
+          horizon: heilinpu
+          locality: ercaicun
+          notes: >
+            Presumably 10391 and some numbers below 10388 and/or above 10402,
+            but this is not stated anywhere in the text.  But the total count
+            of 18 specimens is given.
+        illustrations:
+        - page: 49
+          figures: 1a
+          of: 10388
+          depicts: specimen
+        - page: 49
+          figures: 1b
+          of: 10389
+          depicts: specimen
+        - page: 49
+          figures: 1c
+          of: 10392
+          depicts: specimen
+        - page: 49
+          figures:
+          - [1d, 1e]
+          of: 10393
+          depicts: specimen
+        - page: 49
+          figures: 1f
+          of: 10394
+          depicts: specimen
+        - page: 49
+          figures: 1g
+          of: 10395
+          depicts: specimen
+        - page: 49
+          figures: 1h
+          of: 10396
+          depicts: specimen
+        - page: 49
+          figures: 1i
+          of: 10398
+          depicts: specimen
+        - page: 49
+          figures: 1j
+          of: 
+          - 10399
+          - 10400
+          depicts: specimen
+        - page: 49
+          figures: 1k
+          of: 10397
+          depicts: specimen
+        - page: 49
+          figures: 1l
+          of: 10401
+          depicts: specimen
+        - page: 50
+          figures: 2a
+          of: 10389
+          depicts: drawing
+        - page: 50
+          figures: 2b
+          of: 10393
+          depicts: drawing
+        - page: 50
+          figures: 2c
+          of: 10395
+          depicts: drawing
+        - page: 50
+          figures: 2d
+          of: 10398
+          depicts: drawing
+        - page: 50
+          figures: 2e
+          of: 10397
+          depicts: drawing
+        - page: 50
+          figures: 2f
+          of: 
+          - 10399
+          - 10400
+          depicts: drawing
+        - page: 50
+          figures: 2g
+          of: 10402
+          depicts: drawing
+        - page: 51
+          figures: 3
+          depicts: reconstruction
