@@ -13406,6 +13406,37 @@
   "name": "discoidea",
   "rank": "species"
  },
+ "discophora": {
+  "authority": {
+   "authors": [
+    "Eschscholtz"
+   ],
+   "display": "Eschscholtz 1829",
+   "year": 1829
+  },
+  "folded": [
+   "discophora"
+  ],
+  "kind": "altSpellingOf",
+  "name": "Discophora",
+  "of": "discophorae",
+  "rank": "Order"
+ },
+ "discophorae": {
+  "authority": {
+   "authors": [
+    "Eschscholtz"
+   ],
+   "display": "Eschscholtz 1829",
+   "year": 1829
+  },
+  "folded": [
+   "discophorae"
+  ],
+  "kind": "primary",
+  "name": "Discophorae",
+  "rank": "Order"
+ },
  "discophyllum": {
   "authority": {
    "authors": [
@@ -22648,6 +22679,21 @@
   "placeholder": "open",
   "rank": "species"
  },
+ "hydrozoa": {
+  "authority": {
+   "authors": [
+    "Owen"
+   ],
+   "display": "Owen 1843",
+   "year": 1843
+  },
+  "folded": [
+   "hydrozoa"
+  ],
+  "kind": "primary",
+  "name": "Hydrozoa",
+  "rank": "Class"
+ },
  "hymenoptera": {
   "authority": {
    "authors": [
@@ -28605,6 +28651,22 @@
   "kind": "primary",
   "name": "Minyas",
   "rank": "genus"
+ },
+ "mirabile_chapman.f_1926": {
+  "authority": {
+   "authors": [
+    "Chapman"
+   ],
+   "display": "Chapman 1926",
+   "source": "1926_chapman.f",
+   "year": 1926
+  },
+  "folded": [
+   "mirabile"
+  ],
+  "kind": "primary",
+  "name": "mirabile",
+  "rank": "species"
  },
  "mirabilis_bockelie_1981": {
   "authority": {
@@ -39787,6 +39849,21 @@
   "kind": "primary",
   "name": "Scyphocrinus",
   "rank": "genus"
+ },
+ "scyphomedusae": {
+  "authority": {
+   "authors": [
+    "Lankester"
+   ],
+   "display": "Lankester 1881",
+   "year": 1881
+  },
+  "folded": [
+   "scyphomedusae"
+  ],
+  "kind": "primary",
+  "name": "Scyphomedusae",
+  "rank": "Subclass"
  },
  "scytactinota": {
   "authority": {

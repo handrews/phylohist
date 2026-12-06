@@ -1,0 +1,84 @@
+horizons:
+  blue-mudstone:
+    unit:
+    - base of the clay pit, at a depth of about 100 feet
+    - blue mudstone
+    series: Lower Silurian
+    period: Silurian
+    localPeriod: Melbournian
+    biozone: Bythotrephis gracilis
+    editorial:
+      inferred: [series]
+      basis: >-
+        Beneath this, in the deepest part, is about 58 feet of blue mudstone
+        and sandstone. It may be remarked that the upper brown bed is more
+        typically Melbournian, and it is quite possible that the blue bed is
+        one of the lowest zones of the Silurian yet reached.
+localities:
+  brunswick:
+    location:
+    - Brunswick
+    - north of Melbourne
+    - Victoria
+taxonomies:
+- taxon: hydrozoa
+  citedAs: Class HYDROZOA.
+  rank: Class
+  authority: null
+  pages: 13
+  children:
+  - taxon: scyphomedusae
+    citedAs: Sub-Class SCYPHOMEDUSAE.
+    rank: Subclass
+    authority: null
+    pages: 13
+    children:
+    - taxon: discophora
+      citedAs: Order DISCOPHORA.
+      rank: Order
+      authority: null
+      pages: 13
+      children:
+      - taxon: discophyllum
+        citedAs: Genus Discophyllum, J. Hall, 1847.
+        pages: 13
+        children:
+        - taxon: peltatum_hall_1847
+          citedAs: >-
+            Discophyllum peltatum of James Hall (2, p. 277, pl. lxxv., fig. 3).
+          authority:
+            source: 1847_hall
+            pages: 227
+            illustrations:
+            - plate: lxxv
+              figures: 3
+        - taxon: mirabile_chapman.f_1926
+          citedAs: Discophyllum mirabile, sp. nov.
+          pages: 13
+          new: true
+          material:
+          - role: holotype
+            repository: nmv
+            labels: mirabile-holotype
+            horizon: blue-mudstone
+            locality: brunswick
+            editorial:
+              inferred: [repository]
+              basis: >-
+                It seems like "the National Museum" referred to the National
+                Museum of Victoria as the fossils are from Victoria, and this
+                was apparently the most likely meaning of "National Museum"
+                in this context within Australia at the time anyway.
+          - role: paratype
+            holder: Mr. F. A. Cudmore 
+            labels: mirabile-paratype
+            horizon: blue-mudstone
+            locality: brunswick
+          illustrations:
+          - plate: I
+            figures: [1, 2]
+            of: mirabile-holotype
+            depicts: specimen
+          - plate: II
+            of: mirabile-paratype
+            depicts: specimen

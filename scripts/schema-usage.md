@@ -48,11 +48,11 @@ even when its parent is also unreached, so read parents first.
 `data %` is the share of that container's instances carrying the
 property.
 
-### `actAndModifierFields` -- 6207 instances in `data/`
+### `actAndModifierFields` -- 6213 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `new` | 1701 | 27.4% |
+| `new` | 1702 | 27.4% |
 | `isType` | 348 | 5.6% |
 | `emended` | 56 | 0.9% |
 | `pars` | 21 | 0.3% |
@@ -65,22 +65,22 @@ property.
 | `restricted` | 2 | 0.0% |
 | `restrictedBy` | 0 | 0.0% |
 
-### `article` -- 425 instances in `data/`
+### `article` -- 426 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `authors` | 425 | 100.0% |
-| `pubDate` | 424 | 99.8% |
-| `volume` | 333 | 78.4% |
-| `title` | 306 | 72.0% |
-| `identifiers` | 301 | 70.8% |
-| `pages` | 272 | 64.0% |
-| `journal` | 263 | 61.9% |
-| `number` | 212 | 49.9% |
-| `identifiers.url` | 204 | 67.8% |
-| `book` | 161 | 37.9% |
+| `authors` | 426 | 100.0% |
+| `pubDate` | 425 | 99.8% |
+| `volume` | 334 | 78.4% |
+| `title` | 307 | 72.1% |
+| `identifiers` | 302 | 70.9% |
+| `pages` | 273 | 64.1% |
+| `journal` | 264 | 62.0% |
+| `number` | 213 | 50.0% |
+| `identifiers.url` | 205 | 67.9% |
+| `book` | 161 | 37.8% |
 | `processDates` | 106 | 24.9% |
-| `identifiers.doi` | 75 | 24.9% |
+| `identifiers.doi` | 75 | 24.8% |
 | `notes` | 74 | 17.4% |
 | `processDates.accepted` | 68 | 64.2% |
 | `processDates.received` | 57 | 53.8% |
@@ -89,12 +89,12 @@ property.
 | `audit.state` | 48 | 100.0% |
 | `audit.coverage` | 30 | 62.5% |
 | `processDates.online` | 29 | 27.4% |
-| `plates` | 26 | 6.1% |
+| `plates` | 27 | 6.3% |
 | `identifiers.jstor` | 25 | 8.3% |
 | `processDates.revised` | 19 | 17.9% |
-| `series` | 14 | 3.3% |
+| `series` | 15 | 3.5% |
 | `processDates.read` | 11 | 10.4% |
-| `articleNumber` | 10 | 2.4% |
+| `articleNumber` | 10 | 2.3% |
 | `seen` | 5 | 1.2% |
 | `processDates.transmitted` | 4 | 3.8% |
 | `processDates.conferenceEnd` | 3 | 2.8% |
@@ -113,26 +113,26 @@ property.
 | `quotes` | 1 | 0.2% |
 | `reading` | 0 | 0.0% |
 
-### `authority` -- 3105 instances in `data/`
+### `authority` -- 3110 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `source` | 2222 | 71.6% |
-| `auth` | 860 | 27.7% |
-| `year` | 853 | 27.5% |
-| `pages` | 503 | 16.2% |
-| `illustrations` | 126 | 4.1% |
+| `source` | 2224 | 71.5% |
+| `auth` | 863 | 27.7% |
+| `year` | 856 | 27.5% |
+| `pages` | 505 | 16.2% |
+| `illustrations` | 128 | 4.1% |
 | `attributedTo` | 37 | 1.2% |
 | `in` | 29 | 0.9% |
 | `ex` | 15 | 0.5% |
 | `notes` | 14 | 0.5% |
 | `auctt` | 3 | 0.1% |
 
-### `citationFields` -- 9953 instances in `data/`
+### `citationFields` -- 9964 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `citedAs` | 1384 | 13.9% |
+| `citedAs` | 1391 | 14.0% |
 
 ### `cladisticFields` -- 793 instances in `data/`
 
@@ -143,87 +143,87 @@ property.
 | `bootstrap` | 6 | 0.8% |
 | `data` | 0 | 0.0% |
 
-### `editorialObject` -- 131 instances in `data/`
+### `editorialObject` -- 133 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `basis` | 131 | 100.0% |
-| `inferred` | 103 | 78.6% |
-| `corrections` | 28 | 21.4% |
+| `basis` | 133 | 100.0% |
+| `inferred` | 105 | 78.9% |
+| `corrections` | 28 | 21.1% |
 | `corrections.authority` | 22 | 78.6% |
 | `corrections.authority.source` | 20 | 90.9% |
 | `corrections.authority.auth` | 8 | 36.4% |
 | `corrections.authority.year` | 8 | 36.4% |
 | `corrections.authority.in` | 0 | 0.0% |
 
-### `figureLocatorFields` -- 856 instances in `data/`
+### `figureLocatorFields` -- 861 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `figures` | 766 | 89.5% |
-| `plate` | 484 | 56.5% |
-| `page` | 346 | 40.4% |
-| `textFigures` | 77 | 9.0% |
+| `figures` | 769 | 89.3% |
+| `plate` | 489 | 56.8% |
+| `page` | 346 | 40.2% |
+| `textFigures` | 77 | 8.9% |
 | `notes` | 37 | 4.3% |
 | `non` | 0 | 0.0% |
 
-### `horizon` -- 120 instances in `data/`
+### `horizon` -- 121 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `unit` | 116 | 96.7% |
-| `biozone` | 51 | 42.5% |
-| `notes` | 19 | 15.8% |
-| `biota` | 12 | 10.0% |
+| `unit` | 117 | 96.7% |
+| `biozone` | 52 | 43.0% |
+| `notes` | 19 | 15.7% |
+| `biota` | 12 | 9.9% |
 | `biozoneRange` | 6 | 5.0% |
+| `editorial` | 2 | 1.7% |
 | `tentative` | 2 | 1.7% |
-| `editorial` | 1 | 0.8% |
 | `fauna` | 1 | 0.8% |
 | `biozones` | 0 | 0.0% |
 | `sources` | 0 | 0.0% |
 
-### `identificationFields` -- 7000 instances in `data/`
+### `identificationFields` -- 7006 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `taxon` | 6320 | 90.3% |
+| `taxon` | 6326 | 90.3% |
 | `openTaxon` | 292 | 4.2% |
 | `cf` | 16 | 0.2% |
 | `aff` | 15 | 0.2% |
 | `designation` | 2 | 0.0% |
 | `mineralTaxon` | 2 | 0.0% |
 
-### `illustration` -- 856 instances in `data/`
+### `illustration` -- 861 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `of` | 518 | 60.5% |
-| `depicts` | 451 | 52.7% |
+| `of` | 522 | 60.6% |
+| `depicts` | 455 | 52.8% |
 | `uncertain` | 2 | 0.2% |
 
-### `localTimeFields` -- 197 instances in `data/`
+### `localTimeFields` -- 198 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `localSeries` | 54 | 27.4% |
+| `localSeries` | 54 | 27.3% |
 | `localSeriesModifier` | 19 | 9.6% |
-| `localSeriesRange` | 9 | 4.6% |
-| `localStage` | 7 | 3.6% |
-| `localPeriod` | 3 | 1.5% |
+| `localSeriesRange` | 9 | 4.5% |
+| `localStage` | 7 | 3.5% |
+| `localPeriod` | 4 | 2.0% |
 | `localStageRange` | 2 | 1.0% |
 | `localSeriesBoundary` | 1 | 0.5% |
 | `localStageModifier` | 1 | 0.5% |
 | `localStageBoundary` | 0 | 0.0% |
 
-### `locality` -- 139 instances in `data/`
+### `locality` -- 140 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `location` | 139 | 100.0% |
-| `localityNumbers` | 46 | 33.1% |
-| `mapSheet` | 31 | 22.3% |
-| `notes` | 14 | 10.1% |
-| `landSurvey` | 13 | 9.4% |
+| `location` | 140 | 100.0% |
+| `localityNumbers` | 46 | 32.9% |
+| `mapSheet` | 31 | 22.1% |
+| `notes` | 14 | 10.0% |
+| `landSurvey` | 13 | 9.3% |
 | `collectedBy` | 2 | 1.4% |
 | `coordinatesAsPrinted` | 2 | 1.4% |
 | `editorial` | 1 | 0.7% |
@@ -240,33 +240,33 @@ property.
 | `prefix` | 29 | 48.3% |
 | `register` | 0 | 0.0% |
 
-### `locationFields` -- 7000 instances in `data/`
+### `locationFields` -- 7006 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `illustrations` | 232 | 3.3% |
+| `illustrations` | 233 | 3.3% |
 
-### `materialEntry` -- 353 instances in `data/`
+### `materialEntry` -- 355 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `numbers` | 325 | 92.1% |
-| `prefix` | 314 | 89.0% |
-| `role` | 237 | 67.1% |
-| `locality` | 204 | 57.8% |
-| `horizon` | 201 | 56.9% |
-| `asPrinted` | 87 | 24.6% |
-| `notes` | 75 | 21.2% |
-| `repository` | 27 | 7.6% |
-| `labels` | 23 | 6.5% |
+| `numbers` | 325 | 91.5% |
+| `prefix` | 314 | 88.5% |
+| `role` | 239 | 67.3% |
+| `locality` | 206 | 58.0% |
+| `horizon` | 203 | 57.2% |
+| `asPrinted` | 87 | 24.5% |
+| `notes` | 75 | 21.1% |
+| `repository` | 28 | 7.9% |
+| `labels` | 25 | 7.0% |
 | `preparation` | 17 | 4.8% |
 | `count` | 13 | 3.7% |
 | `collectedBy` | 10 | 2.8% |
 | `localityNumbers` | 8 | 2.3% |
 | `collectedDate` | 7 | 2.0% |
+| `editorial` | 6 | 1.7% |
+| `holder` | 6 | 1.7% |
 | `parts` | 6 | 1.7% |
-| `editorial` | 5 | 1.4% |
-| `holder` | 5 | 1.4% |
 | `castOf` | 3 | 0.8% |
 | `uncertain` | 2 | 0.6% |
 | `examined` | 1 | 0.3% |
@@ -279,34 +279,34 @@ property.
 | `sameAs` | 0 | 0.0% |
 | `tentative` | 0 | 0.0% |
 
-### `materialsFields` -- 6207 instances in `data/`
+### `materialsFields` -- 6213 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `material` | 157 | 2.5% |
+| `material` | 158 | 2.5% |
 | `ranges` | 113 | 1.8% |
 | `occurrences` | 69 | 1.1% |
 | `localities` | 58 | 0.9% |
 | `horizons` | 56 | 0.9% |
 
-### `metaFields` -- 7000 instances in `data/`
+### `metaFields` -- 7006 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
 | `notes` | 579 | 8.3% |
 | `editorial` | 123 | 1.8% |
 
-### `modularDate` -- 424 instances in `data/`
+### `modularDate` -- 425 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `year` | 424 | 100.0% |
-| `month` | 99 | 23.3% |
-| `day` | 39 | 9.2% |
+| `year` | 425 | 100.0% |
+| `month` | 100 | 23.5% |
+| `day` | 40 | 9.4% |
 | `/then/oneOf/2.day` | 24 | 100.0% |
 | `/then/oneOf/2.month` | 24 | 100.0% |
-| `/then/oneOf/1.day` | 13 | 100.0% |
-| `/then/oneOf/1.month` | 13 | 100.0% |
+| `/then/oneOf/1.day` | 14 | 100.0% |
+| `/then/oneOf/1.month` | 14 | 100.0% |
 | `months` | 6 | 1.4% |
 | `/then/oneOf/0.day` | 2 | 100.0% |
 | `/then/oneOf/0.month` | 2 | 100.0% |
@@ -321,14 +321,14 @@ property.
 | `notes` | 0 | 0.0% |
 | `tentative` | 0 | 0.0% |
 
-### `person` -- 373 instances in `data/`
+### `person` -- 374 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `given` | 373 | 100.0% |
-| `surname` | 373 | 100.0% |
-| `birth` | 123 | 33.0% |
-| `death` | 121 | 32.4% |
+| `given` | 374 | 100.0% |
+| `surname` | 374 | 100.0% |
+| `birth` | 124 | 33.2% |
+| `death` | 122 | 32.6% |
 | `suffix` | 0 | 0.0% |
 
 ### `phylogeny` -- 36 instances in `data/`
@@ -384,7 +384,7 @@ property.
 | `ranks/items.endings/items.before` | 1 | 25.0% |
 | `suffixes` | 1 | 100.0% |
 
-### `relationalFields` -- 6207 instances in `data/`
+### `relationalFields` -- 6213 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -422,7 +422,7 @@ property.
 | `/additionalProperties.notes` | 6 | 50.0% |
 | `/additionalProperties.equivalent` | 2 | 16.7% |
 
-### `sectionFields` -- 6207 instances in `data/`
+### `sectionFields` -- 6213 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -454,16 +454,16 @@ property.
 |---|---|---|
 | `aliasOf` | 4 | 100.0% |
 
-### `taxonRecord` -- 2953 instances in `data/`
+### `taxonRecord` -- 2958 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `name` | 2953 | 100.0% |
-| `authority` | 2744 | 92.9% |
-| `/if.authority` | 2743 | 100.0% |
-| `rank` | 1086 | 36.8% |
-| `notes` | 270 | 9.1% |
-| `altSpellingOf` | 145 | 4.9% |
+| `name` | 2958 | 100.0% |
+| `authority` | 2748 | 92.9% |
+| `/if.authority` | 2747 | 100.0% |
+| `rank` | 1090 | 36.8% |
+| `notes` | 272 | 9.2% |
+| `altSpellingOf` | 146 | 4.9% |
 | `lang` | 79 | 2.7% |
 | `originalParent` | 67 | 2.3% |
 | `vulgarSpellingOf` | 39 | 1.3% |
@@ -478,15 +478,15 @@ property.
 | `mineral` | 1 | 0.0% |
 | `status` | 1 | 0.0% |
 
-### `timeFields` -- 197 instances in `data/`
+### `timeFields` -- 198 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `period` | 91 | 46.2% |
-| `series` | 72 | 36.5% |
-| `stage` | 28 | 14.2% |
-| `seriesRange` | 26 | 13.2% |
-| `seriesModifier` | 7 | 3.6% |
+| `period` | 92 | 46.5% |
+| `series` | 73 | 36.9% |
+| `stage` | 28 | 14.1% |
+| `seriesRange` | 26 | 13.1% |
+| `seriesModifier` | 7 | 3.5% |
 | `stageModifier` | 4 | 2.0% |
 | `stageBoundary` | 1 | 0.5% |
 | `eon` | 0 | 0.0% |
@@ -500,30 +500,30 @@ property.
 |---|---|---|
 | `by` | 1 | 6.2% |
 
-### `tree` -- 7000 instances in `data/`
+### `tree` -- 7006 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `children` | 2358 | 33.7% |
-| `pages` | 1412 | 20.2% |
-| `rank` | 975 | 13.9% |
-| `authority` | 427 | 6.1% |
+| `children` | 2362 | 33.7% |
+| `pages` | 1417 | 20.2% |
+| `rank` | 978 | 14.0% |
+| `authority` | 431 | 6.2% |
 | `parents` | 367 | 5.2% |
 | `bracketEnd` | 28 | 0.4% |
 | `bracketStart` | 28 | 0.4% |
 | `mergeInto` | 16 | 0.2% |
 | `altPlacements` | 6 | 0.1% |
 
-### `treeDocument` -- 247 instances in `data/`
+### `treeDocument` -- 248 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `taxonomies` | 243 | 98.4% |
-| `prefixes` | 42 | 17.0% |
+| `taxonomies` | 244 | 98.4% |
+| `prefixes` | 42 | 16.9% |
 | `phylogenies` | 25 | 10.1% |
 | `notes` | 23 | 9.3% |
-| `horizons` | 17 | 6.9% |
-| `localities` | 17 | 6.9% |
+| `horizons` | 18 | 7.3% |
+| `localities` | 18 | 7.3% |
 | `unused` | 5 | 2.0% |
 | `assumptions` | 1 | 0.4% |
 | `localityRegister` | 1 | 0.4% |
@@ -535,7 +535,7 @@ property.
 | `fixation` | 2 | 4.0% |
 | `fixedBy` | 0 | 0.0% |
 
-### `uncertaintyFields` -- 7000 instances in `data/`
+### `uncertaintyFields` -- 7006 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -623,11 +623,11 @@ property.
 
 ### `phylogeny#/$defs/illustration/properties/depicts`
 
-4 of 4 members used, 451 occurrences.
+4 of 4 members used, 455 occurrences.
 
 | value | count |
 |---|---|
-| `'specimen'` | 207 |
+| `'specimen'` | 211 |
 | `'cast'` | 132 |
 | `'drawing'` | 102 |
 | `'reconstruction'` | 10 |
@@ -670,13 +670,13 @@ property.
 
 ### `phylogeny#/$defs/period`
 
-3 of 22 members used, 91 occurrences.
+3 of 22 members used, 92 occurrences.
 
 | value | count |
 |---|---|
 | `'Cambrian'` | 50 |
 | `'Ordovician'` | 38 |
-| `'Silurian'` | 3 |
+| `'Silurian'` | 4 |
 
 **Never used (19):** `'Siderian'`, `'Rhyacian'`, `'Orosirian'`, `'Statherian'`, `'Calymmian'`, `'Ectasian'`, `'Stenian'`, `'Tonian'`, `'Cryogenian'`, `'Ediacaran'`, `'Devonian'`, `'Carboniferous'`, `'Permian'`, `'Triassic'`, `'Jurassic'`, `'Cretaceous'`, `'Paleogene'`, `'Neogene'`, `'Quaternary'`
 
@@ -700,21 +700,21 @@ property.
 
 ### `phylogeny#/$defs/rank`
 
-27 of 32 members used, 1949 occurrences.
+27 of 32 members used, 1956 occurrences.
 
 | value | count |
 |---|---|
-| `'Class'` | 357 |
-| `'Order'` | 356 |
-| `'species'` | 312 |
+| `'Class'` | 359 |
+| `'Order'` | 358 |
+| `'species'` | 313 |
 | `'Family'` | 283 |
 | `'genus'` | 184 |
 | `'variety'` | 103 |
 | `'Phylum'` | 66 |
 | `'Subphylum'` | 58 |
 | `'Superfamily'` | 35 |
+| `'Subclass'` | 29 |
 | `'Subfamily'` | 27 |
-| `'Subclass'` | 27 |
 | `'Division'` | 26 |
 | `'Suborder'` | 24 |
 | `'subgenus'` | 21 |
@@ -768,12 +768,12 @@ property.
 
 ### `phylogeny#/$defs/role`
 
-12 of 12 members used, 251 occurrences.
+12 of 12 members used, 253 occurrences.
 
 | value | count |
 |---|---|
-| `'paratype'` | 100 |
-| `'holotype'` | 93 |
+| `'paratype'` | 101 |
+| `'holotype'` | 94 |
 | `'plesiotype'` | 32 |
 | `'syntype'` | 8 |
 | `'lectotype'` | 5 |
@@ -787,7 +787,7 @@ property.
 
 ### `phylogeny#/$defs/series`
 
-20 of 48 members used, 124 occurrences.
+20 of 48 members used, 125 occurrences.
 
 | value | count |
 |---|---|
@@ -800,7 +800,7 @@ property.
 | `'Middle Devonian'` | 5 |
 | `'Holocene'` | 5 |
 | `'Upper Devonian'` | 4 |
-| `'Lower Silurian'` | 3 |
+| `'Lower Silurian'` | 4 |
 | `'Upper Ordovician'` | 2 |
 | `'Terrenuevian'` | 2 |
 | `'Upper Cambrian'` | 1 |
@@ -897,25 +897,25 @@ Tests whether each multi-type declaration is actually needed.
 |---|---|---|---|---|
 | `phylogeny#/$defs/article/properties/articleNumber` | integer/string | intx7, strx3 | `e1465`, `e38296`, `e9586` | - |
 | `phylogeny#/$defs/article/properties/chapter` | integer/string | strx2 | `III. Stamm. Echinodermat...`, `Report of E. Billings, E...` | integer |
-| `phylogeny#/$defs/article/properties/number` | integer/string | intx199, strx13 | `Supplement`, `1/2`, `Part 4, No. 220`, `Adv. Pr.` | - |
-| `phylogeny#/$defs/article/properties/pages/items` | integer/string | intx510, strx48 | `supplementary 17`, `supplementary 1`, `S637`, `S634` | - |
-| `phylogeny#/$defs/article/properties/plates/items` | integer/string | intx33, strx17 | `II`, `I`, `XXXVII`, `VI` | - |
-| `phylogeny#/$defs/article/properties/series` | integer/string | intx10, strx4 | `A`, `New Series` | - |
-| `phylogeny#/$defs/article/properties/volume` | integer/string | intx307, strx26 | `New Series`, `3: Echinoderms: Notes fo...`, `Report of the 68th Meeti...`, `Eighty-Three Plates to A...` | - |
-| `phylogeny#/$defs/citationNumber` | integer/string | intx3432, strx627 | `5f`, `3g`, `3d`, `3f` | - |
+| `phylogeny#/$defs/article/properties/number` | integer/string | intx200, strx13 | `Supplement`, `1/2`, `Part 4, No. 220`, `Adv. Pr.` | - |
+| `phylogeny#/$defs/article/properties/pages/items` | integer/string | intx512, strx48 | `supplementary 17`, `supplementary 1`, `S637`, `S634` | - |
+| `phylogeny#/$defs/article/properties/plates/items` | integer/string | intx33, strx19 | `II`, `I`, `XXXVII`, `VI` | - |
+| `phylogeny#/$defs/article/properties/series` | integer/string | intx10, strx5 | `A`, `N.S.`, `New Series` | - |
+| `phylogeny#/$defs/article/properties/volume` | integer/string | intx308, strx26 | `New Series`, `3: Echinoderms: Notes fo...`, `Report of the 68th Meeti...`, `Eighty-Three Plates to A...` | - |
+| `phylogeny#/$defs/citationNumber` | integer/string | intx3444, strx632 | `5f`, `3g`, `3d`, `3f` | - |
 | `phylogeny#/$defs/cladisticFields/properties/matrix/items` | integer/string | intx139, strx5 | `?` | - |
 | `phylogeny#/$defs/editorialObject/properties/corrections/properties/authority/properties/auth` | array/null | nullx7, listx1 | - | - |
-| `phylogeny#/$defs/editorialObject/properties/inferred` | boolean/array | boolx52, listx51 | - | - |
-| `phylogeny#/$defs/locationFields/properties/illustrations` | array/null | listx219, nullx13 | - | - |
-| `phylogeny#/$defs/materialsFields/properties/material` | array/null | listx148, nullx9 | - | - |
+| `phylogeny#/$defs/editorialObject/properties/inferred` | boolean/array | listx53, boolx52 | - | - |
+| `phylogeny#/$defs/locationFields/properties/illustrations` | array/null | listx220, nullx13 | - | - |
+| `phylogeny#/$defs/materialsFields/properties/material` | array/null | listx149, nullx9 | - | - |
 | `phylogeny#/$defs/materialsFields/properties/occurrences` | array/null | nullx41, listx28 | - | - |
 | `phylogeny#/$defs/materialsFields/properties/ranges` | array/null | listx72, nullx41 | - | - |
-| `phylogeny#/$defs/person/properties/death` | integer/null | intx120, nullx1 | - | - |
+| `phylogeny#/$defs/person/properties/death` | integer/null | intx121, nullx1 | - | - |
 | `phylogeny#/$defs/phylogeny/properties/characteristics/items/additionalProperties/additionalProperties` | integer/string | intx40 | - | string |
-| `phylogeny#/$defs/printedNumber` | string/integer | intx841, strx540 | `HS81`, `Ech-04-009`, `Ech-04-008`, `Ech-04-007` | - |
+| `phylogeny#/$defs/printedNumber` | string/integer | intx841, strx544 | `HS81`, `Ech-04-009`, `Ech-04-008`, `Ech-04-007` | - |
 | `phylogeny#/$defs/relationalFields/properties/synonyms` | array/null | listx393 | - | null |
 | `phylogeny#/$defs/sectionRecord/properties/name` | string/null | strx11, nullx3 | `Stellatae`, `Radiatae`, `Multivalvia`, `Lunatae` | - |
 | `phylogeny#/$defs/taxonRecord/properties/holotype/additionalProperties/items` | array/string/integer | strx1 | `E23470` | array, integer |
-| `phylogeny#/$defs/taxonRecord/properties/name` | string/null | strx2692, nullx261 | `Zoophyta`, `Zoophytes`, `Zoophites`, `Zoanthida` | - |
-| `tree#/properties/children` | array/null | listx2318, nullx40 | - | - |
+| `phylogeny#/$defs/taxonRecord/properties/name` | string/null | strx2697, nullx261 | `Zoophyta`, `Zoophytes`, `Zoophites`, `Zoanthida` | - |
+| `tree#/properties/children` | array/null | listx2322, nullx40 | - | - |
 
