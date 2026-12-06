@@ -6157,8 +6157,31 @@ inprep_sprinkle_strimple:
   authors:
   - lefebvre
   - lerosey-aubril
+2019_kimmig.j_meyer.r.c_lieberman.b.s:
+  title: >-
+    Herpetogaster from the early Cambrian of Nevada (Series 2, Stage 4)
+    and its implications for the evolution of deuterostomes
+  journal: geomag
+  volume: 156
+  number: 1
+  pages:
+  - 172
+  - 178
+  pubDate:
+    year: 2019
+  processDates:
+    received: 2018-03-07
+    accepted: 2018-04-24
+  authors:
+  - kimmig.j
+  - meyer.r.c
+  - lieberman.b.s
+  identifiers:
+    doi: 10.1017/S0016756818000389
 2019_nohejlová_nardin_fatka_kašiča_szabad:
-  title: Morphology, palaeoecology and phylogenetic interpretation of the Cambrian echinoderm Vyscystis (Barrandian area, Czech Republic)
+  title: >-
+    Morphology, palaeoecology and phylogenetic interpretation of the
+    Cambrian echinoderm Vyscystis (Barrandian area, Czech Republic)
   journal: jofsystp
   volume: 17
   number: 19
@@ -6276,8 +6299,31 @@ inprep_sprinkle_strimple:
   - david
   - roux
   - derstler
+2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c:
+  title: >-
+    A new species of the deuterostome Herpetogaster from the early Cambrian
+    Chengjiang biota of South China
+  journal: science-of-nature
+  volume: 107
+  articleNumber: 37
+  pubDate:
+    year: 2020
+  processDates:
+    received: 2020-04-14
+    revised: 2020-07-27
+    accepted: 2020-08-19
+    online: 2020-08-28
+  authors:
+  - yang.x.f
+  - kimmig.j
+  - lieberman.b.s
+  - peng.s.c
+  identifiers:
+    doi: 10.1007/s00114-020-01695-w
 2020_zamora_sprinkle_sumrall:
-  title: A revaluation of rhipidocystid echinoderms based on a new flattened blastozoan from the Upper Ordovician of Maryland, USA
+  title: >-
+    A revaluation of rhipidocystid echinoderms based on a new flattened
+    blastozoan from the Upper Ordovician of Maryland, USA
   journal: acta-p-polonica
   volume: 65
   number: 3

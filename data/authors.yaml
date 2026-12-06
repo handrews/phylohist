@@ -636,6 +636,9 @@ kesling:
 kier:
   surname: Kier
   given: P. M.
+kimmig.j:
+  surname: Kimmig
+  given: Julien
 klein:
   surname: Klein
   given: Jacob Theodor
@@ -699,6 +702,9 @@ li.y:
 li.y.j:
   surname: Li
   given: Yu-Jing
+lieberman.b.s:
+  surname: Lieberman
+  given: Bruce S.
 lin.j.p:
   surname: Lin
   given: Jih-Pai
@@ -810,6 +816,9 @@ meyer:
   given: Hermann von
   birth: 1802
   death: 1869
+meyer.r.c:
+  surname: Meyer
+  given: Ronald C.
 miller.j.s:
   surname: Miller
   given: J. S.
@@ -930,6 +939,9 @@ peng.j:
 peng.q.q:
   surname: Peng
   given: Qing-Qing
+peng.s.c:
+  surname: Peng
+  given: Shan-Chi
 petersen.m.s:
   surname: Petersen
   given: Morris S.
@@ -1291,6 +1303,9 @@ xiao.z.z:
 yang.r.d:
   surname: Yang
   given: Rui-Dong
+yang.x.f:
+  surname: Yang
+  given: Xian-Feng
 yang.x.l:
   surname: Yang
   given: Xing-Lian
