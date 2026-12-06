@@ -4519,6 +4519,15 @@ discoidea_lamarck_1816:
   name: discoidea
   authority:
     source: 1816a_lamarck
+discophora:
+  name: Discophora
+  altSpellingOf: discophorae
+discophorae:
+  name: Discophorae
+  rank: Order
+  authority:
+    auth: [eschscholtz]
+    year: 1829
 discophyllum:
   name: Discophyllum
   rank: genus
@@ -7609,6 +7618,13 @@ hydra-sp-2_gaertner_1762:
   citedAs: >
     Hydra diſciflora, tentaculis retractilibus, extimo diſci
     margine tuberculato.
+hydrozoa:
+  name: Hydrozoa
+  rank: Class
+  authority:
+    auth: [owen.r]
+    year: 1843
+  notes: Rank from modern usage, needs verification.
 hymenoptera:
   name: Hymenoptera
   rank: Order
@@ -9304,6 +9320,21 @@ mimus_sumrall_zamora_2011:
   name: mimus
   authority:
     source: 2011_sumrall_zamora
+mirabile_chapman.f_1926:
+  name: mirabile
+  rank: species
+  authority:
+    source: 1926_chapman.f
+    pages: 13
+    illustrations:
+    - plate: I
+      figures: [1, 2]
+      of: mirabile-holotype
+      depicts: specimen
+    - plate: II
+      of: mirabile-paratype
+      depicts: specimen
+  citedAs: Discophyllum mirabile, sp. nov.
 mirabilis_bockelie_1981:
   name: mirabilis
   authority:
@@ -13151,6 +13182,13 @@ scytodermata:
   rank: Class
   authority:
     source: 1837a_burmeister
+scyphomedusae:
+  name: Scyphomedusae
+  rank: Subclass
+  authority:
+    auth: [lankester]
+    year: 1881
+  notes: Rank from modern usage, cannot locate original text currently.
 segurae_gil cid_domínguez alonso_2002:
   name: segurae
   authority:

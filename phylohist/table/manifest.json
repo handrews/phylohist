@@ -242,6 +242,7 @@
   "orłowski": "Orłowski",
   "ou.q": "Ou",
   "owen": "Owen",
+  "owen.r": "Owen",
   "pallas": "Pallas",
   "pan.y": "Pan",
   "pander": "Pander",
@@ -9066,6 +9067,71 @@
    "inconsistencies": [],
    "material": {},
    "tree": false
+  },
+  "1926_chapman.f": {
+   "acts": {
+    "new": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Chapman"
+    ],
+    "in": "Proceedings of the Royal Society of Victoria",
+    "number": 1,
+    "pages": [
+     13,
+     16
+    ],
+    "plates": [
+     "I",
+     "II"
+    ],
+    "series": "N.S.",
+    "title": "New or Little-known Fossils in the National Museum. Part XXX.—A Silurian Jelly-fish.",
+    "volume": 39,
+    "year": 1926
+   },
+   "claims": {
+    "act": 1,
+    "material": 5,
+    "placement": 5,
+    "usage": 6
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 2,
+    "material": 2,
+    "newTaxa": 1,
+    "occurrences": 1,
+    "skeleton": 11
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 2,
+    "occurrence": 1,
+    "specimen": 2
+   },
+   "tree": true
   },
   "1927_hudson": {
    "acts": {},
@@ -23792,9 +23858,13 @@
   "discoidea_lamarck_1816": [
    "1816a_lamarck"
   ],
+  "discophora": [
+   "1926_chapman.f"
+  ],
   "discophyllum": [
    "1847_hall",
-   "1898_walcott"
+   "1898_walcott",
+   "1926_chapman.f"
   ],
   "disparida": [
    "1975_kolata",
@@ -26145,6 +26215,9 @@
    "1761_bohadsch",
    "1766b_pallas"
   ],
+  "hydrozoa": [
+   "1926_chapman.f"
+  ],
   "hymenoptera": [
    "1758_linnaeus"
   ],
@@ -27586,6 +27659,9 @@
   "minyas": [
    "1817d_cuvier"
   ],
+  "mirabile_chapman.f_1926": [
+   "1926_chapman.f"
+  ],
   "mirabilis_bockelie_1981": [
    "1981_bockelie",
    "2012_doweld"
@@ -28534,7 +28610,8 @@
   ],
   "peltatum_hall_1847": [
    "1847_hall",
-   "1898_walcott"
+   "1898_walcott",
+   "1926_chapman.f"
   ],
   "peltiformis_wahlenberg_1821": [
    "1821_wahlenberg"
@@ -30094,6 +30171,9 @@
   "scyphocrinus": [
    "1847_hall",
    "1975_kolata"
+  ],
+  "scyphomedusae": [
+   "1926_chapman.f"
   ],
   "scytactinota": [
    "1900_bather"

@@ -909,6 +909,11 @@ ou.q:
 owen:
   surname: Owen
   given: Alan W.
+owen.r:
+  surname: Owen
+  given: Richard
+  birth: 1804
+  death: 1892
 pallas:
   surname: Pallas
   given: Peter Simon
