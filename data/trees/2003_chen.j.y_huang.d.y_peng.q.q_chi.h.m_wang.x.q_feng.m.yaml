@@ -1,0 +1,152 @@
+horizons:
+  maotianshan:
+    unit:
+    - Maotianshan Shale
+    biozone: Eoredlichia
+    series: Lower Cambrian
+localities:
+  shankou:
+    location:
+    - Shankou Village
+    - Anning County
+    - Kunming
+  ercai:
+    location:
+    - Ercai Village
+    - Haikou
+    - near Kunming
+taxonomies:
+- taxon: urochordata
+  rank: Subphylum
+  authority: null
+  pages: 8317
+  removed:
+  - taxon: cheungkongella
+  - taxon: jaekelocarpus
+  children:
+  - taxon: shankouclava
+    citedAs: Shankouclava gen. nov.
+    new: true
+    pages: 8317
+    type:
+      taxon: anningense_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m_2003
+    children:
+    - taxon: anningense_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m_2003
+      citedAs: Shankouclava anningense gen. et sp. nov.
+      new: true
+      pages: 8317
+      lapsus:
+        taxon: shankouense_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m_2003
+        citedAs: Shankouclava shankouense gen. et sp. nov.
+        new: true
+        pages: 8315
+        notes: >
+          Stated this way in the figure caption, and also in the paper's
+          introduction.
+      material:
+      - role: holotype
+        numbers: [SK01001]
+        horizon: maotianshan
+        locality: shankou
+        repository: nigpas
+        editorial:
+          inferred: [repository]
+          basis: >
+            All co-authors are from Nanjing Institute of Geoplogy and
+            Paleontology, and no repository is given in the text.
+      - numbers:
+        - [SK01002, SK01005]
+        horizon: maotianshan
+        locality: shankou
+        repository: nigpas
+        editorial:
+          inferred: [repository]
+          basis: >
+            All co-authors are from Nanjing Institute of Geoplogy and
+            Paleontology, and no repository is given in the text.
+      - count: 3
+        notes: >
+          Presumably SK01006, SK01007, and SK01008 but this is not stated
+          anywhere, only the total number of specimens.
+        horizon: maotianshan
+        locality: shankou
+        repository: nigpas
+        editorial:
+          inferred: [repository]
+          basis: >
+            All co-authors are from Nanjing Institute of Geoplogy and
+            Paleontology, and no repository is given in the text.
+      illustrations:
+      - page: 8315
+        figures:
+        - [1a, 1d]
+        of: SK01001
+        depicts: specimen
+      - page: 8315
+        figures: 1e
+        of: SK01002
+        depicts: specimen
+      - page: 8315
+        figures: 1f
+        of: SK01004
+        depicts: specimen
+      - page: 8315
+        figures: 1g
+        of: SK01005
+        depicts: specimen
+      - page: 8315
+        figures: 1h
+        of: SK01003
+        depicts: specimen
+      - page: 8316
+        figures: [2a, 2b]
+        of: SK01001
+        depicts: drawing
+      - page: 8316
+        figures: 2c
+        of: SK01002
+      - page: 8316
+        figures: 2d
+        of: SK01004
+        depicts: drawing
+      - page: 8316
+        figures: 2e
+        of: SK01003
+      - page: 8316
+        figures: 3
+        depicts: reconstruction
+- taxon: lophophorata
+  authority: null
+  notes: No formal tree, explained in figure captions and text.
+  pages: 8315
+  children:
+  - taxon: phlogites
+    pages: 8315
+    synonyms:
+    - taxon: cheungkongella
+    children:
+    - openTaxon: phlogites-indeterminate-sp_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m_2003
+      new: true
+      pages: 3815
+      editorial:
+        inferred: true
+        basis: No species mentioned, but obviously there must be a species.
+      material:
+      - numbers: [EC01001, EC01002]
+        horizon: maotianshan
+        locality: ercai
+        repository: nigpas
+        editorial:
+          inferred: [repository]
+          basis: >
+            All co-authors are from Nanjing Institute of Geoplogy and
+            Paleontology, and no repository is given in the text.
+      illustrations:
+      - page: 3815
+        figures: [1i, 1j]
+        of: EC01001
+        depicts: specimen
+      - page: 3815
+        figures: 1k
+        of: EC01002
+        depicts: specimen

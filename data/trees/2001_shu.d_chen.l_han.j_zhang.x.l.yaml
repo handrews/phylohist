@@ -1,0 +1,55 @@
+prefixes:
+  ELI: nwu-eli
+horizons:
+  qiong:
+    unit:
+    - the same horizon as Xidazoon and Myllokunmingia
+    - Yu'anshan Member
+    - Qiongzhusi Formation
+    biozone: Eoredlichia
+    series: Lower Cambrian
+localities:
+  haikou:
+    location:
+    - the same locality as Xidazoon and Myllokunmingia
+    - Haikou
+    - Kunming
+    - Yunnan
+taxonomies:
+- taxon: chordata
+  rank: Phylum
+  authority: null
+  pages: 472
+  children:
+  - taxon: urochordata
+    rank: Subphylum
+    authority: null
+    pages: 472
+    children:
+    - taxon: ascidiacea
+      rank: Class
+      authority: null
+      pages: 472
+      children:
+      - taxon: cheungkongella
+        citedAs: Cheungkongella ancestralis gen. et sp. nov.
+        new: true
+        pages: 472
+        type:
+          taxon: ancestralis_shu.d_chen.l_han.j_zhang.x.l_2001
+        children:
+        - taxon: ancestralis_shu.d_chen.l_han.j_zhang.x.l_2001
+          citedAs: Cheungkongella ancestralis gen. et sp. nov.
+          new: true
+          pages: 472
+          material:
+          - role: holotype
+            prefix: ELI
+            numbers: ["0000195"]
+            horizon: qiong
+            locality: haikou
+          illustrations:
+          - page: 472
+            figures: 1
+            of: "0000195"
+            depicts: specimen
