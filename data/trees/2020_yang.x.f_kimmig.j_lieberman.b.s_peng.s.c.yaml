@@ -1,0 +1,119 @@
+prefixes:
+  YKLP: yklp
+horizons:
+  yuanshan:
+    unit:
+    - Yu'anshan Member
+    - Chiungchussu Formation
+    biozone: Eoredlichia-Wutingaspis
+    stage: Cambrian Stage 3
+localities:
+  haiyan:
+    location:
+    - Haiyan section
+    - near Kunming
+    - Yunnan Province
+    - South China
+taxonomies:
+- taxon: deuterostomia
+  citedAs: Deuterostomia Grobben 1908
+  rank: null
+  pages: 3
+  children:
+  - taxon: ambulacraria
+    citedAs: Ambulacraria Metschnikoff 1881
+    rank: null
+    pages: 3
+    children:
+    - taxon: cambroernida
+      citedAs: Cambroernida Caron, Conway Morris and Shu, 2010
+      rank: null
+      pages: 3
+      children:
+      - taxon: herpetogaster
+        citedAs: Herpetogaster Caron, Conway Morris and Shu, 2010
+        pages: 3
+        type:
+          taxon: collinsi_caron_conway morris_shu.d_2010
+        children:
+        - taxon: collinsi_caron_conway morris_shu.d_2010
+          citedAs: Herpetogaster collinsi Caron, Conway Morris and Shu, 2010
+          pages: 3
+        - taxon: haiyanensis_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c_2020
+          citedAs: Herpetogaster haiyanensis n. sp.
+          new: true
+          pages: 3
+          material:
+          - role: holotype
+            prefix: YKLP
+            numbers: [14404]
+            horizon: yuanshan
+            locality: haiyan
+          - role: paratype
+            prefix: YKLP
+            numbers:
+            - [14405, 14411]
+            horizon: yuanshan
+            locality: haiyan
+          illustrations:
+          - page: 4
+            figures: 2a
+            depicts: specimen
+            notes: eight individuals on a single slab
+          - page: 4
+            figures: 2b
+            of: 14407
+            depicts: specimen
+          - page: 4
+            figures: 2c
+            of: 14404
+            depicts: specimen
+          - page: 4
+            figures: 2d
+            of: 14404
+            depicts: drawing
+          - page: 4
+            figures: 2e
+            of: 14405
+            depicts: specimen
+          - page: 4
+            figures: 2f
+            of: 14405
+            depicts: drawing
+          - page: 4
+            figures:
+            - 2g
+            - 2i
+            of: 14406
+            depicts: specimen
+          - page: 4
+            figures: 2h
+            of: 14406
+            depicts: drawing
+          - page: 6
+            figures:
+            - [3a, 3b]
+            - 3k
+            of: 14408
+            depicts: specimen
+          - page: 6
+            figures:
+            - 3c
+            - [3e, 3g]
+            - 3l
+            of: 14404
+            depicts: specimen
+          - page: 6
+            figures: 3d
+            of: 14404
+            depicts: drawing
+          - page: 6
+            figures: 3h
+            of: 14407
+            depicts: specimen
+          - page: 6
+            figures:
+            - [3i, 3j]
+            - 3m
+            of: 14405
+            depicts: specimen

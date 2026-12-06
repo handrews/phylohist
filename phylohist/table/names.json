@@ -20620,6 +20620,25 @@
   "name": "Haimacystis",
   "rank": "genus"
  },
+ "haiyanensis_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c_2020": {
+  "authority": {
+   "authors": [
+    "Yang",
+    "Kimmig",
+    "Lieberman",
+    "Peng"
+   ],
+   "display": "Yang, Kimmig, Lieberman, Peng 2020",
+   "source": "2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c",
+   "year": 2020
+  },
+  "folded": [
+   "haiyanensis"
+  ],
+  "kind": "primary",
+  "name": "haiyanensis",
+  "rank": "species"
+ },
  "haliotis": {
   "authority": {
    "authors": [

@@ -170,6 +170,7 @@
   "kašiča": "Kašiča",
   "kesling": "Kesling",
   "kier": "Kier",
+  "kimmig.j": "Kimmig",
   "klein": "Klein",
   "kolata": "Kolata",
   "komiya.t": "Komiya",
@@ -187,6 +188,7 @@
   "li.f.j": "Li",
   "li.y": "Li",
   "li.y.j": "Li",
+  "lieberman.b.s": "Lieberman",
   "lin.j.p": "Lin",
   "linnaeus": "Linnaeus",
   "liu.h.q": "Liu",
@@ -216,6 +218,7 @@
   "mestre": "Mestre",
   "metschnikoff": "Metschnikoff",
   "meyer": "Meyer",
+  "meyer.r.c": "Meyer",
   "miller.j.s": "Miller",
   "miller.s.a": "Miller",
   "mintz": "Mintz",
@@ -248,6 +251,7 @@
   "pawson": "Pawson",
   "peng.j": "Peng",
   "peng.q.q": "Peng",
+  "peng.s.c": "Peng",
   "petersen.m.s": "Petersen",
   "phillips.j": "Phillips",
   "pompeckj": "Pompeckj",
@@ -341,6 +345,7 @@
   "wu.z.l": "Wu",
   "xiao.z.z": "Xiao",
   "yang.r.d": "Yang",
+  "yang.x.f": "Yang",
   "yang.x.l": "Yang",
   "yang.z.c": "Yang",
   "yin.j.y": "Yin",
@@ -19378,6 +19383,64 @@
    },
    "tree": true
   },
+  "2019_kimmig.j_meyer.r.c_lieberman.b.s": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Kimmig",
+     "Meyer",
+     "Lieberman"
+    ],
+    "in": "Geological Magazine",
+    "number": 1,
+    "pages": [
+     172,
+     178
+    ],
+    "title": "Herpetogaster from the early Cambrian of Nevada (Series 2, Stage 4) and its implications for the evolution of deuterostomes",
+    "volume": 156,
+    "year": 2019
+   },
+   "claims": {
+    "material": 11,
+    "placement": 4,
+    "usage": 5
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 7,
+    "material": 2,
+    "occurrences": 2,
+    "skeleton": 9
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 7,
+    "occurrence": 2,
+    "specimen": 2
+   },
+   "tree": true
+  },
   "2019_nohejlová_nardin_fatka_kašiča_szabad": {
    "acts": {
     "emended": 1,
@@ -19705,6 +19768,66 @@
    "inconsistencies": [],
    "material": {
     "specimen": 3
+   },
+   "tree": true
+  },
+  "2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c": {
+   "acts": {
+    "new": 1,
+    "type": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Yang",
+     "Kimmig",
+     "Lieberman",
+     "Peng"
+    ],
+    "in": "The Science of Nature",
+    "title": "A new species of the deuterostome Herpetogaster from the early Cambrian Chengjiang biota of South China",
+    "volume": 107,
+    "year": 2020
+   },
+   "claims": {
+    "act": 2,
+    "material": 16,
+    "placement": 5,
+    "usage": 7
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 13,
+    "material": 2,
+    "newTaxa": 1,
+    "occurrences": 1,
+    "skeleton": 12,
+    "types": 1
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 13,
+    "occurrence": 1,
+    "specimen": 2
    },
    "tree": true
   },
@@ -20689,6 +20812,8 @@
    "2004_shu.d_conway morris_han.j_zhang.z.f_liu.j.n",
    "2010_caron_conway morris_shu.d",
    "2015_conway morris_halgedahl_selden_jarrard",
+   "2019_kimmig.j_meyer.r.c_lieberman.b.s",
+   "2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c",
    "2026_he.k.y_mussini_han.j_reich.m_ou.q_cheng.m.r_shu.d"
   ],
   "ambulacraria-indeterminate-class_he.k.y_mussini_han.j_reich.m_ou.q_cheng.m.r_shu.d_2026": [
@@ -21978,6 +22103,10 @@
   "cambrocystidae": [
    "2021_parsley"
   ],
+  "cambroernida": [
+   "2019_kimmig.j_meyer.r.c_lieberman.b.s",
+   "2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c"
+  ],
   "cambroernids": [
    "2010_caron_conway morris_shu.d"
   ],
@@ -22541,7 +22670,9 @@
    "1966_durham"
   ],
   "collinsi_caron_conway morris_shu.d_2010": [
-   "2010_caron_conway morris_shu.d"
+   "2010_caron_conway morris_shu.d",
+   "2019_kimmig.j_meyer.r.c_lieberman.b.s",
+   "2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c"
   ],
   "colodon_ubaghs_robison_1988": [
    "1988_ubaghs_robison",
@@ -23424,7 +23555,9 @@
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler"
   ],
   "deuterostomia": [
-   "2015_conway morris_halgedahl_selden_jarrard"
+   "2015_conway morris_halgedahl_selden_jarrard",
+   "2019_kimmig.j_meyer.r.c_lieberman.b.s",
+   "2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c"
   ],
   "devonica_bassler_1936": [
    "1987_smith.a.b_arbizu",
@@ -25449,6 +25582,9 @@
   "haimacystis": [
    "2001_sumrall_sprinkle_guensburg"
   ],
+  "haiyanensis_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c_2020": [
+   "2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c"
+  ],
   "haliotis": [
    "1758_linnaeus",
    "1766b_pallas",
@@ -25676,7 +25812,9 @@
    "2020_ewin_martin.m_isotalo_zamora"
   ],
   "herpetogaster": [
-   "2010_caron_conway morris_shu.d"
+   "2010_caron_conway morris_shu.d",
+   "2019_kimmig.j_meyer.r.c_lieberman.b.s",
+   "2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c"
   ],
   "hesperocystis": [
    "1982g_sprinkle"
