@@ -6237,8 +6237,31 @@ inprep_sprinkle_strimple:
   - david
   - roux
   - derstler
+2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c:
+  title: >-
+    A new species of the deuterostome Herpetogaster from the early Cambrian
+    Chengjiang biota of South China
+  journal: science-of-nature
+  volume: 107
+  articleNumber: 37
+  pubDate:
+    year: 2020
+  processDates:
+    received: 2020-04-14
+    revised: 2020-07-27
+    accepted: 2020-08-19
+    online: 2020-08-28
+  authors:
+  - yang.x.f
+  - kimmig.j
+  - lieberman.b.s
+  - peng.s.c
+  identifiers:
+    doi: 10.1007/s00114-020-01695-w
 2020_zamora_sprinkle_sumrall:
-  title: A revaluation of rhipidocystid echinoderms based on a new flattened blastozoan from the Upper Ordovician of Maryland, USA
+  title: >-
+    A revaluation of rhipidocystid echinoderms based on a new flattened
+    blastozoan from the Upper Ordovician of Maryland, USA
   journal: acta-p-polonica
   volume: 65
   number: 3

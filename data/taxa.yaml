@@ -6764,6 +6764,75 @@ haimacystis:
   name: Haimacystis
   authority:
     source: 2001_sumrall_sprinkle_guensburg
+haiyanensis_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c_2020:
+  name: haiyanensis
+  rank: species
+  citedAs: Herpetogaster haiyanensis n. sp.
+  authority:
+    source: 2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c
+    pages: 3
+    illustrations:
+    - page: 4
+      figures: 2a
+      depicts: specimen
+      notes: eight individuals on a single slab
+    - page: 4
+      figures: 2b
+      of: 14407
+      depicts: specimen
+    - page: 4
+      figures: 2c
+      of: 14404
+      depicts: specimen
+    - page: 4
+      figures: 2d
+      of: 14404
+      depicts: drawing
+    - page: 4
+      figures: 2e
+      of: 14405
+      depicts: specimen
+    - page: 4
+      figures: 2f
+      of: 14405
+      depicts: drawing
+    - page: 4
+      figures:
+      - 2g
+      - 2i
+      of: 14406
+      depicts: specimen
+    - page: 4
+      figures: 2h
+      of: 14406
+      depicts: drawing
+    - page: 6
+      figures:
+      - [3a, 3b]
+      - 3k
+      of: 14408
+      depicts: specimen
+    - page: 6
+      figures:
+      - 3c
+      - [3e, 3g]
+      - 3l
+      of: 14404
+      depicts: specimen
+    - page: 6
+      figures: 3d
+      of: 14404
+      depicts: drawing
+    - page: 6
+      figures: 3h
+      of: 14407
+      depicts: specimen
+    - page: 6
+      figures:
+      - [3i, 3j]
+      - 3m
+      of: 14405
+      depicts: specimen
 haliotis:
   name: Haliotis
   rank: genus
