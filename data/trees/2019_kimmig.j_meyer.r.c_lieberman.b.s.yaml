@@ -1,0 +1,95 @@
+prefixes:
+  ROM: rom
+  KUMIP: u-kansas-mip
+horizons:
+  comet:
+    unit:
+    - Comet Shale Member
+    - Pioche Formation
+    stage: Cambrian Stage 4
+    biozone: Nephrolenellus multinodus
+  burgess-stephen:
+    unit:
+    - Burgess and Stephen Shale Formation
+    stage: Cambrian Stage 5
+    notes: No clear assignment of specimens to each formation.
+localities:
+  ruin:
+    location:
+    - Ruin Wash Lagerstätte
+    - 17 km west of Panaca
+    - Lincoln County
+    - Nevada
+    landSurvey: NW ¼ SW ¼ sec. 15, R65E T2S
+    notes: >
+      "see Palmer, 1998 and Lieberman, 2003 for greater discussion
+      of the locality"
+  yoho-kootenay:
+    location:
+    - Raymond, Walcott, and Collins quarries, and Stanley glacier
+    - Yoho and Kootenay National Park
+    - British Columbia
+    - Canada
+    notes: No clear assigment of specimens to specific localities.
+taxonomies:
+- taxon: deuterostomia
+  citedAs: Deuterostomia Grobben, 1908
+  rank: null
+  pages: 173
+  children:
+  - taxon: ambulacraria
+    rank: Superphylum
+    citedAs: >-
+      ?Superphylum Ambulacraria Metschnikoff 1881
+    pages: 173
+    children:
+    - taxon: cambroernida
+      rank: Unranked
+      term: clade
+      pages: 173
+      children:
+      - taxon: herpetogaster
+        pages: 173
+        children:
+        - taxon: collinsi_caron_conway morris_shu.d_2010
+          pages: 173
+          material:
+          - role: holotype
+            prefix: ROM
+            numbers: [58051]
+            horizon: burgess-stephen
+            locality: yoho-kootenay
+          - prefix: KUMIP
+            numbers:
+            - [482878, 482893]
+            horizon: comet
+            locality: ruin
+          illustrations:
+          - page: 174
+            figures: 2a
+            of: 482878
+            depicts: specimen
+          - page: 174
+            figures: 2b
+            of: 482878
+            depicts: drawing
+          - page: 175
+            figures: 3a
+            of: 482878
+            depicts: specimen
+          - page: 175
+            figures: 3b
+            of: 482880
+            depicts: specimen
+          - page: 175
+            figures: 3c
+            of: 482885
+            depicts: specimen
+          - page: 175
+            figures: [3d, 3e]
+            of: 482883
+            depicts: specimen
+          - page: 175
+            figures: 3f
+            of: 482883
+            depicts: drawing

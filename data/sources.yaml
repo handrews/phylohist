@@ -6095,8 +6095,31 @@ inprep_sprinkle_strimple:
   authors:
   - lefebvre
   - lerosey-aubril
+2019_kimmig.j_meyer.r.c_lieberman.b.s:
+  title: >-
+    Herpetogaster from the early Cambrian of Nevada (Series 2, Stage 4)
+    and its implications for the evolution of deuterostomes
+  journal: geomag
+  volume: 156
+  number: 1
+  pages:
+  - 172
+  - 178
+  pubDate:
+    year: 2019
+  processDates:
+    received: 2018-03-07
+    accepted: 2018-04-24
+  authors:
+  - kimmig.j
+  - meyer.r.c
+  - lieberman.b.s
+  identifiers:
+    doi: 10.1017/S0016756818000389
 2019_nohejlová_nardin_fatka_kašiča_szabad:
-  title: Morphology, palaeoecology and phylogenetic interpretation of the Cambrian echinoderm Vyscystis (Barrandian area, Czech Republic)
+  title: >-
+    Morphology, palaeoecology and phylogenetic interpretation of the
+    Cambrian echinoderm Vyscystis (Barrandian area, Czech Republic)
   journal: jofsystp
   volume: 17
   number: 19
