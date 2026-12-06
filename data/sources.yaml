@@ -4587,6 +4587,18 @@ inprep_sprinkle_strimple:
     year: 1999
   authors:
   - domínguez alonso
+1999_luo.h.l_hu.s.x_chen.l.z_zhang.s.s_tao.y.h:
+  book: early-cambrian-kunming
+  pubDate:
+    year: 1999
+  authors:
+  - luo.h.l
+  - hu.s.x
+  - chen.l.z
+  - zhang.s.s
+  - tao.y.h
+  identifiers:
+    doi: 10.1080/11035890601281047
 1999_ubaghs:
   title: >-
     Échinodermes nouveaux du Cambrien supérieur de la Montagne Noire
@@ -4701,6 +4713,20 @@ inprep_sprinkle_strimple:
   - rozhnov
   - fedorov
   notes: Translated from Paleontologicheskii Zhurnal, No. 6, 2001, pp. 42-49.
+2001_shu.d_chen.l_han.j_zhang.x.l:
+  title: An Early Cambrian tunicate from China
+  journal: nature
+  volume: 411
+  pages:
+  - 472
+  - 473
+  pubDate:
+    year: 2001
+  authors:
+  - shu.d
+  - chen.l
+  - han.j
+  - zhang.x.l
 2001_shu.d_conway morris_han.j_chen.l_zhang.x.l_liu.h.q_li.y_liu.j.n:
   title: >-
     Primitive deuterostomes from the Chengjiang Lagerstätte
@@ -4789,8 +4815,23 @@ inprep_sprinkle_strimple:
   authors:
   - gil cid
   - domínguez alonso
+2002_chen.l.z_luo.h.l_hu.s.x_yin.j.y_jiang.z.w_wu.z.l_li.f_chen.a:
+  book: early-cambrian-yunnan
+  pubDate:
+    year: 2002
+  authors:
+  - chen.l.z
+  - luo.h.l
+  - hu.s.x
+  - yin.j.y
+  - jiang.z.w
+  - wu.z.l
+  - li.f
+  - chen.a
 2002_zhu.m.y_zhao.y.l_chen.j.y:
-  title: Revision of the Cambrian discoidal animals Stellostomites eumorphus and Pararotadiscus guizhouensis from South China
+  title: >-
+    Revision of the Cambrian discoidal animals Stellostomites eumorphus
+    and Pararotadiscus guizhouensis from South China
   journal: geobios
   volume: 35
   pages:
@@ -4805,6 +4846,27 @@ inprep_sprinkle_strimple:
   - zhu.m.y
   - zhao.y.l
   - chen.j.y
+2003_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m:
+  title: The first tunicate from the Early Cambrian of South China
+  journal: proc-usa
+  volume: 100
+  number: 14
+  pages:
+  - 8314
+  - 8318
+  pubDate:
+    year: 2003
+    month: 7
+    day: 8
+  authors:
+  - chen.j.y
+  - huang.d.y
+  - peng.q.q
+  - chi.h.m
+  - wang.x.q
+  - feng.m
+  identifiers:
+    jstor: 3139924
 2003_guensburg_sprinkle:
   title: The oldest known crinoids (Early Ordovician, Utah) and a new crinoid plate homology system
   journal: bullamp
