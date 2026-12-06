@@ -312,6 +312,21 @@
   "placeholder": "open",
   "rank": "species"
  },
+ "actinopoda": {
+  "authority": {
+   "authors": [
+    "Ludwig"
+   ],
+   "display": "Ludwig 1891",
+   "year": 1891
+  },
+  "folded": [
+   "actinopoda"
+  ],
+  "kind": "primary",
+  "name": "Actinopoda",
+  "rank": "Order"
+ },
  "actinozoa": {
   "authority": {
    "authors": [
@@ -6630,6 +6645,22 @@
   "name": "Cambrasteridae",
   "rank": "Family"
  },
+ "cambria_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911b_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "cambria"
+  ],
+  "kind": "primary",
+  "name": "cambria",
+  "rank": "species"
+ },
  "cambriensis_ubaghs_1999": {
   "authority": {
    "authors": [
@@ -10217,6 +10248,22 @@
   "kind": "primary",
   "name": "Coryne",
   "rank": "genus"
+ },
+ "costalis_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911b_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "costalis"
+  ],
+  "kind": "primary",
+  "name": "costalis",
+  "rank": "species"
  },
  "costosum_lamarck_1816": {
   "authority": {
@@ -15402,6 +15449,20 @@
   "name": "edulis",
   "rank": "species"
  },
+ "edwardsiidae": {
+  "authority": {
+   "authors": [
+    "Andres"
+   ],
+   "display": "Andres"
+  },
+  "folded": [
+   "edwardsiidae"
+  ],
+  "kind": "primary",
+  "name": "Edwardsiidae",
+  "rank": "Family"
+ },
  "effoeta_linnaeus_1767": {
   "authority": {
    "authors": [
@@ -15809,6 +15870,21 @@
   "kind": "primary",
   "name": "elpasoensis",
   "rank": "species"
+ },
+ "elpidiidae": {
+  "authority": {
+   "authors": [
+    "Théel"
+   ],
+   "display": "Théel 1882",
+   "year": 1882
+  },
+  "folded": [
+   "elpidiidae"
+  ],
+  "kind": "primary",
+  "name": "Elpidiidae",
+  "rank": "Family"
  },
  "emarginata_leske_1778": {
   "authority": {
@@ -22010,6 +22086,39 @@
   "name": "Holothuriae",
   "rank": "Order"
  },
+ "holothuridae": {
+  "authority": {
+   "authors": [
+    "Burmeister"
+   ],
+   "display": "Burmeister 1836",
+   "source": "1836_burmeister",
+   "year": 1836
+  },
+  "folded": [
+   "holothuridae"
+  ],
+  "kind": "primary",
+  "name": "Holothuridae",
+  "rank": "Family"
+ },
+ "holothuriidae": {
+  "authority": {
+   "authors": [
+    "Burmeister"
+   ],
+   "display": "Burmeister 1836",
+   "source": "1836_burmeister",
+   "year": 1836
+  },
+  "folded": [
+   "holothuriidae"
+  ],
+  "kind": "altSpellingOf",
+  "name": "Holothuriidae",
+  "of": "holothuridae",
+  "rank": "Family"
+ },
  "holothurioidea": {
   "authority": {
    "authors": [
@@ -24761,6 +24870,22 @@
   "name": "lagenallis",
   "rank": "species"
  },
+ "laggania": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911b_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "laggania"
+  ],
+  "kind": "primary",
+  "name": "Laggania",
+  "rank": "genus"
+ },
  "lampteroblastus": {
   "authority": {
    "authors": [
@@ -26283,6 +26408,22 @@
   "name": "loriformis",
   "rank": "species"
  },
+ "louisella": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911b_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "louisella"
+  ],
+  "kind": "primary",
+  "name": "Louisella",
+  "rank": "genus"
+ },
  "lovenicystis": {
   "authority": {
    "authors": [
@@ -26545,6 +26686,22 @@
   "kind": "primary",
   "name": "Machaeridia",
   "rank": "Class"
+ },
+ "mackenzia": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911b_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "mackenzia"
+  ],
+  "kind": "primary",
+  "name": "Mackenzia",
+  "rank": "genus"
  },
  "macrocystella": {
   "authority": {
@@ -29601,6 +29758,22 @@
   "kind": "primary",
   "name": "Natantes",
   "rank": "Order"
+ },
+ "nathorsti_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911b_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "nathorsti"
+  ],
+  "kind": "primary",
+  "name": "nathorsti",
+  "rank": "species"
  },
  "natus_strimple_1953": {
   "authority": {
@@ -32690,6 +32863,22 @@
   "name": "pedunculata",
   "rank": "species"
  },
+ "pedunculata_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911b_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "pedunculata"
+  ],
+  "kind": "primary",
+  "name": "pedunculata",
+  "rank": "species"
+ },
  "pelmatozoa": {
   "authority": {
    "authors": [
@@ -33387,6 +33576,22 @@
   ],
   "kind": "primary",
   "name": "Petraster",
+  "rank": "genus"
+ },
+ "peytoia": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911b_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "peytoia"
+  ],
+  "kind": "primary",
+  "name": "Peytoia",
   "rank": "genus"
  },
  "phaenoschismatidae": {
@@ -37839,6 +38044,36 @@
   "kind": "primary",
   "name": "Rhizophysa",
   "rank": "genus"
+ },
+ "rhizostomae": {
+  "authority": {
+   "authors": [
+    "Cuvier"
+   ],
+   "display": "Cuvier 1799",
+   "year": 1799
+  },
+  "folded": [
+   "rhizostomae"
+  ],
+  "kind": "primary",
+  "name": "Rhizostomae",
+  "rank": "Order"
+ },
+ "rhizostome-family-undetermined_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911b_walcott",
+   "year": 1911
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "Family"
  },
  "rhodocrinites": {
   "authority": {
@@ -42679,6 +42914,22 @@
   "name": "sylvanus",
   "rank": "species"
  },
+ "synaptidae": {
+  "authority": {
+   "authors": [
+    "Burmeister"
+   ],
+   "display": "Burmeister 1836",
+   "source": "1836_burmeister",
+   "year": 1836
+  },
+  "folded": [
+   "synaptidae"
+  ],
+  "kind": "primary",
+  "name": "Synaptidae",
+  "rank": "Family"
+ },
  "sypho_forsskål_1775": {
   "authority": {
    "authors": [
@@ -47256,6 +47507,52 @@
   "kind": "primary",
   "name": "Zoantha",
   "rank": "genus"
+ },
+ "zoantharia": {
+  "authority": {
+   "authors": [
+    "Rafinesque"
+   ],
+   "display": "Rafinesque 1815",
+   "year": 1815
+  },
+  "folded": [
+   "zoantharia"
+  ],
+  "kind": "altRankOf",
+  "name": "Zoantharia",
+  "of": "zoanthia",
+  "rank": "Order"
+ },
+ "zoantharia_blainville_1830": {
+  "authority": {
+   "authors": [
+    "Blainville"
+   ],
+   "display": "Blainville 1830",
+   "year": 1830
+  },
+  "folded": [
+   "zoantharia"
+  ],
+  "kind": "primary",
+  "name": "Zoantharia",
+  "rank": "Class"
+ },
+ "zoanthia": {
+  "authority": {
+   "authors": [
+    "Rafinesque"
+   ],
+   "display": "Rafinesque 1815",
+   "year": 1815
+  },
+  "folded": [
+   "zoanthia"
+  ],
+  "kind": "primary",
+  "name": "Zoanthia",
+  "rank": "Subfamily"
  },
  "zoanthida": {
   "authority": {

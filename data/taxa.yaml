@@ -158,6 +158,13 @@ actinocrinus-sp_hall_1847:
   rank: species
   authority:
     source: 1847_hall
+actinopoda:
+  name: Actinopoda
+  rank: Order
+  authority:
+    auth: [Ludwig]
+    year: 1891
+  notes: Rank based on later usage, year might be 1894
 actinozoa:
   name: Actinozoa
   rank: Class
@@ -2240,6 +2247,18 @@ cambraster-sp_jell_sprinkle_2021:
   rank: species
   authority:
     source: 2021_jell_sprinkle
+cambria_walcott_1911:
+  name: cambria
+  rank: species
+  authority:
+    source: 1911b_walcott
+    pages: 52
+    illustrations:
+    - plate: 13
+      figures: 1
+      of: 57555
+      depicts: specimen
+  citedAs: LAGGANIA CAMBRIA, new species
 cambriensis_ubaghs_1999:
   name: cambriensis
   authority:
@@ -3483,6 +3502,22 @@ coryne:
     attributedTo:
     - gaertner
     source: 1774_pallas
+costalis_walcott_1911:
+  name: costalis
+  rank: species
+  authority:
+    source: 1911b_walcott
+    pages: 55
+    illustrations:
+    - plate: 13
+      figures: 2
+      of: 57556
+      depicts: specimen
+    - plate: 13
+      figures: 3
+      of: 57557
+      depicts: specimen
+  citedAs: MACKENZIA COSTALIS, new species
 costosum_lamarck_1816:
   name: costosum
   authority:
@@ -5141,6 +5176,11 @@ edulis_pallas_1774:
   rank: species
   authority:
     source: 1774_pallas
+edwardsiidae:
+  name: Edwardsiidae
+  rank: Family
+  authority:
+    auth: [andres.a]
 effoeta_linnaeus_1767:
   name: effoeta
   authority:
@@ -5267,6 +5307,12 @@ elpasoensis_sprinkle_wahlman_1994:
   name: elpasoensis
   authority:
     source: 1994_sprinkle_wahlman
+elpidiidae:
+  name: Elpidiidae
+  rank: Family
+  authority:
+    auth: [théel]
+    year: 1882
 emarginata_leske_1778:
   name: emarginata
   authority:
@@ -7358,12 +7404,20 @@ holothuria:
   name: Holothuria
   authority:
     source: 1767_linnaeus
+holothuridae:
+  name: Holothuridae
+  rank: Family
+  authority:
+    source: 1836_burmeister
+holothuriidae:
+  name: Holothuriidae
+  altSpellingOf: holothuridae
 holothurioidea:
   name: Holothurioidea
   altSpellingOf: holothuroidea
   notes: >
-    Unclear where this variant originated, perhaps Siebold 1845, sometimes
-    credited based on the 1848 collected edition?
+    Unclear where this variant originated, perhaps Siebold 1845 (or 1846?),
+    sometimes credited based on the 1848 collected edition?
 holothuroidea:
   name: Holothuroidea
   rank: Class
@@ -8264,6 +8318,13 @@ lagenallis_regnéll_1945:
   authority:
     auth: [regnéll]
     year: 1945
+laggania:
+  name: Laggania
+  rank: genus
+  authority:
+    source: 1911b_walcott
+    pages: 52
+  citedAs: Genus LAGGANIA, new genus
 lampteroblastus:
   name: Lampteroblastus
   authority:
@@ -8763,6 +8824,13 @@ loriformis_raymond_1915:
   authority:
     auth: [Raymond]
     year: 1915
+louisella:
+  name: Louisella
+  rank: genus
+  authority:
+    source: 1911b_walcott
+    pages: 53
+  citedAs: Genus LOUISELLA, new genus
 lovenicystis:
   name: Lovenicystis
   authority:
@@ -8790,33 +8858,75 @@ lucunter_linnaeus_1758:
   citedAs: Lucunter. 10.
 ludwigi_walcott_1911:
   name: ludwigi
+  rank: species
   authority:
     source: 1911b_walcott
     pages: 46
     illustrations:
     - page: 47
       textFigures: 5
+      of: 57537
       depicts: specimen
     - plate: 8
       figures: 3
+      of: 57540
       depicts: specimen
     - plate: 9
-      figures:
-      - [1, 5]
+      figures: 1
+      of: 57541
+      depicts: specimen
+    - plate: 9
+      figures: 2
+      of: 57542
+      depicts: specimen
+    - plate: 9
+      figures: 3
+      of: 57543
+      depicts: specimen
+    - plate: 9
+      figures: 4
+      of: 57544
+      depicts: specimen
+    - plate: 9
+      figures: 5
+      of: 57545
       depicts: specimen
     - plate: 10
-      figures:
-      - [1, 3]
+      figures: 1
+      of: 57546
+      depicts: specimen
+    - plate: 10
+      figures: 2
+      of: 57547
+      depicts: specimen
+    - plate: 10
+      figures: 3
+      of: 57548
       depicts: specimen
     - plate: 11
-      figures:
-      - [1, 3]
+      figures: 1
+      of: 57549
+      depicts: specimen
+    - plate: 11
+      figures: 2
+      of: 57550
+      depicts: specimen
+    - plate: 11
+      figures: 3
+      of: 57551
       depicts: specimen
     - plate: 12
-      figures:
-      - [1, 3]
+      figures: 1
+      of: 57552
       depicts: specimen
-  rank: species
+    - plate: 12
+      figures: 2
+      of: 57553
+      depicts: specimen
+    - plate: 12
+      figures: 3
+      of: 57554
+      depicts: specimen
   citedAs: ELDONIA LUDWIGI, new species
 luhocrinus:
   name: Luhocrinus
@@ -8871,6 +8981,13 @@ machaeridia:
   authority:
     auth: [Withers]
     year: 1929
+mackenzia:
+  name: Mackenzia
+  rank: genus
+  authority:
+    source: 1911b_walcott
+    pages: 54
+  citedAs: Genus MACKENZIA, new genus
 macrocystella:
   name: Macrocystella
   authority:
@@ -9876,6 +9993,22 @@ natantes:
   rank: Order
   authority:
     source: 1816a_lamarck
+nathorsti_walcott_1911:
+  name: nathorsti
+  rank: species
+  authority:
+    source: 1911b_walcott
+    pages: 56
+    illustrations:
+    - plate: 8
+      figures: 1
+      of: 57538
+      depicts: specimen
+    - plate: 8
+      figures: 2
+      of: 57539
+      depicts: specimen
+  citedAs: PEYTOIA NATHORSTI, new species
 natus_strimple_1953:
   name: natus
   authority:
@@ -10824,6 +10957,18 @@ pedunculata_pennant_1777:
   authority:
     auth: [Pennant]
     year: 1777
+pedunculata_walcott_1911:
+  name: pedunculata
+  rank: species
+  authority:
+    source: 1911b_walcott
+    pages: 53
+    illustrations:
+    - plate: 13
+      figures: 4
+      of: 57558
+      depicts: specimen
+  citedAs: LOUISELLA PEDUNCULATA, new species
 pelmatozoa:
   name: Pelmatozoa
   bracket: Pelmatozoans
@@ -11036,6 +11181,13 @@ petraster:
   name: Petraster
   authority:
     source: 1858b_billings
+peytoia:
+  name: Peytoia
+  rank: genus
+  authority:
+    source: 1911b_walcott
+    pages: 55
+  citedAs: Genus PEYTOIA, new genus
 phaenoschismatidae:
   name: Phaenoschismatidae
   rank: Family
@@ -12424,6 +12576,19 @@ rhizophysa:
   authority:
     auth: [Péron, Lesuer]
     year: 1807
+rhizostomae:
+  name: Rhizostomae
+  rank: Order
+  authority:
+    auth: [cuvier]
+    year: 1799
+rhizostome-family-undetermined_walcott_1911:
+  name: null
+  rank: Family
+  authority:
+    source: 1911b_walcott
+    pages: 55
+  citedAs: Family Undetermined
 rhodocrinites:
   name: Rhodocrinites
   authority:
@@ -13204,7 +13369,7 @@ sipuncula:
   name: Sipuncula
   rank: Family
   authority:
-    auth: [Rafinesque]
+    auth: [rafinesque]
     year: 1814
     pages: 32
 sipunculida:
@@ -13916,6 +14081,11 @@ sylvanus_linnaeus_1758:
     source: 1758_linnaeus
     pages: 25
   citedAs: Sylvanus. 2.
+synaptidae:
+  name: Synaptidae
+  rank: Family
+  authority:
+    source: 1836_burmeister
 sypho_forsskål_1775:
   name: sypho
   authority:
@@ -15403,6 +15573,30 @@ zoantha:
   name: Zoantha
   authority:
     source: 1801_lamarck
+zoanthia:
+  name: Zoanthia
+  rank: Subfamily
+  authority:
+    auth: [rafinesque]
+    year: 1815
+zoantharia:
+  name: Zoantharia
+  rank: Order
+  altRankOf: zoanthia
+  notes: >
+    Often credited to J.E. Gray 1832 where he used this form of the name
+    in passing, without clear rank, in the 27th Edition of the summary of
+    the contents of the British Museum.  Sometimes also credited to Gray 1822
+    although the rationale for that is less clear.
+zoantharia_blainville_1830:
+  name: Zoantharia
+  needsQualification: true
+  rank: Class
+  authority:
+    auth: [blainville]
+    year: 1830
+  notes: >
+    Referred to all hexacorals, fallen out of use in favor of the subfamily/order.
 zoanthida:
   name: Zoanthida
   rank: null

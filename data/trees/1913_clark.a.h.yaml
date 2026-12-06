@@ -1,0 +1,39 @@
+taxonomies:
+- taxon: holothuroidea
+  rank: null
+  authority: null
+  pages: 505
+  children:
+  - taxon: elpidiidae
+    rank: Family
+    authority: null
+    pages: 505
+    children:
+    - taxon: laggania
+      children: null
+      pages: 505
+    - taxon: louisella
+      children: null
+      pages: 505
+  - taxon: eldoniidae
+    citedAs: Family Eldoniidæ (near the Elpidiidæ)
+    rank: Family
+    authority: null
+    pages: 505
+    children:
+    - taxon: eldonia
+      children: null
+      pages: 505
+- taxon: zoantharia
+  rank: null
+  authority: null
+  pages: 505
+  children:
+  - taxon: edwardsiidae
+    rank: Family
+    authority: null
+    pages: 505
+    children:
+    - taxon: mackenzia
+      children: null
+      pages: 505

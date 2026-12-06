@@ -1,0 +1,20 @@
+taxonomies:
+- taxon: holothurioidea
+  rank: Class
+  removed:
+  - taxon: eldonia
+    notes: >-
+      Speculates that "it is some sort of Coelenterate with a commensal
+      worm inside or under the subumbrella, or even that it represents
+      a hitherto unknown phylum".
+  - taxon: laggania
+    notes: Cannot positively be assigned to any invertebrate phylum.
+  - taxon: louisella
+    notes: Seems to be no really holothurian characteristic to the fossil.
+  - taxon: mackenzia
+    notes: >-
+      States judgement that the larger specimen  "cannot be assigned to that
+      or any other genus", apparently indicating that he considers it to
+      not be congeneric with the smaller specimen.  The characteristics of
+      the smaller specimen seem to him "to be suggestive of certain actinians"
+      although he does not assign the specimen to that goup.

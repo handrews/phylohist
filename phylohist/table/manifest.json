@@ -2,6 +2,7 @@
  "authors": {
   "allaire": "Allaire",
   "andreae": "Andreae",
+  "andres.a": "Andres",
   "arbizu": "Arbizu",
   "ausich": "Ausich",
   "austin.t": "Austin",
@@ -259,6 +260,7 @@
   "pope.j.p": "Pope",
   "prokop": "Prokop",
   "qian.y": "Qian",
+  "rafinesque": "Rafinesque",
   "rahman": "Rahman",
   "ramsbottom": "Ramsbottom",
   "regnéll": "Regnéll",
@@ -311,6 +313,7 @@
   "termier.g": "Termier",
   "termier.h": "Termier",
   "thompson": "Thompson",
+  "théel": "Théel",
   "tilas": "Tilas",
   "topper.t.p": "Topper",
   "troschel": "Troschel",
@@ -8626,7 +8629,11 @@
    "tree": false
   },
   "1911b_walcott": {
-   "acts": {},
+   "acts": {
+    "new": 11,
+    "placeholder": 1,
+    "type": 5
+   },
    "audit": {
     "state": "unaudited"
    },
@@ -8640,7 +8647,12 @@
     "volume": 57,
     "year": 1911
    },
-   "claims": {},
+   "claims": {
+    "act": 17,
+    "material": 32,
+    "placement": 15,
+    "usage": 22
+   },
    "coverage": {
     "illustrations": null,
     "material": null,
@@ -8651,11 +8663,29 @@
     "synonymy": null,
     "types": null
    },
-   "derived": {},
-   "derivedCoverage": {},
+   "derived": {
+    "illustrations": 22,
+    "material": 5,
+    "newTaxa": 12,
+    "occurrences": 5,
+    "skeleton": 37,
+    "types": 5
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
    "inconsistencies": [],
-   "material": {},
-   "tree": false
+   "material": {
+    "illustration": 22,
+    "occurrence": 5,
+    "specimen": 5
+   },
+   "tree": true
   },
   "1911d_walcott": {
    "acts": {},
@@ -8690,7 +8720,9 @@
    "tree": false
   },
   "1912_clark.h.l": {
-   "acts": {},
+   "acts": {
+    "removed": 4
+   },
    "audit": {
     "state": "unaudited"
    },
@@ -8708,7 +8740,11 @@
     "volume": 35,
     "year": 1912
    },
-   "claims": {},
+   "claims": {
+    "act": 4,
+    "rejection": 4,
+    "usage": 5
+   },
    "coverage": {
     "illustrations": null,
     "material": null,
@@ -8719,11 +8755,20 @@
     "synonymy": null,
     "types": null
    },
-   "derived": {},
-   "derivedCoverage": {},
+   "derived": {
+    "skeleton": 9
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
    "inconsistencies": [],
    "material": {},
-   "tree": false
+   "tree": true
   },
   "1913_clark.a.h": {
    "acts": {},
@@ -8744,22 +8789,35 @@
     "volume": 47,
     "year": 1913
    },
-   "claims": {},
+   "claims": {
+    "absence": 4,
+    "placement": 7,
+    "usage": 9
+   },
    "coverage": {
     "illustrations": null,
     "material": null,
     "newTaxa": null,
     "occurrences": null,
     "phylogeny": null,
-    "skeleton": null,
+    "skeleton": "all",
     "synonymy": null,
     "types": null
    },
-   "derived": {},
-   "derivedCoverage": {},
+   "derived": {
+    "skeleton": 16
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": "all",
+    "synonymy": null,
+    "types": null
+   },
    "inconsistencies": [],
    "material": {},
-   "tree": false
+   "tree": true
   },
   "1914c_bather": {
    "acts": {},
@@ -20577,6 +20635,9 @@
   "actinocrinus-sp_hall_1847": [
    "1847_hall"
   ],
+  "actinopoda": [
+   "1911b_walcott"
+  ],
   "actinozoa": [
    "1848_leuckart"
   ],
@@ -22082,6 +22143,9 @@
   "cambrasteridae": [
    "1985_smith.a.b"
   ],
+  "cambria_walcott_1911": [
+   "1911b_walcott"
+  ],
   "cambriensis_ubaghs_1999": [
    "1999_ubaghs"
   ],
@@ -22907,6 +22971,9 @@
   ],
   "coryne": [
    "1801_lamarck"
+  ],
+  "costalis_walcott_1911": [
+   "1911b_walcott"
   ],
   "costosum_lamarck_1816": [
    "1816a_lamarck"
@@ -24385,6 +24452,9 @@
   "edulis_pallas_1774": [
    "1816b_lamarck"
   ],
+  "edwardsiidae": [
+   "1913_clark.a.h"
+  ],
   "effoeta_linnaeus_1767": [
    "1816b_lamarck"
   ],
@@ -24399,7 +24469,14 @@
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler"
   ],
   "eldonia": [
+   "1911b_walcott",
+   "1912_clark.h.l",
+   "1913_clark.a.h",
    "2010_caron_conway morris_shu.d"
+  ],
+  "eldoniidae": [
+   "1911b_walcott",
+   "1913_clark.a.h"
   ],
   "eldoniids": [
    "2010_caron_conway morris_shu.d"
@@ -24461,6 +24538,9 @@
   "elpasoensis_sprinkle_wahlman_1994": [
    "1994_sprinkle_wahlman",
    "2012_doweld"
+  ],
+  "elpidiidae": [
+   "1913_clark.a.h"
   ],
   "emarginata_leske_1778": [
    "1816b_lamarck"
@@ -25922,10 +26002,16 @@
    "1842_müller.j.p_troschel",
    "1848_leuckart"
   ],
+  "holothuriidae": [
+   "1911b_walcott"
+  ],
   "holothurioidea": [
-   "1900_bather"
+   "1900_bather",
+   "1911b_walcott",
+   "1912_clark.h.l"
   ],
   "holothuroidea": [
+   "1913_clark.a.h",
    "1965_fell",
    "1968a_ubaghs",
    "1980_sprinkle",
@@ -26623,6 +26709,11 @@
    "1778_leske",
    "1816b_lamarck"
   ],
+  "laggania": [
+   "1911b_walcott",
+   "1912_clark.h.l",
+   "1913_clark.a.h"
+  ],
   "lampteroblastus": [
    "1994_guensburg_sprinkle",
    "2013_sumrall_heredia_rodríguez.c.m_mestre"
@@ -27012,6 +27103,11 @@
    "1936_bassler",
    "1966_regnéll"
   ],
+  "louisella": [
+   "1911b_walcott",
+   "1912_clark.h.l",
+   "1913_clark.a.h"
+  ],
   "lovenicystis": [
    "1968b_paul.c.r.c"
   ],
@@ -27032,6 +27128,7 @@
    "1816b_lamarck"
   ],
   "ludwigi_walcott_1911": [
+   "1911b_walcott",
    "2010_caron_conway morris_shu.d"
   ],
   "lui_zhao.y.l_huang.y.z_gong.x.y_1994": [
@@ -27073,6 +27170,11 @@
   ],
   "machaeridia": [
    "1941_whitehouse"
+  ],
+  "mackenzia": [
+   "1911b_walcott",
+   "1912_clark.h.l",
+   "1913_clark.a.h"
   ],
   "macrocystella": [
    "1968a_paul.c.r.c",
@@ -27733,6 +27835,9 @@
   "natantes": [
    "1816a_lamarck",
    "1821_macleay"
+  ],
+  "nathorsti_walcott_1911": [
+   "1911b_walcott"
   ],
   "natus_strimple_1953": [
    "1975_kolata"
@@ -28409,6 +28514,9 @@
   "pedunculata_pennant_1777": [
    "1816b_lamarck"
   ],
+  "pedunculata_walcott_1911": [
+   "1911b_walcott"
+  ],
   "pelmatozoa": [
    "1848_leuckart",
    "1900_bather",
@@ -28572,6 +28680,9 @@
   ],
   "petraster": [
    "1858b_billings"
+  ],
+  "peytoia": [
+   "1911b_walcott"
   ],
   "phaenoschismatidae": [
    "1983_jell"
@@ -29588,6 +29699,12 @@
   ],
   "rhizophysa": [
    "1816a_lamarck"
+  ],
+  "rhizostomae": [
+   "1911b_walcott"
+  ],
+  "rhizostome-family-undetermined_walcott_1911": [
+   "1911b_walcott"
   ],
   "rhodocrinites": [
    "1821_miller.j.s"
@@ -30728,6 +30845,9 @@
   "sylvanus_linnaeus_1758": [
    "1758_linnaeus"
   ],
+  "synaptidae": [
+   "1911b_walcott"
+  ],
   "sypho_forsskål_1775": [
    "1789a_bruguière"
   ],
@@ -31731,6 +31851,9 @@
   ],
   "zoantha": [
    "1801_lamarck"
+  ],
+  "zoantharia": [
+   "1913_clark.a.h"
   ],
   "zoanthida": [
    "1821_macleay"
