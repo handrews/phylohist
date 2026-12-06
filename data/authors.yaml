@@ -9,6 +9,11 @@ andreae:
   given: Johann Gerhard Reinhard
   birth: 1724
   death: 1793
+andres.a:
+  surname: Andres
+  given: Angelo
+  birth: 1851
+  death: 1934
 arbizu:
   surname: Arbizu
   given: M. A.
@@ -965,6 +970,11 @@ prokop:
 qian.y:
   surname: Qian
   given: Yi
+rafinesque:
+  surname: Rafinesque
+  given: Constantine Samuel
+  birth: 1783
+  death: 1840
 rahman:
   surname: Rahman
   given: Imran A.
@@ -1163,6 +1173,11 @@ termier.h:
   given: Henri
   birth: 1897
   death: 1989
+théel:
+  surname: Théel
+  given: John Hjalmar
+  birth: 1848
+  death: 1937
 thompson:
   surname: Thompson
   given: Jeffrey R.

@@ -1,0 +1,268 @@
+horizons:
+  dark-stratum:
+    unit:
+    - a stratum of dark siliceous shale a few inches in thickness
+    - Stephen formation
+    biozone: Ogygopsis
+    series: Middle Cambrian
+  parting:
+    unit:
+    - a parting in a stratum of dark siliceous shale, 2 feet in thickness
+    - Stephen formation
+    biozone: Ogygopsis
+    series: Middle Cambrian
+  two-feet:
+    unit:
+    - >-
+      a stratum of dark siliceous shale 2 feet in thickness in the
+      lower portion of the Ogygopsis zone
+    - Stephen formation
+    biozone: Ogygopsis
+    series: Middle Cambrian
+localities:
+  wapta-field:
+    location:
+    - >-
+      On the slope of the ridge between Wapta Peak and Mount Field,
+      north of Burgess Pass, and about 3800 feet above Field on the
+      line of the Canadian Pacific Railway
+    - British Columbia
+    - Canada
+  wapta-field-west-slope:
+    location:
+    - >-
+      On the west slope of the ridge between Wapta Peak and Mount Field,
+      north of Burgess Pass, and about 3800 feet above Field on the
+      line of the Canadian Pacific Railway
+    - British Columbia
+    - Canada
+taxonomies:
+- taxon: holothurioidea
+  citedAs: Class HOLOTHURIOIDEA Siebold, 1848
+  rank: Class
+  authority:
+    auth: [siebold]
+    year: 1848
+    notes: >
+      Clearly citing "Lehrbuch der vergleichenden Anatomie der Wirbellosen Thiere"
+      but the publication history is complex and 1848 is the year of a collected
+      edition; the original reference mahy have been published in 1845 or 1846.
+  pages: 45
+  children:
+  - taxon: actinopoda
+    citedAs: Order ACTINOPODA
+    rank: Order
+    authority: null
+    pages: 45
+    children:
+    - taxon: eldoniidae
+      citedAs: Family ELDONIIDAE, new family
+      rank: Family
+      new: true
+      pages: 45
+      children:
+      - taxon: eldonia
+        citedAs: Genus ELDONIA, new genus
+        new: true
+        pages: 45
+        type:
+          taxon: ludwigi_walcott_1911
+          citedAs: Genotype.—Eldonia ludwigi, new species.
+        children:
+        - taxon: ludwigi_walcott_1911
+          citedAs: ELDONIA LUDWIGI, new species
+          new: true
+          pages: 46
+          material:
+          - repository: usnm
+            numbers:
+            - 57537
+            - [57540, 57554]
+            horizon: dark-stratum
+            locality: wapta-field
+          illustrations:
+          - page: 47
+            textFigures: 5
+            of: 57537
+            depicts: specimen
+          - plate: 8
+            figures: 3
+            of: 57540
+            depicts: specimen
+          - plate: 9
+            figures: 1
+            of: 57541
+            depicts: specimen
+          - plate: 9
+            figures: 2
+            of: 57542
+            depicts: specimen
+          - plate: 9
+            figures: 3
+            of: 57543
+            depicts: specimen
+          - plate: 9
+            figures: 4
+            of: 57544
+            depicts: specimen
+          - plate: 9
+            figures: 5
+            of: 57545
+            depicts: specimen
+          - plate: 10
+            figures: 1
+            of: 57546
+            depicts: specimen
+          - plate: 10
+            figures: 2
+            of: 57547
+            depicts: specimen
+          - plate: 10
+            figures: 3
+            of: 57548
+            depicts: specimen
+          - plate: 11
+            figures: 1
+            of: 57549
+            depicts: specimen
+          - plate: 11
+            figures: 2
+            of: 57550
+            depicts: specimen
+          - plate: 11
+            figures: 3
+            of: 57551
+            depicts: specimen
+          - plate: 12
+            figures: 1
+            of: 57552
+            depicts: specimen
+          - plate: 12
+            figures: 2
+            of: 57553
+            depicts: specimen
+          - plate: 12
+            figures: 3
+            of: 57554
+            depicts: specimen
+    - taxon: holothuriidae
+      citedAs: Family HOLOTHURIIDiE
+      rank: Family
+      authority: null
+      pages: 52
+      children:
+      - taxon: laggania
+        citedAs: Genus LAGGANIA, new genus
+        new: true
+        pages: 52
+        type:
+          taxon: cambria_walcott_1911
+          citedAs: Genotype.—Laggania cambria, new species.
+        children:
+        - taxon: cambria_walcott_1911
+          citedAs: LAGGANIA CAMBRIA, new species
+          new: true
+          pages: 52
+          material:
+          - repository: usnm
+            numbers: [57555]
+            horizon: parting
+            locality: wapta-field
+          illustrations:
+          - plate: 13
+            figures: 1
+            of: 57555
+            depicts: specimen
+      - taxon: louisella
+        citedAs: Genus LOUISELLA, new genus
+        new: true
+        pages: 53
+        type:
+          taxon: pedunculata_walcott_1911
+          citedAs: Genotype.—Louisella pedunculata, new species.
+        children:
+        - taxon: pedunculata_walcott_1911
+          citedAs: LOUISELLA PEDUNCULATA, new species
+          new: true
+          pages: 53
+          material:
+          - repository: usnm
+            numbers: [57558]
+            horizon: parting
+            locality: wapta-field
+          illustrations:
+          - plate: 13
+            figures: 4
+            of: 57558
+            depicts: specimen
+    - taxon: synaptidae
+      citedAs: Family SYNAPTIDÆ
+      rank: Family
+      authority: null
+      pages: 53
+      children:
+      - taxon: mackenzia
+        citedAs: Genus MACKENZIA, new genus
+        new: true
+        pages: 54
+        type:
+          taxon: costalis_walcott_1911
+          citedAs: Genotype.—Mackencia costalis, new species.
+        children:
+        - taxon: costalis_walcott_1911
+          citedAs: MACKENZIA COSTALIS, new species
+          new: true
+          pages: 55
+          material:
+          - repository: usnm
+            numbers:
+            - [57556, 57557]
+            horizon: parting
+            locality: wapta-field
+          illustrations:
+          - plate: 13
+            figures: 2
+            of: 57556
+            depicts: specimen
+          - plate: 13
+            figures: 3
+            of: 57557
+            depicts: specimen
+- taxon: rhizostomae
+  citedAs: Order RHIZOSTOMÆ
+  rank: Order
+  authority: null
+  pages: 55
+  children:
+  - openTaxon: rhizostome-family-undetermined_walcott_1911
+    citedAs: Family Undetermined
+    new: true
+    pages: 55
+    children:
+    - taxon: peytoia
+      citedAs: Genus PEYTOIA, new genus
+      new: true
+      pages: 55
+      type:
+        taxon: nathorsti_walcott_1911
+        citedAs: Genotype.—Peytoia nathorsti, new species.
+      children:
+      - taxon: nathorsti_walcott_1911
+        citedAs: PEYTOIA NATHORSTI, new species
+        new: true
+        pages: 56
+        material:
+        - repository: usnm
+          numbers:
+          - [57538, 57539]
+          horizon: two-feet
+          locality: wapta-field-west-slope
+        illustrations:
+        - plate: 8
+          figures: 1
+          of: 57538
+          depicts: specimen
+        - plate: 8
+          figures: 2
+          of: 57539
+          depicts: specimen
