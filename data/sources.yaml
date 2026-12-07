@@ -2670,6 +2670,20 @@
     continuing 1915a_bather: P. grayae and P. ansticei, with plate III.
   authors:
   - bather
+1916_ruedemann:
+  title: >-
+    Account of some new or little-known species of fossils, mostly from
+    Paleozoic rocks of New York
+  journal: bullnysm
+  volume: 189
+  pubDate:
+    year: 1916
+    month: 9
+    day: 1
+  authors:
+  - ruedemann
+  identifiers:
+    url: https://www.biodiversitylibrary.org/item/109230#page/9/mode/1up
 1918_jaekel:
   book: phy-sys-pelm
   pubDate:

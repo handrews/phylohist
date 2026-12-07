@@ -9178,6 +9178,21 @@
   "name": "Coelenterata",
   "rank": "Division"
  },
+ "coelenterata-unknown-class_ruedemann_1916": {
+  "authority": {
+   "authors": [
+    "Ruedemann"
+   ],
+   "display": "Ruedemann 1916",
+   "source": "1916_ruedemann",
+   "year": 1916
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "Class"
+ },
  "coelomata": {
   "folded": [
    "coelomata"
