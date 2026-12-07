@@ -8965,6 +8965,62 @@
    "material": {},
    "tree": false
   },
+  "1916_ruedemann": {
+   "acts": {
+    "placeholder": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Ruedemann"
+    ],
+    "in": "Bulletin of the New York State Museum",
+    "title": "Account of some new or little-known species of fossils, mostly from Paleozoic rocks of New York",
+    "volume": 189,
+    "year": 1916
+   },
+   "claims": {
+    "act": 1,
+    "editorial": 1,
+    "material": 6,
+    "placement": 5,
+    "usage": 6
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 2,
+    "material": 2,
+    "newTaxa": 1,
+    "occurrences": 2,
+    "skeleton": 10
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 2,
+    "occurrence": 2,
+    "specimen": 2
+   },
+   "tree": true
+  },
   "1918_jaekel": {
    "acts": {},
    "audit": {
@@ -22923,7 +22979,11 @@
    "1900_bather"
   ],
   "coelenterata": [
-   "1848_leuckart"
+   "1848_leuckart",
+   "1916_ruedemann"
+  ],
+  "coelenterata-unknown-class_ruedemann_1916": [
+   "1916_ruedemann"
   ],
   "coelomata": [
    "1900_bather"
@@ -23341,7 +23401,8 @@
    "1994_guensburg_sprinkle"
   ],
   "cryptophya_clarke.j.m_1900": [
-   "1900_clarke.j.m"
+   "1900_clarke.j.m",
+   "1916_ruedemann"
   ],
   "crystalensis_guensburg_sprinkle_1994": [
    "1994_guensburg_sprinkle"
@@ -24012,6 +24073,7 @@
   "discophyllum": [
    "1847_hall",
    "1898_walcott",
+   "1916_ruedemann",
    "1926_chapman.f"
   ],
   "disparida": [
@@ -28690,6 +28752,7 @@
   ],
   "paropsonema": [
    "1900_clarke.j.m",
+   "1916_ruedemann",
    "2010_caron_conway morris_shu.d"
   ],
   "parsleya": [
@@ -28780,6 +28843,7 @@
   "peltatum_hall_1847": [
    "1847_hall",
    "1898_walcott",
+   "1916_ruedemann",
    "1926_chapman.f"
   ],
   "peltiformis_wahlenberg_1821": [

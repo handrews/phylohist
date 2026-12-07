@@ -3105,6 +3105,12 @@ coelenterata:
     auth: [leuckart]
     in: [Frey, leuckart]
     year: 1847
+coelenterata-unknown-class_ruedemann_1916:
+  name: null
+  rank: Class
+  authority:
+    source: 1916_ruedemann
+    pages: 26
 coelomata:
   name: Coelomata
   rank: Grade

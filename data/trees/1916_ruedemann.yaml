@@ -1,0 +1,61 @@
+horizons:
+  portage:
+    unit:
+    - Portage sandstone
+    period: Devonian
+localities:
+  west-hill:
+    location:
+    - West hill
+    - near Naples
+    - New York
+  johnson:
+    location:
+    - Johnson's glen
+    - Canandaigua lake
+    - New York
+taxonomies:
+- taxon: coelenterata
+  rank: null
+  authority: null
+  editorial:
+    inferred: true
+    basis: From plate titles and general mentions in the text.
+  notes: Only the eldonioids are entered so far.
+  children:
+  - openTaxon: coelenterata-unknown-class_ruedemann_1916
+    rank: Class
+    new: true
+    pages: 26
+    children:
+    - taxon: paropsonema
+      citedAs: Paropsonema cryptophya Clarke
+      pages: 22
+      children:
+      - taxon: cryptophya_clarke.j.m_1900
+        citedAs: Paropsonema cryptophya Clarke
+        pages: 22
+        material:
+        - repository: nysm
+          labels: smaller-paropsonema
+          horizon: portage
+          locality: west-hill
+        - repository: nysm
+          labels: larger-paropsonema
+          horizon: portage
+          locality: johnson
+        illustrations:
+        - plate: 1
+          figures: 8
+          of: smaller-paropsonema
+          depicts: specimen
+        - plate: 2
+          of: larger-paropsonema
+          depicts: specimen
+    - taxon: discophyllum
+      citedAs: Discophyllum peltatum Hall
+      pages: 22
+      children:
+      - taxon: peltatum_hall_1847
+        citedAs: Discophyllum peltatum Hall
+        pages: 22
