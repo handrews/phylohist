@@ -423,6 +423,11 @@ gegenbaur:
 gehling:
   surname: Gehling
   given: J. G.
+germar:
+  surname: Germar
+  given: Ernst Friedrich
+  birth: 1786
+  death: 1853
 gibson:
   surname: Gibson
   given: Adam P.
@@ -1129,6 +1134,9 @@ stannius:
   given: Hermann Friedrich
   birth: 1808
   death: 1883
+stasińka:
+  surname: Stasińka
+  given: Anna
 steinmann.g:
   surname: Steinmann
   given: Gustav

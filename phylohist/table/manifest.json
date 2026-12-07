@@ -111,6 +111,7 @@
   "garbisch": "Garbisch",
   "gegenbaur": "Gegenbaur",
   "gehling": "Gehling",
+  "germar": "Germar",
   "gibson": "Gibson",
   "gil cid": "Gil Cid",
   "gill": "Gill",
@@ -300,6 +301,7 @@
   "sprinkle": "Sprinkle",
   "st. john": "St. John",
   "stannius": "Stannius",
+  "stasińka": "Stasińka",
   "steinmann.g": "Steinmann",
   "stewart": "Stewart",
   "strimple": "Strimple",
@@ -9791,6 +9793,70 @@
    "material": {},
    "tree": true
   },
+  "1960_stasińka": {
+   "acts": {
+    "new": 2,
+    "nomNudum": 3,
+    "placeholder": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Stasińka"
+    ],
+    "in": "Acta Palaeontologica Polonica",
+    "number": 3,
+    "pages": [
+     337,
+     346
+    ],
+    "title": "Velumbrella czarnockii n. gen., n. sp. - méduse du Cambrien inférieur des Monts de Sainte-Croix",
+    "volume": 5,
+    "year": 1960
+   },
+   "claims": {
+    "acceptance": 2,
+    "act": 6,
+    "material": 8,
+    "placement": 7,
+    "usage": 13
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 5,
+    "material": 2,
+    "newTaxa": 3,
+    "occurrences": 1,
+    "skeleton": 20,
+    "synonymy": 2
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 5,
+    "occurrence": 1,
+    "specimen": 2
+   },
+   "tree": true
+  },
   "1961_dehm": {
    "acts": {
     "new": 1,
@@ -14202,6 +14268,68 @@
    },
    "inconsistencies": [],
    "material": {},
+   "tree": true
+  },
+  "1991_dzik": {
+   "acts": {
+    "new": 4,
+    "nomNudum": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Dzik"
+    ],
+    "in": "The early evolution of Metazoa and the significance of problematic taxa - Proceedings of an International Symposium held at the University of Camerino 27-31",
+    "pages": [
+     47,
+     56
+    ],
+    "title": null,
+    "year": 1991
+   },
+   "claims": {
+    "acceptance": 1,
+    "act": 5,
+    "editorial": 1,
+    "material": 3,
+    "placement": 13,
+    "usage": 15
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 1,
+    "material": 1,
+    "newTaxa": 4,
+    "occurrences": 1,
+    "skeleton": 26,
+    "synonymy": 1
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 1,
+    "occurrence": 1,
+    "specimen": 1
+   },
    "tree": true
   },
   "1991_fatka_kordule": {
@@ -22104,6 +22232,16 @@
   "bruta": [
    "1758_linnaeus"
   ],
+  "brzechowia": [
+   "1960_stasińka",
+   "1991_dzik"
+  ],
+  "brzechowia-sp_czarnocki_1941": [
+   "1991_dzik"
+  ],
+  "brzechowiensis_czarnocki_1927": [
+   "1960_stasińka"
+  ],
   "buccinum": [
    "1758_linnaeus",
    "1766b_pallas",
@@ -23542,6 +23680,10 @@
   "cystostellaroidea": [
    "1935_bassler"
   ],
+  "czarnockii_stasińka_1960": [
+   "1960_stasińka",
+   "1991_dzik"
+  ],
   "céphalopodes": [
    "1817b_cuvier"
   ],
@@ -23784,6 +23926,12 @@
    "1980_bell.b.m",
    "1994_guensburg_sprinkle",
    "1996_sumrall"
+  ],
+  "dinomischida": [
+   "1991_dzik"
+  ],
+  "dinomischus": [
+   "1991_dzik"
   ],
   "diplobathra": [
    "1975_kolata"
@@ -24310,6 +24458,9 @@
   "edgari_jell_sprinkle_2021": [
    "2021_jell_sprinkle"
   ],
+  "ediacaria": [
+   "1960_stasińka"
+  ],
   "edrioaster": [
    "1858b_billings",
    "1935_bassler",
@@ -24542,14 +24693,19 @@
    "1911b_walcott",
    "1912_clark.h.l",
    "1913_clark.a.h",
+   "1991_dzik",
    "2010_caron_conway morris_shu.d"
   ],
   "eldoniidae": [
    "1911b_walcott",
-   "1913_clark.a.h"
+   "1913_clark.a.h",
+   "1991_dzik"
   ],
   "eldoniids": [
    "2010_caron_conway morris_shu.d"
+  ],
+  "eldonioidea": [
+   "1991_dzik"
   ],
   "elegans_billings_1857_lecanocrinus": [
    "1857_billings"
@@ -25114,6 +25270,9 @@
   ],
   "flexibilis_parsley_prokop_2004": [
    "2004_parsley_prokop"
+  ],
+  "flindersi_sprigg_1947": [
+   "1960_stasińka"
   ],
   "florealis_billings_1854": [
    "1854c_billings",
@@ -26216,7 +26375,11 @@
    "1766b_pallas"
   ],
   "hydrozoa": [
-   "1926_chapman.f"
+   "1926_chapman.f",
+   "1960_stasińka"
+  ],
+  "hydrozoa-unknown-family_stasińka_1960": [
+   "1960_stasińka"
   ],
   "hymenoptera": [
    "1758_linnaeus"
@@ -27049,6 +27212,9 @@
    "1776_müller.o.f",
    "1789a_bruguière"
   ],
+  "limnomedusae": [
+   "1960_stasińka"
+  ],
   "lindstroemi_regnéll_1945": [
    "1966_kesling"
   ],
@@ -27490,6 +27656,9 @@
   "medusida": [
    "1821_macleay",
    "1825i_gray.j.e"
+  ],
+  "medusites": [
+   "1960_stasińka"
   ],
   "megapinacotus_ehlers_kesling_1958": [
    "1966_regnéll",
@@ -29909,7 +30078,11 @@
   "rostrata_pallas_1766": [
    "1766b_pallas"
   ],
+  "rotadiscidae": [
+   "1991_dzik"
+  ],
   "rotadiscus": [
+   "1991_dzik",
    "2010_caron_conway morris_shu.d"
   ],
   "rotalaria_lamarck_1816": [
@@ -30662,6 +30835,7 @@
    "1816b_lamarck"
   ],
   "stellostomites": [
+   "1991_dzik",
    "2010_caron_conway morris_shu.d"
   ],
   "stellérides": [
@@ -31004,6 +31178,9 @@
   "tennesseensis_bassler_1936": [
    "1936_bassler"
   ],
+  "tentaculata_hatschek_1888": [
+   "1991_dzik"
+  ],
   "tentaculées": [
    "1816b_lamarck"
   ],
@@ -31232,6 +31409,12 @@
   ],
   "trachelocrinus-sp_sumrall_sprinkle_guensburg_1997": [
    "1997_sumrall_sprinkle_guensburg"
+  ],
+  "trachylinda": [
+   "1960_stasińka"
+  ],
+  "trachymedusae": [
+   "1960_stasińka"
   ],
   "transambus_jell_2014": [
    "2014_jell"
@@ -31565,6 +31748,13 @@
    "1999_ubaghs",
    "2012_zamora_smith.a.b",
    "2017_zamora_sumrall_zhu.x.j_lefebvre"
+  ],
+  "velumbrella": [
+   "1960_stasińka",
+   "1991_dzik"
+  ],
+  "velumbrellida": [
+   "1991_dzik"
   ],
   "veneris_lesueur_1813": [
    "1816a_lamarck"
@@ -31922,6 +32112,9 @@
   ],
   "yuknessia-sp_guo.j.f_li.y_han.j_zhang.x.l_zhang.z.f_ou.q_liu.j.n_shu.d_maruyama.s_komiya.t_2008": [
    "2008_guo.j.f_li.y_han.j_zhang.x.l_zhang.z.f_ou.q_liu.j.n_shu.d_maruyama.s_komiya.t"
+  ],
+  "yunnanomedusa": [
+   "1991_dzik"
   ],
   "zagoraensis_chauvel_1971": [
    "2017_allaire_lefebvre_nardin_martin.e.l.o_vaucher_escarguel"

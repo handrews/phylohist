@@ -2092,6 +2092,27 @@ bruta:
     source: 1758_linnaeus
     pages: 33
   citedAs: II. BRUTA.
+brzechowia:
+  name: Brzechowia
+  rank: genus
+  authority:
+    auth: [Czarnocki]
+    year: 1941
+  notes: nomen nudum, unpublished manuscript.
+brzechowia-sp_czarnocki_1941:
+  name: null
+  rank: species
+  authority:
+    auth: [Czarnocki]
+    year: 1941
+  notes: unpublished manuscript.
+brzechowiensis_czarnocki_1927:
+  name: brzechowiensis
+  rank: species
+  authority:
+    auth: [Czarnocki]
+    year: 1927
+  notes: nomen nudum
 buccinum:
   name: Buccinum
   rank: genus
@@ -4085,6 +4106,27 @@ cymbionitidae:
   rank: Family
   authority:
     source: 1941_whitehouse
+czarnockii_stasińka_1960:
+  name: czarnockii
+  rank: species
+  authority:
+    source: 1960_stasińka
+    pages: 339
+    illustrations:
+    - page: 340
+      figures: 1
+      depicts: reconstruction
+    - plate: I
+      figures:
+      - [1, 2]
+      depicts: specimen
+    - plate: II
+      depicts: specimen
+    - plate: III
+      depicts: specimen
+    - plate: IV
+      depicts: drawing
+  citedAs: Velumbrella czarnockii n. sp.
 ###################### D
 dactylus_hall_1843:
   name: dactylus
@@ -4419,6 +4461,18 @@ dinocystis:
   name: Dinocystis
   authority:
     source: 1898_bather
+dinomischida:
+  name: Dinomischida
+  rank: Order
+  authority:
+    source: 1991_dzik
+    pages: 51
+dinomischus:
+  name: Dinomischus
+  rank: genus
+  authority:
+    auth: [conway morris]
+    year: 1977
 diplobathrida:
   name: Diplobathrida
   rank: Order
@@ -5017,6 +5071,12 @@ edgari_jell_sprinkle_2021:
   name: edgari
   authority:
     source: 2021_jell_sprinkle
+ediacaria:
+  name: Ediacaria
+  rank: genus
+  authority:
+    auth: [Sprigg]
+    year: 1947
 edrioaster:
   name: Edrioaster
   authority:
@@ -5225,6 +5285,12 @@ eldoniids:
   name: Eldoniids
   vulgarSpellingOf: eldoniidae
   lang: EN
+eldonioidea:
+  name: Eldonioidea
+  rank: Class
+  authority:
+    source: 1991_dzik
+    pages: 51
 elegans_billings_1857_lecanocrinus:
   name: elegans
   originalParent: lecanocrinus
@@ -6090,6 +6156,12 @@ flexulosa_hall_1847:
   name: flexulosa
   authority:
     source: 1847_hall
+flindersi_sprigg_1947:
+  name: flindersi
+  rank: species
+  authority:
+    auth: [Sprigg]
+    year: 1947
 florealis_billings_1854:
   name: florealis
   authority:
@@ -7625,6 +7697,12 @@ hydrozoa:
     auth: [owen.r]
     year: 1843
   notes: Rank from modern usage, needs verification.
+hydrozoa-unknown-family_stasińka_1960:
+  name: null
+  rank: Family
+  authority:
+    source: 1960_stasińka
+    pages: 343
 hymenoptera:
   name: Hymenoptera
   rank: Order
@@ -8652,6 +8730,13 @@ limax:
     source: 1758_linnaeus
     pages: 652
   citedAs: 252. LIMAX.
+limnomedusae:
+  name: Limnomedusae
+  rank: Order
+  authority:
+    auth: [Kramp]
+    year: 1879
+  notes: original rank uncertain
 lindstroemi_regnéll_1945:
   name: lindstroemi
   authority:
@@ -9383,6 +9468,12 @@ medusaires:
   name: Medusaires
   altSpellingOf: médusaires
   lang: FR
+medusites:
+  name: Medusites
+  rank: genus
+  authority:
+    auth: [germar]
+    year: 1827
 megapinacotus_ehlers_kesling_1958:
   name: megapinacotus
   authority:
@@ -12782,6 +12873,12 @@ rostrata_pallas_1766:
       figures:
       - [14, 18]
   citedAs: 7. APHRODITA ROSTRATA.
+rotadiscidae:
+  name: Rotadiscidae
+  rank: Family
+  authority:
+    source: 1991_dzik
+    pages: 51
 rotadiscus:
   name: Rotadiscus
   rank: genus
@@ -14584,6 +14681,20 @@ trachelocrinus-sp_sumrall_sprinkle_guensburg_1997:
   rank: species
   authority:
     source: 1997_sumrall_sprinkle_guensburg
+trachylinda:
+  name: Trachylinda
+  rank: Order
+  authority:
+    auth: [haeckel]
+    year: 1879
+  notes: original rank uncertain
+trachymedusae:
+  name: Trachymedusae
+  rank: Order
+  authority:
+    auth: [haeckel]
+    year: 1879
+  notes: original rank uncertain
 transambus_jell_2014:
   name: transambus
   authority:
@@ -15067,6 +15178,19 @@ velella:
   name: Velella
   authority:
     source: 1801_lamarck
+velumbrellida:
+  name: Velumbrellida
+  rank: Order
+  authority:
+    source: 1991_dzik
+    pages: 51
+velumbrella:
+  name: Velumbrella
+  rank: genus
+  authority:
+    source: 1960_stasińka
+    pages: 338
+  citedAs: Velumbrella n. gen.
 veneris_lesueur_1813:
   name: veneris
   authority:
