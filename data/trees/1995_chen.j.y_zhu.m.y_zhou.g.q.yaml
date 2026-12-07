@@ -38,6 +38,18 @@ taxonomies:
     citedAs: Class Eldonioidea Dzik 1989 (emended herein)
     rank: Class
     emended: true
+    authority:
+      auth: [dzik]
+      year: 1989
+    editorial:
+      corrections:
+        authority:
+          year: null
+          auth: null
+          source: 1991_dzik
+      basis: >
+        While the paper was presented at a conference in 1989,
+        it was not published until 1991.
     pages: 240
     children:
     - taxon: rotadiscus
@@ -63,6 +75,15 @@ taxonomies:
       - authority:
           auth: [dzik]
           year: 1989
+        editorial:
+          corrections:
+            authority:
+              year: null
+              auth: null
+              source: 1991_dzik
+          basis: >
+            While the paper was presented at a conference in 1989,
+            it was not published until 1991.
       - authority:
           auth: [Masiak, Żylińska]
           year: 1994

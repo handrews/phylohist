@@ -113,13 +113,13 @@ property.
 | `quotes` | 1 | 0.2% |
 | `reading` | 0 | 0.0% |
 
-### `authority` -- 3153 instances in `data/`
+### `authority` -- 3154 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
 | `source` | 2243 | 71.1% |
-| `auth` | 887 | 28.1% |
-| `year` | 878 | 27.8% |
+| `auth` | 888 | 28.2% |
+| `year` | 879 | 27.9% |
 | `pages` | 518 | 16.4% |
 | `illustrations` | 144 | 4.6% |
 | `attributedTo` | 37 | 1.2% |
@@ -143,17 +143,17 @@ property.
 | `bootstrap` | 6 | 0.8% |
 | `data` | 0 | 0.0% |
 
-### `editorialObject` -- 141 instances in `data/`
+### `editorialObject` -- 143 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `basis` | 141 | 100.0% |
-| `inferred` | 111 | 78.7% |
-| `corrections` | 30 | 21.3% |
-| `corrections.authority` | 22 | 73.3% |
-| `corrections.authority.source` | 20 | 90.9% |
-| `corrections.authority.auth` | 8 | 36.4% |
-| `corrections.authority.year` | 8 | 36.4% |
+| `basis` | 143 | 100.0% |
+| `inferred` | 111 | 77.6% |
+| `corrections` | 32 | 22.4% |
+| `corrections.authority` | 24 | 75.0% |
+| `corrections.authority.source` | 22 | 91.7% |
+| `corrections.authority.auth` | 10 | 41.7% |
+| `corrections.authority.year` | 10 | 41.7% |
 | `corrections.authority.in` | 0 | 0.0% |
 
 ### `figureLocatorFields` -- 961 instances in `data/`
@@ -294,7 +294,7 @@ property.
 | property | data | data % |
 |---|---|---|
 | `notes` | 585 | 8.2% |
-| `editorial` | 128 | 1.8% |
+| `editorial` | 130 | 1.8% |
 
 ### `modularDate` -- 432 instances in `data/`
 
@@ -507,7 +507,7 @@ property.
 | `children` | 2395 | 33.7% |
 | `pages` | 1459 | 20.6% |
 | `rank` | 995 | 14.0% |
-| `authority` | 455 | 6.4% |
+| `authority` | 456 | 6.4% |
 | `parents` | 380 | 5.4% |
 | `bracketEnd` | 28 | 0.4% |
 | `bracketStart` | 28 | 0.4% |
@@ -906,7 +906,7 @@ Tests whether each multi-type declaration is actually needed.
 | `phylogeny#/$defs/article/properties/volume` | integer/string | intx314, strx26 | `New Series`, `3: Echinoderms: Notes fo...`, `Report of the 68th Meeti...`, `Eighty-Three Plates to A...` | - |
 | `phylogeny#/$defs/citationNumber` | integer/string | intx3629, strx720 | `5f`, `3g`, `3d`, `3f` | - |
 | `phylogeny#/$defs/cladisticFields/properties/matrix/items` | integer/string | intx139, strx5 | `?` | - |
-| `phylogeny#/$defs/editorialObject/properties/corrections/properties/authority/properties/auth` | array/null | nullx7, listx1 | - | - |
+| `phylogeny#/$defs/editorialObject/properties/corrections/properties/authority/properties/auth` | array/null | nullx9, listx1 | - | - |
 | `phylogeny#/$defs/editorialObject/properties/inferred` | boolean/array | listx56, boolx55 | - | - |
 | `phylogeny#/$defs/locationFields/properties/illustrations` | array/null | listx227, nullx13 | - | - |
 | `phylogeny#/$defs/materialsFields/properties/material` | array/null | listx156, nullx9 | - | - |
