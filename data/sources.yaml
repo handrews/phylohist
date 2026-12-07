@@ -4295,6 +4295,18 @@ inprep_sprinkle_strimple:
   authors:
   - smith.a.b
   - arbizu
+1987_sun.w.g_hou.x.g:
+  title: Early Cambrian medusae from Chengjiang, Yunnan, China
+  journal: acta-p-sinica
+  volume: 26
+  pages:
+  - 257
+  - 271
+  pubDate:
+    year: 1987
+  authors:
+  - sun.w.g
+  - hou.x.g
 1987_ubaghs:
   title: Echinodermes nouveaux du Cambrien moyen de la Montagne Noire (France)
   journal: annals
@@ -4541,6 +4553,22 @@ inprep_sprinkle_strimple:
   authors:
   - zhao.y.l
   - zhu.m.y
+1995_chen.j.y_zhu.m.y_zhou.g.q:
+  title: The Early Cambrian medusiform metazoan Eldonia from the Chengjiang Lagerstätte 
+  journal: acta-p-polonica
+  volume: 40
+  number: 3
+  pages:
+  - 213
+  - 244
+  pubDate:
+    year: 1995
+  authors:
+  - chen.j.y
+  - zhu.m.y
+  - zhou.g.q
+  identifiers:
+    url: https://www.app.pan.pl/article/item/app40-213.html
 1995_dzik_orłowski:
   title: Primitive ctenocystoid echinoderm from the earliest Middle Cambrian of Poland
   seen: false
@@ -4592,6 +4620,19 @@ inprep_sprinkle_strimple:
   - bowsher
   identifiers:
     doi: 10.1017/S0022336000038683
+1997_dzik_zhao.y.l_zhu.m.y:
+  title: Mode of life of the Middle Cambrian Eldonioid lophophorate Rotadiscus
+  journal: palaeontology
+  volume: 40
+  pages:
+  - 385
+  - 396
+  pubDate:
+    year: 1997
+  authors:
+  - dzik
+  - zhao.y.l
+  - zhu.m.y
 1997_paul.c.r.c:
   title: British Ordovician Cystoids, Part 3
   journal: monograph-palaeo

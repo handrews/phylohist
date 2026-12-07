@@ -1346,6 +1346,9 @@ yang.x.l:
 yang.z.c:
   surname: Yang
   given: Zai-Chun
+yeh.k.y:
+  surname: Yeh
+  given: K.-Y.
 yin.j.y:
   surname: Yin
   given: Ji-Yun
@@ -1394,6 +1397,9 @@ zhao.jun:
 zhao.y.l:
   surname: Zhao
   given: Yuan-Long
+zhou.g.q:
+  surname: Zhou
+  given: Gui-Qing
 zhou.j.r:
   surname: Zhou
   given: Jian-Ren
