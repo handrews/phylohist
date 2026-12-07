@@ -204,6 +204,7 @@
   "luo.x.c": "Luo",
   "lydekker": "Lydekker",
   "ma.x.y": "Ma",
+  "macgabhann": "MacGabhann",
   "macleay": "Macleay",
   "makhlouf": "Makhlouf",
   "mantell": "Mantell",
@@ -228,6 +229,7 @@
   "mooi": "Mooi",
   "moore": "Moore",
   "murchison": "Murchison",
+  "murray.j": "Murray",
   "mussini": "Mussini",
   "müller.j.p": "Müller",
   "müller.o.f": "Müller",
@@ -17561,6 +17563,68 @@
    "material": {},
    "tree": true
   },
+  "2010_macgabhann_murray.j": {
+   "acts": {
+    "new": 2,
+    "type": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "MacGabhann",
+     "Murray"
+    ],
+    "in": "Irish Journal of Earth Sciences",
+    "pages": [
+     1,
+     12
+    ],
+    "title": "Non-mineralised discoidal fossils from the Ordovician Bardahessiagh Formation, Co. Tyrone, Ireland",
+    "volume": 28,
+    "year": 2010
+   },
+   "claims": {
+    "act": 3,
+    "material": 9,
+    "placement": 3,
+    "usage": 5
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 6,
+    "material": 2,
+    "newTaxa": 2,
+    "occurrences": 1,
+    "skeleton": 8,
+    "types": 1
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 6,
+    "occurrence": 1,
+    "specimen": 2
+   },
+   "tree": true
+  },
   "2010_müller.p_hahn": {
    "acts": {
     "moved": 1,
@@ -22432,7 +22496,8 @@
    "2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c"
   ],
   "cambroernids": [
-   "2010_caron_conway morris_shu.d"
+   "2010_caron_conway morris_shu.d",
+   "2010_macgabhann_murray.j"
   ],
   "camelus": [
    "1758_linnaeus"
@@ -29301,6 +29366,9 @@
   "polyzonalis_lamarck_1816": [
    "1816b_lamarck"
   ],
+  "pomeroii_macgabhann_murray.j_2010": [
+   "2010_macgabhann_murray.j"
+  ],
   "pomum_gyllenhaal_1772": [
    "1772_gyllenhaal",
    "1802_hisinger",
@@ -30143,7 +30211,8 @@
    "1766b_pallas"
   ],
   "rotadiscidae": [
-   "1991_dzik"
+   "1991_dzik",
+   "2010_macgabhann_murray.j"
   ],
   "rotadiscus": [
    "1991_dzik",
@@ -30474,6 +30543,9 @@
   ],
   "septentrionallis_regnéll_1945": [
    "1968b_paul.c.r.c"
+  ],
+  "seputus": [
+   "2010_macgabhann_murray.j"
   ],
   "serpentes": [
    "1758_linnaeus"

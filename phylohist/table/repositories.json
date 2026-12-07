@@ -420,6 +420,14 @@
   ],
   "type": "institution"
  },
+ "ulster": {
+  "name": "Ulster Museum",
+  "place": "Belfast",
+  "prefixes": [
+   "UM"
+  ],
+  "type": "institution"
+ },
  "uq": {
   "name": "University of Queensland",
   "place": "Brisbane",

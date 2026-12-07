@@ -1,0 +1,84 @@
+prefixes:
+  UM: ulster
+horizons:
+  bard:
+    unit:
+    - Member III cited in Candela 2002, 2006
+    - Bardahessiagh Formation
+    stageBoundary: [Sandbian, Katian]
+localities:
+  pomeroy:
+    location:
+    - 10m south of an infilled quarry
+    - 650m SSW of Craigbardahessiagh summit
+    - near Pomeroy
+    - Couty Tyrone
+    - Ireland
+    coordinatesAsPrinted: 54° 36' 16'' N, 6° 52' 41'' W
+taxonomies:
+- taxon: cambroernids
+  citedAs: >-
+    ? Unranked stem group CAMBROERNIDS Caron et al. 2010
+  rank: Unranked
+  term: stem
+  pages: 3
+  children:
+  - taxon: rotadiscidae
+    citedAs: >-
+      ? Family ROTADISCIDAE Dzik 1991
+    rank: Family
+    pages: 3
+    children:
+    - taxon: seputus
+      citedAs: Genus SEPUTUS gen. nov.
+      new: true
+      pages: 3
+      type:
+        taxon: pomeroii_macgabhann_murray.j_2010
+        citedAs: Type species Seputus pomeroii sp. nov. (by monotypy).
+      children:
+      - taxon: pomeroii_macgabhann_murray.j_2010
+        citedAs: SEPUTUS POMEROII sp. nov.
+        new: true
+        pages: 3
+        material:
+        - role: holotype
+          prefix: UM
+          numbers: [K29807]
+          horizon: bard
+          locality: pomeroy
+        - repository: ulster
+          labels: [pomeroii-first, pomeroii-second, pomeroii-third]
+          horizon: bard
+          locality: pomeroy
+          notes: >-
+            Only one catalog number, unclear if it is just the holotype or if
+            all specimens are on one slab.
+        illustrations:
+        - page: 4
+          figures:
+          - [3a, 3c]
+          of: pomeroii-first
+          depicts: specimen
+        - page: 4
+          figures: 3d
+          of: pomeroii-first
+          depicts: drawing
+        - page: 5
+          figures:
+          - [4a, 4c]
+          of: pomeroii-second
+          depicts: specimen
+        - page: 5
+          figures: 4d
+          of: pomeroii-second
+          depicts: drawing
+        - page: 6
+          figures:
+          - [5a, 5c]
+          of: K29807
+          depicts: specimen
+        - page: 6
+          figures: 5d
+          of: K29807
+          depicts: drawing

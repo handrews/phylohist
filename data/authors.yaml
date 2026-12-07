@@ -758,6 +758,9 @@ lydekker:
 ma.x.y:
   surname: Ma
   given: Xiao-Ya
+macgabhann:
+  surname: MacGabhann
+  given: Breandán Anraoi
 macleay:
   surname: Macleay
   given: William Sharp
@@ -880,6 +883,9 @@ münster:
 murchison:
   surname: Murchison
   given: Roderick Impey
+murray.j:
+  surname: Murray
+  given: John
 mussini:
   surname: Mussini
   given: Giovanni
