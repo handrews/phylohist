@@ -278,6 +278,11 @@ ucmp:
   type: institution
   place: Berkeley
   prefixes: [UCMP]
+ulster:
+  name: Ulster Museum
+  type: institution
+  place: Belfast
+  prefixes: [UM]
 uq:
   name: University of Queensland
   type: institution

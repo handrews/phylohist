@@ -11768,6 +11768,41 @@ polyzonalis_lamarck_1816:
   name: polyzonalis
   authority:
     source: 1816b_lamarck
+pomeroii_macgabhann_murray.j_2010:
+  name: pomeroii
+  rank: species
+  authority:
+    source: 2010_macgabhann_murray.j
+    pages: 3
+    illustrations:
+    - page: 4
+      figures:
+      - [3a, 3c]
+      of: pomeroii-first
+      depicts: specimen
+    - page: 4
+      figures: 3d
+      of: pomeroii-first
+      depicts: drawing
+    - page: 5
+      figures:
+      - [4a, 4c]
+      of: pomeroii-second
+      depicts: specimen
+    - page: 5
+      figures: 4d
+      of: pomeroii-second
+      depicts: drawing
+    - page: 6
+      figures:
+      - [5a, 5c]
+      of: K29807
+      depicts: specimen
+    - page: 6
+      figures: 5d
+      of: K29807
+      depicts: drawing
+  citedAs: SEPUTUS POMEROII sp. nov.
 pomum_leuchtenberg_1843:
   name: pomum
   authority:
@@ -13362,6 +13397,13 @@ septentrionallis_regnéll_1945:
   authority:
     auth: [regnéll]
     year: 1945
+seputus:
+  name: Seputus
+  rank: genus
+  authority:
+    source: 2010_macgabhann_murray.j
+    pages: 3
+  citedAs: Genus SEPUTUS gen. nov.
 serpentes:
   name: Serpentes
   rank: Order

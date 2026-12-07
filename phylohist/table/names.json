@@ -35192,6 +35192,23 @@
   "name": "polyzonalis",
   "rank": "species"
  },
+ "pomeroii_macgabhann_murray.j_2010": {
+  "authority": {
+   "authors": [
+    "MacGabhann",
+    "Murray"
+   ],
+   "display": "MacGabhann, Murray 2010",
+   "source": "2010_macgabhann_murray.j",
+   "year": 2010
+  },
+  "folded": [
+   "pomeroii"
+  ],
+  "kind": "primary",
+  "name": "pomeroii",
+  "rank": "species"
+ },
  "pomum_gyllenhaal_1772": {
   "authority": {
    "authors": [
@@ -40352,6 +40369,23 @@
   "kind": "primary",
   "name": "septentrionallis",
   "rank": "species"
+ },
+ "seputus": {
+  "authority": {
+   "authors": [
+    "MacGabhann",
+    "Murray"
+   ],
+   "display": "MacGabhann, Murray 2010",
+   "source": "2010_macgabhann_murray.j",
+   "year": 2010
+  },
+  "folded": [
+   "seputus"
+  ],
+  "kind": "primary",
+  "name": "Seputus",
+  "rank": "genus"
  },
  "serpentes": {
   "authority": {

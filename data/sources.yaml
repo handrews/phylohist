@@ -5405,6 +5405,23 @@ inprep_sprinkle_strimple:
   - tao.j.l
   identifiers:
     url: https://m.cgl.org.cn/auto/db/detail.aspx?db=171029&rid=179213
+2010_macgabhann_murray.j:
+  title: >-
+    Non-mineralised discoidal fossils from the Ordovician Bardahessiagh
+    Formation, Co. Tyrone, Ireland
+  journal: irish-earth
+  volume: 28
+  pages:
+  - 1
+  - 12
+  pubDate:
+    year: 2010
+    month: 11
+  authors:
+  - macgabhann
+  - murray.j
+  identifiers:
+    doi: 10.3318/IJES.2010.28.1
 2010_müller.p_hahn:
   title: Edrioasteroidea aus den Seifen-Schichten im Westerwald, Rheinisches Schiefer-Gebirge (Unter-Devon, Deutschland), Teil 1
   journal: geo-et-palaeo
