@@ -1,0 +1,76 @@
+prefixes:
+  YPM: ypm
+horizons:
+  parker:
+    unit:
+    - Parker Formation
+    biozone: Bolbolenellus euryparia or overlying Nephrolenellus multinodus
+    stage: Cambrian Stage 4
+localities:
+  sw-cobble:
+    location:
+    - the south-western ank of Parker’s Cobble
+    - Parker Quarry
+    - Franklin County
+    - Vermont
+    coordinatesAsPrinted: 44°44′N, 73° 09′W
+taxonomies:
+- taxon: echinodermata
+  citedAs: >-
+    ?Phylum Echinodermata/Phylum Hemichordata stem group
+  rank: Phylum
+  group: stem
+  authority: null
+  pages: 785
+  children:
+  - taxon: cambroernida
+    citedAs: >-
+      ?Unranked Clade Cambroernida Caron, Conway Morris, and Shu, 2010
+    rank: Unranked
+    provisional: true
+    altPlacements:
+    - taxon: hemichordata
+      citedAs: >-
+        ?Phylum Echinodermata/Phylum Hemichordata stem group
+      rank: Phylum
+      group: stem
+      authority: null
+      pages: 785
+    pages: 785
+    children:
+    - taxon: herpetogaster
+      citedAs: >-
+        ?Herpetogaster Caron, Conway Morris, and Shu, 2010
+      provisional: true
+      pages: 785
+      type:
+        taxon: collinsi_caron_conway morris_shu.d_2010
+        citedAs: >-
+          Type species.—Herpetogaster collinsi
+          Caron, Conway Morris, and Shu, 2010,
+      children:
+      - openTaxon: herpetogaster-sp_pari.g_briggs.d.e.g_gaines.r.r_2021
+        citedAs: '?Herpetogaster sp.'
+        provisional: true
+        pages: 785
+        synonyms:
+        - citedAs: 2021 Herpetogaster?; Pari et al., p. 693, g. 2H.
+          authority:
+            source: 2021_pari.g_briggs.d.e.g_gaines.r.r
+            pages: 693
+            illustrations:
+            - figures: 2h
+        material:
+        - prefix: YPM
+          numbers: [IP 239054]
+          horizon: parker
+          locality: sw-cobble
+        illustrations:
+        - page: 787
+          figures: "10.1"
+          of: IP 239054
+          depicts: specimen
+        - page: 787
+          figures: "10.2"
+          of: IP 239054
+          depicts: drawing

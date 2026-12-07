@@ -21469,6 +21469,22 @@
   "name": "Helminthica",
   "rank": "Order"
  },
+ "hemichordata": {
+  "authority": {
+   "authors": [
+    "Bateson"
+   ],
+   "display": "Bateson 1885",
+   "source": "1885_bateson.w",
+   "year": 1885
+  },
+  "folded": [
+   "hemichordata"
+  ],
+  "kind": "primary",
+  "name": "Hemichordata",
+  "rank": null
+ },
  "hemicosmites": {
   "authority": {
    "authors": [
@@ -21790,6 +21806,23 @@
   "kind": "primary",
   "name": "Herpetogaster",
   "rank": "genus"
+ },
+ "herpetogaster-sp_pari.g_briggs.d.e.g_gaines.r.r_2021": {
+  "authority": {
+   "authors": [
+    "Pari",
+    "Briggs",
+    "Gaines"
+   ],
+   "display": "Pari, Briggs, Gaines 2021",
+   "source": "2021_pari.g_briggs.d.e.g_gaines.r.r",
+   "year": 2021
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
  },
  "hesperocystis": {
   "authority": {
