@@ -303,7 +303,7 @@
   "sprinkle": "Sprinkle",
   "st. john": "St. John",
   "stannius": "Stannius",
-  "stasińka": "Stasińka",
+  "stasińska": "Stasińska",
   "steinmann.g": "Steinmann",
   "stewart": "Stewart",
   "strimple": "Strimple",
@@ -9851,7 +9851,7 @@
    "material": {},
    "tree": true
   },
-  "1960_stasińka": {
+  "1960_stasińska": {
    "acts": {
     "new": 2,
     "nomNudum": 3,
@@ -9862,7 +9862,7 @@
    },
    "citation": {
     "authors": [
-     "Stasińka"
+     "Stasińska"
     ],
     "in": "Acta Palaeontologica Polonica",
     "number": 3,
@@ -22353,14 +22353,14 @@
    "1758_linnaeus"
   ],
   "brzechowia": [
-   "1960_stasińka",
+   "1960_stasińska",
    "1991_dzik"
   ],
   "brzechowia-sp_czarnocki_1941": [
    "1991_dzik"
   ],
   "brzechowiensis_czarnocki_1927": [
-   "1960_stasińka"
+   "1960_stasińska"
   ],
   "buccinum": [
    "1758_linnaeus",
@@ -23806,8 +23806,8 @@
   "cystostellaroidea": [
    "1935_bassler"
   ],
-  "czarnockii_stasińka_1960": [
-   "1960_stasińka",
+  "czarnockii_stasińska_1960": [
+   "1960_stasińska",
    "1991_dzik"
   ],
   "céphalopodes": [
@@ -24586,7 +24586,7 @@
    "2021_jell_sprinkle"
   ],
   "ediacaria": [
-   "1960_stasińka"
+   "1960_stasińska"
   ],
   "edrioaster": [
    "1858b_billings",
@@ -25399,7 +25399,7 @@
    "2004_parsley_prokop"
   ],
   "flindersi_sprigg_1947": [
-   "1960_stasińka"
+   "1960_stasińska"
   ],
   "florealis_billings_1854": [
    "1854c_billings",
@@ -26503,10 +26503,10 @@
   ],
   "hydrozoa": [
    "1926_chapman.f",
-   "1960_stasińka"
+   "1960_stasińska"
   ],
-  "hydrozoa-unknown-family_stasińka_1960": [
-   "1960_stasińka"
+  "hydrozoa-unknown-family_stasińska_1960": [
+   "1960_stasińska"
   ],
   "hymenoptera": [
    "1758_linnaeus"
@@ -27340,7 +27340,7 @@
    "1789a_bruguière"
   ],
   "limnomedusae": [
-   "1960_stasińka"
+   "1960_stasińska"
   ],
   "lindstroemi_regnéll_1945": [
    "1966_kesling"
@@ -27785,7 +27785,7 @@
    "1825i_gray.j.e"
   ],
   "medusites": [
-   "1960_stasińka"
+   "1960_stasińska"
   ],
   "megapinacotus_ehlers_kesling_1958": [
    "1966_regnéll",
@@ -31547,10 +31547,10 @@
    "1997_sumrall_sprinkle_guensburg"
   ],
   "trachylinda": [
-   "1960_stasińka"
+   "1960_stasińska"
   ],
   "trachymedusae": [
-   "1960_stasińka"
+   "1960_stasińska"
   ],
   "transambus_jell_2014": [
    "2014_jell"
@@ -31886,7 +31886,7 @@
    "2017_zamora_sumrall_zhu.x.j_lefebvre"
   ],
   "velumbrella": [
-   "1960_stasińka",
+   "1960_stasińska",
    "1991_dzik"
   ],
   "velumbrellida": [
