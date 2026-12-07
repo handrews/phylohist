@@ -1,0 +1,82 @@
+horizons:
+  emc:
+    unit:
+    - Holy Cross Mountains
+    stage: Cambrian Stage 4
+    series: Middle Cambrian
+    editorial:
+      inferred: [stage]
+      basis: Figure caption states "earliest Middle Cambrian"
+localities:
+  brz:
+    location:
+    - Brzechów
+    - Poland
+taxonomies:
+- taxon: tentaculata_hatschek_1888
+  rank: Phylum
+  pages: 51
+  children:
+  - taxon: eldonioidea
+    rank: Class
+    new: true
+    pages: 51
+    children:
+    - taxon: dinomischida
+      rank: Order
+      new: true
+      pages: 51
+      children:
+      - taxon: dinomischus
+    - taxon: velumbrellida
+      rank: Order
+      new: true
+      pages: 51
+      children:
+      - taxon: eldoniidae
+        citedAs: Eldoniidae Walcott, 1911
+        rank: Family
+        pages: 51
+        children:
+        - taxon: eldonia
+          citedAs: Eldonia Walcott, 1911
+          pages: 51
+        - taxon: velumbrella
+          citedAs: Velumbrella Stasińka, 1960
+          pages: 51
+          children:
+          - taxon: czarnockii_stasińka_1960
+            pages: 51
+          material:
+          - count: 1
+            horizon: emc
+            locality: brz
+          illustrations:
+          - page: 49
+            figures: 3a
+        - taxon: brzechowia
+          authority:
+            auth: [Czarnocki]
+          quoted: true
+          provisional: true
+          nudum: true
+          editorial:
+            inferred: true
+            basis: >-
+              On page 49 this is stated as "probably related" to Velumbrella.
+          children:
+          - openTaxon: brzechowia-sp_czarnocki_1941
+        - taxon: yunnanomedusa
+          citedAs: Yunnanomedusa Sun & Hou, 1987
+          pages: 51
+          synonyms:
+          - taxon: stellostomites
+            citedAs: Stellostomites Sun & Hou, 1987
+      - taxon: rotadiscidae
+        rank: Family
+        new: true
+        pages: 51
+        children:
+        - taxon: rotadiscus
+          citedAs: Rotadiscus Sun & Hou, 1987
+          pages: 51

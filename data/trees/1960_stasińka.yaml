@@ -1,0 +1,102 @@
+horizons:
+  holycross:
+    unit:
+    - Clf and Clg horizons
+    - upper series
+    - Holy Cross Mountains
+    series: Lower Cambrian
+    biozone: Protolenus
+localities:
+  brz:
+    location:
+    - Brzechów
+    - Holy Cross Mountains
+    - Poland
+taxonomies:
+- taxon: hydrozoa
+  rank: Class
+  pages: 342
+  children:
+  - taxon: trachylinda
+    rank: Order
+    pages: 342
+    notes: >
+      All of Trachylinda and its subtaxa Trachymedusae and Limnomedusae
+      apper to have the rank of Order.
+    children:
+    - taxon: trachymedusae
+      rank: Order
+      pages: 343
+      notes: >
+        All of Trachylinda and its subtaxa Trachymedusae and Limnomedusae
+        apper to have the rank of Order.
+      children:
+      - openTaxon: hydrozoa-unknown-family_stasińka_1960
+        new: true
+        pages: 343
+        altPlacements:
+        - taxon: limnomedusae
+          rank: Order
+          pages: 343
+          notes: >
+            All of Trachylinda and its subtaxa Trachymedusae and Limnomedusae
+            apper to have the rank of Order.
+        children:
+        - taxon: velumbrella
+          citedAs: Velumbrella n. gen.
+          new: true
+          pages: 338
+          children:
+          - taxon: czarnockii_stasińka_1960
+            citedAs: Velumbrella czarnockii n. sp.
+            new: true
+            pages: 339
+            synonyms:
+            - taxon: brzechowiensis_czarnocki_1927
+              citedAs: >-
+                1927. Medusites brzechowiensis Czarnocki; J. Czarnocki,
+                Kambr i jego fauna..., p. 194 (nomen nudum)
+              nudum: true
+              parents:
+              - taxon: medusites
+            - taxon: brzechowiensis_czarnocki_1927
+              citedAs: >-
+                1941. Brzechowia brzechowiensis Czarnocki; J. Czarnocki,
+                Kambrium im Święty Krzyż-Gebirge (manuscrit), (nomen nudum).
+              nudum: true
+              parents:
+              - taxon: brzechowia
+                nudum: true
+            material:
+            - role: holotype
+              labels: czarnocki-holotype
+              horizon: holycross
+              locality: brz
+            - count: 117
+              horizon: holycross
+              locality: brz
+            illustrations:
+            - page: 340
+              figures: 1
+              depicts: reconstruction
+            - plate: I
+              figures:
+              - [1, 2]
+              depicts: specimen
+            - plate: II
+              depicts: specimen
+            - plate: III
+              depicts: specimen
+            - plate: IV
+              depicts: drawing
+        - taxon: ediacaria
+          citedAs: Ediacaria flindersi (Harrington & Moore, 1956, p. 74)
+          pages: 343
+          children:
+          - taxon: flindersi_sprigg_1947
+            citedAs: Ediacaria flindersi (Harrington & Moore, 1956, p. 74)
+            pages: 343
+            authority:
+              auth: [Harrington, moore]
+              year: 1956
+              pages: 74

@@ -2972,6 +2972,20 @@
   - caster
   identifiers:
     url: https://www.biodiversitylibrary.org/page/10654670
+1960_stasińka:
+  title: >-
+    Velumbrella czarnockii n. gen., n. sp. - méduse du Cambrien inférieur
+    des Monts de Sainte-Croix
+  journal: acta-p-polonica
+  volume: 5
+  number: 3
+  pages:
+  - 337
+  - 346
+  pubDate:
+    year: 1960
+  authors:
+  - stasińka
 1961_dehm:
   title: Über Pyrgocystis (Rhenopyrgus) nov. subgen. Coronaeformis Rievers aus dem rheinischen Unter-Devon
   journal: mitt
@@ -4363,8 +4377,22 @@ inprep_sprinkle_strimple:
   authors:
   - ubaghs
   - vizcaïno
+1991_dzik:
+  chapter: >-
+    Is fossil evidence consistent with traditional views of
+    early metazoan phylogeny?
+  book: camerino
+  pages:
+  - 47
+  - 56
+  pubDate:
+    year: 1991
+  authors:
+  - dzik
 1991_fatka_kordule:
-  title: Akadocrinus knizeki sp.nov., gogiid eocrinoid from Czechoslovakia (Echinodermata, Middle Cambrian)
+  title: >-
+    Akadocrinus knizeki sp.nov., gogiid eocrinoid from Czechoslovakia
+    (Echinodermata, Middle Cambrian)
   journal: vestnik
   volume: 66
   number: 4
@@ -4374,7 +4402,9 @@ inprep_sprinkle_strimple:
   - fatka
   - kordule
 1992_sumrall:
-  title: Spiraclavus nacoensis, a new species of clavate agelacrinitid edrioasteroid from central Arizona
+  title: >-
+    Spiraclavus nacoensis, a new species of clavate agelacrinitid edrioasteroid
+    from central Arizona
   journal: jofpaleo
   volume: 66
   number: 1

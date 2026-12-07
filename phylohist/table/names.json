@@ -6145,6 +6145,50 @@
   "name": "Bruta",
   "rank": "Order"
  },
+ "brzechowia": {
+  "authority": {
+   "authors": [
+    "Czarnocki"
+   ],
+   "display": "Czarnocki 1941",
+   "year": 1941
+  },
+  "folded": [
+   "brzechowia"
+  ],
+  "kind": "primary",
+  "name": "Brzechowia",
+  "rank": "genus"
+ },
+ "brzechowia-sp_czarnocki_1941": {
+  "authority": {
+   "authors": [
+    "Czarnocki"
+   ],
+   "display": "Czarnocki 1941",
+   "year": 1941
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
+ },
+ "brzechowiensis_czarnocki_1927": {
+  "authority": {
+   "authors": [
+    "Czarnocki"
+   ],
+   "display": "Czarnocki 1927",
+   "year": 1927
+  },
+  "folded": [
+   "brzechowiensis"
+  ],
+  "kind": "primary",
+  "name": "brzechowiensis",
+  "rank": "species"
+ },
  "buccinum": {
   "authority": {
    "authors": [
@@ -12019,6 +12063,22 @@
   "name": "Cystostellaroidea",
   "rank": "Order"
  },
+ "czarnockii_stasińka_1960": {
+  "authority": {
+   "authors": [
+    "Stasińka"
+   ],
+   "display": "Stasińka 1960",
+   "source": "1960_stasińka",
+   "year": 1960
+  },
+  "folded": [
+   "czarnockii"
+  ],
+  "kind": "primary",
+  "name": "czarnockii",
+  "rank": "species"
+ },
  "céphalopodes": {
   "authority": {
    "authors": [
@@ -13104,6 +13164,37 @@
   ],
   "kind": "primary",
   "name": "Dinocystis",
+  "rank": "genus"
+ },
+ "dinomischida": {
+  "authority": {
+   "authors": [
+    "Dzik"
+   ],
+   "display": "Dzik 1991",
+   "source": "1991_dzik",
+   "year": 1991
+  },
+  "folded": [
+   "dinomischida"
+  ],
+  "kind": "primary",
+  "name": "Dinomischida",
+  "rank": "Order"
+ },
+ "dinomischus": {
+  "authority": {
+   "authors": [
+    "Conway Morris"
+   ],
+   "display": "Conway Morris 1977",
+   "year": 1977
+  },
+  "folded": [
+   "dinomischus"
+  ],
+  "kind": "primary",
+  "name": "Dinomischus",
   "rank": "genus"
  },
  "diplobathra": {
@@ -14961,6 +15052,21 @@
   "name": "edgari",
   "rank": "species"
  },
+ "ediacaria": {
+  "authority": {
+   "authors": [
+    "Sprigg"
+   ],
+   "display": "Sprigg 1947",
+   "year": 1947
+  },
+  "folded": [
+   "ediacaria"
+  ],
+  "kind": "primary",
+  "name": "Ediacaria",
+  "rank": "genus"
+ },
  "edrioaster": {
   "authority": {
    "authors": [
@@ -15611,6 +15717,22 @@
   "name": "Eldoniids",
   "of": "eldoniidae",
   "rank": "Family"
+ },
+ "eldonioidea": {
+  "authority": {
+   "authors": [
+    "Dzik"
+   ],
+   "display": "Dzik 1991",
+   "source": "1991_dzik",
+   "year": 1991
+  },
+  "folded": [
+   "eldonioidea"
+  ],
+  "kind": "primary",
+  "name": "Eldonioidea",
+  "rank": "Class"
  },
  "elegans_billings_1857_lecanocrinus": {
   "authority": {
@@ -18097,6 +18219,21 @@
   ],
   "kind": "primary",
   "name": "flexulosa",
+  "rank": "species"
+ },
+ "flindersi_sprigg_1947": {
+  "authority": {
+   "authors": [
+    "Sprigg"
+   ],
+   "display": "Sprigg 1947",
+   "year": 1947
+  },
+  "folded": [
+   "flindersi"
+  ],
+  "kind": "primary",
+  "name": "flindersi",
   "rank": "species"
  },
  "florealis_billings_1854": {
@@ -22694,6 +22831,21 @@
   "name": "Hydrozoa",
   "rank": "Class"
  },
+ "hydrozoa-unknown-family_stasińka_1960": {
+  "authority": {
+   "authors": [
+    "Stasińka"
+   ],
+   "display": "Stasińka 1960",
+   "source": "1960_stasińka",
+   "year": 1960
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "Family"
+ },
  "hymenoptera": {
   "authority": {
    "authors": [
@@ -25879,6 +26031,21 @@
   "name": "Limax",
   "rank": "genus"
  },
+ "limnomedusae": {
+  "authority": {
+   "authors": [
+    "Kramp"
+   ],
+   "display": "Kramp 1879",
+   "year": 1879
+  },
+  "folded": [
+   "limnomedusae"
+  ],
+  "kind": "primary",
+  "name": "Limnomedusae",
+  "rank": "Order"
+ },
  "lindstroemi_regnéll_1945": {
   "authority": {
    "authors": [
@@ -27813,6 +27980,21 @@
   "name": "Medusida",
   "of": "médusaires",
   "rank": "Family"
+ },
+ "medusites": {
+  "authority": {
+   "authors": [
+    "Germar"
+   ],
+   "display": "Germar 1827",
+   "year": 1827
+  },
+  "folded": [
+   "medusites"
+  ],
+  "kind": "primary",
+  "name": "Medusites",
+  "rank": "genus"
  },
  "megapinacotus_ehlers_kesling_1958": {
   "authority": {
@@ -38625,6 +38807,22 @@
   "name": "rostrata",
   "rank": "species"
  },
+ "rotadiscidae": {
+  "authority": {
+   "authors": [
+    "Dzik"
+   ],
+   "display": "Dzik 1991",
+   "source": "1991_dzik",
+   "year": 1991
+  },
+  "folded": [
+   "rotadiscidae"
+  ],
+  "kind": "primary",
+  "name": "Rotadiscidae",
+  "rank": "Family"
+ },
  "rotadiscus": {
   "authority": {
    "authors": [
@@ -44403,6 +44601,36 @@
   "placeholder": "open",
   "rank": "species"
  },
+ "trachylinda": {
+  "authority": {
+   "authors": [
+    "Haeckel"
+   ],
+   "display": "Haeckel 1879",
+   "year": 1879
+  },
+  "folded": [
+   "trachylinda"
+  ],
+  "kind": "primary",
+  "name": "Trachylinda",
+  "rank": "Order"
+ },
+ "trachymedusae": {
+  "authority": {
+   "authors": [
+    "Haeckel"
+   ],
+   "display": "Haeckel 1879",
+   "year": 1879
+  },
+  "folded": [
+   "trachymedusae"
+  ],
+  "kind": "primary",
+  "name": "Trachymedusae",
+  "rank": "Order"
+ },
  "transambus_jell_2014": {
   "authority": {
    "authors": [
@@ -45880,6 +46108,38 @@
   "kind": "primary",
   "name": "Velieuxicystis",
   "rank": "genus"
+ },
+ "velumbrella": {
+  "authority": {
+   "authors": [
+    "Stasińka"
+   ],
+   "display": "Stasińka 1960",
+   "source": "1960_stasińka",
+   "year": 1960
+  },
+  "folded": [
+   "velumbrella"
+  ],
+  "kind": "primary",
+  "name": "Velumbrella",
+  "rank": "genus"
+ },
+ "velumbrellida": {
+  "authority": {
+   "authors": [
+    "Dzik"
+   ],
+   "display": "Dzik 1991",
+   "source": "1991_dzik",
+   "year": 1991
+  },
+  "folded": [
+   "velumbrellida"
+  ],
+  "kind": "primary",
+  "name": "Velumbrellida",
+  "rank": "Order"
  },
  "veneris_lesueur_1813": {
   "authority": {
