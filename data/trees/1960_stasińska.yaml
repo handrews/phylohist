@@ -31,7 +31,7 @@ taxonomies:
         All of Trachylinda and its subtaxa Trachymedusae and Limnomedusae
         apper to have the rank of Order.
       children:
-      - openTaxon: hydrozoa-unknown-family_stasińka_1960
+      - openTaxon: hydrozoa-unknown-family_stasińska_1960
         new: true
         pages: 343
         altPlacements:
@@ -47,7 +47,7 @@ taxonomies:
           new: true
           pages: 338
           children:
-          - taxon: czarnockii_stasińka_1960
+          - taxon: czarnockii_stasińska_1960
             citedAs: Velumbrella czarnockii n. sp.
             new: true
             pages: 339

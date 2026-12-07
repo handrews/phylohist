@@ -4112,11 +4112,11 @@ cymbionitidae:
   rank: Family
   authority:
     source: 1941_whitehouse
-czarnockii_stasińka_1960:
+czarnockii_stasińska_1960:
   name: czarnockii
   rank: species
   authority:
-    source: 1960_stasińka
+    source: 1960_stasińska
     pages: 339
     illustrations:
     - page: 340
@@ -7703,11 +7703,11 @@ hydrozoa:
     auth: [owen.r]
     year: 1843
   notes: Rank from modern usage, needs verification.
-hydrozoa-unknown-family_stasińka_1960:
+hydrozoa-unknown-family_stasińska_1960:
   name: null
   rank: Family
   authority:
-    source: 1960_stasińka
+    source: 1960_stasińska
     pages: 343
 hymenoptera:
   name: Hymenoptera
@@ -15236,7 +15236,7 @@ velumbrella:
   name: Velumbrella
   rank: genus
   authority:
-    source: 1960_stasińka
+    source: 1960_stasińska
     pages: 338
   citedAs: Velumbrella n. gen.
 veneris_lesueur_1813:
