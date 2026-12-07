@@ -1,0 +1,380 @@
+prefixes:
+  ELRC: nigpas-elrc
+  GM: gm
+  GTB: gm
+  BM: gm
+horizons:
+  chengjiang:
+    unit:
+    - Maotianshan Shale Member
+    - Yu'anshan Formation
+    biota: Chengjiang
+    series: Lower Cambrian
+  kaili:
+    unit:
+    - middle part of the Kaili Formation
+    series: Middle Cambrian
+    localStage: Early-Middle Cambrian
+localities:
+  mao-xiao:
+    location:
+    - Maotianshan and Xiaolantian
+    - Chengjiang County
+    - eastern Yunnan Province
+    - China
+  gedong:
+    location:
+    - Gedong
+    - Taijiang County
+    - Guizhou
+    - China
+taxonomies:
+- taxon: eldoniidae
+  citedAs: Family ELDONIIDAE Walcott, 1911
+  rank: Family
+  pages: 183
+  children:
+  - taxon: eldonia
+    pages: 178
+    children:
+    - taxon: ludwigi_walcott_1911
+      pages: 178
+  - taxon: stellostomites
+    citedAs: Genus Stellostomites Sun & Hou, 1987
+    pages: 183
+    emended: true
+    synonyms:
+    - taxon: yunnanomedusa
+      citedAs: Yunnanomedusa Sun & Hou, 1987
+    type:
+      taxon: eumorphus_sun.w.g_hou.x.g_1987
+      citedAs: >-
+        Type species: Stellostomites eumorphus Sun & Hou, 1987.
+    children:
+    - taxon: eumorphus_sun.w.g_hou.x.g_1987
+      citedAs: Stellostomites eumorphus Sun & Hou, 1987
+      emended: true
+      pages: 183
+      synonyms:
+      - citedAs: >-
+          1987 Stellostomites eumorphus sp. nov. - Sun and Hou,
+          pl. 4. Figs. 1–6; pl. 5, Figs. 1a–f, 2a,b.
+        authority:
+          source: 1987_sun.w.g_hou.x.g
+          illustrations:
+          - plate: 4
+            figures:
+            - [1, 6]
+          - plate: 5
+            figures:
+            - [1a, 1f]
+            - [2a, 2b]
+      - taxon: eleganta_sun.w.g_hou.x.g_1987
+        parents:
+        - taxon: yunnanomedusa
+        citedAs: >-
+          1987 Yunnanomedusa eleganta sp. nov. - Sun and Hou,
+          pl. 6, Figs. 1–2; pl. 6, Figs. 1–2.
+        notes: >-
+          The "pl. 6, Figs. 1-2" actually does appear twice in the citation.
+          The second was probably intended to be "text-fig. 7" based on other sources.
+        authority:
+          source: 1987_sun.w.g_hou.x.g
+          illustrations:
+          - plate: 6
+            figures:
+            - [1, 2]
+      - citedAs: >-
+          1991 Stellostomites eumorphus Sun & Hou - Chen and
+          Erdtmann, pl. 2, Fig. 2.
+        authority:
+          auth: [chen.j.y, erdtmann]
+          year: 1991
+          illustrations:
+          - plate: 2
+            figures: 2
+      - taxon: eumorpha_sun.w.g_hou.x.g_1987
+        parents:
+        - taxon: eldonia
+        citedAs: >-
+          1995 Eldonia eumorpha (Sun & Hou, 1987) - Chen et al., Figs. 2–16.
+        authority:
+          source: 1995_chen.j.y_zhu.m.y_zhou.g.q
+          illustrations:
+          - figures:
+            - [2, 16]
+      - taxon: eumorpha_sun.w.g_hou.x.g_1987
+        parents:
+        - taxon: eldonia
+        citedAs: >-
+          1996 Eldonia eumorpha (Sun & Hou, 1987) - Chen et al., Figs. 148–154.
+        authority:
+          auth: [chen.j.y, zhou.g.q, zhu.m.y, yeh.k.y]
+          year: 1996
+          illustrations:
+          - figures:
+            - [148, 154]
+      - taxon: eumorpha_sun.w.g_hou.x.g_1987
+        parents:
+        - taxon: eldonia
+        citedAs: >-
+          1997 Eldonia eumorpha (Sun & Hou, 1987) - Chen and Zhou, Figs 37–38.
+        authority:
+          auth: [chen.j.y, zhou.g.q]
+          year: 1997
+          illustrations:
+          - figures:
+            - [37, 38]
+      - taxon: eumorpha_sun.w.g_hou.x.g_1987
+        parents:
+        - taxon: eldonia
+        citedAs: >-
+          1999 Eldonia eumorpha (Sun & Hou, 1987) - Luo et al., Figs. 4–6.
+        authority:
+          auth: [Luo, et al.]
+          year: 1999
+          illustrations:
+          - figures:
+            - [4, 6]
+      - taxon: eumorpha_sun.w.g_hou.x.g_1987
+        parents:
+        - taxon: eldonia
+        citedAs: >-
+          1999 Eldonia eumorpha (Sun & Hou, 1987) - Hou et al., Figs. 206–207.
+        authority:
+          auth: [Huo, et al.]
+          year: 1999
+          illustrations:
+          - figures:
+            - [206, 207]
+      material:
+      - prefix: ELRC
+        numbers:
+        - "01003"
+        - "01005"
+        - "01010"
+        - "01012"
+        - "01019"
+        - "01050"
+        - "01062"
+        - ["Z0001", "Z0006"]
+        horizon: chengjiang
+        locality: mao-xiao
+      illustrations:
+      - page: 167
+        figures: 1
+        depicts: reconstruction
+      - page: 168
+        figures: 2a
+        of: "01050"
+        depicts: specimen
+      - page: 168
+        figures: 2b
+        of: "Z0001"
+        depicts: specimen
+      - page: 168
+        figures: 2c
+        of: "Z0002"
+        depicts: specimen
+      - page: 168
+        figures: 2d
+        of: "Z0003"
+        depicts: specimen
+      - page: 169
+        figures: 3a
+        of: "Z0004"
+        depicts: specimen
+      - page: 169
+        figures: 3b
+        of: "01019"
+        depicts: specimen
+      - page: 169
+        figures: 3c
+        of: "Z0005"
+        depicts: specimen
+      - page: 169
+        figures: 3d
+        of: "01005"
+        depicts: specimen
+      - page: 170
+        figures: 4a
+        of: "01012"
+        depicts: specimen
+      - page: 170
+        figures: 4b
+        of: "01010"
+        depicts: specimen
+      - page: 170
+        figures: 4c
+        of: "01003"
+        depicts: specimen
+      - page: 170
+        figures: 4d
+        of: "Z0006"
+        depicts: specimen
+      - page: 170
+        figures: 4e
+        of: "01062"
+        depicts: specimen
+  - taxon: rotadiscus
+    pages: 178
+    children:
+    - taxon: grandis_sun.w.g_hou.x.g_1987
+      pages: 178
+  - taxon: pararotadiscus
+    citedAs: Genus Pararotadiscus nov. gen.
+    new: true
+    emended: true
+    pages: 183
+    notes: I don't know how you emend a new genus, but that's what it says.
+    type:
+      taxon: guizhouensis_zhao.y.l_zhu.m.y_1994
+      citedAs: 'Type species: Pararotadiscus guizhouensis (Zhao & Zhu, 1984).'
+      editorial: 
+        corrections:
+          citedAs: 'Type species: Pararotadiscus guizhouensis (Zhao & Zhu, 1994).'
+        basis: All other sources say 1994, not 1984, including the synonymy list.
+    children:
+    - taxon: guizhouensis_zhao.y.l_zhu.m.y_1994
+      citedAs: Pararotadiscus guizhouensis (Zhao & Zhu, 1984)
+      emended: true
+      pages: 184
+      editorial: 
+        corrections:
+          citedAs: 'Type species: Pararotadiscus guizhouensis (Zhao & Zhu, 1994).'
+        basis: All other sources say 1994, not 1984, including the synonymy list.
+      synonyms:
+      - parents:
+        - taxon: rotadiscus
+        citedAs: >-
+          1994 Rotadiscus guizhouensis sp. nov. - Zhao and Zhu,
+          pl. 1, Figs. 1, 2; pl. 2, Figs. 1–6.
+        authority:
+          source: 1994_zhao.y.l_zhu.m.y
+          illustrations:
+          - plate: 1
+            figures:
+            - [1, 2]
+          - plate: 2
+            figures:
+            - [1, 6]
+      - parents:
+        - taxon: rotadiscus
+        citedAs: >-
+          1997 Rotadiscus guizhouensis Zhao & Zhu - Dzik et al., text-Figs. 2, 3.
+        authority:
+          source: 1997_dzik_zhao.y.l_zhu.m.y
+          illustrations:
+          - textFigures:
+            - [2, 3]
+      - parents:
+        - taxon: rotadiscus
+        citedAs: >-
+          1999 Rotadiscus guizhouensis Zhao & Zhu - Zhu et al.,
+          pl. 3, Figs. 1–3, 5.
+        authority:
+          source: 1999_zhu.m.y_erdtmann_zhao.y.l
+          illustrations:
+          - plate: 3
+            figures:
+            - [1, 3]
+            - 5
+      material:
+      - prefix: GTB
+        numbers:
+        - 19-0
+        - 21-195
+        - 22-3-49
+        - 22-173
+        - 22-289
+        - 24-2-104
+        - 24-2-163
+        - 24-2-176
+        - 24-2-194
+        - 24-2-420
+        horizon: kaili
+        locality: gedong
+      - prefix: GM
+        numbers:
+        - 9-4-415
+        - 9-4-418
+        horizon: kaili
+        locality: gedong
+      - prefix: BM
+        numbers:
+        - 9610-21-155
+        - 9610-21-180
+        horizon: kaili
+        locality: gedong
+      - prefix: ELRC
+        numbers:
+        - [Z0007, Z0008]
+        horizon: kaili
+        locality: gedong
+      illustrations:
+      - page: 173
+        figures: 5a
+        of: 9-4-415
+        depicts: specimen
+      - page: 173
+        figures: 5b
+        of: 9-4-418
+        depicts: specimen
+      - page: 173
+        figures: 5c
+        of: 24-2-420
+        depicts: specimen
+      - page: 173
+        figures: 5d
+        of: 22-289
+        depicts: specimen
+      - page: 173
+        figures: 5e
+        of: 9610-21-155
+        depicts: specimen
+      - page: 173
+        figures: 5f
+        of: 22-3-49
+        depicts: specimen
+      - page: 174
+        figures: 6a
+        of: 22-173
+        depicts: specimen
+      - page: 174
+        figures:
+        - [6b, 6c]
+        of: Z0007
+        depicts: specimen
+      - page: 174
+        figures: 6d
+        of: 24-2-163
+        depicts: specimen
+      - page: 174
+        figures: 6e
+        of: 9610-21-180
+        depicts: specimen
+      - page: 174
+        figures: 6f
+        of: 21-195
+        depicts: specimen
+      - page: 174
+        figures: 6g
+        of: Z0008
+        depicts: specimen
+      - page: 174
+        figures: 6h
+        of: 24-2-176
+        depicts: specimen
+      - page: 175
+        figures: 7a
+        of: 24-2-104
+        depicts: specimen
+      - page: 175
+        figures: 7b
+        of: 19-0
+        depicts: specimen
+      - page: 175
+        figures:
+        - [7c, 7d]
+        of: 24-2-194
+        depicts: specimen

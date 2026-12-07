@@ -58,7 +58,7 @@ gm:
   name: Museum of Paleontology, Guizhou University
   type: institution
   place: Guiyang
-  prefixes: [GM]
+  prefixes: [GM, GTB, BM]
 gsc:
   name: Geological Survey of Canada
   type: institution
@@ -137,7 +137,13 @@ nigpas:
     Nanjing Institute of Geology and Palaeontology, Chinese Academy of Sciences
   type: institution
   place: Nanjing
-  prefixes: [NIGPAS]
+  prefixes: [NIGP, NIGPAS]
+nigpas-elrc:
+  name: >-
+    Early Life Research Center, Nanging Institute of Geology and Paleontology
+  type: institution
+  place: Nanjing
+  prefixes: [ELRC]
 nm-prague:
   name: National Museum
   type: institution

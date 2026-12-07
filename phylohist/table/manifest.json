@@ -356,6 +356,7 @@
   "yang.x.f": "Yang",
   "yang.x.l": "Yang",
   "yang.z.c": "Yang",
+  "yeh.k.y": "Yeh",
   "yin.j.y": "Yin",
   "young.t.p": "Young",
   "yuan.j.l": "Yuan",
@@ -372,6 +373,7 @@
   "zhao.jun": "Zhao",
   "zhao.y.l": "Zhao",
   "zheng.y.j": "Zheng",
+  "zhou.g.q": "Zhou",
   "zhou.j.r": "Zhou",
   "zhu.m.y": "Zhu",
   "zhu.x.j": "Zhu",
@@ -13993,6 +13995,42 @@
    "material": {},
    "tree": true
   },
+  "1987_sun.w.g_hou.x.g": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Sun",
+     "Hou"
+    ],
+    "in": "Acta Palaeontologica Sinica",
+    "pages": [
+     257,
+     271
+    ],
+    "title": "Early Cambrian medusae from Chengjiang, Yunnan, China",
+    "volume": 26,
+    "year": 1987
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
   "1987_ubaghs": {
    "acts": {
     "new": 4
@@ -14854,6 +14892,73 @@
    "material": {},
    "tree": false
   },
+  "1995_chen.j.y_zhu.m.y_zhou.g.q": {
+   "acts": {
+    "emended": 2,
+    "type": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Chen",
+     "Zhu",
+     "Zhou"
+    ],
+    "in": "Acta Palaeontologica Polonica",
+    "number": 3,
+    "pages": [
+     213,
+     244
+    ],
+    "title": "The Early Cambrian medusiform metazoan Eldonia from the Chengjiang Lagerstätte",
+    "volume": 40,
+    "year": 1995
+   },
+   "claims": {
+    "absence": 4,
+    "acceptance": 10,
+    "act": 3,
+    "editorial": 3,
+    "material": 34,
+    "placement": 8,
+    "usage": 21
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": "all",
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 27,
+    "material": 4,
+    "occurrences": 3,
+    "skeleton": 28,
+    "synonymy": 10,
+    "types": 1
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": "all",
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 27,
+    "occurrence": 3,
+    "specimen": 4
+   },
+   "tree": true
+  },
   "1995_dzik_orłowski": {
    "acts": {
     "new": 2,
@@ -15021,6 +15126,43 @@
    "inconsistencies": [],
    "material": {},
    "tree": true
+  },
+  "1997_dzik_zhao.y.l_zhu.m.y": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Dzik",
+     "Zhao",
+     "Zhu"
+    ],
+    "in": "Palaeontology",
+    "pages": [
+     385,
+     396
+    ],
+    "title": "Mode of life of the Middle Cambrian Eldonioid lophophorate Rotadiscus",
+    "volume": 40,
+    "year": 1997
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
   },
   "1997_paul.c.r.c": {
    "acts": {
@@ -15993,7 +16135,11 @@
    "tree": true
   },
   "2002_zhu.m.y_zhao.y.l_chen.j.y": {
-   "acts": {},
+   "acts": {
+    "emended": 4,
+    "new": 1,
+    "type": 2
+   },
    "audit": {
     "state": "unaudited"
    },
@@ -16012,7 +16158,14 @@
     "volume": 35,
     "year": 2002
    },
-   "claims": {},
+   "claims": {
+    "acceptance": 12,
+    "act": 7,
+    "editorial": 2,
+    "material": 37,
+    "placement": 8,
+    "usage": 32
+   },
    "coverage": {
     "illustrations": null,
     "material": null,
@@ -16023,11 +16176,30 @@
     "synonymy": null,
     "types": null
    },
-   "derived": {},
-   "derivedCoverage": {},
+   "derived": {
+    "illustrations": 30,
+    "material": 5,
+    "newTaxa": 1,
+    "occurrences": 2,
+    "skeleton": 40,
+    "synonymy": 12,
+    "types": 2
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
    "inconsistencies": [],
-   "material": {},
-   "tree": false
+   "material": {
+    "illustration": 30,
+    "occurrence": 2,
+    "specimen": 5
+   },
+   "tree": true
   },
   "2003_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m": {
    "acts": {
@@ -24821,18 +24993,22 @@
    "1912_clark.h.l",
    "1913_clark.a.h",
    "1991_dzik",
+   "1995_chen.j.y_zhu.m.y_zhou.g.q",
+   "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d"
   ],
   "eldoniidae": [
    "1911b_walcott",
    "1913_clark.a.h",
-   "1991_dzik"
+   "1991_dzik",
+   "2002_zhu.m.y_zhao.y.l_chen.j.y"
   ],
   "eldoniids": [
    "2010_caron_conway morris_shu.d"
   ],
   "eldonioidea": [
-   "1991_dzik"
+   "1991_dzik",
+   "1995_chen.j.y_zhu.m.y_zhou.g.q"
   ],
   "elegans_billings_1857_lecanocrinus": [
    "1857_billings"
@@ -24850,6 +25026,10 @@
   "elegans_müller.o.f_1776": [
    "1776_müller.o.f",
    "1816b_lamarck"
+  ],
+  "eleganta_sun.w.g_hou.x.g_1987": [
+   "1995_chen.j.y_zhu.m.y_zhou.g.q",
+   "2002_zhu.m.y_zhao.y.l_chen.j.y"
   ],
   "elephas": [
    "1758_linnaeus"
@@ -25189,6 +25369,10 @@
    "1988_guensburg",
    "1994_guensburg_sprinkle"
   ],
+  "eumorpha_sun.w.g_hou.x.g_1987": [
+   "1995_chen.j.y_zhu.m.y_zhou.g.q",
+   "2002_zhu.m.y_zhao.y.l_chen.j.y"
+  ],
   "eumorphocystidae": [
    "1982c_parsley",
    "1997_paul.c.r.c"
@@ -25202,6 +25386,8 @@
    "1982c_parsley"
   ],
   "eumorphus_sun.w.g_hou.x.g_1987": [
+   "1995_chen.j.y_zhu.m.y_zhou.g.q",
+   "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d"
   ],
   "europaeus_linnaeus_1758": [
@@ -25892,6 +26078,7 @@
    "2017_allaire_lefebvre_nardin_martin.e.l.o_vaucher_escarguel"
   ],
   "grandis_sun.w.g_hou.x.g_1987": [
+   "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d"
   ],
   "granifera_lamarck_1816": [
@@ -25967,6 +26154,7 @@
   ],
   "guizhouensis_zhao.y.l_zhu.m.y_1994": [
    "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y",
+   "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d"
   ],
   "guizhoueocrinus": [
@@ -26430,6 +26618,9 @@
   ],
   "hudsoni_sprinkle_1973": [
    "1973_sprinkle"
+  ],
+  "hullingia": [
+   "1995_chen.j.y_zhu.m.y_zhou.g.q"
   ],
   "humanus_linnaeus_1758": [
    "1758_linnaeus"
@@ -27454,6 +27645,7 @@
    "2003_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m"
   ],
   "lophophorates": [
+   "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
   ],
   "lophotocystis": [
@@ -27495,6 +27687,8 @@
   ],
   "ludwigi_walcott_1911": [
    "1911b_walcott",
+   "1995_chen.j.y_zhu.m.y_zhou.g.q",
+   "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d"
   ],
   "lui_zhao.y.l_huang.y.z_gong.x.y_1994": [
@@ -28782,6 +28976,7 @@
    "2000_sumrall_garbisch_pope.j.p"
   ],
   "pararotadiscus": [
+   "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d"
   ],
   "pararotadiscus_zhu.m.y_erdtmann_zhao.y.l_1999": [
@@ -28818,6 +29013,7 @@
   "paropsonema": [
    "1900_clarke.j.m",
    "1916_ruedemann",
+   "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2010_caron_conway morris_shu.d"
   ],
   "parsleya": [
@@ -30216,6 +30412,8 @@
   ],
   "rotadiscus": [
    "1991_dzik",
+   "1995_chen.j.y_zhu.m.y_zhou.g.q",
+   "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d"
   ],
   "rotalaria_lamarck_1816": [
@@ -30972,6 +31170,8 @@
   ],
   "stellostomites": [
    "1991_dzik",
+   "1995_chen.j.y_zhu.m.y_zhou.g.q",
+   "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d"
   ],
   "stellérides": [
@@ -31887,7 +32087,8 @@
   ],
   "velumbrella": [
    "1960_stasińska",
-   "1991_dzik"
+   "1991_dzik",
+   "1995_chen.j.y_zhu.m.y_zhou.g.q"
   ],
   "velumbrellida": [
    "1991_dzik"
@@ -32250,7 +32451,9 @@
    "2008_guo.j.f_li.y_han.j_zhang.x.l_zhang.z.f_ou.q_liu.j.n_shu.d_maruyama.s_komiya.t"
   ],
   "yunnanomedusa": [
-   "1991_dzik"
+   "1991_dzik",
+   "1995_chen.j.y_zhu.m.y_zhou.g.q",
+   "2002_zhu.m.y_zhao.y.l_chen.j.y"
   ],
   "zagoraensis_chauvel_1971": [
    "2017_allaire_lefebvre_nardin_martin.e.l.o_vaucher_escarguel"

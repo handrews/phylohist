@@ -22569,6 +22569,23 @@
   "name": "hudsoni",
   "rank": "species"
  },
+ "hullingia": {
+  "authority": {
+   "authors": [
+    "Narbonne",
+    "Myrow",
+    "Anderson"
+   ],
+   "display": "Narbonne, Myrow, Anderson 1991",
+   "year": 1991
+  },
+  "folded": [
+   "hullingia"
+  ],
+  "kind": "primary",
+  "name": "Hullingia",
+  "rank": "genus"
+ },
  "humanus_linnaeus_1758": {
   "authority": {
    "authors": [

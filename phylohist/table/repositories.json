@@ -96,7 +96,9 @@
   "name": "Museum of Paleontology, Guizhou University",
   "place": "Guiyang",
   "prefixes": [
-   "GM"
+   "GM",
+   "GTB",
+   "BM"
   ],
   "type": "institution"
  },
@@ -218,7 +220,16 @@
   "name": "Nanjing Institute of Geology and Palaeontology, Chinese Academy of Sciences",
   "place": "Nanjing",
   "prefixes": [
+   "NIGP",
    "NIGPAS"
+  ],
+  "type": "institution"
+ },
+ "nigpas-elrc": {
+  "name": "Early Life Research Center, Nanging Institute of Geology and Paleontology",
+  "place": "Nanjing",
+  "prefixes": [
+   "ELRC"
   ],
   "type": "institution"
  },

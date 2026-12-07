@@ -1,0 +1,302 @@
+prefixes:
+  NIGP: nigpas
+  ELRC: nigpas-elrc
+horizons:
+  chengjiang:
+    unit:
+    - lower part of the Eoredlichia Zone
+    - Yu'anshan Member
+    - upper unit
+    - Qiongzhusi (Chiungchussu) Formation
+    series: Lower Cambrian
+    localStage: Atdabanian
+    biozone: Eoredlichia
+localities:
+  mq1:
+    location:
+    - quarry on the western slope of Mt. Maotian
+  m2:
+    location:
+    - M2
+    - probably one of Xiaolantian, Ma'an hill and Daputou
+    notes: No indication of how many localities this represents or which is M2 or MN5
+  mn5:
+    location:
+    - MN5
+    - probably one of Xiaolantian, Ma'an hill and Daputou
+    notes: No indication of how many localities this represents or which is M2 or MN5
+taxonomies:
+- taxon: lophophorates
+  rank: null
+  authority: null
+  pages: 240
+  editorial:
+    inferred: true
+    basis: Emended diagnosis of Eldonioidea starts with "Medusiform lophophorates..."
+  children:
+  - taxon: eldonioidea
+    citedAs: Class Eldonioidea Dzik 1989 (emended herein)
+    rank: Class
+    emended: true
+    authority:
+      auth: [dzik]
+      year: 1989
+    editorial:
+      corrections:
+        authority:
+          year: null
+          auth: null
+          source: 1991_dzik
+      basis: >
+        While the paper was presented at a conference in 1989,
+        it was not published until 1991.
+    pages: 240
+    children:
+    - taxon: rotadiscus
+      citedAs: >-
+        Rotadiscus (Sun & Hou 1987; Zhao & Zhu 1994; Masiak & Żylińska 1994;
+        Chen et al. in preparation)
+      synonyms:
+      - authority:
+          source: 1994_zhao.y.l_zhu.m.y
+      - authority:
+          auth: [Masiak, Żylińska]
+          year: 1994
+      - authority:
+          auth: [Chen, et al.]
+          notes: In preparation
+      children: null
+    - taxon: hullingia
+      citedAs: Hullingia (Narbonne et al. 1991)
+      children: null
+    - taxon: velumbrella
+      citedAs: Velumbrella (Stasińska 1960; Dzik 1989; Masiak & Żylińska 1994)
+      synonyms:
+      - authority:
+          auth: [dzik]
+          year: 1989
+        editorial:
+          corrections:
+            authority:
+              year: null
+              auth: null
+              source: 1991_dzik
+          basis: >
+            While the paper was presented at a conference in 1989,
+            it was not published until 1991.
+      - authority:
+          auth: [Masiak, Żylińska]
+          year: 1994
+      children: null
+    - taxon: paropsonema
+      citedAs: Paropsonema (Ruedmann 1916)
+      authority:
+        auth: [ruedemann]
+        year: 1916
+      children: null
+    - taxon: eldonia
+      citedAs: Genus Eldonia Walcott 1911
+      emended: true
+      pages: 241
+      synonyms:
+      - taxon: stellostomites
+        citedAs: Stellostomites Sun & Hou 1987
+      - taxon: yunnanomedusa
+        citedAs: Yunnanomedusa Sun & Hou 1987
+      type:
+        taxon: ludwigi_walcott_1911
+        citedAs: 'Type species: Eldonia ludwigi Walcott 1911'
+      children:
+      - taxon: eumorpha_sun.w.g_hou.x.g_1987
+        citedAs: Eldonia eumorpha (Sun & Hou 1987)
+        pages: 241
+        synonyms:
+        - taxon: eumorphus_sun.w.g_hou.x.g_1987
+          parents:
+          - taxon: stellostomites
+          citedAs: >-
+            Stellostomites eumorphus sp. n.; Sun & Hou 1987: pp. 264-266,
+            pl. 4: 1-6; pl. 5: la-f, 2a,b.
+          authority:
+            source: 1987_sun.w.g_hou.x.g
+            pages:
+            - [264, 266]
+            illustrations:
+            - plate: 4
+              figures:
+              - [1, 6]
+            - plate: 5
+              figures:
+              - [1a, 1f]
+              - [2a, 2b]
+        - taxon: eleganta_sun.w.g_hou.x.g_1987
+          parents:
+          - taxon: yunnanomedusa
+          citedAs: >-
+            Yunnanomedusa eleganta sp. n.; Sun & Hou 1987: pp. 266-267, pl. 6: 1-2; text-fig. 7.
+          authority:
+            source: 1987_sun.w.g_hou.x.g
+            pages:
+            - [266, 267]
+            illustrations:
+            - plate: 6
+              figures:
+              - [1, 2]
+            - textFigures: 7
+        - citedAs: >-
+            Stellostomites eumorphus Sun & Hou, 1987; Chen & Erdtmann 1991: pl. 2: 2.
+          authority:
+            auth: [chen.j.y, erdtmann]
+            year: 1991
+            illustrations:
+            - plate: 2
+              figures: 2
+        material:
+        - role: holotype
+          prefix: NIGP
+          numbers: [100307]
+          horizon: chengjiang
+          locality: m2
+          editorial:
+            inferred: [locality]
+            basis: The only NIGP specimens assigned a locality were assigned M2.
+        - prefix: NIGP
+          numbers:
+          - [100308, 100323]
+          - 103503
+          notes: There is a 10032 and not a 100322, but it seems likely that is a typo.
+          horizon: chengjiang
+          locality: m2
+          editorial:
+            inferred: [locality]
+            basis: The only NIGP specimens assigned a locality were assigned M2.
+        - prefix: ELRC
+          numbers: 
+            - "01001"
+            - ["01010", "01011"]
+            - "01049"
+            - "01059"
+            - "01067"
+            - "01336"
+            - "02034"
+            - ["02233", "02235"]
+          horizon: chengjiang
+          locality: mq1
+        - prefix: ELRC
+          numbers: ["01145"]
+          horizon: chengjiang
+          locality: mn5
+        illustrations:
+        - page: 215
+          figures: 1
+          depicts: reconstruction
+        - page: 217
+          figures: 2a
+          of: 100323
+          depicts: drawing
+        - page: 217
+          figures: 2b
+          of: 100323
+          depicts: specimen
+        - page: 218
+          figures: 3
+          of: 100323
+          depicts: specimen
+        - page: 219
+          figures: 4a
+          of: "02034"
+          depicts: drawing
+        - page: 219
+          figures: 4b
+          of: "02034" #MQ1
+          depicts: specimen
+        - page: 221
+          figures: 5a
+          of: "01010"
+          depicts: drawing
+        - page: 221
+          figures: 5b
+          of: "01010" # MQ1
+          depicts: specimen
+        - page: 222
+          figures: 6
+          of: "01336" # MQ1
+          depicts: specimen
+        - page: 223
+          figures: 7a
+          of: "01011"
+          depicts: drawing
+        - page: 223
+          figures: 7b
+          of: "01011" # MQ1
+          depicts: drawing
+        - page: 225
+          figures: 8a
+          of: "01049"
+          depicts: drawing
+        - page: 225
+          figures: 8b
+          of: "01049" #MQ1
+          depicts: specimen
+        - page: 227
+          figures: 9a
+          of: "01067"
+          depicts: drawing
+        - page: 227
+          figures: 9b
+          of: "01067" #MQ1
+          depicts: specimen
+        - page: 228
+          figures: 10
+          of: "01067"
+          depicts: specimen
+        - page: 229
+          figures: 11a
+          of: "01001"
+          depicts: drawing
+        - page: 229
+          figures: 11b
+          of: "01001" #MQ1
+          depicts: specimen
+        - page: 231
+          figures: 12a
+          of:
+          - "02233"
+          - "02234"
+          - "02235"
+          depicts: drawing
+        - page: 231
+          figures: 12b
+          of:         #MQ1
+          - "02233"
+          - "02234"
+          - "02235"
+          depicts: specimen
+        - page: 233
+          figures: 13a
+          of: "01145"
+          depicts: drawing
+        - page: 233
+          figures: 13b
+          of: "01145" # MN5
+          depicts: specimen
+        - page: 235
+          figures: 14a
+          of: "01059"
+          depicts: drawing
+        - page: 235
+          figures: 14b
+          of: "01059" #MQ1
+          depicts: specimen
+        - page: 236
+          figures: 15
+          of: "01059"
+          depicts: specimen
+        - page: 237
+          figures: 16a
+          of: 100309
+          depicts: drawing
+        - page: 237
+          figures: 16b
+          of: 100309  #M2
+          depicts: specimen

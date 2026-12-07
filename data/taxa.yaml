@@ -7589,6 +7589,12 @@ hudsoni_sprinkle_1973:
   name: hudsoni
   authority:
     source: 1973_sprinkle
+hullingia:
+  name: Hullingia
+  rank: genus
+  authority:
+    auth: [Narbonne, Myrow, Anderson]
+    year: 1991
 humanus_linnaeus_1758:
   name: humanus
   rank: species
