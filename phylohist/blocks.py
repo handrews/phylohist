@@ -58,7 +58,12 @@ def monophyly_words(value):
   return 'non-monophyletic' if value == 'nonMonophyletic' else value
 
 
-GROUP_WORDS = {'stem': 'stem group', 'crown': 'crown group', 'total': 'total group'}
+GROUP_WORDS = {
+  'stem': 'stem group',
+  'crown': 'crown group',
+  'total': 'total group',
+  'informal': 'informal group',
+}
 TERM_WORDS = {'plesion': 'plesion', 'scion': 'scion', 'clade': 'clade', 'stem': 'stem group'}
 
 
