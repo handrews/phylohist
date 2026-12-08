@@ -108,6 +108,7 @@
   "fu.x.p": "Fu",
   "gaertner": "Gaertner",
   "gahn": "Gahn",
+  "gaines.r.r": "Gaines",
   "garbisch": "Garbisch",
   "gegenbaur": "Gegenbaur",
   "gehling": "Gehling",
@@ -250,6 +251,7 @@
   "pan.y": "Pan",
   "pander": "Pander",
   "pang.j.y": "Pang",
+  "pari.g": "Pari",
   "parkinson": "Parkinson",
   "parsley": "Parsley",
   "paul.c.r.c": "Paul",
@@ -7521,6 +7523,47 @@
     "title": "On the Development of Halisarca lobularis (O. Schmidt)",
     "volume": 24,
     "year": 1884
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
+  "1885_bateson.w": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Bateson"
+    ],
+    "in": "Quarterly Juornal of Microscopal Science",
+    "number": "Supplement",
+    "pages": [
+     81,
+     122
+    ],
+    "plates": [
+     "IV",
+     "IX"
+    ],
+    "series": "new series",
+    "title": "The Later Stages in the Development of Balanoglossus Kowalevskii, with a Suggestion as to the Affinities of the Enteropneusta",
+    "volume": 85,
+    "year": 1885
    },
    "claims": {},
    "coverage": {
@@ -20504,6 +20547,43 @@
    },
    "tree": true
   },
+  "2021_pari.g_briggs.d.e.g_gaines.r.r": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Pari",
+     "Briggs",
+     "Gaines"
+    ],
+    "in": "Geology",
+    "pages": [
+     693,
+     697
+    ],
+    "title": "The Parker Quarry Lagerstätte of Vermont— the first reported Burgess Shale-type fauna rediscovered",
+    "volume": 49,
+    "year": 2021
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
   "2021_parsley": {
    "acts": {
     "new": 1
@@ -20610,6 +20690,70 @@
    },
    "inconsistencies": [],
    "material": {},
+   "tree": true
+  },
+  "2022_pari.g_briggs.d.e.g_gaines.r.r": {
+   "acts": {
+    "type": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Pari",
+     "Briggs",
+     "Gaines"
+    ],
+    "in": "Journal of Paleontology",
+    "number": 4,
+    "pages": [
+     770,
+     790
+    ],
+    "title": "The soft-bodied biota of the Cambrian Series 2 Parker Quarry Lagerstätte of northwestern Vermont, USA",
+    "volume": 96,
+    "year": 2022
+   },
+   "claims": {
+    "acceptance": 1,
+    "act": 1,
+    "material": 4,
+    "placement": 4,
+    "usage": 7
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 2,
+    "material": 1,
+    "occurrences": 1,
+    "skeleton": 11,
+    "synonymy": 1,
+    "types": 1
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 2,
+    "occurrence": 1,
+    "specimen": 1
+   },
    "tree": true
   },
   "2022_zamora_rahman_sumrall_gibson_thompson": {
@@ -22665,7 +22809,8 @@
   ],
   "cambroernida": [
    "2019_kimmig.j_meyer.r.c_lieberman.b.s",
-   "2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c"
+   "2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c",
+   "2022_pari.g_briggs.d.e.g_gaines.r.r"
   ],
   "cambroernids": [
    "2010_caron_conway morris_shu.d",
@@ -23237,7 +23382,8 @@
   "collinsi_caron_conway morris_shu.d_2010": [
    "2010_caron_conway morris_shu.d",
    "2019_kimmig.j_meyer.r.c_lieberman.b.s",
-   "2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c"
+   "2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c",
+   "2022_pari.g_briggs.d.e.g_gaines.r.r"
   ],
   "colodon_ubaghs_robison_1988": [
    "1988_ubaghs_robison",
@@ -24540,6 +24686,7 @@
    "2020_ewin_martin.m_isotalo_zamora",
    "2020_zamora_sprinkle_sumrall",
    "2021_jell_sprinkle",
+   "2022_pari.g_briggs.d.e.g_gaines.r.r",
    "2022_zamora_rahman_sumrall_gibson_thompson",
    "2022_zhao.jun_guo.j_selden_cong.p.y_li.y.j",
    "2022_zhao.jun_rahman_zamora_chen.a_cong.p.y",
@@ -26351,6 +26498,9 @@
    "1774b_müller.o.f",
    "1776_müller.o.f"
   ],
+  "hemichordata": [
+   "2022_pari.g_briggs.d.e.g_gaines.r.r"
+  ],
   "hemicosmites": [
    "1840_eichwald",
    "1840a_buch",
@@ -26438,7 +26588,11 @@
   "herpetogaster": [
    "2010_caron_conway morris_shu.d",
    "2019_kimmig.j_meyer.r.c_lieberman.b.s",
-   "2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c"
+   "2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c",
+   "2022_pari.g_briggs.d.e.g_gaines.r.r"
+  ],
+  "herpetogaster-sp_pari.g_briggs.d.e.g_gaines.r.r_2021": [
+   "2022_pari.g_briggs.d.e.g_gaines.r.r"
   ],
   "hesperocystis": [
    "1982g_sprinkle"

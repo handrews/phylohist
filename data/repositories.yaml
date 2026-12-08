@@ -366,3 +366,7 @@ yklp:
   type: institution
   place: Kunming
   prefixes: [YKLP]
+ypm:
+  name: Yale Peabody Museum of Natural History
+  type: institution
+  prefixes: [YPM]

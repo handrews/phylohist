@@ -545,5 +545,12 @@
    "YKLP"
   ],
   "type": "institution"
+ },
+ "ypm": {
+  "name": "Yale Peabody Museum of Natural History",
+  "prefixes": [
+   "YPM"
+  ],
+  "type": "institution"
  }
 }

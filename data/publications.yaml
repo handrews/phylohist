@@ -180,6 +180,8 @@ geo-survey-canada:
   name: Geological Survey of Canada. Report of Progress for the years 1853–54–55–56
 geo-survey-illinois:
   name: Geological Survey of Illinois
+geology:
+  name: Geology
 gff:
   name: GFF
   notes: >-

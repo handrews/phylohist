@@ -7228,6 +7228,12 @@ helminthica:
   rank: Order
   authority:
     source: 1774a_müller.o.f
+hemichordata:
+  name: Hemichordata
+  rank: null
+  authority:
+    source: 1885_bateson.w
+    pages: 111
 hemicosmites:
   name: Hemicosmites
   authority:
@@ -7331,6 +7337,15 @@ herpetogaster:
     source: 2010_caron_conway morris_shu.d
     pages: 2
   citedAs: Herpetogaster gen. nov.
+herpetogaster-sp_pari.g_briggs.d.e.g_gaines.r.r_2021:
+  name: null
+  rank: species
+  authority:
+    source: 2021_pari.g_briggs.d.e.g_gaines.r.r
+    pages: 693
+    illustrations:
+    - figures: 2h
+  citedAs: '?Herpetogaster sp.'
 hesperocystis:
   name: Hesperocystis
   authority:

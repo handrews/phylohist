@@ -2169,6 +2169,26 @@
   - sollas
   identifiers:
     url: https://archive.org/details/quarterlyjournal241884lond/page/602/mode/2up
+1885_bateson.w:
+  title: >-
+    The Later Stages in the Development of Balanoglossus Kowalevskii,
+    with a Suggestion as to the Affinities of the Enteropneusta
+  journal: quart-jour-mic-sci
+  series: new series
+  volume: 85
+  number: Supplement
+  pages:
+  - 81
+  - 122
+  plates:
+  - IV
+  - IX
+  pubDate:
+    year: 1885
+  authors:
+  - bateson.w
+  identifiers:
+    url: http://www.biodiversitylibrary.org/page/14712178
 1885_wachsmuth_springer:
   book: rev-pcrin
   volume: Part III, Section I
@@ -6498,6 +6518,21 @@ inprep_sprinkle_strimple:
   - sprinkle
   identifiers:
     doi: 10.1080/03115518.2021.1913512
+2021_pari.g_briggs.d.e.g_gaines.r.r:
+  title: >-
+    The Parker Quarry Lagerstätte of Vermont—
+    the first reported Burgess Shale-type fauna rediscovered
+  journal: geology
+  volume: 49
+  pages:
+  - 693
+  - 697
+  pubDate:
+    year: 2021
+  authors:
+  - pari.g
+  - briggs.d.e.g
+  - gaines.r.r
 2021_parsley:
   title: Evolution, Functional Morphology and Paedomorphism in the Gogiid-Ascocystitid Lineage (Eocrinoidea; Cambrian-Ordovician)
   journal: paleo-j
@@ -6530,6 +6565,24 @@ inprep_sprinkle_strimple:
   - deshmukh
   identifiers:
     doi: 10.48027/hnb.44.031
+2022_pari.g_briggs.d.e.g_gaines.r.r:
+  title: >-
+    The soft-bodied biota of the Cambrian Series 2 Parker Quarry Lagerstätte
+    of northwestern Vermont, USA
+  journal: jofpaleo
+  volume: 96
+  number: 4
+  pages:
+  - 770
+  - 790
+  pubDate:
+    year: 2022
+  authors:
+  - pari.g
+  - briggs.d.e.g
+  - gaines.r.r
+  identifiers:
+    doi: 10.1017/jpa.2021.125
 2022_zamora_rahman_sumrall_gibson_thompson:
   title: Cambrian edrioasteroid reveals new mechanism for secondary reduction of the skeleton in echinoderms
   journal: procrsocb
