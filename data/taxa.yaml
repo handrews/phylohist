@@ -2393,9 +2393,10 @@ camerata:
     source: 1885_wachsmuth_springer
 camptostroma:
   name: Camptostroma
+  rank: genus
   authority:
-    auth: [ruedemann]
-    year: 1933
+    source: 1933_ruedemann
+    pages: 5
 camptostromatidae:
   name: Camptostromatidae
   rank: Family
@@ -12707,6 +12708,18 @@ republicensis_sumrall_sprinkle_guensburg_1997:
   name: republicensis
   authority:
     source: 1997_sumrall_sprinkle_guensburg
+resseri_ruedemann_1933:
+  name: resseri
+  rank: species
+  authority:
+    source: 1933_ruedemann
+    pages: 6
+    illustrations:
+    - plate: 3
+      figures:
+      - [1, 3]
+      of: 85951
+      depicts: specimen
 resseri_ulrich_1929:
   name: resseri
   authority:
@@ -12995,9 +13008,33 @@ rocktonensis_kolata_1975:
     source: 1975_kolata
 roddyi_ruedemann_1933:
   name: roddyi
+  rank: species
   authority:
-    auth: [ruedemann]
-    year: 1933
+    source: 1933_ruedemann
+    pages: 5
+    illustrations:
+    - page: 5
+      textFigures:
+      - [1, 2]
+      depicts: drawing
+    - plate: 1
+      figures:
+      - [1, 3]
+      of: 85181
+      depicts: specimen
+      notes: holotype
+    - plate: 2
+      of: 85181
+      depicts: specimen
+      notes: holotype
+    - plate: 3
+      figures: 
+      - [4, 5]
+      of: 85181
+      depicts: specimen
+      notes: paratypes
+    - plate: 4
+      depicts: reconstruction
 rosacea_lamarck_1816:
   name: rosacea
   authority:
