@@ -158,6 +158,14 @@
   ],
   "type": "institution"
  },
+ "milan": {
+  "name": "Museo Civico di Storia Naturale of Milan",
+  "place": "Milan",
+  "prefixes": [
+   "MSNM"
+  ],
+  "type": "institution"
+ },
  "mpep": {
   "name": "Musée de paléontologie et de l'évolution",
   "place": "Québec",
@@ -359,7 +367,8 @@
   "name": "South Australian Museum",
   "place": "Adelaide",
   "prefixes": [
-   "SAMP"
+   "SAMP",
+   "SAM P"
   ],
   "type": "institution"
  },

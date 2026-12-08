@@ -1055,7 +1055,7 @@ $defs:
           A taxon printed as a stem group within the group above it is
           `term: stem`.
         type: string
-        enum: [stem, crown, total]
+        enum: [stem, crown, total, informal]
       term:
         description: |
           The cladistic term the source prints for the taxon, beside a rank

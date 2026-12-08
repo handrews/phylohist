@@ -1,0 +1,96 @@
+prefixes:
+  MSNM: milan
+horizons:
+  rawtheyan:
+    unit:
+    - Erfoud Sandstones
+    - highest Upper Ktaoua Formation
+    localStage: Rawtheyan
+    series: Upper Ordovician
+localities:
+  erfoud:
+    location:
+    - Erfoud
+    - Tafilalt
+    - Morocco
+    notes: >-
+      Most specimens come from a site 15 km South-East from Erfoud
+      and 30 km North-East from Rissani.
+taxonomies:
+- taxon: eldoniidae
+  rank: Family
+  pages: 342
+  children:
+  - taxon: eldonia
+    pages: 342
+    children:
+    - taxon: berbera_alessandrello.a_bracchi.g_2003
+      new: true
+      pages: 342
+      material:
+      - role: holotype
+        prefix: MSNM
+        numbers: [i23147]
+        horizon: rawtheyan
+        locality: erfoud
+      - role: paratype
+        prefix: MSNM
+        numbers:
+        - i24817
+        - i24818#1
+        - i24821
+        - i25330#1
+        horizon: rawtheyan
+        locality: erfoud
+      - prefix: MSNM
+        numbers:
+        - i22825
+        - i22843
+        - i23145
+        - i23148
+        - i23149
+        - i24815
+        - i24816
+        - i24818#2
+        - i24818#3
+        - i24819#1
+        - i24819#2
+        - i24819#3
+        - i24820
+        - [i24822, i24825]
+        - i24826#1
+        - i24826#2
+        - [i24827, i24831]
+        - i24832#1
+        - i24832#2
+        - [i24833, i24835]
+        - i24836#1
+        - i24836#2
+        - [i25250, i25268]
+        - i25269#1
+        - i25269#2
+        - i25270
+        - [i25271#1, i25271#3]
+        - [i25321, i25329]
+        - i25330#2
+        - i25331#1
+        - i25331#2
+      illustrations:
+      - page: 344
+        figures: 3
+        of: i23147
+      - page: 345
+        figures: 4
+        of: i24817
+      - page: 346
+        figures: 5
+        of: i24817
+      - page: 347
+        figures: 6
+        of: i24818#1
+      - page: 348
+        figures: 7
+        of: i24821
+      - page: 349
+        figures: 8
+        of: i25330#1

@@ -4973,6 +4973,23 @@ inprep_sprinkle_strimple:
   - zhu.m.y
   - zhao.y.l
   - chen.j.y
+2003_alessandrello.a_bracchi.g:
+  title: >-
+    Eldonia berbera n. sp., a new species of the enigmatic genus
+    Eldonia Walcott, 1911 from the Rawtheyan (Upper Ordovician)
+    of Anti-Atlas (Erfoud, Tafilalt, Morocco)
+  journal: atti-milano
+  volume: 144
+  number: II
+  pages:
+  - 337
+  - 358
+  pubDate:
+    year: 2003
+    month: 12
+  authors:
+  - alessandrello.a
+  - bracchi.g
 2003_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m:
   title: The first tunicate from the Early Cambrian of South China
   journal: proc-usa
@@ -6164,6 +6181,26 @@ inprep_sprinkle_strimple:
   - liu.y.j
   identifiers:
     doi: 10.3799/dqkx.2015.018
+2016_paterson.j.r_garcía-bellido_jago.j.b_gehling_lee.m.s.y_edgecombe.g.d:
+  title: >-
+    The Emu Bay Shale Konservat-Lagerstätte: A view of Cambrian life
+    from East Gondwan
+  journal: jofgeol-soc
+  volume: 173
+  pages:
+  - 1
+  - 11
+  pubDate:
+    year: 2016
+  authors:
+  - paterson.j.r
+  - garcía-bellido
+  - jago.j.b
+  - gehling
+  - lee.m.s.y
+  - edgecombe.g.d
+  identifiers:
+    doi: 10.1144/jgs2015-083
 2017_allaire_lefebvre_nardin_martin.e.l.o_vaucher_escarguel:
   title: Morphological disparity and systematic revision of the eocrinoid genus Rhopalocystis (Echinodermata, Blastozoa) from the Lower Ordovician of the central Anti-Atlas (Morocco)
   journal: jofpaleo
@@ -6301,6 +6338,24 @@ inprep_sprinkle_strimple:
   authors:
   - lefebvre
   - lerosey-aubril
+2018_schroeder.n.i_paterson.j.r_brock.g.a:
+  title: >-
+    Eldonioids with associated trace fossils from the lower Cambrian Emu Bay
+    Shale Konservat-Lagerstätte of South Australia
+  journal: jofpaleo
+  volume: 92
+  number: 1
+  pages:
+  - 80
+  - 86
+  pubDate:
+    year: 2018
+  authors:
+  - schroeder.n.i
+  - paterson.j.r
+  - brock.g.a
+  identifiers:
+    doi: 10.1017/jpa.2018.6
 2019_kimmig.j_meyer.r.c_lieberman.b.s:
   title: >-
     Herpetogaster from the early Cambrian of Nevada (Series 2, Stage 4)

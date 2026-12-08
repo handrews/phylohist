@@ -1,5 +1,6 @@
 {
  "authors": {
+  "alessandrello.a": "Alessandrello",
   "allaire": "Allaire",
   "anderson.r.p": "Anderson",
   "andreae": "Andreae",
@@ -31,9 +32,11 @@
   "bonasoro": "Bonasoro",
   "bonem": "Bonem",
   "bowsher": "Bowsher",
+  "bracchi.g": "Bracchi",
   "brett": "Brett",
   "briggs.d.e.g": "Briggs",
   "broadhead": "Broadhead",
+  "brock.g.a": "Brock",
   "bronn.h.g": "Bronn",
   "brown.i.a": "Brown",
   "browne.p": "Browne",
@@ -86,6 +89,7 @@
   "durham": "Durham",
   "dzik": "Dzik",
   "döderlein": "Döderlein",
+  "edgecombe.g.d": "Edgecombe",
   "eichwald": "Eichwald",
   "erdtmann": "Erdtmann",
   "escarguel": "Escarguel",
@@ -112,6 +116,7 @@
   "gahn": "Gahn",
   "gaines.r.r": "Gaines",
   "garbisch": "Garbisch",
+  "garcía-bellido": "García-Bellido",
   "gegenbaur": "Gegenbaur",
   "gehling": "Gehling",
   "germar": "Germar",
@@ -166,6 +171,7 @@
   "hyman": "Hyman",
   "isotalo": "Isotalo",
   "jaekel": "Jaekel",
+  "jago.j.b": "Jago",
   "jarrard": "Jarrard",
   "jeffries": "Jeffries",
   "jell": "Jell",
@@ -184,6 +190,7 @@
   "lankester": "Lankester",
   "latreille": "Latreille",
   "lawrence": "Lawrence",
+  "lee.m.s.y": "Lee",
   "lefebvre": "Lefebvre",
   "lei.x.t": "Lei",
   "lerosey-aubril": "Lerosey-Aubril",
@@ -259,6 +266,7 @@
   "parkinson": "Parkinson",
   "parry.l.a": "Parry",
   "parsley": "Parsley",
+  "paterson.j.r": "Paterson",
   "paul.c.r.c": "Paul",
   "pawson": "Pawson",
   "peng.j": "Peng",
@@ -293,6 +301,7 @@
   "say": "Say",
   "schlotheim": "Schlotheim",
   "schmidt.c.f": "Schmidt",
+  "schroeder.n.i": "Schroeder",
   "schuchert": "Schuchert",
   "seibert.r": "Seibert",
   "selden": "Selden",
@@ -16253,6 +16262,67 @@
    },
    "tree": true
   },
+  "2003_alessandrello.a_bracchi.g": {
+   "acts": {
+    "new": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Alessandrello",
+     "Bracchi"
+    ],
+    "in": "Atti della Societa italiana di scienze naturali e del museo civico di storia natural di Milano",
+    "number": "II",
+    "pages": [
+     337,
+     358
+    ],
+    "title": "Eldonia berbera n. sp., a new species of the enigmatic genus Eldonia Walcott, 1911 from the Rawtheyan (Upper Ordovician) of Anti-Atlas (Erfoud, Tafilalt, Morocco)",
+    "volume": 144,
+    "year": 2003
+   },
+   "claims": {
+    "act": 1,
+    "material": 10,
+    "placement": 2,
+    "usage": 3
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 6,
+    "material": 3,
+    "newTaxa": 1,
+    "occurrences": 1,
+    "skeleton": 5
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 6,
+    "occurrence": 1,
+    "specimen": 3
+   },
+   "tree": true
+  },
   "2003_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m": {
    "acts": {
     "lapsus": 1,
@@ -17789,7 +17859,7 @@
   },
   "2010_macgabhann_murray.j": {
    "acts": {
-    "new": 2,
+    "new": 4,
     "type": 1
    },
    "audit": {
@@ -17810,10 +17880,10 @@
     "year": 2010
    },
    "claims": {
-    "act": 3,
+    "act": 5,
     "material": 9,
-    "placement": 3,
-    "usage": 5
+    "placement": 14,
+    "usage": 17
    },
    "coverage": {
     "illustrations": null,
@@ -17828,9 +17898,9 @@
    "derived": {
     "illustrations": 6,
     "material": 2,
-    "newTaxa": 2,
+    "newTaxa": 4,
     "occurrences": 1,
-    "skeleton": 8,
+    "skeleton": 31,
     "types": 1
    },
    "derivedCoverage": {
@@ -19620,6 +19690,46 @@
    },
    "tree": true
   },
+  "2016_paterson.j.r_garcía-bellido_jago.j.b_gehling_lee.m.s.y_edgecombe.g.d": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Paterson",
+     "García-Bellido",
+     "Jago",
+     "Gehling",
+     "Lee",
+     "Edgecombe"
+    ],
+    "in": "Journal of the Geological Society",
+    "pages": [
+     1,
+     11
+    ],
+    "title": "The Emu Bay Shale Konservat-Lagerstätte: A view of Cambrian life from East Gondwan",
+    "volume": 173,
+    "year": 2016
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
   "2017_allaire_lefebvre_nardin_martin.e.l.o_vaucher_escarguel": {
    "acts": {
     "type": 1
@@ -19976,6 +20086,69 @@
    "inconsistencies": [],
    "material": {
     "specimen": 3
+   },
+   "tree": true
+  },
+  "2018_schroeder.n.i_paterson.j.r_brock.g.a": {
+   "acts": {
+    "lapsus": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Schroeder",
+     "Paterson",
+     "Brock"
+    ],
+    "in": "Journal of Paleontology",
+    "number": 1,
+    "pages": [
+     80,
+     86
+    ],
+    "title": "Eldonioids with associated trace fossils from the lower Cambrian Emu Bay Shale Konservat-Lagerstätte of South Australia",
+    "volume": 92,
+    "year": 2018
+   },
+   "claims": {
+    "acceptance": 5,
+    "act": 1,
+    "material": 32,
+    "placement": 23,
+    "usage": 34
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 2,
+    "material": 15,
+    "occurrences": 15,
+    "skeleton": 57,
+    "synonymy": 5
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 2,
+    "occurrence": 15,
+    "specimen": 15
    },
    "tree": true
   },
@@ -22421,6 +22594,10 @@
   "bennisoni_sumrall_bowsher_1996": [
    "1996_sumrall_bowsher"
   ],
+  "berbera_alessandrello.a_bracchi.g_2003": [
+   "2003_alessandrello.a_bracchi.g",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+  ],
   "beroe": [
    "1776_müller.o.f",
    "1789a_bruguière",
@@ -22752,7 +22929,8 @@
    "1991_dzik"
   ],
   "brzechowia-sp_czarnocki_1941": [
-   "1991_dzik"
+   "1991_dzik",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "brzechowiensis_czarnocki_1927": [
    "1960_stasińska"
@@ -23877,7 +24055,9 @@
   ],
   "cryptophya_clarke.j.m_1900": [
    "1900_clarke.j.m",
-   "1916_ruedemann"
+   "1916_ruedemann",
+   "2010_macgabhann_murray.j",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "crystalensis_guensburg_sprinkle_1994": [
    "1994_guensburg_sprinkle"
@@ -24218,7 +24398,8 @@
   ],
   "czarnockii_stasińska_1960": [
    "1960_stasińska",
-   "1991_dzik"
+   "1991_dzik",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "céphalopodes": [
    "1817b_cuvier"
@@ -24550,7 +24731,8 @@
    "1847_hall",
    "1898_walcott",
    "1916_ruedemann",
-   "1926_chapman.f"
+   "1926_chapman.f",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "disparida": [
    "1975_kolata",
@@ -25235,20 +25417,30 @@
    "1991_dzik",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
-   "2010_caron_conway morris_shu.d"
+   "2003_alessandrello.a_bracchi.g",
+   "2010_caron_conway morris_shu.d",
+   "2010_macgabhann_murray.j",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+  ],
+  "eldonids": [
+   "2010_macgabhann_murray.j"
   ],
   "eldoniidae": [
    "1911b_walcott",
    "1913_clark.a.h",
    "1991_dzik",
-   "2002_zhu.m.y_zhao.y.l_chen.j.y"
+   "2002_zhu.m.y_zhao.y.l_chen.j.y",
+   "2003_alessandrello.a_bracchi.g",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "eldoniids": [
-   "2010_caron_conway morris_shu.d"
+   "2010_caron_conway morris_shu.d",
+   "2010_macgabhann_murray.j"
   ],
   "eldonioidea": [
    "1991_dzik",
-   "1995_chen.j.y_zhu.m.y_zhou.g.q"
+   "1995_chen.j.y_zhu.m.y_zhou.g.q",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "elegans_billings_1857_lecanocrinus": [
    "1857_billings"
@@ -25267,9 +25459,13 @@
    "1776_müller.o.f",
    "1816b_lamarck"
   ],
+  "elegans_schroeder.n.i_paterson.j.r_brock.g.a_2018": [
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+  ],
   "eleganta_sun.w.g_hou.x.g_1987": [
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
-   "2002_zhu.m.y_zhao.y.l_chen.j.y"
+   "2002_zhu.m.y_zhao.y.l_chen.j.y",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "elephas": [
    "1758_linnaeus"
@@ -25618,7 +25814,8 @@
   ],
   "eumorpha_sun.w.g_hou.x.g_1987": [
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
-   "2002_zhu.m.y_zhao.y.l_chen.j.y"
+   "2002_zhu.m.y_zhao.y.l_chen.j.y",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "eumorphocystidae": [
    "1982c_parsley",
@@ -25635,7 +25832,8 @@
   "eumorphus_sun.w.g_hou.x.g_1987": [
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
-   "2010_caron_conway morris_shu.d"
+   "2010_caron_conway morris_shu.d",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "europaeus_linnaeus_1758": [
    "1758_linnaeus"
@@ -26326,7 +26524,9 @@
   ],
   "grandis_sun.w.g_hou.x.g_1987": [
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
-   "2010_caron_conway morris_shu.d"
+   "2010_caron_conway morris_shu.d",
+   "2010_macgabhann_murray.j",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "granifera_lamarck_1816": [
    "1816a_lamarck"
@@ -26402,7 +26602,9 @@
   "guizhouensis_zhao.y.l_zhu.m.y_1994": [
    "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
-   "2010_caron_conway morris_shu.d"
+   "2010_caron_conway morris_shu.d",
+   "2010_macgabhann_murray.j",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "guizhoueocrinus": [
    "2007_zhao.y.l_parsley_peng.j",
@@ -27944,7 +28146,9 @@
    "1911b_walcott",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
-   "2010_caron_conway morris_shu.d"
+   "2010_caron_conway morris_shu.d",
+   "2010_macgabhann_murray.j",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "lui_zhao.y.l_huang.y.z_gong.x.y_1994": [
    "2006_parsley_zhao.y.l"
@@ -28405,7 +28609,8 @@
    "1817d_cuvier"
   ],
   "mirabile_chapman.f_1926": [
-   "1926_chapman.f"
+   "1926_chapman.f",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "mirabilis_bockelie_1981": [
    "1981_bockelie",
@@ -29232,7 +29437,9 @@
   ],
   "pararotadiscus": [
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
-   "2010_caron_conway morris_shu.d"
+   "2010_caron_conway morris_shu.d",
+   "2010_macgabhann_murray.j",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "pararotadiscus_zhu.m.y_erdtmann_zhao.y.l_1999": [
    "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
@@ -29269,7 +29476,13 @@
    "1900_clarke.j.m",
    "1916_ruedemann",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
-   "2010_caron_conway morris_shu.d"
+   "2010_caron_conway morris_shu.d",
+   "2010_macgabhann_murray.j",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+  ],
+  "paropsonemids": [
+   "2010_macgabhann_murray.j",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "parsleya": [
    "2022_deshmukh"
@@ -29360,7 +29573,8 @@
    "1847_hall",
    "1898_walcott",
    "1916_ruedemann",
-   "1926_chapman.f"
+   "1926_chapman.f",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "peltiformis_wahlenberg_1821": [
    "1821_wahlenberg"
@@ -29818,7 +30032,8 @@
    "1816b_lamarck"
   ],
   "pomeroii_macgabhann_murray.j_2010": [
-   "2010_macgabhann_murray.j"
+   "2010_macgabhann_murray.j",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "pomum_gyllenhaal_1772": [
    "1772_gyllenhaal",
@@ -30661,15 +30876,30 @@
   "rostrata_pallas_1766": [
    "1766b_pallas"
   ],
+  "rotadiscid-genus_paterson.j.r_garcía-bellido_jago.j.b_gehling_lee.m.s.y_edgecombe.g.d_2016": [
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+  ],
+  "rotadiscid-sp_paterson.j.r_garcía-bellido_jago.j.b_gehling_lee.m.s.y_edgecombe.g.d_2016": [
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+  ],
   "rotadiscidae": [
    "1991_dzik",
+   "2010_macgabhann_murray.j",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+  ],
+  "rotadiscids": [
    "2010_macgabhann_murray.j"
   ],
   "rotadiscus": [
    "1991_dzik",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
-   "2010_caron_conway morris_shu.d"
+   "2010_caron_conway morris_shu.d",
+   "2010_macgabhann_murray.j",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+  ],
+  "rotadiscus-sp_masiak_żylińska_1994": [
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "rotalaria_lamarck_1816": [
    "1816a_lamarck"
@@ -30998,7 +31228,8 @@
    "1968b_paul.c.r.c"
   ],
   "seputus": [
-   "2010_macgabhann_murray.j"
+   "2010_macgabhann_murray.j",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "serpentes": [
    "1758_linnaeus"
@@ -31427,7 +31658,8 @@
    "1991_dzik",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
-   "2010_caron_conway morris_shu.d"
+   "2010_caron_conway morris_shu.d",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "stellérides": [
    "1801_lamarck",
@@ -32343,7 +32575,8 @@
   "velumbrella": [
    "1960_stasińska",
    "1991_dzik",
-   "1995_chen.j.y_zhu.m.y_zhou.g.q"
+   "1995_chen.j.y_zhu.m.y_zhou.g.q",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "velumbrellida": [
    "1991_dzik"
@@ -32708,7 +32941,8 @@
   "yunnanomedusa": [
    "1991_dzik",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
-   "2002_zhu.m.y_zhao.y.l_chen.j.y"
+   "2002_zhu.m.y_zhao.y.l_chen.j.y",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "zagoraensis_chauvel_1971": [
    "2017_allaire_lefebvre_nardin_martin.e.l.o_vaucher_escarguel"

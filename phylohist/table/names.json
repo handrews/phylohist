@@ -4841,6 +4841,23 @@
   "name": "bennisoni",
   "rank": "species"
  },
+ "berbera_alessandrello.a_bracchi.g_2003": {
+  "authority": {
+   "authors": [
+    "Alessandrello",
+    "Bracchi"
+   ],
+   "display": "Alessandrello, Bracchi 2003",
+   "source": "2003_alessandrello.a_bracchi.g",
+   "year": 2003
+  },
+  "folded": [
+   "berbera"
+  ],
+  "kind": "primary",
+  "name": "berbera",
+  "rank": "species"
+ },
  "beroe": {
   "authority": {
    "authors": [
@@ -15795,6 +15812,42 @@
   "name": "Eldonia",
   "rank": "genus"
  },
+ "eldonida": {
+  "authority": {
+   "authors": [
+    "MacGabhann",
+    "Murray"
+   ],
+   "display": "MacGabhann, Murray 2010",
+   "source": "2010_macgabhann_murray.j",
+   "year": 2010
+  },
+  "folded": [
+   "eldonida"
+  ],
+  "kind": "latinSpellingOf",
+  "name": "Eldonida",
+  "of": "eldonids",
+  "rank": null
+ },
+ "eldonids": {
+  "authority": {
+   "authors": [
+    "MacGabhann",
+    "Murray"
+   ],
+   "display": "MacGabhann, Murray 2010",
+   "source": "2010_macgabhann_murray.j",
+   "year": 2010
+  },
+  "folded": [
+   "eldonids"
+  ],
+  "kind": "primary",
+  "lang": "EN",
+  "name": "Eldonids",
+  "rank": null
+ },
  "eldoniidae": {
   "authority": {
    "authors": [
@@ -15927,6 +15980,24 @@
   "name": "elegans",
   "rank": "species"
  },
+ "elegans_schroeder.n.i_paterson.j.r_brock.g.a_2018": {
+  "authority": {
+   "authors": [
+    "Schroeder",
+    "Paterson",
+    "Brock"
+   ],
+   "display": "Schroeder, Paterson, Brock 2018",
+   "source": "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "year": 2018
+  },
+  "folded": [
+   "elegans"
+  ],
+  "kind": "primary",
+  "name": "elegans",
+  "rank": "species"
+ },
  "eleganta_sun.w.g_hou.x.g_1987": {
   "authority": {
    "authors": [
@@ -15934,6 +16005,7 @@
     "Hou"
    ],
    "display": "Sun, Hou 1987",
+   "source": "1987_sun.w.g_hou.x.g",
    "year": 1987
   },
   "folded": [
@@ -17352,6 +17424,7 @@
     "Hou"
    ],
    "display": "Sun, Hou 1987",
+   "source": "1987_sun.w.g_hou.x.g",
    "year": 1987
   },
   "folded": [
@@ -17418,6 +17491,7 @@
     "Hou"
    ],
    "display": "Sun, Hou 1987",
+   "source": "1987_sun.w.g_hou.x.g",
    "year": 1987
   },
   "folded": [
@@ -20435,6 +20509,7 @@
     "Hou"
    ],
    "display": "Sun, Hou 1987",
+   "source": "1987_sun.w.g_hou.x.g",
    "year": 1987
   },
   "folded": [
@@ -33010,6 +33085,23 @@
   "name": "Paropsonema",
   "rank": "genus"
  },
+ "paropsonemids": {
+  "authority": {
+   "authors": [
+    "MacGabhann",
+    "Murray"
+   ],
+   "display": "MacGabhann, Murray 2010",
+   "source": "2010_macgabhann_murray.j",
+   "year": 2010
+  },
+  "folded": [
+   "paropsonemids"
+  ],
+  "kind": "primary",
+  "name": "Paropsonemids",
+  "rank": null
+ },
  "parsleya": {
   "authority": {
    "authors": [
@@ -39048,6 +39140,46 @@
   "name": "rostrata",
   "rank": "species"
  },
+ "rotadiscid-genus_paterson.j.r_garcía-bellido_jago.j.b_gehling_lee.m.s.y_edgecombe.g.d_2016": {
+  "authority": {
+   "authors": [
+    "Paterson",
+    "García-Bellido",
+    "Jago",
+    "Gehling",
+    "Lee",
+    "Edgecombe"
+   ],
+   "display": "Paterson, García-Bellido, Jago, Gehling, Lee, Edgecombe 2016",
+   "source": "2016_paterson.j.r_garcía-bellido_jago.j.b_gehling_lee.m.s.y_edgecombe.g.d",
+   "year": 2016
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "genus"
+ },
+ "rotadiscid-sp_paterson.j.r_garcía-bellido_jago.j.b_gehling_lee.m.s.y_edgecombe.g.d_2016": {
+  "authority": {
+   "authors": [
+    "Paterson",
+    "García-Bellido",
+    "Jago",
+    "Gehling",
+    "Lee",
+    "Edgecombe"
+   ],
+   "display": "Paterson, García-Bellido, Jago, Gehling, Lee, Edgecombe 2016",
+   "source": "2016_paterson.j.r_garcía-bellido_jago.j.b_gehling_lee.m.s.y_edgecombe.g.d",
+   "year": 2016
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
+ },
  "rotadiscidae": {
   "authority": {
    "authors": [
@@ -39064,6 +39196,24 @@
   "name": "Rotadiscidae",
   "rank": "Family"
  },
+ "rotadiscids": {
+  "authority": {
+   "authors": [
+    "Dzik"
+   ],
+   "display": "Dzik 1991",
+   "source": "1991_dzik",
+   "year": 1991
+  },
+  "folded": [
+   "rotadiscids"
+  ],
+  "kind": "vulgarSpellingOf",
+  "lang": "EN",
+  "name": "Rotadiscids",
+  "of": "rotadiscidae",
+  "rank": "Family"
+ },
  "rotadiscus": {
   "authority": {
    "authors": [
@@ -39071,6 +39221,7 @@
     "Hou"
    ],
    "display": "Sun, Hou 1987",
+   "source": "1987_sun.w.g_hou.x.g",
    "year": 1987
   },
   "folded": [
@@ -39079,6 +39230,21 @@
   "kind": "primary",
   "name": "Rotadiscus",
   "rank": "genus"
+ },
+ "rotadiscus-sp_masiak_żylińska_1994": {
+  "authority": {
+   "authors": [
+    "Masiak",
+    "Żylińska"
+   ],
+   "display": "Masiak, Żylińska 1994",
+   "year": 1994
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
  },
  "rotalaria_lamarck_1816": {
   "authority": {
@@ -42390,6 +42556,7 @@
     "Hou"
    ],
    "display": "Sun, Hou 1987",
+   "source": "1987_sun.w.g_hou.x.g",
    "year": 1987
   },
   "folded": [
@@ -48043,6 +48210,7 @@
     "Hou"
    ],
    "display": "Sun, Hou 1987",
+   "source": "1987_sun.w.g_hou.x.g",
    "year": 1987
   },
   "folded": [

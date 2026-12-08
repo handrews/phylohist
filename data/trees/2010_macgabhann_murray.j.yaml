@@ -82,3 +82,45 @@ taxonomies:
           figures: 5d
           of: K29807
           depicts: drawing
+- notes: Informal discussion of group structure separate from formal tree.
+  taxon: eldonids
+  rank: null
+  term: clade
+  new: true
+  pages: 4
+  children:
+  - taxon: eldoniids
+    group: informal
+    rank: null
+    pages: 5
+    children:
+    - taxon: eldonia
+      pages: 5
+      children:
+      - taxon: ludwigi_walcott_1911
+        pages: 5
+  - taxon: rotadiscids
+    group: informal
+    rank: null
+    pages: 5
+    children:
+    - taxon: rotadiscus
+      pages: 6
+      children:
+      - taxon: grandis_sun.w.g_hou.x.g_1987
+        pages: 6
+    - taxon: pararotadiscus
+      pages: 6
+      children:
+      - taxon: guizhouensis_zhao.y.l_zhu.m.y_1994
+  - taxon: paropsonemids
+    group: informal
+    rank: null
+    new: true
+    pages: 5
+    children:
+    - taxon: paropsonema
+      pages: 6
+      children:
+      - taxon: cryptophya_clarke.j.m_1900
+        pages: 6
