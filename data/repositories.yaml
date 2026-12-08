@@ -142,6 +142,7 @@ nigpas-elrc:
   name: >-
     Early Life Research Center, Nanging Institute of Geology and Paleontology
   type: institution
+  within: nigpas
   place: Nanjing
   prefixes: [ELRC]
 nm-prague:
@@ -361,12 +362,21 @@ vmm:
     The Geological Survey of Canada's museum under its 1910s name (Bather
     1914); later the National Museum of Canada, now the Canadian Museum of
     Nature.
-yklp:
-  name: Yunnan Key Laboratory for Palaeobiology, Yunnan University
-  type: institution
-  place: Kunming
-  prefixes: [YKLP]
 ypm:
   name: Yale Peabody Museum of Natural History
   type: institution
   prefixes: [YPM]
+yu:
+  name: Yunnan University
+  type: institution
+yu-yklp:
+  name: Yunnan Key Laboratory for Palaeobiology, Yunnan University
+  type: institution
+  within: yu
+  place: Kunming
+  prefixes: [YKLP]
+yu-yngip:
+  name: Yunnan Geology, Invertebrate Paleontology, Yunnan University
+  within: yu
+  type: institution
+  prefixes: [YNGIP]

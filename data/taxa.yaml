@@ -2318,6 +2318,42 @@ cambroernids:
     pages: 2
   lang: EN
   citedAs: Unranked stem-group. Cambroernids
+cambroernid-genus-1_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026:
+  name: null
+  rank: genus
+  authority:
+    source: 2026_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y
+    pages: 64
+cambroernid-genus-1-sp_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026:
+  name: null
+  rank: species
+  authority:
+    source: 2026_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y
+    pages: 64
+    illustrations:
+    - page: 66
+      figures:
+      - [3o, 3r]
+      of: 90315
+      depicts: specimen
+cambroernid-genus-2_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026:
+  name: null
+  rank: genus
+  authority:
+    source: 2026_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y
+    pages: 65
+cambroernid-genus-2-sp_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026:
+  name: null
+  rank: species
+  authority:
+    source: 2026_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y
+    pages: 65
+    illustrations:
+    - page: 66
+      figures:
+      - [3m, 3n]
+      of: 90314
+      depicts: specimen
 camelus:
   name: Camelus
   rank: genus
@@ -5488,6 +5524,30 @@ enteropneusta:
   authority:
     auth: [gegenbaur]
     year: 1870
+enteropneust-genus_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026:
+  name: null
+  rank: genus
+  authority:
+    source: 2026_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y
+    pages: 65
+enteropneust-genus-sp_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026:
+  name: null
+  rank: species
+  authority:
+    source: 2026_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y
+    pages: 65
+    illustrations:
+    - page: 66
+      figures:
+      - 3i
+      - 3k
+      of: 90312
+    - page: 66
+      figures:
+      - 3j
+      - 3l
+      of: 90313
+      depicts: specimen
 enterozoa:
   name: Enterozoa
   rank: Grade
@@ -9320,6 +9380,12 @@ mansfieldi_guensburg_2010:
   authority:
     auth: [guensburg]
     year: 2010
+margaretia:
+  name: Margaretia
+  rank: genus
+  authority:
+    auth: [walcott]
+    year: 1913
 margaritaceus_lamarck_1816:
   name: margaritaceus
   authority:

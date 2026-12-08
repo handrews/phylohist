@@ -6728,3 +6728,34 @@ inprep_sprinkle_strimple:
   - shu.d
   identifiers:
     doi: 10.1016/j.cub.2026.08.053
+2026_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y:
+  title: >-
+    The dawn of the Phanerozoic: A transitional fauna from the late Ediacaran
+    of Southwest China
+  journal: science
+  volume: 392
+  articleNumber: 6793
+  pages:
+  - 63
+  - 68
+  pubDate:
+    year: 2026
+    month: 4
+    day: 2
+  processDates:
+    submitted: 2024-10-30
+    resubmitted: 2025-06-17
+    accepted: 2026-02-03
+  authors:
+  - li.g.r
+  - wei.f
+  - wen.w.w
+  - wang.x.d
+  - lei.x.t
+  - anderson.r.p
+  - zhao.y
+  - dunn.f.s
+  - parry.l.a
+  - cong.p.y
+  identifiers:
+    doi: 10.1126/science.adu2291

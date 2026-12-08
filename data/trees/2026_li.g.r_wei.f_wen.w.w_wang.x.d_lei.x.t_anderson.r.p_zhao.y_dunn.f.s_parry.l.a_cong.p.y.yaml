@@ -1,0 +1,108 @@
+notes: >-
+  Only includes total group ambulacrarians, which are the only deuterostomes
+  in the paper.
+prefixes:
+  YNGIP: yu-yngip
+horizons:
+  jiangchuan:
+    unit:
+    - middle to upper part, above last occurrence of Shaanxilithes
+    - Jiucheng Member
+    - Dengying Formation
+    period: Ediacaran
+    localSeries: Terminal Ediacaran
+    biota: Jiangchuan
+localities:
+  qing-or-shang:
+    location:
+    - Qingshigou section or Shanglijiao section
+    - Fuxian Lake area
+    - Yunnan
+    - China
+    notes: The paper does not say which specimens came from which section.
+taxonomies:
+- taxon: deuterostomia
+  children:
+  - taxon: ambulacraria
+    group: total
+    children:
+    - taxon: cambroernids
+      term: stem
+      children:
+      - openTaxon: cambroernid-genus-1_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026
+        aff: herpetogaster
+        provisional: true
+        new: true
+        pages: 64
+        children:
+        - openTaxon: cambroernid-genus-1-sp_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026
+          new: true
+          pages: 64
+          material:
+          - prefix: YNGIP
+            numbers: [90315]
+            horizon: jiangchuan
+            locality: qing-or-shang
+          illustrations:
+          - page: 66
+            figures:
+            - [3o, 3r]
+            of: 90315
+            depicts: specimen
+      - openTaxon: cambroernid-genus-2_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026
+        provisional: true
+        aff: phlogites
+        new: true
+        pages: 65
+        editorial:
+          inferred: [aff]
+          basis: >-
+            Whether this is closer to Herpetogaster or Phlogites is debatable,
+            as it has the body shape of Herpetogaster but a stolon reminiscent
+            of Phlogites.  The caption highlights the Phlogites connection
+            so that went in the open taxon identification.
+        children:
+        - openTaxon: cambroernid-genus-2-sp_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026
+          new: true
+          pages: 65
+          material:
+          - prefix: YNGIP
+            numbers: [90314]
+            horizon: jiangchuan
+            locality: qing-or-shang
+          illustrations:
+          - page: 66
+            figures:
+            - [3m, 3n]
+            of: 90314
+            depicts: specimen
+    - taxon: hemichordata
+      children:
+      - taxon: enteropneusta
+        children:
+        - openTaxon: enteropneust-genus_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026
+          provisional: true
+          aff: margaretia
+          new: true
+          pages: 65
+          children:
+          - openTaxon: enteropneust-genus-sp_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026
+            new: true
+            pages: 65
+            material:
+            - prefix: YNGIP
+              numbers: [90312, 90313]
+              horizon: jiangchuan
+              locality: qing-or-shang
+            illustrations:
+            - page: 66
+              figures:
+              - 3i
+              - 3k
+              of: 90312
+            - page: 66
+              figures:
+              - 3j
+              - 3l
+              of: 90313
+              depicts: specimen

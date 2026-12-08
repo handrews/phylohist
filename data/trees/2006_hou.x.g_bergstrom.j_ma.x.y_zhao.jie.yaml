@@ -1,5 +1,5 @@
 prefixes:
-  YKLP: yklp
+  YKLP: yu-yklp
 horizons:
   heilinpu:
     unit:
@@ -106,7 +106,7 @@ taxonomies:
           - [10392, 10402]
           horizon: heilinpu
           locality: ercaicun
-        - repository: yklp
+        - repository: yu-yklp
           count: 6
           horizon: heilinpu
           locality: ercaicun

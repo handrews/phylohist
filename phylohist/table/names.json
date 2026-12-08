@@ -6803,6 +6803,102 @@
   "of": "cambrocrinidae",
   "rank": "Family"
  },
+ "cambroernid-genus-1-sp_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026": {
+  "authority": {
+   "authors": [
+    "Li",
+    "Wei",
+    "Wen",
+    "Wang",
+    "Lei",
+    "Anderson",
+    "Zhao",
+    "Dunn",
+    "Parry",
+    "Cong"
+   ],
+   "display": "Li, Wei, Wen, Wang, Lei, Anderson, Zhao, Dunn, Parry, Cong 2026",
+   "source": "2026_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y",
+   "year": 2026
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
+ },
+ "cambroernid-genus-1_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026": {
+  "authority": {
+   "authors": [
+    "Li",
+    "Wei",
+    "Wen",
+    "Wang",
+    "Lei",
+    "Anderson",
+    "Zhao",
+    "Dunn",
+    "Parry",
+    "Cong"
+   ],
+   "display": "Li, Wei, Wen, Wang, Lei, Anderson, Zhao, Dunn, Parry, Cong 2026",
+   "source": "2026_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y",
+   "year": 2026
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "genus"
+ },
+ "cambroernid-genus-2-sp_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026": {
+  "authority": {
+   "authors": [
+    "Li",
+    "Wei",
+    "Wen",
+    "Wang",
+    "Lei",
+    "Anderson",
+    "Zhao",
+    "Dunn",
+    "Parry",
+    "Cong"
+   ],
+   "display": "Li, Wei, Wen, Wang, Lei, Anderson, Zhao, Dunn, Parry, Cong 2026",
+   "source": "2026_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y",
+   "year": 2026
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
+ },
+ "cambroernid-genus-2_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026": {
+  "authority": {
+   "authors": [
+    "Li",
+    "Wei",
+    "Wen",
+    "Wang",
+    "Lei",
+    "Anderson",
+    "Zhao",
+    "Dunn",
+    "Parry",
+    "Cong"
+   ],
+   "display": "Li, Wei, Wen, Wang, Lei, Anderson, Zhao, Dunn, Parry, Cong 2026",
+   "source": "2026_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y",
+   "year": 2026
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "genus"
+ },
  "cambroernida": {
   "authority": {
    "authors": [
@@ -16261,6 +16357,54 @@
   "kind": "primary",
   "name": "Enterocoelia",
   "rank": "Division"
+ },
+ "enteropneust-genus-sp_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026": {
+  "authority": {
+   "authors": [
+    "Li",
+    "Wei",
+    "Wen",
+    "Wang",
+    "Lei",
+    "Anderson",
+    "Zhao",
+    "Dunn",
+    "Parry",
+    "Cong"
+   ],
+   "display": "Li, Wei, Wen, Wang, Lei, Anderson, Zhao, Dunn, Parry, Cong 2026",
+   "source": "2026_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y",
+   "year": 2026
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
+ },
+ "enteropneust-genus_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y_2026": {
+  "authority": {
+   "authors": [
+    "Li",
+    "Wei",
+    "Wen",
+    "Wang",
+    "Lei",
+    "Anderson",
+    "Zhao",
+    "Dunn",
+    "Parry",
+    "Cong"
+   ],
+   "display": "Li, Wei, Wen, Wang, Lei, Anderson, Zhao, Dunn, Parry, Cong 2026",
+   "source": "2026_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y",
+   "year": 2026
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "genus"
  },
  "enteropneusta": {
   "authority": {
@@ -27639,6 +27783,21 @@
   "kind": "primary",
   "name": "mansfieldi",
   "rank": "species"
+ },
+ "margaretia": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1913",
+   "year": 1913
+  },
+  "folded": [
+   "margaretia"
+  ],
+  "kind": "primary",
+  "name": "Margaretia",
+  "rank": "genus"
  },
  "margaritaceus_lamarck_1816": {
   "authority": {

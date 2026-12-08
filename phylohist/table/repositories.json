@@ -231,7 +231,8 @@
   "prefixes": [
    "ELRC"
   ],
-  "type": "institution"
+  "type": "institution",
+  "within": "nigpas"
  },
  "nm-prague": {
   "name": "National Museum",
@@ -538,19 +539,32 @@
   "type": "institution",
   "within": "gsc"
  },
- "yklp": {
-  "name": "Yunnan Key Laboratory for Palaeobiology, Yunnan University",
-  "place": "Kunming",
-  "prefixes": [
-   "YKLP"
-  ],
-  "type": "institution"
- },
  "ypm": {
   "name": "Yale Peabody Museum of Natural History",
   "prefixes": [
    "YPM"
   ],
   "type": "institution"
+ },
+ "yu": {
+  "name": "Yunnan University",
+  "type": "institution"
+ },
+ "yu-yklp": {
+  "name": "Yunnan Key Laboratory for Palaeobiology, Yunnan University",
+  "place": "Kunming",
+  "prefixes": [
+   "YKLP"
+  ],
+  "type": "institution",
+  "within": "yu"
+ },
+ "yu-yngip": {
+  "name": "Yunnan Geology, Invertebrate Paleontology, Yunnan University",
+  "prefixes": [
+   "YNGIP"
+  ],
+  "type": "institution",
+  "within": "yu"
  }
 }

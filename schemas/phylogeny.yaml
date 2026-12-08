@@ -260,6 +260,8 @@ $defs:
         properties:
           submitted:
             $ref: "#/$defs/simpleDate"
+          resubmitted:
+            $ref: "#/$defs/simpleDate"
           received:
             $ref: "#/$defs/simpleDate"
           revised:
