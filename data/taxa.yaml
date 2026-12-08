@@ -1672,6 +1672,31 @@ bennisoni_sumrall_bowsher_1996:
   name: bennisoni
   authority:
     source: 1996_sumrall_bowsher
+berbera_alessandrello.a_bracchi.g_2003:
+  name: berbera
+  rank: species
+  authority:
+    source: 2003_alessandrello.a_bracchi.g
+    pages: 342
+    illustrations:
+    - page: 344
+      figures: 3
+      of: i23147
+    - page: 345
+      figures: 4
+      of: i24817
+    - page: 346
+      figures: 5
+      of: i24817
+    - page: 347
+      figures: 6
+      of: i24818#1
+    - page: 348
+      figures: 7
+      of: i24821
+    - page: 349
+      figures: 8
+      of: i25330#1
 beroe:
   name: Beroe
   authority:
@@ -5316,6 +5341,16 @@ eldonia:
     source: 1911b_walcott
     pages: 45
   citedAs: Genus ELDONIA, new genus
+eldonida:
+  name: Eldonida
+  latinSpellingOf: eldonids
+eldonids:
+  name: Eldonids
+  rank: null
+  lang: EN
+  authority:
+    source: 2010_macgabhann_murray.j
+    pages: 4
 eldoniidae:
   name: Eldoniidae
   rank: Family
@@ -5355,19 +5390,17 @@ elegans_müller.o.f_1776:
   name: elegans
   authority:
     source: 1776_müller.o.f
-elephas:
-  name: Elephas
-  rank: genus
+elegans_schroeder.n.i_paterson.j.r_brock.g.a_2018:
+  name: elegans
+  rank: species
   authority:
-    source: 1758_linnaeus
-    pages: 33
-  citedAs: 5. ELEPHAS.
+    source: 2018_schroeder.n.i_paterson.j.r_brock.g.a
+  notes: lapsus for Y. eleganta Sun and Hou, 1987
 eleganta_sun.w.g_hou.x.g_1987:
   name: eleganta
   rank: species
   authority:
-    auth: [sun.w.g, hou.x.g]
-    year: 1987
+    source: 1987_sun.w.g_hou.x.g
     pages: 266
     illustrations:
     - plate: 6
@@ -5376,6 +5409,13 @@ eleganta_sun.w.g_hou.x.g_1987:
     notes: >-
       Pages and illustrations from Chen, Zhu, and Zhou 1995; note that
       the similar line in Zhu, Zhao, and Chen 2002 has errors.
+elephas:
+  name: Elephas
+  rank: genus
+  authority:
+    source: 1758_linnaeus
+    pages: 33
+  citedAs: 5. ELEPHAS.
 eleutherozoa:
   name: Eleutherozoa
   rank: Subphylum
@@ -5906,8 +5946,7 @@ eumorphus_sun.w.g_hou.x.g_1987:
   name: eumorphus
   rank: species
   authority:
-    auth: [sun.w.g, hou.x.g]
-    year: 1987
+    source: 1987_sun.w.g_hou.x.g
     pages: 264
     illustrations:
     - plate: 4
@@ -6876,8 +6915,7 @@ grandis_sun.w.g_hou.x.g_1987:
   name: grandis
   rank: species
   authority:
-    auth: [sun.w.g, hou.x.g]
-    year: 1987
+    source: 1987_sun.w.g_hou.x.g
 granifera_lamarck_1816:
   name: granifera
   authority:
@@ -11068,6 +11106,12 @@ paropsonema:
   authority:
     source: 1900_clarke.j.m
     pages: 176
+paropsonemids:
+  name: Paropsonemids
+  rank: null
+  authority:
+    source: 2010_macgabhann_murray.j
+    pages: 5
 parsleya:
   name: Parsleya
   authority:
@@ -13007,12 +13051,38 @@ rotadiscidae:
   authority:
     source: 1991_dzik
     pages: 51
+rotadiscid-genus_paterson.j.r_garcía-bellido_jago.j.b_gehling_lee.m.s.y_edgecombe.g.d_2016:
+  name: null
+  rank: genus
+  authority:
+    source: 2016_paterson.j.r_garcía-bellido_jago.j.b_gehling_lee.m.s.y_edgecombe.g.d
+    pages: 6
+rotadiscid-sp_paterson.j.r_garcía-bellido_jago.j.b_gehling_lee.m.s.y_edgecombe.g.d_2016:
+  name: null
+  rank: species
+  authority:
+    source: 2016_paterson.j.r_garcía-bellido_jago.j.b_gehling_lee.m.s.y_edgecombe.g.d
+    pages: 6
+    illustrations:
+    - page: 8
+      figures: 6g
+      of: 45196
+      depicts: specimen
+rotadiscids:
+  name: Rotadiscids
+  vulgarSpellingOf: rotadiscidae
+  lang: EN
 rotadiscus:
   name: Rotadiscus
   rank: genus
   authority:
-    auth: [sun.w.g, hou.x.g]
-    year: 1987
+    source: 1987_sun.w.g_hou.x.g
+rotadiscus-sp_masiak_żylińska_1994:
+  name: null
+  rank: species
+  authority:
+    auth: [Masiak, Żylińska]
+    year: 1994
 rotalaria_lamarck_1816:
   name: rotalaria
   authority:
@@ -14039,8 +14109,7 @@ stellostomites:
   name: Stellostomites
   rank: genus
   authority:
-    auth: [sun.w.g, hou.x.g]
-    year: 1987
+    source: 1987_sun.w.g_hou.x.g
     pages: 264
     notes: Pages from Chen, Zhu, and Zhou 1995
 stenaster:
@@ -15852,8 +15921,7 @@ yunnanomedusa:
   name: Yunnanomedusa
   rank: genus
   authority:
-    auth: [sun.w.g, hou.x.g]
-    year: 1987
+    source: 1987_sun.w.g_hou.x.g
     pages: 266
     notes: Pages from Chen, Zhu, and Zhou 1995
 ###################### Z

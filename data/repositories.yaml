@@ -100,6 +100,11 @@ mcz:
   type: institution
   place: Cambridge, Massachusetts
   prefixes: [MCZ]
+milan:
+  name: Museo Civico di Storia Naturale of Milan
+  type: institution
+  place: Milan
+  prefixes: [MSNM]
 mpep:
   name: Musée de paléontologie et de l'évolution
   type: institution
@@ -235,7 +240,7 @@ sam:
   name: South Australian Museum
   type: institution
   place: Adelaide
-  prefixes: [SAMP]
+  prefixes: [SAMP, SAM P]
 seibert.r:
   name: Seibert collection
   type: person

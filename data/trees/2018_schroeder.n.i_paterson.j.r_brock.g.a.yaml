@@ -1,0 +1,245 @@
+prefixes:
+  SAM P: sam
+horizons:
+  burg-duch:
+    unit:
+    - Burgess Shale Formation or ?Duchesnay Formation
+    series: Middle Cambrian
+  spence:
+    unit:
+    - Spence Shale Formation
+    series: Middle Cambrian
+  marjum:
+    unit:
+    - Marjum Formation
+    series: Middle Cambrian
+  siligir:
+    unit:
+    - Siligir Formation
+    series: Middle Cambrian
+  chiung:
+    unit:
+    - Chiungchussu Formation
+    series: Lower Cambrian
+  ktaoua:
+    unit:
+    - Lower Ktaoua Formation
+    - First Bani Group
+    period: Ordovician
+  o-and-s:
+    unit:
+    - Ociesęki & Słowiec Sandstone Formations
+    - Holy Cross Mountains
+    seriesRange: [Lower Cambrian, Middle Cambrian]
+  kaili:
+    unit:
+    - Kaili Formataion
+    series: Middle Cambrian
+  emu:
+    unit:
+    - Emu Bay Shale
+    series: Lower Cambrian
+  bard:
+    unit:
+    - Bardahessiagh Formation
+    period: Ordovician
+  grimes:
+    unit:
+    - Grimes Siltstone Formation or ?Nunda Sandstone Formation
+    - Genesee Group
+    period: Devonian
+  dargile:
+    unit:
+    - Dargile Formation
+    period: Silurian
+  troy:
+    unit:
+    - Troy Frontal Zone
+    period: Ordovician
+localities:
+  bc:
+    location:
+    - British Columbia
+    - Canada
+  utah:
+    location:
+    - Utah
+    - USA
+  siberia:
+    location:
+    - Siberia
+    - Russia
+  yunnan:
+    location:
+    - Yunnan
+    - China
+  tafilalt:
+    location:
+    - Tafilalt
+    - Morocco
+  hc:
+    location:
+    - Holy Cross Mountains
+    - Poland
+  guizhou:
+    location:
+    - Guizhou
+    - China
+  kangaroo:
+    location:
+    - Buck Quarry
+    - Big Gully
+    - Kangaroo Island
+    - Australia
+  tyrone:
+    location:
+    - County Tyrone
+    - Ireland
+  ny:
+    location:
+    - New York
+    - USA
+  melbourne:
+    location:
+    - Melbourne
+    - Australia
+  troy:
+    location:
+    - Troy
+    - New York
+    - USA
+taxonomies:
+- taxon: eldonioidea
+  rank: null
+  children:
+  - taxon: eldoniidae
+    rank: Family
+    children:
+    - taxon: eldonia
+      children:
+      - taxon: ludwigi_walcott_1911
+        material:
+        - count: 1000
+          horizon: burg-duch
+          locality: bc
+          notes: More than 1000 specimens, precise number not given.
+        - count: 1
+          horizon: spence
+          locality: utah
+        - count: 2
+          horizon: marjum
+          locality: utah
+        - count: 1
+          horizon: siligir
+          locality: siberia
+      - taxon: eumorpha_sun.w.g_hou.x.g_1987
+        synonyms:
+        - taxon: eumorphus_sun.w.g_hou.x.g_1987
+          parents:
+          - taxon: stellostomites
+        - taxon: eleganta_sun.w.g_hou.x.g_1987
+          lapsus:
+            taxon: elegans_schroeder.n.i_paterson.j.r_brock.g.a_2018
+          parents:
+          - taxon: yunnanomedusa
+        material:
+        - count: 2000
+          horizon: chiung
+          locality: yunnan
+          notes: More than 2000 specimens, precise number not given.
+      - taxon: berbera_alessandrello.a_bracchi.g_2003
+        material:
+        - count: 71
+          horizon: ktaoua
+          locality: tafilalt
+  - taxon: rotadiscidae
+    rank: Family
+    children:
+    - taxon: rotadiscus
+      children:
+      - taxon: grandis_sun.w.g_hou.x.g_1987
+        material:
+        - count: 50
+          horizon: chiung
+          locality: yunnan
+          notes: More than 50 specimens, precise number not given.
+      - openTaxon: rotadiscus-sp_masiak_żylińska_1994
+        synonyms:
+        - openTaxon: brzechowia-sp_czarnocki_1941
+          authority:
+            source: 1991_dzik
+        material:
+        - count: 5
+          horizon: o-and-s
+          locality: hc
+    - taxon: pararotadiscus
+      children:
+      - taxon: guizhouensis_zhao.y.l_zhu.m.y_1994
+        synonyms:
+        - parents:
+          - taxon: rotadiscus
+        material:
+        - count: 100
+          horizon: kaili
+          locality: guizhou
+          notes: More than 100 specimens, precise number not given.
+    - openTaxon: rotadiscid-genus_paterson.j.r_garcía-bellido_jago.j.b_gehling_lee.m.s.y_edgecombe.g.d_2016
+      children:
+      - openTaxon: rotadiscid-sp_paterson.j.r_garcía-bellido_jago.j.b_gehling_lee.m.s.y_edgecombe.g.d_2016
+        material:
+        - prefix: SAM P
+          numbers: [45196, 46361]
+          horizon: emu
+          locality: kangaroo
+        illustrations:
+        - page: 82
+          figures: 1
+          of: 45196
+          depicts: specimen
+        - page: 83
+          figures: 2
+          of: 46361
+          depicts: specimen
+    - taxon: velumbrella
+      provisional: true
+      children:
+      - taxon: czarnockii_stasińska_1960
+        material:
+        - count: 100
+          horizon: o-and-s
+          locality: hc
+          notes: More than 100 specimens, precise number not given.
+    - taxon: seputus
+      provisional: true
+      children:
+      - taxon: pomeroii_macgabhann_murray.j_2010
+        material:
+        - count: 4
+          horizon: bard
+          locality: tyrone
+  - taxon: paropsonemids
+    rank: Family
+    children:
+    - taxon: paropsonema
+      children:
+      - taxon: cryptophya_clarke.j.m_1900
+        material:
+        - count: 11
+          horizon: grimes
+          locality: ny
+          notes: More than 11 specimens, precise number not given.
+      - taxon: mirabile_chapman.f_1926
+        synonyms:
+        - parents:
+          - taxon: discophyllum
+        material:
+        - count: 5
+          horizon: dargile
+          locality: melbourne
+    - taxon: discophyllum
+      children:
+      - taxon: peltatum_hall_1847
+        material:
+        - count: 2
+          horizon: troy
+          locality: troy

@@ -58,6 +58,10 @@ arkiv-zool:
   place: Stockholm
 atlantic-geo:
   name: Atlantic Geology
+atti-milano:
+  name: >-
+    Atti della Societa italiana di scienze naturali e del museo civico
+    di storia natural di Milano
 bericht-berlin:
   name: >
     Bericht über die zur Bekanntmachung geeigneten Verhandlungen der Königl.
@@ -219,6 +223,8 @@ jofgeol-chicago:
   place: Chicago
 jofpaleo:
   name: Journal of Paleontology
+jofgeol-soc:
+  name: Journal of the Geological Society
 jofgeol-london:
   name: The Quarterly Journal of the Geological Society of London
 jofsystp:

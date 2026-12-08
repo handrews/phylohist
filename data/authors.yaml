@@ -1,3 +1,6 @@
+alessandrello.a:
+  surname: Alessandrello
+  given: Anna
 allaire:
   surname: Allaire
   given: Ninon
@@ -123,6 +126,9 @@ bonem:
 bowsher:
   surname: Bowsher
   given: Arthur L.
+bracchi.g:
+  surname: Bracchi
+  given: Giacomo
 brett:
   surname: Brett
   given: Carlton E.
@@ -132,6 +138,9 @@ briggs.d.e.g:
 broadhead:
   surname: Broadhead
   given: Thomas W.
+brock.g.a:
+  surname: Brock
+  given: Glenn A.
 bronn.h.g:
   surname: Bronn
   given: Heinrich Georg
@@ -329,6 +338,9 @@ durham:
 dzik:
   surname: Dzik
   given: Jerzy
+edgecombe.g.d:
+  surname: Edgecombe
+  given: G. D.
 eichwald:
   surname: Eichwald
   given: Karl
@@ -424,6 +436,9 @@ gaines.r.r:
 garbisch:
   surname: Garbisch
   given: Jon
+garcía-bellido:
+  surname: García-Bellido
+  given: D. C.
 gegenbaur:
   surname: Gegenbaur
   given: Carl
@@ -632,6 +647,9 @@ jarrard:
 jeffries:
   surname: Jeffries
   given: R. P. S.
+jago.j.b:
+  surname: Jago
+  given: J. B.
 jell:
   surname: Jell
   given: P. A.
@@ -690,6 +708,9 @@ latreille:
 lawrence:
   surname: Lawrence
   given: John M.
+lee.m.s.y:
+  surname: Lee
+  given: M. S. Y.
 lefebvre:
   surname: Lefebvre
   given: Bertrand
@@ -969,6 +990,9 @@ parry.l.a:
 parsley:
   surname: Parsley
   given: Ronald
+paterson.j.r:
+  surname: Paterson
+  given: John R.
 paul.c.r.c:
   surname: Paul
   given: Christopher Ronald Charles
@@ -1097,6 +1121,9 @@ schuchert:
   given: Charles
   birth: 1858
   death: 1942
+schroeder.n.i:
+  surname: Schroeder
+  given: Natalie I.
 seibert.r:
   surname: Seibert
   given: Ralph
