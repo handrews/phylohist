@@ -359,6 +359,8 @@ proc-usa:
   name: >-
     Proceedings of the National Academy of Sciences
     of the United States of America
+proc-usnm:
+  name: Proceedings of the United States National Museum
 procrsocb:
   name: Proceedings of the Royal Society B
 proclinn-nsw:

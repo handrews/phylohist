@@ -6993,6 +6993,7 @@
     "Ruedemann"
    ],
    "display": "Ruedemann 1933",
+   "source": "1933_ruedemann",
    "year": 1933
   },
   "folded": [
@@ -38130,6 +38131,22 @@
   "name": "republicensis",
   "rank": "species"
  },
+ "resseri_ruedemann_1933": {
+  "authority": {
+   "authors": [
+    "Ruedemann"
+   ],
+   "display": "Ruedemann 1933",
+   "source": "1933_ruedemann",
+   "year": 1933
+  },
+  "folded": [
+   "resseri"
+  ],
+  "kind": "primary",
+  "name": "resseri",
+  "rank": "species"
+ },
  "resseri_ulrich_1929": {
   "authority": {
    "authors": [
@@ -39004,6 +39021,7 @@
     "Ruedemann"
    ],
    "display": "Ruedemann 1933",
+   "source": "1933_ruedemann",
    "year": 1933
   },
   "folded": [

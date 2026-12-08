@@ -2827,7 +2827,7 @@
   identifiers:
     url: https://files.core.ac.uk/download/pdf/235749176.pdf
 1930_richter.r:
-  title: |
+  title: >-
     Schuppenrohren als Anzeiger von zwei im deutschen Devon neuen
     Echinodermen-Gruppen (Edrioasteroidea Billings und Ophiocistia Sollas?)
   journal: senckenbergiana
@@ -2839,6 +2839,21 @@
     year: 1930
   authors:
   - richter.r
+1933_ruedemann:
+  title: Camptostroma, a Lower Cambrian floating hydrozoan
+  journal: proc-usnm
+  volume: 82
+  number: 2954
+  pages:
+  - 1
+  - 8
+  pubDate:
+    year: 1933
+  authors:
+  - ruedemann
+  identifiers:
+    url: http://www.biodiversitylibrary.org/page/7608920
+    doi: 10.5479/si.00963801.82-2954.1
 1935_bassler:
   title: The Classification of the Edrioasteroidea
   audit:
