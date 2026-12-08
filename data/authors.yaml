@@ -4,6 +4,9 @@ allaire:
 álvaro:
   surname: Álvaro
   given: J. Javier
+anderson.r.p:
+  surname: Anderson
+  given: Ross P.
 andreae:
   surname: Andreae
   given: Johann Gerhard Reinhard
@@ -315,6 +318,9 @@ donovan.s.k:
 doweld:
   surname: Doweld
   given: Alexander B.
+dunn.f.s:
+  surname: Dunn
+  given: Frances S.
 durham:
   surname: Durham
   given: J. Wyatt
@@ -687,6 +693,9 @@ lawrence:
 lefebvre:
   surname: Lefebvre
   given: Bertrand
+lei.x.t:
+  surname: Lei
+  given: Xiang-Tong
 lerosey-aubril:
   surname: Lerosey-Aubril
   given: Rudy
@@ -709,6 +718,9 @@ li.f:
 li.f.j:
   surname: Li
   given: Feng-Jun
+li.g.r:
+  surname: Li
+  given: Gao-Rong
 li.y:
   surname: Li
   given: Yong
@@ -951,6 +963,9 @@ pari.g:
 parkinson:
   surname: Parkinson
   given: James
+parry.l.a:
+  surname: Parry
+  given: Luke A.
 parsley:
   surname: Parsley
   given: Ronald
@@ -1280,6 +1295,9 @@ walcott:
 wang.d.z:
   surname: Wang
   given: De-Zhi
+wang.x.d:
+  surname: Wang
+  given: Xiao-Dong
 wang.x.q:
   surname: Wang
   given: Xiu-Qiang
@@ -1291,6 +1309,12 @@ wanner:
 webby:
   surname: Webby
   given: B. D.
+wei.f:
+  surname: Wei
+  given: Fan
+wen.w.w:
+  surname: Wen
+  given: Wen-Wen
 wen.r.q:
   surname: Wen
   given: Rong-Qin
@@ -1400,6 +1424,9 @@ zhao.jie:
 zhao.jun:
   surname: Zhao
   given: Jun
+zhao.y:
+  surname: Zhao
+  given: Yang
 zhao.y.l:
   surname: Zhao
   given: Yuan-Long

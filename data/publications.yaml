@@ -389,6 +389,8 @@ series-geol:
   name: Series in Geology, Notes for a Short Course
 silurian-system:
   name: The Silurian System
+science:
+  name: Science
 science-new-series:
   name: Science (New Series)
 science-of-nature:
