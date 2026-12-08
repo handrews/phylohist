@@ -1,0 +1,73 @@
+phylogenies:
+- type: cladogram
+  tree:
+    children:
+    - taxon: sponges
+    - children:
+      - taxon: placozoans
+      - children:
+        - children:
+          - children:
+            - taxon: trilobozoans
+            - taxon: anabaritids
+          - children:
+            - children:
+              - children:
+                - taxon: chondrophores
+                - taxon: hydrozoans
+                  pars: true
+                  citedAs: OTHER HYDROZOANS
+              - children:
+                - children:
+                  - children:
+                    - taxon: scyphozoans
+                    - taxon: cubozoans
+                  - children:
+                    - taxon: conularids
+                    - taxon: carinachitiids
+                - children:
+                  - children:
+                    - taxon: pennatulaceans
+                    - children:
+                      - taxon: anthozoans
+                        pars: true
+                        citedAs: OTHER ANTHOZOANS
+                      - taxon: echmatocriniids
+                  - taxon: xianguangiids
+            - children: 
+              - taxon: fasciculids
+              - taxon: ctenophores
+        - children:
+          - children:
+            - children:
+              - taxon: gnathostomulids
+              - children:
+                - taxon: turbellarians
+                - taxon: platyhelminths
+                  pars: true
+                  citedAs: OTHER PLATYHELMINTHS
+            - taxon: xenoturbellids
+          - children:
+            - children:
+              - children:
+                - children:
+                  - taxon: dinomischids
+                  - children:
+                    - taxon: eldoniids
+                      children:
+                      - taxon: rotadiscids
+                      - taxon: paropsonemids
+                        new: true
+                        editorial:
+                          inferred: [new]
+                          basis: No prior usage yet found.
+                - children:
+                  - taxon: cambroclaves
+                  - taxon: echinoderms
+            - children:
+              - taxon: hemichordates
+              - children:
+                - taxon: tunicates
+                  children:
+                  - taxon: fish
+                  - taxon: conodonts
