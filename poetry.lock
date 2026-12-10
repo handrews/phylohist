@@ -674,14 +674,14 @@ files = [
 
 [[package]]
 name = "json-schema-engine"
-version = "0.0.6"
+version = "0.0.7"
 description = "A spec-complete, annotation-first JSON Schema engine for Python: interpreter, compiler, formats, every standard output format."
 optional = false
 python-versions = ">=3.12"
 groups = ["main"]
 files = [
-    {file = "json_schema_engine-0.0.6-py3-none-any.whl", hash = "sha256:cfe8f5c0da91d5af322e8012738325ce8dba05d3d9ffb7cb04ac0bf73df052ab"},
-    {file = "json_schema_engine-0.0.6.tar.gz", hash = "sha256:2895f9f665b479a248d2a17e9201b12acdd2d2e17048cdf0e689f5fd7c4f6659"},
+    {file = "json_schema_engine-0.0.7-py3-none-any.whl", hash = "sha256:6be36bd5a114b5b7d6411c10b4d243f4c3fbe7c963f3eb6aec4c6b68eeacf0b0"},
+    {file = "json_schema_engine-0.0.7.tar.gz", hash = "sha256:c122793e837ff68f4365b008a531aad3aa140154507a79f0145e111e34a581ff"},
 ]
 
 [package.dependencies]
@@ -1483,4 +1483,4 @@ standard = ["httptools (>=0.8.0)", "python-dotenv (>=0.13)", "pyyaml (>=5.1)", "
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<4"
-content-hash = "d1ef49a47a4565945fe294c5cb2ce81694056c838c637debeb8b116e434d6a4a"
+content-hash = "90e1d19141dd9fc092e61c7a9e5f3ebd986edd5882f234dffe7e1de84c886e88"
