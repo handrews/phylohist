@@ -365,22 +365,26 @@ property.
 | `regions/items/oneOf/1.value` | 2 | 100.0% |
 | `editorial` | 0 | 0.0% |
 
+### `rankExceptions` -- 1 instances in `data/`
+
+| property | data | data % |
+|---|---|---|
+| `/items.name` | 7 | 100.0% |
+| `/items.note` | 7 | 100.0% |
+| `/items.rank` | 7 | 100.0% |
+
 ### `ranks` -- 1 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
 | `ranks/items.name` | 32 | 100.0% |
 | `ranks/items.informal` | 9 | 28.1% |
-| `exceptions/items.name` | 7 | 100.0% |
-| `exceptions/items.note` | 7 | 100.0% |
-| `exceptions/items.rank` | 7 | 100.0% |
 | `suffixes/items.ranks` | 6 | 100.0% |
 | `suffixes/items.suffix` | 6 | 100.0% |
 | `ranks/items.group` | 5 | 15.6% |
 | `ranks/items.endings/items.suffix` | 4 | 100.0% |
 | `ranks/items.endings` | 3 | 9.4% |
 | `checkedFrom` | 1 | 100.0% |
-| `exceptions` | 1 | 100.0% |
 | `ranks` | 1 | 100.0% |
 | `ranks/items.endings/items.before` | 1 | 25.0% |
 | `suffixes` | 1 | 100.0% |

@@ -676,9 +676,8 @@ not fail on them.
 
 ## Reading the table
 
-Three more generated files sit beside the claims, with a copy of
-`data/ranks.yaml` (`ranks.yaml`, which `phylohist/ranks.py` reads where an
-installed package has no `data/`). `phylohist/table/repositories.json`
+Three more generated files sit beside the claims.
+`phylohist/table/repositories.json`
 is `data/repositories.yaml` as the load read it (the corpus's
 `repositories`), keys sorted,
 each entry's `name`, `type`, `subject`, `within`, `prefixes`, `otherNames` and

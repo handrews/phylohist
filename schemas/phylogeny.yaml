@@ -433,7 +433,7 @@ $defs:
     - required: [auth, year]
   rank:
     description: |
-      The rank words of `data/ranks.yaml`, in its order and casing (a test
+      The rank words of `phylohist/ranks.yaml`, in its order and casing (a test
       holds the two equal): the formal ranks, capitalised above the genus
       group and lower-case from the genus down, then the informal words a
       source prints in a rank's place. A record or node whose source prints
@@ -2391,15 +2391,15 @@ $defs:
           type: string
   ranks:
     description: |
-      `data/ranks.yaml`: the rank words in order and as the data writes
-      them, the informal ones flagged; the endings the loader's suffix lint
-      expects of a name at a rank and the ranks it expects of a name with
-      an ending; and the names it lets pass, each with why. Rank-valued
+      `phylohist/ranks.yaml`, the same for every data directory: the rank
+      words in order and as the data writes them, the informal ones
+      flagged; and the endings the loader's suffix lint expects of a name
+      at a rank and the ranks it expects of a name with an ending. Rank-valued
       fields are plain strings, not `$defs/rank`, so that the census counts
       only the data's ranks; a test holds them to the table's own names.
     type: object
     additionalProperties: false
-    required: [ranks, checkedFrom, suffixes, exceptions]
+    required: [ranks, checkedFrom, suffixes]
     properties:
       ranks:
         type: array
@@ -2451,20 +2451,22 @@ $defs:
               minItems: 1
               items:
                 type: string
-      exceptions:
-        description: Names the lint passes at that rank only, each with why.
-        type: array
-        items:
-          type: object
-          additionalProperties: false
-          required: [name, rank, note]
-          properties:
-            name:
-              type: string
-            rank:
-              type: string
-            note:
-              type: string
+  rankExceptions:
+    description: |
+      `data/rankExceptions.yaml`: the names the suffix lint passes at that
+      rank only, each with why. They name this data directory's records.
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [name, rank, note]
+      properties:
+        name:
+          type: string
+        rank:
+          type: string
+        note:
+          type: string
   publicationYear:
     $comment: Linnaeus was born in 1707.  The upper bound is fragile but
       helpful for now; apologies to the future.

@@ -10,8 +10,8 @@ class Corpus:
   """What one load builds: the author, publication, source, taxon and
   section records, each a dict from key to record in the order added; the
   repository registry (`data/repositories.yaml`); the rank table (`ranks`,
-  a `ranks.RankTable`: the load's `ranks.yaml`, the repository's own for a
-  bare `Corpus()`); the data files as loaded (`data`); and ``{source_key:
+  a `ranks.RankTable`: the package's with the load's exceptions, and with
+  none for a bare `Corpus()`); the data files as loaded (`data`); and ``{source_key:
   [root Tree]}`` (`roots`). A record is built against the corpus it is
   added to and keeps no reference to it."""
 

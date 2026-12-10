@@ -1,6 +1,6 @@
-"""The suffix lint over the rank table (`data/ranks.yaml`,
+"""The suffix lint over the rank table (`phylohist/ranks.yaml`,
 `phylohist/ranks.py`): which records it checks, from which year, in which
-directions, and the exceptions the table carries.
+directions, and the exceptions a corpus carries.
 
 Synthetic records are added to each test's copy of the loaded test corpus
 (`records`); a credit with a year stands for the authority, since the
@@ -112,11 +112,9 @@ def test_a_derivative_is_checked_by_its_kind(records, caplog, kind):
 
 
 def test_an_exception_passes_a_name_at_its_rank_only(records, caplog):
-  excepted = {
-    **ranks.TABLE.document,
-    'exceptions': [{'name': 'Testida', 'rank': 'Class', 'note': 'x'}],
-  }
-  records.ranks = ranks.RankTable(excepted)
+  records.ranks = ranks.RankTable(
+    ranks.TABLE.document, [{'name': 'Testida', 'rank': 'Class', 'note': 'x'}]
+  )
   assert (
     _warned(caplog, records, {'name': 'Testida', 'rank': 'Class', 'authority': MODERN}, 'testida')
     == []
@@ -132,33 +130,30 @@ def test_an_exception_passes_a_name_at_its_rank_only(records, caplog):
 def test_a_stale_exception_is_an_error(records, caplog):
   records.add_taxon({'name': 'Testida', 'rank': 'Class', 'authority': MODERN}, 'testida')
   records.ranks = ranks.RankTable(
-    {
-      **ranks.TABLE.document,
-      'exceptions': [
-        {'name': 'Nonesuchida', 'rank': 'Class', 'note': 'x'},
-        {'name': 'Testida', 'rank': 'Order', 'note': 'x'},
-        {'name': 'Testida', 'rank': 'Class', 'note': 'x'},
-      ],
-    }
+    ranks.TABLE.document,
+    [
+      {'name': 'Nonesuchida', 'rank': 'Class', 'note': 'x'},
+      {'name': 'Testida', 'rank': 'Order', 'note': 'x'},
+      {'name': 'Testida', 'rank': 'Class', 'note': 'x'},
+    ],
   )
   with caplog.at_level(logging.ERROR, logger='phylohist'):
     _report_rank_exceptions(records)
   assert _errors(caplog) == [
-    'ranks.yaml: exception Nonesuchida (Class) names no record',
-    'ranks.yaml: exception Testida (Order) names a record at another rank (Class)',
+    'rankExceptions.yaml: exception Nonesuchida (Class) names no record',
+    'rankExceptions.yaml: exception Testida (Order) names a record at another rank (Class)',
   ]
 
 
-def test_the_corpora_share_the_vocabulary_and_keep_their_own_exceptions(corpus):
-  # The loaded corpus carries no suffix warning and its exceptions all
-  # name records; the frozen corpus keeps an exception `data/` has outgrown.
+def test_a_corpus_reads_the_packages_table_with_its_own_exceptions(corpus):
+  # The loaded corpus carries no suffix warning and its exceptions, which
+  # the package's table has none of, are its `rankExceptions.yaml`.
   assert not [w for w in corpus.logged.warnings if any(s in w for s in SUFFIX_WORDS)]
+  assert corpus.records.ranks.names == ranks.RANKS
+  assert ranks.TABLE.exceptions == ()
+  frozen = yaml.safe_load((support.CORPUS / 'rankExceptions.yaml').read_text())
+  assert corpus.records.ranks.exceptions == tuple((e['name'], e['rank']) for e in frozen)
   assert ('Hemicosmitida', 'Superfamily') in corpus.records.ranks.exceptions
-  assert ('Hemicosmitida', 'Superfamily') not in ranks.TABLE.exceptions
-  live = yaml.safe_load(ranks.TABLE_PATH.read_text())
-  frozen = yaml.safe_load((support.CORPUS / 'ranks.yaml').read_text())
-  live.pop('exceptions'), frozen.pop('exceptions')
-  assert live == frozen
 
 
 def test_a_null_rank_record_with_a_qualified_key_is_checked_without_a_rank_form(records, caplog):

@@ -1,27 +1,24 @@
 """The ranks a record or a node may be given, and the groups of them the
 loader's checks and the query side both test a rank against.
 
-`data/ranks.yaml` is the table: the rank words in order and as the data
-writes them, the informal words flagged, the endings the loader's suffix
-lint expects, and the names it lets pass. This module reads it once at
+`ranks.yaml`, beside this module, is the table: the rank words in order
+and as the data writes them, the informal words flagged, and the endings
+the loader's suffix lint expects. This module reads it once at
 import for the constants both sides use (`RANKS`, the schema's `rank` enum
 in its order and casing, held equal by a test; `SPECIES_GROUP`;
-`GENUS_GROUP`); a load reads its own copy into a `RankTable`, which the lint
-runs over. Every comparison reads a rank through `fold_rank`, and
+`GENUS_GROUP`); a load adds the names the lint lets pass, which are its
+data directory's own (`rankExceptions.yaml`), in a `RankTable` of its own.
+Every comparison reads a rank through `fold_rank`, and
 `rank_order` sorts by the table's order. A record written `rank: null`
 (the source prints no rank word) has no rank: its
-`rank` is `None`. An installed package ships no `data/`, so
-`scripts/claims.py` copies the table into `phylohist/table/ranks.yaml`,
-which this module reads when the data file is not beside the package.
+`rank` is `None`.
 """
 
 import pathlib
 
 import yaml
 
-_PACKAGE = pathlib.Path(__file__).resolve().parent
-_DATA_TABLE = _PACKAGE.parent / 'data' / 'ranks.yaml'
-TABLE_PATH = _DATA_TABLE if _DATA_TABLE.exists() else _PACKAGE / 'table' / 'ranks.yaml'
+TABLE_PATH = pathlib.Path(__file__).resolve().parent / 'ranks.yaml'
 
 
 def fold_rank(rank):
@@ -36,11 +33,11 @@ def implied_rank(name):
 
 
 class RankTable:
-  """A `ranks.yaml` document as the code reads it: `names` in order,
-  `informal` (folded), `exceptions` as `(name, rank)` pairs, the groups, and
-  the suffix lint's rules."""
+  """A `ranks.yaml` document as the code reads it, with the entries of a
+  `rankExceptions.yaml`: `names` in order, `informal` (folded), `exceptions`
+  as `(name, rank)` pairs, the groups, and the suffix lint's rules."""
 
-  def __init__(self, document):
+  def __init__(self, document, exceptions=()):
     self.document = document
     entries = document['ranks']
     self.names = tuple(entry['name'] for entry in entries)
@@ -51,7 +48,7 @@ class RankTable:
       (rule['suffix'], tuple(rule['ranks']), frozenset(fold_rank(r) for r in rule['ranks']))
       for rule in document['suffixes']
     )
-    self.exceptions = tuple((e['name'], e['rank']) for e in document['exceptions'])
+    self.exceptions = tuple((e['name'], e['rank']) for e in exceptions)
     self._excepted = {(name, fold_rank(rank)) for name, rank in self.exceptions}
 
   def group(self, group):
