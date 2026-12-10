@@ -1724,7 +1724,7 @@ $defs:
   role:
     description: |
       The role the source gives a specimen, in the source's own term
-      normalised only for grammar; `roles.yaml` gives each its meaning,
+      normalised only for grammar; `phylohist/roles.yaml` gives each its meaning,
       whether the Code regulates it, and the current term an older one
       usually corresponds to. A role the source implies without printing
       the word ("the type") is recorded as the role the editor reads, with
@@ -2364,7 +2364,7 @@ $defs:
     pattern: "^[\\w][\\w.-]*$"
   roles:
     description: |
-      `data/roles.yaml`: the roles a source may give a specimen, each with
+      `phylohist/roles.yaml`, the same for every data directory: the roles a source may give a specimen, each with
       its meaning, whether the Code regulates it, and for an older term
       the current one it usually corresponds to.
     type: object

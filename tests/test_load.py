@@ -107,17 +107,21 @@ def test_data_files_in_load_order(tmp_path, monkeypatch):
   monkeypatch.setattr(io, 'DRAFT_DIR', drafts)
 
   files = io.data_files(drafts=True, data_dir=data_dir)
-  assert [name for name, _ in files] == [*io.RECORD_NAMES, io.RANKS_DEF, *[io.TREE_DEF] * 3]
+  assert [name for name, _ in files] == [
+    *io.RECORD_NAMES,
+    *[name for name, _ in io.SHARED_FILES],
+    *[io.TREE_DEF] * 3,
+  ]
   assert io.RECORD_NAMES[:3] == ('authors', 'publications', 'sources')
   assert [path for _, path in files] == [
     *io.record_files(data_dir),
-    io.RANKS_PATH,
+    *[path for _, path in io.SHARED_FILES],
     *audited,
     drafts / '1962_fay.yaml',
   ]
   assert [path for _, path in io.data_files(data_dir=data_dir)] == [
     *io.record_files(data_dir),
-    io.RANKS_PATH,
+    *[path for _, path in io.SHARED_FILES],
     *audited,
   ]
   # The defaults are the repository's own data.

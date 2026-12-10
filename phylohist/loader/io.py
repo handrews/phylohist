@@ -11,7 +11,8 @@ from ..ranks import TABLE_PATH as RANKS_PATH
 logger = logging.getLogger(__name__)
 
 
-FILEDIR = pathlib.Path(__file__).resolve().parent.parent.parent
+PACKAGE = pathlib.Path(__file__).resolve().parent.parent
+FILEDIR = PACKAGE.parent
 DATA_DIR = FILEDIR / 'data'
 TREE_DIR = DATA_DIR / 'trees'
 DRAFT_DIR = FILEDIR / 'drafts'
@@ -25,12 +26,12 @@ RECORD_NAMES = (
   'taxa',
   'sections',
   'repositories',
-  'roles',
   'rankExceptions',
 )
-# The rank table, the package's own and the same for every data directory,
-# is checked and loaded with them.
-RANKS_DEF = 'ranks'
+# The package's own files, the same for every data directory, checked and
+# loaded with them: the rank table and the specimen roles, as ``(def name,
+# path)``.
+SHARED_FILES = (('ranks', RANKS_PATH), ('roles', PACKAGE / 'roles.yaml'))
 
 
 def record_files(data_dir=DATA_DIR):
@@ -224,7 +225,7 @@ def data_files(drafts=False, data_dir=DATA_DIR):
   """``(def name, path)`` for every file the loader checks, in load order."""
   return (
     [(path.stem, path) for path in record_files(data_dir)]
-    + [(RANKS_DEF, RANKS_PATH)]
+    + list(SHARED_FILES)
     + [(TREE_DEF, path) for path in tree_files(drafts, data_dir)]
   )
 
@@ -242,8 +243,8 @@ def load_checked(path, validator, fast=False):
 def load_files(drafts=False, data_dir=DATA_DIR, fast=False):
   """Load and schema-check every data file.
 
-  The record files load under their stems, the package's rank table under
-  ``ranks``, and the tree files under
+  The record files load under their stems, the package's rank table and roles
+  under ``ranks`` and ``roles``, and the tree files under
   ``trees``, each keyed by its source id. With ``drafts`` true, the
   AI-drafted trees under ``drafts/`` are loaded after the audited ones, so
   that a draft can be run through the same integrity checks before it is
@@ -255,7 +256,8 @@ def load_files(drafts=False, data_dir=DATA_DIR, fast=False):
   logger.debug('Schema is valid.')
 
   data = {path.stem: load_checked(path, schema[path.stem], fast) for path in record_files(data_dir)}
-  data[RANKS_DEF] = load_checked(RANKS_PATH, schema[RANKS_DEF], fast)
+  for name, path in SHARED_FILES:
+    data[name] = load_checked(path, schema[name], fast)
   data['trees'] = {}
   for path in tree_files(drafts, data_dir):
     if path.stem in data['trees']:

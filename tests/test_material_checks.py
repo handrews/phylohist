@@ -1267,12 +1267,11 @@ def test_check_draft_exits_one_on_an_explicit_repository_that_is_no_registry_key
   assert 'repository "GSC" is not a key of the registry' in result.stdout
 
 
-@pytest.mark.production
 def test_roles_registry_matches_the_schema_enum():
   # Every role the schema allows is documented, and nothing else is; an
   # `equivalent` names another documented role.
   schema = io.load_yaml(io.SCHEMA_PATH)
-  roles = io.load_yaml(io.DATA_DIR / 'roles.yaml')
+  roles = io.load_yaml(dict(io.SHARED_FILES)['roles'])
   assert set(roles) == set(schema['$defs']['role']['enum'])
   for name, entry in roles.items():
     equivalent = entry.get('equivalent')
