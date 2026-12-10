@@ -100,6 +100,7 @@ The answer:
       1978 "Family Edrioasteridae Bell, 1976 [emend. herein]" Bell & Sprinkle 1978 p. 246
       1980 "Family Edrioasteridae Bell, 1976a" Bell 1980
       1985 "Family EDRIOASTERIDAE Bather, 1898" Smith 1985
+      1990 "Edrioasterids" Smith & Jell 1990
       2015 "Family Edrioasteridae Bather, 1899" Sprinkle & Sumrall 2015 p. 348
 
 When the question is about what papers print, the answer is the printed forms, verbatim with their pages. Nine sources print the family's attribution: four give Bather 1898, two give Bather with no year, two credit Bell 1976, and Sprinkle & Sumrall 2015 alone give Bather 1899. The answer shows every form as printed rather than choosing. That disagreement is the object of study, not a defect to resolve.
