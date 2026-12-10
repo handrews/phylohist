@@ -143,7 +143,7 @@ class Validator:
     `where` (the file the instance came from) when given."""
     if self._validate(instance):
       return True
-    result = self._engine.evaluate(self._uri, instance, output='detailed')
+    result = self._engine.evaluate(self._uri, instance, output='hierarchical')
     log_schema_errors(result, where)
     return False
 
@@ -264,19 +264,6 @@ def display_path(path):
     return str(path)
 
 
-def log_error_node(error, heading=''):
-  if isinstance(error, list):
-    for e in error:
-      log_error_node(e, heading)
-  else:
-    to_log = error
-    if 'errors' in error:
-      log_error_node(error['errors'], heading)
-      to_log = {k: v for k, v in error.items() if k != 'errors'}
-    logger.error(heading + '\n' + yaml.safe_dump(to_log))
-
-
 def log_schema_errors(result, where=None):
   heading = f'"{where}" is not valid:' if where is not None else ''
-  for error in result.output_document.get('errors', []):
-    log_error_node(error, heading)
+  logger.error(heading + '\n' + yaml.safe_dump(result.output_document, sort_keys=False))
