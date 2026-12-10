@@ -66,8 +66,7 @@ def _repositories(corpus):
 
 def write(out, corpus, claims_by_source, full, data_dir=DATA_DIR):
   """The table under ``out``: the claims per source, and on a full run the
-  manifest, the two indexes and a copy of ``data_dir``'s `ranks.yaml`, which
-  `phylohist/ranks.py` reads where an installed package has no `data/`."""
+  manifest and the indexes."""
   out.mkdir(parents=True, exist_ok=True)
   if full:
     for stale in out.glob('*.jsonl'):
@@ -86,7 +85,6 @@ def write(out, corpus, claims_by_source, full, data_dir=DATA_DIR):
       with open(out / name, 'w') as fd:
         json.dump(content, fd, ensure_ascii=False, indent=1, sort_keys=True)
         fd.write('\n')
-    (out / 'ranks.yaml').write_bytes((data_dir / 'ranks.yaml').read_bytes())
 
 
 # Which tree fields a coverage kind is counted from, for the report.

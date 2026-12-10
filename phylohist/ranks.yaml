@@ -1,5 +1,7 @@
 # The rank table: the rank words a record or a node may give, and the
-# loader's suffix lint over them (`phylohist/ranks.py`, `$defs/ranks`).
+# loader's suffix lint over them (`phylohist/ranks.py`, `$defs/ranks`). It
+# is part of the package, and every corpus is read against it; the names
+# the lint lets pass are a corpus's own (`rankExceptions.yaml`).
 #
 # `ranks` lists the formal ranks in order, as the data writes them:
 # capitalised above the genus group, lower-case from the genus down. The
@@ -95,33 +97,3 @@ suffixes:
   ranks: [Order]
 - suffix: zoa
   ranks: [Class, Subphylum, Phylum, Subkingdom, Kingdom]
-
-# Names the lint passes at that rank only; the loader reports one that
-# names no record, or only records at another rank.
-exceptions:
-- name: Disparida
-  rank: Subclass
-  note: Moore & Laudon 1943's -ida name, ranked above the order.
-- name: Cladida
-  rank: Parvclass
-  note: Moore & Laudon 1943's -ida name, ranked above the order.
-- name: Helicoplacida
-  rank: Subclass
-  note: Durham 1967 names a subclass with the ordinal ending.
-- name: Polyplacida
-  rank: Subclass
-  note: Durham 1967 names a subclass with the ordinal ending.
-- name: Gogiida
-  rank: Subclass
-  note: Parsley 2021 raises Broadhead's order to a subclass, keeping the name.
-- name: Caryocystitida
-  rank: Superfamily
-  note: Jaekel 1918's -ida name, printed as a superfamily.
-- name: Promopalaeasteraceae
-  rank: Superfamily
-  note: Schuchert 1914's -aceae, neither -oidea nor -acea.
-# This frozen corpus keeps Jaekel 1918's superfamily; `data/` has since
-# re-entered it as an order.
-- name: Hemicosmitida
-  rank: Superfamily
-  note: Jaekel 1918's -ida name at the superfamily.

@@ -342,7 +342,7 @@ _SECTION_PROTOLOGUE_FIELDS = (
 
 
 def _report_rank_exceptions(corpus):
-  # An exception of the suffix lint (`ranks.yaml`) names a record at the
+  # An exception of the suffix lint (`rankExceptions.yaml`) names a record at the
   # rank it excuses; one that names none, or only records at another rank,
   # is stale.
   at_rank = collections.defaultdict(dict)
@@ -352,10 +352,12 @@ def _report_rank_exceptions(corpus):
   for name, rank in corpus.ranks.exceptions:
     found = at_rank.get(name)
     if not found:
-      logger.error(f'ranks.yaml: exception {name} ({rank}) names no record')
+      logger.error(f'rankExceptions.yaml: exception {name} ({rank}) names no record')
     elif fold_rank(rank) not in found:
       at = ', '.join(sorted(r or 'no rank' for r in found.values()))
-      logger.error(f'ranks.yaml: exception {name} ({rank}) names a record at another rank ({at})')
+      logger.error(
+        f'rankExceptions.yaml: exception {name} ({rank}) names a record at another rank ({at})'
+      )
 
 
 def _report_section_protologues(corpus):
@@ -577,7 +579,7 @@ def load(drafts=False, tolerate=False, data_dir=DATA_DIR, fast=False):
   `load_files`'s: another directory shaped like `data/`, and libyaml."""
   with collecting() as logged:
     data = load_files(drafts=drafts, data_dir=data_dir, fast=fast)
-    corpus = Corpus(data.get('repositories'), RankTable(data['ranks']))
+    corpus = Corpus(data.get('repositories'), RankTable(data['ranks'], data['rankExceptions']))
     corpus.data = data
     _basic_load(corpus, 'authors', corpus.add_author)
     _basic_load(corpus, 'publications', corpus.add_publication)

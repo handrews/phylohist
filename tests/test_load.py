@@ -24,9 +24,6 @@ import pytest
 from phylohist import ranks, regenerate
 
 EXPECTED_WARNINGS_PATH = pathlib.Path(__file__).parent / 'expected-warnings.txt'
-# A fake set of record files carries the rank table with no exceptions, since
-# it has no records for one to name.
-EMPTY_TABLE = {**ranks.TABLE.document, 'exceptions': []}
 
 
 @pytest.mark.production
@@ -110,15 +107,21 @@ def test_data_files_in_load_order(tmp_path, monkeypatch):
   monkeypatch.setattr(io, 'DRAFT_DIR', drafts)
 
   files = io.data_files(drafts=True, data_dir=data_dir)
-  assert [name for name, _ in files] == [*io.RECORD_NAMES, *[io.TREE_DEF] * 3]
+  assert [name for name, _ in files] == [
+    *io.RECORD_NAMES,
+    *[name for name, _ in io.SHARED_FILES],
+    *[io.TREE_DEF] * 3,
+  ]
   assert io.RECORD_NAMES[:3] == ('authors', 'publications', 'sources')
   assert [path for _, path in files] == [
     *io.record_files(data_dir),
+    *[path for _, path in io.SHARED_FILES],
     *audited,
     drafts / '1962_fay.yaml',
   ]
   assert [path for _, path in io.data_files(data_dir=data_dir)] == [
     *io.record_files(data_dir),
+    *[path for _, path in io.SHARED_FILES],
     *audited,
   ]
   # The defaults are the repository's own data.
@@ -138,7 +141,8 @@ def test_load_fails_on_logged_errors(monkeypatch):
     logging.getLogger('phylohist.loader.taxa').error('a check fired')
     return {
       **{k: {} for k in ('authors', 'publications', 'sources', 'taxa', 'sections', 'trees')},
-      'ranks': EMPTY_TABLE,
+      'ranks': ranks.TABLE.document,
+      'rankExceptions': [],
     }
 
   monkeypatch.setattr(loading, 'load_files', broken)
@@ -289,7 +293,8 @@ def test_tree_without_a_source_record_is_skipped(monkeypatch):
 
   def orphan(drafts=False, **_):
     data = {k: {} for k in ('authors', 'publications', 'sources', 'taxa', 'sections')}
-    data['ranks'] = EMPTY_TABLE
+    data['ranks'] = ranks.TABLE.document
+    data['rankExceptions'] = []
     data['trees'] = {'9999_nobody': {'taxonomies': [{'taxon': 'cyathocystis'}]}}
     return data
 
@@ -539,7 +544,8 @@ def test_a_missing_record_ends_the_load_whatever_tolerate_says(monkeypatch, capl
   def broken(drafts=False, **_):
     logging.getLogger('phylohist.loader.taxa').error('a check fired')
     data = {k: {} for k in ('authors', 'publications', 'sources', 'sections', 'trees')}
-    data['ranks'] = EMPTY_TABLE
+    data['ranks'] = ranks.TABLE.document
+    data['rankExceptions'] = []
     data['taxa'] = {'testum': {'name': 'Testum', 'authority': {'source': '1899_nobody'}}}
     return data
 
@@ -720,7 +726,7 @@ def test_the_schema_knows_every_derivative_kind():
 
 
 def test_the_ranks_are_the_tables_and_the_schemas():
-  # `data/ranks.yaml` is the vocabulary: `phylohist/ranks.py` reads it for
+  # `phylohist/ranks.yaml` is the vocabulary: `phylohist/ranks.py` reads it for
   # both sides of the package, and the schema's `rank` enum restates it;
   # the three must not drift apart.
   from phylohist import ranks
@@ -746,9 +752,7 @@ def test_the_ranks_are_the_tables_and_the_schemas():
   assert ranks.SPECIES_GROUP == ('species', 'subspecies', 'variety')
   assert ranks.GENUS_GROUP == ('genus', 'subgenus')
   table = ranks.TABLE.document
-  named = {r for rule in table['suffixes'] for r in rule['ranks']} | {
-    e['rank'] for e in table['exceptions']
-  }
+  named = {r for rule in table['suffixes'] for r in rule['ranks']}
   assert named <= set(ranks.RANKS)
   assert ranks.rank_order('variety') > ranks.rank_order('species') > ranks.rank_order('Genus')
   assert ranks.rank_order(None) == ranks.rank_order('Stage') == len(ranks.RANKS)

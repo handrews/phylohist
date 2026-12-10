@@ -142,8 +142,9 @@ def test_a_tree_file_named_by_an_alias_is_skipped(corpus, monkeypatch, caplog):
       'publications': documents['publications'],
       'taxa': {},
       'sections': {},
-      # The rank table with no exceptions: the files hold no record for one.
-      'ranks': {**ranks.TABLE.document, 'exceptions': []},
+      # No exceptions: the files hold no record for one.
+      'ranks': ranks.TABLE.document,
+      'rankExceptions': [],
     }
     data['sources'] = {TARGET: documents['sources'][TARGET], '1985_banks': {'aliasOf': TARGET}}
     data['trees'] = {'1985_banks': {'taxonomies': [{'taxon': 'cyathocystis'}]}}
