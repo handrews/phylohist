@@ -218,6 +218,7 @@ taxonomies:
           horizon: bard
           locality: tyrone
   - taxon: paropsonemids
+    group: informal
     rank: Family
     children:
     - taxon: paropsonema

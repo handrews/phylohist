@@ -1569,6 +1569,23 @@
     year: 1848
   authors:
   - leuckart
+1848_phillips.j_salter:
+  title: >-
+    Paleontological Appendix to Professor John Phillips' Memoir on the
+    Malvern Hills compared with the Palæozoic Districts of Abberley
+  journal: mem-geol-ec-geol
+  volume: 2
+  number: 1
+  pages:
+  - 331
+  - 399
+  pubDate:
+    year: 1848
+  authors:
+  - phillips.j
+  - salter
+  identifiers:
+    url: https://www.google.com/books/edition/Memoirs_of_the_Geological_Survey_of_Grea/49C7AAAAIAAJ
 1848a_siebold:
   book: lehrbuch
   volume: 1 Wirbellosen Thiere
@@ -2251,6 +2268,17 @@
   - lydekker
   identifiers:
     url: https://www.biodiversitylibrary.org/item/125070
+1891_barrois:
+  title: Mèmoire sur la Faune du Grès armoricain
+  journal: geol-du-nord
+  volume: 19
+  pages:
+  - 134
+  - 237
+  pubDate:
+    year: 1891
+  authors:
+  - barrois
 1891_bell.f.j:
   title: On the Arrangement and Inter-relations of the Classes of the Echinodermata
   journal: annals-and-mag
@@ -2544,6 +2572,21 @@
   - jaekel
   identifiers:
     url: http://www.biodiversitylibrary.org/page/43675680
+1905_fuchs.t:
+  title: Ueber Parapsonema oryptophysa Clarke und deren Stellung im System.
+  journal: centralblatt
+  volume: Jahrgang 1905
+  number: 12
+  pages:
+  - 357
+  - 359
+  pubDate:
+    year: 1905
+  authors:
+  - fuchs.t
+  identifiers:
+    url: http://www.biodiversitylibrary.org/page/49039546
+  notes: Species "cryptophya" misspelled in title as "cryptophysa"
 1908_bather:
   title: Studies in Edrioasteroidea. III. Lebetodiscus, n.g. for Agelacrinites Dicksoni Billings
   journal: geomag
@@ -4475,6 +4518,37 @@ inprep_sprinkle_strimple:
     accepted: 1991-03-20
   authors:
   - sumrall
+1993a_conway morris:
+  title: The fossil record and the early evolution of the Metazoa
+  journal: nature
+  volume: 361
+  pages:
+  - 219
+  - 225
+  pubDate:
+    year: 1993
+    month: 1
+    day: 21
+  authors:
+  - conway morris
+1993b_conway morris:
+  title: >-
+    Ediacaran-like fossils in Cambrian Burgess Shale-type faunas
+    of North America
+  journal: palaeontology
+  volume: 36
+  number: 3
+  pages:
+  - 593
+  - 635
+  pubDate:
+    year: 1993
+    month: 9
+  processDates:
+    received: 1992-06-26
+    revised: 1992-09-14
+  authors:
+  - conway morris
 1993_dzik_orłowski:
   title: The Late Cambrian eocrinoid Cambrocrinus
   journal: acta-p-polonica
@@ -4855,6 +4929,24 @@ inprep_sprinkle_strimple:
   - rozhnov
   - fedorov
   notes: Translated from Paleontologicheskii Zhurnal, No. 6, 2001, pp. 42-49.
+2001_samuelsson_van roy_vecoli:
+  title: >-
+    Micropalaeontology of a Moroccan Ordovician deposit yielding
+    soft-bodied organisms showing Ediacara-like preservation
+  journal: geobios
+  volume: 34
+  number: 4
+  pages:
+  - 365
+  - 373
+  pubDate:
+    year: 2001
+  authors:
+  - samuelsson
+  - van roy
+  - vecoli
+  identifiers:
+    doi: 10.1016/S0016-6995(01)80001-2
 2001_shu.d_chen.l_han.j_zhang.x.l:
   title: An Early Cambrian tunicate from China
   journal: nature
@@ -4939,6 +5031,22 @@ inprep_sprinkle_strimple:
   - vizcaïno
   - álvaro
   - lefebvre
+2002_friend.d_zhuravlev_solov'ev:
+  title: Middle Cambrian Eldonia from the Siberian Platform
+  journal: paleo-j
+  volume: 36
+  number: 1
+  pages:
+  - 20
+  - 24
+  pubDate:
+    year: 2002
+  authors:
+  - friend.d
+  - zhuravlev
+  - solov'ev
+  notes: >-
+    Translated from an article in a companion Russian journal.
 2002_gil cid_domínguez alonso:
   title: |
     "Ubaghsicystis segurae nov. gen. y sp., nuevo Eocrinoide
@@ -5052,6 +5160,23 @@ inprep_sprinkle_strimple:
   authors:
   - sumrall
   - parsley
+2004_fryer.g_stanley.g.d:
+  title: >-
+    A Silurian porpitoid hydrozoan from Cumbria, England,
+    and a note on porpitoid relationships
+  journal: palaeontology
+  volume: 47
+  number: 5
+  pages:
+  - 1109
+  - 1119
+  pubDate:
+    year: 2004
+  authors:
+  - fryer.g
+  - stanley.g.d
+  identifiers:
+    doi: 10.1111/j.0031-0239.2004.00402.x
 2004_shu.d_conway morris_han.j_zhang.z.f_liu.j.n:
   title: Ancestral echinoderms from the Chengjiang deposits of China
   journal: nature
@@ -6264,6 +6389,25 @@ inprep_sprinkle_strimple:
       illustrations: none
       phylogeny: na
     notes: Reviewed against the paper 2026-09-09; see notes/reviews/review_2017_briggs.d.e.g_siveter.de.j_siveter.da.j_sutton.m.d_rahman.md
+2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann:
+  title: >-
+    Disc-shaped fossils resembling porpitids or eldonids from the
+    early Cambrian (Series 2: Stage 4) of western USA
+  journal: peerj
+  volume: 5
+  articleNumber: e3312
+  pubDate:
+    year: 2017
+    month: 6
+    day: 6
+  authors:
+  - lieberman.b.s
+  - kurkewicz
+  - shinogle
+  - kimmig.j
+  - macgabhann
+  identifiers:
+    doi: 10.7717/peerj.3312
 2017_nardin_lefebvre_fatka_nohejlová_kašiča_šinágl_szabad:
   title: Evolutionary implications of a new transitional blastozoan echinoderm from the middle Cambrian of the Czech Republic
   journal: jofpaleo
@@ -6777,6 +6921,29 @@ inprep_sprinkle_strimple:
   - rahman
   identifiers:
     doi: 10.4202/app.01228.2024
+2026_garcía-bellido_romero.s_gutiérrez-marco:
+  title: >-
+    Discophyllum, a common large eldonioid (problematic discoidal fossil) from
+    sandstone strata bearing the Tafilalt Biota (Late Ordovician) of Morocco
+  journal: jofiber
+  volume: 52
+  pages:
+  - 633
+  - 649
+  pubDate:
+    year: 2026
+    month: 2
+    day: 24
+  processDates:
+    received: 2025-02-07
+    accepted: 2025-12-16
+    online: 2026-02-24
+  authors:
+  - garcía-bellido
+  - romero.s
+  - gutiérrez-marco
+  identifiers:
+    doi: 10.1007/s41513-025-00331-8
 2026_he.k.y_mussini_han.j_reich.m_ou.q_cheng.m.r_shu.d:
   title: Cambrian fossils illuminate the ambulacrarian common ancestor
   journal: curr-bio

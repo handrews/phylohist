@@ -165,6 +165,13 @@ actinopoda:
     auth: [Ludwig]
     year: 1891
   notes: Rank based on later usage, year might be 1894
+actinophyllum:
+  name: Actinophyllum
+  rank: genus
+  authority:
+    attributedTo: [phillips.j]
+    source: 1848_phillips.j_salter
+    pages: 386
 actinozoa:
   name: Actinozoa
   rank: Class
@@ -822,6 +829,18 @@ ansticei_bather_1915:
   authority:
     auth: [bather]
     year: 1915
+anthoathecata:
+  name: Anthoathecata
+  rank: Order
+  authority:
+    auth: [Cornelius]
+    year: 1992
+anthomorpha:
+  name: Anthomorpha
+  rank: genus
+  authority:
+    auth: [Bornemann]
+    year: 1884
 anticostensis_billings_1857:
   name: anticostensis
   authority:
@@ -971,6 +990,12 @@ archaeocrinidae:
   authority:
     auth: [moore, Laudon]
     year: 1943
+archaeocyathinae:
+  name: Archaeocyathinae
+  rank: Class
+  authority:
+    auth: [Bornemann]
+    year: 1884
 archaeocyathoides_dzik_orłowski_1995:
   name: archaeocyathoides
   authority:
@@ -1367,6 +1392,15 @@ ateleocystites:
   name: Ateleocystites
   authority:
     source: 1858a_billings
+athecata:
+  name: Athecata
+  rank: Suborder
+  authority:
+    auth: [Hincks]
+    year: 1868
+athecatae:
+  name: Athecatae
+  altSpellingOf: athecata
 athenacrinidae:
   name: Athenacrinidae
   rank: Family
@@ -1697,6 +1731,9 @@ berbera_alessandrello.a_bracchi.g_2003:
     - page: 349
       figures: 8
       of: i25330#1
+berberum_alessandrello.a_bracchi.g_2003:
+  name: berberum
+  altGenderOf: berbera_alessandrello.a_bracchi.g_2003
 beroe:
   name: Beroe
   authority:
@@ -2460,6 +2497,12 @@ capillaris_phillips.j_1839:
   authority:
     attributedTo: [phillips.j]
     source: 1839_murchison
+capitata:
+  name: Capitata
+  rank: Suborder
+  authority:
+    auth: [Kühn]
+    year: 1913
 capra:
   name: Capra
   rank: genus
@@ -3144,6 +3187,14 @@ cnemecrinus:
   name: Cnemecrinus
   authority:
     source: 2003_guensburg_sprinkle
+cnidaria:
+  name: Cnidaria
+  rank: Suborder
+  authority:
+    auth: [Verrill]
+    year: 1865
+  notes: >-
+    Often credited to Hatschek, 1888 for the elevation to Phylum rank.
 coadunata:
   name: Coadunata
   rank: Division
@@ -4657,6 +4708,62 @@ discophyllum:
     source: 1847_hall
     pages: 277
   citedAs: Genus DISCOPHYLLUM
+discophyllum-sp_macgabhann_2014:
+  name: null
+  rank: species
+  authority:
+    auth: [macgabhann]
+    year: 2014
+cf-discophyllum_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann_2017:
+  name: null
+  rank: genus
+  authority:
+    source: 2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann
+    pages: 7
+  citedAs: cf. Discophyllum sp. Hall, 1847
+cf-discophyllum-sp_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann_2017:
+  name: null
+  rank: species
+  authority:
+    source: 2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann
+    pages: 7
+    illustrations:
+    - page: 4
+      figures: 2
+      of:
+      - 389538
+      - 389539
+      - 389540
+      depicts: specimen
+    - page: 5
+      figures:
+      - 3a
+      - [3c, 3d]
+      of: 389538
+      depicts: specimen
+    - page: 5
+      figures: 3b
+      of: 389538
+      depicts: drawing
+    - page: 5
+      figures: 3e
+      of: 389540
+      depicts: specimen
+    - page: 5
+      figures: 3f
+      of: 389539
+      depicts: specimen
+    - page: 7
+      figures: 4
+      of: 389538
+      depicts: specimen
+      notes: Element maps
+    - page: 8
+      figures: 5
+      of: 389538
+      depicts: specimen
+      notes: Element maps
+  citedAs: cf. Discophyllum sp. Hall, 1847
 disparida:
   name: Disparida
   rank: Subclass
@@ -5342,16 +5449,35 @@ eldonia:
     source: 1911b_walcott
     pages: 45
   citedAs: Genus ELDONIA, new genus
+eldonia-sp_gutiérrez-marco_garcía-bellido_2015:
+  name: null
+  rank: species
+  authority:
+    auth: [gutiérrez-marco, garcía-bellido]
+    year: 2015
 eldonida:
   name: Eldonida
-  latinSpellingOf: eldonids
+  rank: Order
+  authority:
+    source: 2026_garcía-bellido_romero.s_gutiérrez-marco
+    pages: 638
+  citedAs: Order Eldonida nov.
+eldonida_macgabhann_2012:
+  name: Eldonida
+  needsQualification: true
+  rank: Order
+  authority:
+    auth: [macgabhann]
+    year: 2012
+  notes: Nomen nudum; unpublished dissertation.
 eldonids:
   name: Eldonids
   rank: null
   lang: EN
-  authority:
-    source: 2010_macgabhann_murray.j
-    pages: 4
+  vulgarSpellingOf: eldonida
+  notes: >-
+    Used first (Macgabhann and Murray 2010) but in the modern era this
+    no longer established the taxon.
 eldoniidae:
   name: Eldoniidae
   rank: Family
@@ -7816,6 +7942,22 @@ hydra-sp-2_gaertner_1762:
   citedAs: >
     Hydra diſciflora, tentaculis retractilibus, extimo diſci
     margine tuberculato.
+hydroidolina:
+  name: Hydroidolina
+  rank: Subclass
+  authority:
+    auth: [Collins]
+    year: 2002
+hydroidomedusa:
+  name: Hydroidomedusa
+  rank: Class
+  altRankOf: hydroidomedusae
+hydroidomedusae:
+  name: Hydroidomedusae
+  rank: Order
+  authority:
+    auth: [Claus]
+    year: 1877
 hydrozoa:
   name: Hydrozoa
   rank: Class
@@ -11107,12 +11249,53 @@ paropsonema:
   authority:
     source: 1900_clarke.j.m
     pages: 176
+paropsonemidae:
+  name: Paropsonemidae
+  rank: Family
+  authority:
+    source: 2026_garcía-bellido_romero.s_gutiérrez-marco
+    pages: 639
+  citedAs: Family Paropsonemidae nov.
+paropsonemidae_macgabhann_2012:
+  name: Paropsonemidae
+  needsQualification: true
+  rank: Family
+  authority:
+    auth: [macgabhann]
+    year: 2012
+  notes: Nomen nudum; unpublished dissertation.
 paropsonemids:
   name: Paropsonemids
-  rank: null
+  vulgarSpellingOf: paropsonemidae
+  lang: EN
+  notes: >-
+    Used first (Conway Morris 1993a if not earlier) but in the modern era this
+    no longer established the taxon.
+            parents:
+paropsonimid-genus_samuelsson_van roy_vecoli_2001:
+  name: null
+  rank: genus
   authority:
-    source: 2010_macgabhann_murray.j
-    pages: 5
+    auth: [samuelsson, van roy, vecoli]
+    year: 2001
+paropsonemid-genus_van roy_2011:
+  name: null
+  rank: genus
+  authority:
+    auth: [van roy]
+    year: 2011
+paropsonimid-sp_samuelsson_van roy_vecoli_2001:
+  name: null
+  rank: species
+  authority:
+    auth: [samuelsson, van roy, vecoli]
+    year: 2001
+paropsonemid-sp_van roy_2011:
+  name: null
+  rank: species
+  authority:
+    auth: [van roy]
+    year: 2011
 parsleya:
   name: Parsleya
   authority:
@@ -11828,6 +12011,16 @@ pleyadella_lamarck_1816:
   name: pleyadella
   authority:
     source: 1816a_lamarck
+plicatum_phillips.j_1848:
+  name: plicatum
+  rank: species
+  authority:
+    attributedTo: [phillips.j]
+    source: 1848_phillips.j_salter
+    pages: 386
+    illustrations:
+    - plate: XXX
+      figures: 4
 plinthotus_kesling_1967:
   name: plinthotus
   authority:
@@ -11971,6 +12164,19 @@ porpita:
   name: Porpita
   authority:
     source: 1801_lamarck
+porpitae:
+  name: Porpitae
+  rank: Family
+  authority:
+    auth: [goldfuss]
+    year: 1818
+porpitidae:
+  name: Porpitidae
+  altSpellingOf: porpitae
+porpitoidea:
+  name: Porpitoidea
+  rank: Superfamily
+  altRankOf: porpitae
 postibulla:
   name: Postibulla
   authority:
@@ -11993,6 +12199,13 @@ poteriocrinus:
   authority:
     auth: [Agassiz]
     year: 1836
+praeclarus_macgabhann_2012:
+  name: Praeclarus
+  needsQualification: true
+  authority:
+    auth: [macgabhann]
+    year: 2012
+  notes: Nomen nudum; unpublished dissertation
 praedicta_bassler_1950:
   name: praedicta
   authority:
@@ -12308,15 +12521,22 @@ pseudedriophus:
   name: Pseudedriophus
   authority:
     source: 2015_sprinkle_sumrall
-pseudo-diadema_lamarck_1816:
-  name: pseudo-diadema
-  authority:
-    source: 1816b_lamarck
 pseudocrinites:
   name: Pseudocrinites
   authority:
     auth: [Pearce]
     year: 1843
+pseudo-diadema_lamarck_1816:
+  name: pseudo-diadema
+  authority:
+    source: 1816b_lamarck
+pseudodiscophyllum:
+  name: Pseudodiscophyllum
+  rank: genus
+  authority:
+    source: 2004_fryer.g_stanley.g.d
+    pages: 1113
+  citedAs: PSEUDODISCOPHYLLUM gen. nov.
 pseudogranatus_paul.c.r.c_1997:
   name: pseudogranatus
   authority:
@@ -13742,6 +13962,21 @@ sinuatus_leske_1778:
   name: sinuatus
   authority:
     source: 1778_leske
+siphonophorae:
+  name: Siphonophorae
+  rank: Order
+  authority:
+    auth: [eschscholtz]
+    year: 1829
+    pages: 121
+siphonophoren:
+  name: Siphonophoren
+  vulgarSpellingOf: siphonophorae
+  lang: DE
+siphonophores:
+  name: Siphonophores
+  vulgarSpellingOf: siphonophorae
+  lang: EN
 sipuncula:
   name: Sipuncula
   rank: Family
@@ -15405,6 +15640,12 @@ variolata_bruzelius_1805:
   authority:
     auth: [Bruzelius]
     year: 1805
+vegetabilia:
+  name: Vegetabilia
+  rank: Kingdom
+  authority:
+    auth: [linnaeus]
+    year: 1735
 velieuxicystis:
   name: Velieuxicystis
   authority:
@@ -15852,6 +16093,27 @@ wilsoni_raymond_1912:
   authority:
     auth: [Raymond]
     year: 1912
+windmerensis_fryer.g_stanley.g.d_2004:
+  name: windmerensis
+  rank: species
+  authority:
+    source: 2004_fryer.g_stanley.g.d
+    pages: 1113
+    illustrations:
+    - page: 1114
+      textFigures: 2
+      of: ['R 54916']
+      depicts: drawing
+    - plate: 1
+      figures:
+      - [1, 3]
+      of: 'R 54916'
+      depicts: specimen
+    - page: 1116
+      textFigures:
+      - [3, 4]
+      depicts: reconstruction
+  citedAs: Pseudodiscophyllum windermerensis sp. nov.
 withersi_gill_caster_1960:
   name: withersi
   authority:
@@ -15967,6 +16229,16 @@ zagoraensis_chauvel_1971:
   authority:
     auth: [Chauvel]
     year: 1971
+zancleida:
+  name: Zancleida
+  rank: Suborder
+  altRankOf: zancleidae
+zancleidae:
+  name: Zancleidae
+  rank: Family
+  authority:
+    auth: [Russell]
+    year: 1953
 zhaoyuanlongensis_yang.z.c_lin.j.p_zhang.y.p_wu.y.s_meng.x.y_2015:
   name: zhaoyuanlongensis
   authority:

@@ -22,3 +22,9 @@
 - name: Promopalaeasteraceae
   rank: Superfamily
   note: Schuchert 1914's -aceae, neither -oidea nor -acea.
+- name: Hydroidolina
+  rank: Subclass
+  note: Established as a subclass.
+- name: Zancleida
+  rank: Suborder
+  note: Established as a suborder.

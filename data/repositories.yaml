@@ -13,6 +13,13 @@ bspg:
   type: institution
   place: Munich
   prefixes: [BSPG]
+complutense:
+  name: >-
+    Palaeontological Collection of the School of Geological Sciences,
+    Complutense University of Madrid
+  type: institution
+  place: Madrid
+  prefixes: [DPM]
 cpc:
   name: Commonwealth Palaeontological Collection
   type: institution
@@ -27,7 +34,7 @@ fmnh:
   name: Field Museum of Natural History
   type: institution
   place: Chicago
-  prefixes: [FMNH, CFM, CFMP, CFMUC]
+  prefixes: [FMNH, CFM, CFMP, CFMUC, UC]
 fmnh-pe:
   name: Field Museum of Natural History, PE register
   type: collection
@@ -92,14 +99,23 @@ lyceum-or-cook:
   name: Cabinet of Troy Lyceum; Cabinet of Prof. Cook
   type: person
   notes: >
-    Two are specimens mentioned in Hall 1847, presumably one from each cabinet,
+    Two specimens mentioned in Hall 1847, presumably one from each cabinet,
     but there is no indication as to which is which so they are treated
     as one repository to capture the ambiguity.
+    The Troy Lyceum was an institution, the collection of which was
+    transferred to the Rensselaer Polytechnic Institute (RPI) when it closed.
+    Professor Cook was a professor at RPI.  The specimens eventualy arrived
+    at the Field Museum by convoluted paths, although it remains unclear
+    which was held in which "cabinet" originally.
 mcz:
   name: Museum of Comparative Zoology, Harvard University
   type: institution
   place: Cambridge, Massachusetts
   prefixes: [MCZ]
+mgm:
+  name: Museo Geominero
+  type: institution
+  place: Madrid
 milan:
   name: Museo Civico di Storia Naturale of Milan
   type: institution

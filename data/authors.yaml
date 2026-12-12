@@ -51,6 +51,11 @@ barrande:
   given: Joachim
   birth: 1799
   death: 1883
+barrois:
+  surname: Barrois
+  given: Théodore Charles
+  birth: 1857
+  death: 1920
 bassler:
   surname: Bassler
   given: Ray S.
@@ -416,12 +421,23 @@ franzen:
 frest:
   surname: Frest
   given: T. J.
+friend.d:
+  surname: Friend
+  given: Duncan
 frizzell:
   surname: Frizzell
   given: Don L.
+fryer.g:
+  surname: Fryer
+  given: Geoffrey
 fu.x.p:
   surname: Fu
   given: Xiao-Ping
+fuchs.t:
+  surname: Fuchs
+  given: Theodor
+  birth: 1842
+  death: 1925
 gaertner:
   surname: Gaertner
   given: Joseph
@@ -532,6 +548,9 @@ gurley:
   birth: 1854
   death: 1943
   notes: Born William Franklin Eugene Reed, adopted by stepfather Gurley.
+gutiérrez-marco:
+  surname: Gutiérrez-Marco
+  given: Juan Carlos
 gyllenhaal:
   surname: Gyllenhaal
   given: Johan Abraham
@@ -690,6 +709,9 @@ komiya.t:
 kordule:
   surname: Kordule
   given: Vratislav
+kurkewicz:
+  surname: Kurkewicz
+  given: Richard
 lamarck:
   surname: Lamarck
   given: Jean-Baptiste
@@ -1014,6 +1036,8 @@ petersen.m.s:
 phillips.j:
   surname: Phillips
   given: John
+  birth: 1800
+  death: 1874
 pompeckj:
   surname: Pompeckj
   given: Josef Felix
@@ -1073,6 +1097,9 @@ robison:
 rodríguez.c.m:
   surname: Rodríguez
   given: Cecilia M.
+romero.s:
+  surname: Romero
+  given: Sara
 roux:
   surname: Roux
   given: Michel
@@ -1092,6 +1119,9 @@ salter:
   given: John William
   birth: 1820
   death: 1869
+samuelsson:
+  surname: Samuelsson
+  given: Joakim
 satterthwaite:
   surname: Satterthwaite
   given: G. E.
@@ -1130,6 +1160,9 @@ seibert.r:
 selden:
   surname: Selden
   given: Paul A.
+shinogle:
+  surname: Shinogle
+  given: Heather
 shu.d:
   surname: Shu
   given: Degan
@@ -1159,6 +1192,9 @@ sollas:
   given: William Johnson
   birth: 1849
   death: 1936
+solov'ev:
+  surname: Solov'ev
+  given: I. A.
 sowerby.g.b:
   surname: Sowerby
   given: G. B.
@@ -1183,6 +1219,9 @@ st. john:
   given: Orestes Hawley
   birth: 1841
   death: 1921
+stanley.g.d:
+  surname: Stanley
+  given: George D.
 stannius:
   surname: Stannius
   given: Hermann Friedrich
@@ -1276,6 +1315,10 @@ van phelsum:
   given: Murk
   birth: 1732
   death: 1779
+van roy:
+  surname: Van Roy
+  given: Peter
+  notes: It appears that both Van and Roy are usually capitalized.
 vanuxem:
   surname: Vanuxem
   given: Lardner
@@ -1284,6 +1327,9 @@ vanuxem:
 vaucher:
   surname: Vaucher
   given: Romain
+vecoli:
+  surname: Vecoli
+  given: Marco
 vizcaïno:
   surname: Vizcaïno
   given: D.
@@ -1469,6 +1515,9 @@ zhu.m.y:
 zhu.x.j:
   surname: Zhu
   given: Xue-Jian
+zhuravlev:
+  surname: Zhuravlev
+  given: A. Yu.
 zittel:
   surname: Zittel
   given: Karl Alfred von

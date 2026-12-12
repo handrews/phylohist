@@ -1,0 +1,543 @@
+prefixes:
+  UC: fmnh
+  MGM: mgm
+  DPM: complutense
+horizons:
+  trenton:
+    unit:
+    - Trenton Group
+    series: Upper Ordovician
+    localSeries: Mohawkian
+    stageBoundary: [Sandbian, Katian]
+    stageSlices: [Sa2, Ka1]
+  bani:
+    unit:
+    - >-
+      Uppermost part of the First Bani Group (beds equivalent to the
+      Izegguirene Formation)
+    stage: Sandbian
+    stageModifier: basal
+    localStage: Dobrotivian
+    localStageModifier: uppermost
+  tiouririne:
+    unit:
+    - Upper Tiouririne Formation
+    stage: Katian
+    stageModifier: upper
+    localStage: Berounian
+    localStageModifier: upper
+localities:
+  troy:
+    location:
+    - near Troy
+    - New York
+  bou-nemrou:
+    location:
+    - Bou Nemrou locality
+    - western Tafilalt region
+    - Eastern Anti-Atlas
+    - Morocco
+  erfoud:
+    location:
+    - east of Erfoud
+    - eastern Tafilalt region
+    - Eastern Anti-Atlas
+    - Morocco
+taxonomies:
+- taxon: cambroernids
+  citedAs: Unranked stem-group Cambroernids Caron et al., 2010
+  rank: Unranked
+  term: stem
+  pages: 638
+  children:
+  - taxon: eldonida
+    citedAs: Order Eldonida nov.
+    rank: Order
+    new: true
+    pages: 638
+    synonyms:
+    - taxon: velumbrellida
+      citedAs: Velumbrellida Dzik, 1991 (pars)
+      pars: true
+    - taxon: eldonida_macgabhann_2012
+      citedAs: pro Eldonida MacGabhann, 2012, p. 67 (nomen nudum)
+      nudum: true
+    children:
+    - taxon: eldoniidae
+      citedAs: Family Eldoniidae Walcott, 1911
+      rank: Family
+      pages: 638
+      children:
+      - taxon: eldonia
+        synonyms:
+        - taxon: yunnanomedusa
+        - taxon: stellostomites
+    - taxon: pararotadiscus
+      citedAs: Pararotadiscus Zhu et al., 2002
+      pages: 638
+    - taxon: velumbrella
+      citedAs: Velumbrella Stasińska, 1960
+      pages: 638
+    - taxon: seputus
+      citedAs: Seputus MacGabhann & Murray, 2010
+      pages: 638
+    - taxon: paropsonemidae
+      rank: Family
+      citedAs: Family Paropsonemidae nov.
+      new: true
+      pages: 639
+      synonyms:
+      - taxon: paropsonemidae_macgabhann_2012
+        citedAs: Paropsonemidae MacGabhann, 2012, p. 94 (nomen nudum)
+        authority:
+          auth: [macgabhann]
+          year: 2012
+          pages: 94
+        nudum: true
+      type:
+        taxon: paropsonema
+        citedAs: 'Type genus: Paropsonema Clarke, 1900'
+      children:
+      - taxon: paropsonema
+      - taxon: discophyllum
+        citedAs: Genus Discophyllum Hall, 1847
+        pages: 639
+        type:
+          taxon: peltatum_hall_1847
+          citedAs: 'Type species: D. peltatum Hall, 1847'
+        children:
+        - taxon: peltatum_hall_1847
+          citedAs: Discophyllum peltatum Hall, 1847
+          pages: 639
+          synonyms:
+          - citedAs: >-
+              *1847 Discophyllum peltatum (n. sp.);
+              Hall, p. 277, pl. 75, Fig. 3.
+            authority:
+              source: 1847_hall
+              pages: 277
+              illustrations:
+              - plate: 75
+                figures: 3
+          - citedAs: >-
+              .1898 Discophyllum peltatum Hall;
+              Walcott, p. 101, pl. 47, Figs. 1, 2.
+            authority:
+              source: 1898_walcott
+              pages: 101
+              illustrations:
+              - plate: 47
+                figures:
+                - [1, 2]
+          - citedAs: >-
+              1900 Discophyllum peltatum Hall;
+              Clarke, p. 178.
+            authority:
+              source: 1900_clarke.j.m
+              pages: 178
+          - citedAs: >-
+              1916 Discophyllum peltatum Hall;
+              Ruedemann, p. 26, pl. 47, Figs. 1, 2.
+            authority:
+              source: 1916_ruedemann
+              pages: 26
+              illustrations:
+              - plate: 47
+                figures:
+                - [1, 2]
+          - citedAs: >-
+              1926 Discophyllum peltatum Hall;
+              Chapman, p. 14.
+            authority:
+              source: 1926_chapman.f
+              pages: 14
+          - citedAs: >-
+              .1934 Discophyllum peltatum Hall;
+              Ruedemann, p. 31–32, pl. 12, Figs. 1, 2.
+            authority:
+              auth: [ruedemann]
+              year: 1934
+              pages:
+              - [31, 32]
+              illustrations:
+              - plate: 12
+                figures:
+                - [1, 2]
+          - citedAs: >-
+              1942 Discophyllum peltatum Hall;
+              Caster, p. 83.
+            authority:
+              auth: [caster]
+              year: 1942
+              pages: 83
+          - citedAs: >-
+              .1956 Discophyllum peltatum Hall;
+              Harrington & Moore, p. F150, Fig. 120,1a‒b,
+            authority:
+              auth: [Harrington, moore]
+              year: 1956
+              pages: F150
+              illustrations:
+              - figures:
+                - [120.1a, 120.1b]
+          - citedAs: >-
+              1986 Discophyllum peltatum Hall;
+              Stanley & Yancey, p. 79.
+            authority:
+              auth: [stanley.g.d, Yancey]
+              year: 1986
+              pages: 79
+          - citedAs: >-
+              1993 Discophyllum peltatum Hall;
+              Conway Morris, p. 598.
+            authority:
+              source: 1993b_conway morris
+              pages: 598
+          - citedAs: >-
+              1995 Discophyllum peltatum Hall;
+              Friend, p. 92‒94, pl. 3.1.
+            authority:
+              auth: [friend.d]
+              year: 1995
+              pages:
+              - [92, 94]
+              illustrations:
+              - plate: '3.1'
+          - openTaxon: paropsonimid-genus_samuelsson_van roy_vecoli_2001
+            parents:
+            - openTaxon: paropsonimid-sp_samuelsson_van roy_vecoli_2001
+            citedAs: >-
+              .2001 (unidentified) paropsonemid;
+              Samuelsson et al., p. 367, Fig. 2.
+            authority:
+              source: 2001_samuelsson_van roy_vecoli
+              pages: 367
+              illustrations:
+              - figures: 2
+          - citedAs: >-
+              2002 Discophyllum paltatum Hall (sic);
+              Zhu et al., p. 180‒181.
+            authority:
+              source: 2002_zhu.m.y_zhao.y.l_chen.j.y
+              pages:
+              - [180, 181]
+          - taxon: berbera_alessandrello.a_bracchi.g_2003
+            parents:
+            - taxon: eldonia
+            citedAs: >-
+              .2003 Eldonia berbera n. sp.;
+              Alessandrello & Bracchi, p. 337‒358, Figs. 4‒8.
+            authority:
+              source: 2003_alessandrello.a_bracchi.g
+              pages:
+              - [357, 358]
+              illustrations:
+              - figures:
+                - [4, 8]
+          - taxon: windmerensis_fryer.g_stanley.g.d_2004
+            parents:
+            - taxon: pseudodiscophyllum
+            citedAs: >-
+              ?2004 Pseudodiscophyllum windermerensis sp. nov.;
+              Fryer & Stanley, p. 1113‒1117, pl. 1, text-figs 2‒4.
+            tentative: true
+            authority:
+              source: 2004_fryer.g_stanley.g.d
+              pages:
+              - [1113, 1117]
+              illustrations:
+              - plate: 1
+              - textFigures:
+                - [2, 4]
+          - taxon: windmerensis_fryer.g_stanley.g.d_2004
+            parents:
+            - taxon: pseudodiscophyllum
+            citedAs: >-
+              ?(2006) Pseudodiscophyllum windermerensis Fryer & Stanley;
+              Van Roy (2006a), p. 52‒53, 56.
+            tentative: true
+            authority:
+              auth: [van roy]
+              year: 2006
+          - citedAs: >-
+              .(2006) Discophyllum peltatum Hall;
+              Van Roy (2006a), p. 51‒52, 56.
+            authority:
+              auth: [van roy]
+              year: 2006
+          - taxon: berberum_alessandrello.a_bracchi.g_2003
+            citedAs: >-
+              p.(2006) Moroccan eldonioids
+              [?Discophyllum berberum (Alessandrello & Bracchi)];
+              Van Roy (2006a), p. 52–58, Figs. 3.11a–d, 3.14a–d, 3.15.
+            authority:
+              auth: [van roy]
+              year: 2006
+              pages:
+              - [52, 58]
+              illustrations:
+              - figures:
+                - [3.11a, 3.11d]
+                - [3.14a, 3.14d]
+                - '3.15'
+          - openTaxon: paropsonemid-sp_van roy_2011
+            parents:
+            - openTaxon: paropsonemid-genus_van roy_2011
+            citedAs: >-
+              .2011 Paropsonemid eldonioid;
+              Van Roy, Fig. 2E, F
+            authority:
+              auth: [van roy]
+              year: 2011
+              illustrations:
+              - figures:
+                - [2e, 2f]
+          - citedAs: >-
+              .(2012) Discophyllum peltatum Hall;
+              MacGabhann, p. 122‒145, Figs. 4.68‒4.109.
+            authority:
+              auth: [macgabhann]
+              year: 2012
+              pages:
+              - [122, 145]
+              illustrations:
+              - figures:
+                - ['4.68', '4.109']
+          - openTaxon: discophyllum-sp_macgabhann_2014
+            citedAs: >-
+              .2014 Discophyllum; MacGabhann, Fig. 1.i
+            authority:
+              auth: [macgabhann]
+              year: 2014
+              illustrations:
+              - figures: '1.1'
+          - openTaxon: eldonia-sp_gutiérrez-marco_garcía-bellido_2015
+            cf: berbera_alessandrello.a_bracchi.g_2003
+            parents:
+            - taxon: eldonia
+              quoted: true
+            citedAs: >-
+              v.2015 “Eldonia” cf. berbera Alessandrello & Bracchi;
+              Gutiérrez-Marco & García-Bellido, p. 876, Fig. 2C.
+            authority:
+              auth: [gutiérrez-marco, garcía-bellido]
+              year: 2015
+              pages: 876
+              illustrations:
+              - figures: 2c
+          - citedAs: >-
+              .2017 Discophyllum peltatum Hall;
+              Lieberman et al., p. 7, 9 and 12‒13/20.
+            authority:
+              source: 2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann
+              pages:
+              - 7
+              - 9
+              - [12, 13]
+              notes: >-
+                The "/20" in citedAs refers to PeerJ's formatting of
+                page numbers as fractions over the total number of
+                pages in the article.
+          - taxon: berbera_alessandrello.a_bracchi.g_2003
+            parents:
+            - taxon: eldonia
+              quoted: true
+            citedAs: >-
+              .2018 “Eldonia” berbera Alessandrello & Bracchi;
+              Lebrun, p. 120, 123 (with photos).
+            authority:
+              auth: [Lebrun]
+              year: 2018
+              pages:
+              - 120
+              - 123
+              notes: >-
+                "with photos"
+          - openTaxon: eldonia-sp_gutiérrez-marco_garcía-bellido_2015
+            cf: berbera_alessandrello.a_bracchi.g_2003
+            parents:
+            - taxon: eldonia
+              quoted: true
+            citedAs: >-
+              v.2018 “Eldonia” cf. berbera Alessandrello & Bracchi;
+              Menéndez & Quiralte, p. 80, Figs. 2A, 3A.
+            authority:
+              auth: [Menéndez, Quiralte]
+              notes: Probably Menéndez Carrasco and Quiralte Palomar
+              year: 2018
+              pages: 80
+              illustrations:
+              - figures:
+                - 2a,
+                - 3a
+          - citedAs: >-
+              .2019 Discophyllum peltatum Hall;
+              MacGabhann et al., p. 149‒156, Figs. 2A‒G, 3, 4A‒D.
+            authority:
+              auth:
+              - macgabhann
+              - Schiffbauer
+              - Hagadorn
+              - Van Roy
+              - Lynch
+              - Morrison
+              - murray.j
+              year: 2019
+              pages:
+              - [149, 156]
+              illustrations:
+                - figures:
+                  - [2a, 2g]
+                  - 3
+                  - [4a, 4d]
+          - citedAs: >-
+              v.2020 Discophyllum peltatum Hall;
+              Gutiérrez-Marco et al., p. 46, Figs. 3–9.
+            authority:
+              auth:
+              - gutiérrez-marco
+              - Van Roy
+              - lefebvre
+              - zamora
+              - Pereira
+              - Rábano
+              year: 2020
+              pages: 46
+              illustrations:
+              - figures:
+                - [3, 9]
+          - citedAs: >-
+              v.2022 Discophyllum peltatum Hall;
+              Lefebvre et al.  (2022b), p. 26, Fig. 12a‒b.
+            authority:
+              auth:
+              - lefebvre
+              - Van Roy
+              - zamora
+              - gutiérrez-marco
+              - nohejlová
+              year: 2022
+              pages: 26
+              illustrations:
+              - figures:
+                - [12a, 12b]
+          - citedAs: >-
+              v.2025 Discophyllum peltatum Hall;
+              Menéndez Carrasco et al., Fig. 11D.
+            authority:
+              auth:
+              - Menéndez Carrasco
+              - Quiralte Palomar
+              - Rodrigo Sanz
+              - Rábano Gutiérrez del Arroyo
+              year: 2025
+              illustrations:
+              - figures: 11d
+          material:
+          - role: lectotype
+            prefix: UC
+            numbers: [12517]
+            horizon: trenton
+            locality: troy
+            sameAs:
+              source: 1847_hall
+              labels: d-peltatum-whole
+          - role: paralectotype
+            prefix: UC
+            numbers: [60886]
+            horizon: trenton
+            locality: troy
+            sameAs:
+              source: 1847_hall
+              labels: d-peltatum-partial
+          - prefix: MGM
+            horizon: tiouririne
+            locality: erfoud
+            numbers:
+            - 7835X
+            - 7836X
+          - prefix: MGM
+            horizon: bani
+            locality: bou-nemrou
+            numbers:
+            - 6509X
+            - 6512X
+            - 7157X
+            - 7913X
+          - prefix: MGM
+            horizon: bani
+            locality: bou-nemrou
+            numbers:
+            - 7158X
+            editorial:
+              inferred: [horizon, locality]
+              basis: >-
+                Horizon and locality not specified for 7158X because it was
+                not figured, but seems likely given numbering patterns.
+          - prefix: DPM
+            numbers: [A455-1224-1]
+            horizon: bani
+            locality: bou-nemrou
+          - count: 80
+            notes: specimens examined in the field
+          illustrations:
+          - page: 638
+            figures: 3a
+            of: 12517
+            depicts: drawing
+          - page: 638
+            figures: 3b
+            of: 12517
+            depicts: specimen
+          - page: 638
+            figures: 3c
+            of: 60886
+            depicts: specimen
+          - page: 640
+            figures: 4a
+            of: 6512X
+            depicts: specimen
+          - page: 640
+            figures: 4b
+            of: 6509X
+            depicts: specimen
+          - page: 640
+            figures:
+            - [4c, 4g]
+            - [4i, 4k]
+            depicts: specimen
+            notes: Some of the 80 unnumbered/uncollected specimens.
+          - page: 640
+            figures: 4h
+            of: A455-1224-1
+            depicts: specimen
+          - page: 641
+            figures:
+            - [5a, 5c]
+            of: 7835X
+            depicts: specimen
+          - page: 641
+            figures: 5d
+            of: 7836X
+            depicts: specimen
+          - page: 641
+            figures: 5e
+            of: 7157X
+            depicts: specimen
+          - page: 641
+            figures: 5f
+            of: 6512X
+            depicts: specimen
+          - page: 642
+            figures:
+            - [6a, 6e]
+            of: 7836X
+            depicts: specimen
+          - page: 643
+            figures:
+            - [7a, 7b]
+            of: 7913X
+            depicts: specimen
+      - taxon: praeclarus_macgabhann_2012
+        nudum: true
+        pages: 639

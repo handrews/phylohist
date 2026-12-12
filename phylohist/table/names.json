@@ -312,6 +312,26 @@
   "placeholder": "open",
   "rank": "species"
  },
+ "actinophyllum": {
+  "authority": {
+   "authors": [
+    "Phillips"
+   ],
+   "display": "Phillips in Phillips, Salter 1848",
+   "in": [
+    "Phillips",
+    "Salter"
+   ],
+   "source": "1848_phillips.j_salter",
+   "year": 1848
+  },
+  "folded": [
+   "actinophyllum"
+  ],
+  "kind": "primary",
+  "name": "Actinophyllum",
+  "rank": "genus"
+ },
  "actinopoda": {
   "authority": {
    "authors": [
@@ -2234,6 +2254,36 @@
   "name": "ansticei",
   "rank": "species"
  },
+ "anthoathecata": {
+  "authority": {
+   "authors": [
+    "Cornelius"
+   ],
+   "display": "Cornelius 1992",
+   "year": 1992
+  },
+  "folded": [
+   "anthoathecata"
+  ],
+  "kind": "primary",
+  "name": "Anthoathecata",
+  "rank": "Order"
+ },
+ "anthomorpha": {
+  "authority": {
+   "authors": [
+    "Bornemann"
+   ],
+   "display": "Bornemann 1884",
+   "year": 1884
+  },
+  "folded": [
+   "anthomorpha"
+  ],
+  "kind": "primary",
+  "name": "Anthomorpha",
+  "rank": "genus"
+ },
  "anticostensis_billings_1857": {
   "authority": {
    "authors": [
@@ -2705,6 +2755,21 @@
   "kind": "primary",
   "name": "Archaeocrinidae",
   "rank": "Family"
+ },
+ "archaeocyathinae": {
+  "authority": {
+   "authors": [
+    "Bornemann"
+   ],
+   "display": "Bornemann 1884",
+   "year": 1884
+  },
+  "folded": [
+   "archaeocyathinae"
+  ],
+  "kind": "primary",
+  "name": "Archaeocyathinae",
+  "rank": "Class"
  },
  "archaeocyathoides_dzik_orłowski_1995": {
   "authority": {
@@ -3860,6 +3925,37 @@
   "name": "Ateleocystites",
   "rank": "genus"
  },
+ "athecata": {
+  "authority": {
+   "authors": [
+    "Hincks"
+   ],
+   "display": "Hincks 1868",
+   "year": 1868
+  },
+  "folded": [
+   "athecata"
+  ],
+  "kind": "primary",
+  "name": "Athecata",
+  "rank": "Suborder"
+ },
+ "athecatae": {
+  "authority": {
+   "authors": [
+    "Hincks"
+   ],
+   "display": "Hincks 1868",
+   "year": 1868
+  },
+  "folded": [
+   "athecatae"
+  ],
+  "kind": "altSpellingOf",
+  "name": "Athecatae",
+  "of": "athecata",
+  "rank": "Suborder"
+ },
  "athenacrinidae": {
   "authority": {
    "authors": [
@@ -4856,6 +4952,24 @@
   ],
   "kind": "primary",
   "name": "berbera",
+  "rank": "species"
+ },
+ "berberum_alessandrello.a_bracchi.g_2003": {
+  "authority": {
+   "authors": [
+    "Alessandrello",
+    "Bracchi"
+   ],
+   "display": "Alessandrello, Bracchi 2003",
+   "source": "2003_alessandrello.a_bracchi.g",
+   "year": 2003
+  },
+  "folded": [
+   "berberum"
+  ],
+  "kind": "altGenderOf",
+  "name": "berberum",
+  "of": "berbera_alessandrello.a_bracchi.g_2003",
   "rank": "species"
  },
  "beroe": {
@@ -7198,6 +7312,21 @@
   "name": "capillaris",
   "rank": "species"
  },
+ "capitata": {
+  "authority": {
+   "authors": [
+    "Kühn"
+   ],
+   "display": "Kühn 1913",
+   "year": 1913
+  },
+  "folded": [
+   "capitata"
+  ],
+  "kind": "primary",
+  "name": "Capitata",
+  "rank": "Suborder"
+ },
  "capra": {
   "authority": {
    "authors": [
@@ -8196,6 +8325,44 @@
   "kind": "primary",
   "name": "Cete",
   "rank": "Order"
+ },
+ "cf-discophyllum-sp_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann_2017": {
+  "authority": {
+   "authors": [
+    "Lieberman",
+    "Kurkewicz",
+    "Shinogle",
+    "Kimmig",
+    "MacGabhann"
+   ],
+   "display": "Lieberman, Kurkewicz, Shinogle, Kimmig, MacGabhann 2017",
+   "source": "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann",
+   "year": 2017
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
+ },
+ "cf-discophyllum_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann_2017": {
+  "authority": {
+   "authors": [
+    "Lieberman",
+    "Kurkewicz",
+    "Shinogle",
+    "Kimmig",
+    "MacGabhann"
+   ],
+   "display": "Lieberman, Kurkewicz, Shinogle, Kimmig, MacGabhann 2017",
+   "source": "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann",
+   "year": 2017
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "genus"
  },
  "chama": {
   "authority": {
@@ -9202,6 +9369,21 @@
   "kind": "primary",
   "name": "Cnemecrinus",
   "rank": "genus"
+ },
+ "cnidaria": {
+  "authority": {
+   "authors": [
+    "Verrill"
+   ],
+   "display": "Verrill 1865",
+   "year": 1865
+  },
+  "folded": [
+   "cnidaria"
+  ],
+  "kind": "primary",
+  "name": "Cnidaria",
+  "rank": "Suborder"
  },
  "coadunata": {
   "authority": {
@@ -13673,6 +13855,20 @@
   "name": "Discophyllum",
   "rank": "genus"
  },
+ "discophyllum-sp_macgabhann_2014": {
+  "authority": {
+   "authors": [
+    "MacGabhann"
+   ],
+   "display": "MacGabhann 2014",
+   "year": 2014
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
+ },
  "disparida": {
   "authority": {
    "authors": [
@@ -15813,41 +16009,73 @@
   "name": "Eldonia",
   "rank": "genus"
  },
+ "eldonia-sp_gutiérrez-marco_garcía-bellido_2015": {
+  "authority": {
+   "authors": [
+    "Gutiérrez-Marco",
+    "García-Bellido"
+   ],
+   "display": "Gutiérrez-Marco, García-Bellido 2015",
+   "year": 2015
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
+ },
  "eldonida": {
   "authority": {
    "authors": [
-    "MacGabhann",
-    "Murray"
+    "García-Bellido",
+    "Romero",
+    "Gutiérrez-Marco"
    ],
-   "display": "MacGabhann, Murray 2010",
-   "source": "2010_macgabhann_murray.j",
-   "year": 2010
+   "display": "García-Bellido, Romero, Gutiérrez-Marco 2026",
+   "source": "2026_garcía-bellido_romero.s_gutiérrez-marco",
+   "year": 2026
   },
   "folded": [
    "eldonida"
   ],
-  "kind": "latinSpellingOf",
+  "kind": "primary",
   "name": "Eldonida",
-  "of": "eldonids",
-  "rank": null
+  "rank": "Order"
+ },
+ "eldonida_macgabhann_2012": {
+  "authority": {
+   "authors": [
+    "MacGabhann"
+   ],
+   "display": "MacGabhann 2012",
+   "year": 2012
+  },
+  "folded": [
+   "eldonida"
+  ],
+  "kind": "primary",
+  "name": "Eldonida",
+  "rank": "Order"
  },
  "eldonids": {
   "authority": {
    "authors": [
-    "MacGabhann",
-    "Murray"
+    "García-Bellido",
+    "Romero",
+    "Gutiérrez-Marco"
    ],
-   "display": "MacGabhann, Murray 2010",
-   "source": "2010_macgabhann_murray.j",
-   "year": 2010
+   "display": "García-Bellido, Romero, Gutiérrez-Marco 2026",
+   "source": "2026_garcía-bellido_romero.s_gutiérrez-marco",
+   "year": 2026
   },
   "folded": [
    "eldonids"
   ],
-  "kind": "primary",
+  "kind": "vulgarSpellingOf",
   "lang": "EN",
   "name": "Eldonids",
-  "rank": null
+  "of": "eldonida",
+  "rank": "Order"
  },
  "eldoniidae": {
   "authority": {
@@ -23100,6 +23328,52 @@
   "name": null,
   "placeholder": "open",
   "rank": "species"
+ },
+ "hydroidolina": {
+  "authority": {
+   "authors": [
+    "Collins"
+   ],
+   "display": "Collins 2002",
+   "year": 2002
+  },
+  "folded": [
+   "hydroidolina"
+  ],
+  "kind": "primary",
+  "name": "Hydroidolina",
+  "rank": "Subclass"
+ },
+ "hydroidomedusa": {
+  "authority": {
+   "authors": [
+    "Claus"
+   ],
+   "display": "Claus 1877",
+   "year": 1877
+  },
+  "folded": [
+   "hydroidomedusa"
+  ],
+  "kind": "altRankOf",
+  "name": "Hydroidomedusa",
+  "of": "hydroidomedusae",
+  "rank": "Class"
+ },
+ "hydroidomedusae": {
+  "authority": {
+   "authors": [
+    "Claus"
+   ],
+   "display": "Claus 1877",
+   "year": 1877
+  },
+  "folded": [
+   "hydroidomedusae"
+  ],
+  "kind": "primary",
+  "name": "Hydroidomedusae",
+  "rank": "Order"
  },
  "hydrozoa": {
   "authority": {
@@ -33086,22 +33360,118 @@
   "name": "Paropsonema",
   "rank": "genus"
  },
+ "paropsonemid-genus_van roy_2011": {
+  "authority": {
+   "authors": [
+    "Van Roy"
+   ],
+   "display": "Van Roy 2011",
+   "year": 2011
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "genus"
+ },
+ "paropsonemid-sp_van roy_2011": {
+  "authority": {
+   "authors": [
+    "Van Roy"
+   ],
+   "display": "Van Roy 2011",
+   "year": 2011
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
+ },
+ "paropsonemidae": {
+  "authority": {
+   "authors": [
+    "García-Bellido",
+    "Romero",
+    "Gutiérrez-Marco"
+   ],
+   "display": "García-Bellido, Romero, Gutiérrez-Marco 2026",
+   "source": "2026_garcía-bellido_romero.s_gutiérrez-marco",
+   "year": 2026
+  },
+  "folded": [
+   "paropsonemidae"
+  ],
+  "kind": "primary",
+  "name": "Paropsonemidae",
+  "rank": "Family"
+ },
+ "paropsonemidae_macgabhann_2012": {
+  "authority": {
+   "authors": [
+    "MacGabhann"
+   ],
+   "display": "MacGabhann 2012",
+   "year": 2012
+  },
+  "folded": [
+   "paropsonemidae"
+  ],
+  "kind": "primary",
+  "name": "Paropsonemidae",
+  "rank": "Family"
+ },
  "paropsonemids": {
   "authority": {
    "authors": [
-    "MacGabhann",
-    "Murray"
+    "García-Bellido",
+    "Romero",
+    "Gutiérrez-Marco"
    ],
-   "display": "MacGabhann, Murray 2010",
-   "source": "2010_macgabhann_murray.j",
-   "year": 2010
+   "display": "García-Bellido, Romero, Gutiérrez-Marco 2026",
+   "source": "2026_garcía-bellido_romero.s_gutiérrez-marco",
+   "year": 2026
   },
   "folded": [
    "paropsonemids"
   ],
-  "kind": "primary",
+  "kind": "vulgarSpellingOf",
+  "lang": "EN",
   "name": "Paropsonemids",
-  "rank": null
+  "of": "paropsonemidae",
+  "rank": "Family"
+ },
+ "paropsonimid-genus_samuelsson_van roy_vecoli_2001": {
+  "authority": {
+   "authors": [
+    "Samuelsson",
+    "Van Roy",
+    "Vecoli"
+   ],
+   "display": "Samuelsson, Van Roy, Vecoli 2001",
+   "year": 2001
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "genus"
+ },
+ "paropsonimid-sp_samuelsson_van roy_vecoli_2001": {
+  "authority": {
+   "authors": [
+    "Samuelsson",
+    "Van Roy",
+    "Vecoli"
+   ],
+   "display": "Samuelsson, Van Roy, Vecoli 2001",
+   "year": 2001
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
  },
  "parsleya": {
   "authority": {
@@ -35253,6 +35623,26 @@
   "name": "pleyadella",
   "rank": "species"
  },
+ "plicatum_phillips.j_1848": {
+  "authority": {
+   "authors": [
+    "Phillips"
+   ],
+   "display": "Phillips in Phillips, Salter 1848",
+   "in": [
+    "Phillips",
+    "Salter"
+   ],
+   "source": "1848_phillips.j_salter",
+   "year": 1848
+  },
+  "folded": [
+   "plicatum"
+  ],
+  "kind": "primary",
+  "name": "plicatum",
+  "rank": "species"
+ },
  "plinthotus_kesling_1967": {
   "authority": {
    "authors": [
@@ -35638,6 +36028,53 @@
   "name": "Porpita",
   "rank": "genus"
  },
+ "porpitae": {
+  "authority": {
+   "authors": [
+    "Goldfuss"
+   ],
+   "display": "Goldfuss 1818",
+   "year": 1818
+  },
+  "folded": [
+   "porpitae"
+  ],
+  "kind": "primary",
+  "name": "Porpitae",
+  "rank": "Family"
+ },
+ "porpitidae": {
+  "authority": {
+   "authors": [
+    "Goldfuss"
+   ],
+   "display": "Goldfuss 1818",
+   "year": 1818
+  },
+  "folded": [
+   "porpitidae"
+  ],
+  "kind": "altSpellingOf",
+  "name": "Porpitidae",
+  "of": "porpitae",
+  "rank": "Family"
+ },
+ "porpitoidea": {
+  "authority": {
+   "authors": [
+    "Goldfuss"
+   ],
+   "display": "Goldfuss 1818",
+   "year": 1818
+  },
+  "folded": [
+   "porpitoidea"
+  ],
+  "kind": "altRankOf",
+  "name": "Porpitoidea",
+  "of": "porpitae",
+  "rank": "Superfamily"
+ },
  "postibulla": {
   "authority": {
    "authors": [
@@ -35718,6 +36155,21 @@
   ],
   "kind": "primary",
   "name": "Poteriocrinus",
+  "rank": "genus"
+ },
+ "praeclarus_macgabhann_2012": {
+  "authority": {
+   "authors": [
+    "MacGabhann"
+   ],
+   "display": "MacGabhann 2012",
+   "year": 2012
+  },
+  "folded": [
+   "praeclarus"
+  ],
+  "kind": "primary",
+  "name": "Praeclarus",
   "rank": "genus"
  },
  "praedicta_bassler_1950": {
@@ -36419,6 +36871,23 @@
   ],
   "kind": "primary",
   "name": "Pseudocrinites",
+  "rank": "genus"
+ },
+ "pseudodiscophyllum": {
+  "authority": {
+   "authors": [
+    "Fryer",
+    "Stanley"
+   ],
+   "display": "Fryer, Stanley 2004",
+   "source": "2004_fryer.g_stanley.g.d",
+   "year": 2004
+  },
+  "folded": [
+   "pseudodiscophyllum"
+  ],
+  "kind": "primary",
+  "name": "Pseudodiscophyllum",
   "rank": "genus"
  },
  "pseudogranatus_paul.c.r.c_1997": {
@@ -41265,6 +41734,55 @@
   "kind": "primary",
   "name": "sinuatus",
   "rank": "species"
+ },
+ "siphonophorae": {
+  "authority": {
+   "authors": [
+    "Eschscholtz"
+   ],
+   "display": "Eschscholtz 1829",
+   "year": 1829
+  },
+  "folded": [
+   "siphonophorae"
+  ],
+  "kind": "primary",
+  "name": "Siphonophorae",
+  "rank": "Order"
+ },
+ "siphonophoren": {
+  "authority": {
+   "authors": [
+    "Eschscholtz"
+   ],
+   "display": "Eschscholtz 1829",
+   "year": 1829
+  },
+  "folded": [
+   "siphonophoren"
+  ],
+  "kind": "vulgarSpellingOf",
+  "lang": "DE",
+  "name": "Siphonophoren",
+  "of": "siphonophorae",
+  "rank": "Order"
+ },
+ "siphonophores": {
+  "authority": {
+   "authors": [
+    "Eschscholtz"
+   ],
+   "display": "Eschscholtz 1829",
+   "year": 1829
+  },
+  "folded": [
+   "siphonophores"
+  ],
+  "kind": "vulgarSpellingOf",
+  "lang": "EN",
+  "name": "Siphonophores",
+  "of": "siphonophorae",
+  "rank": "Order"
  },
  "sipuncula": {
   "authority": {
@@ -46506,6 +47024,21 @@
   "name": "variolata",
   "rank": "species"
  },
+ "vegetabilia": {
+  "authority": {
+   "authors": [
+    "Linnaeus"
+   ],
+   "display": "Linnaeus 1735",
+   "year": 1735
+  },
+  "folded": [
+   "vegetabilia"
+  ],
+  "kind": "primary",
+  "name": "Vegetabilia",
+  "rank": "Kingdom"
+ },
  "velatus_barrande_1887": {
   "authority": {
    "authors": [
@@ -47878,6 +48411,23 @@
   "name": "wilsoni",
   "rank": "species"
  },
+ "windmerensis_fryer.g_stanley.g.d_2004": {
+  "authority": {
+   "authors": [
+    "Fryer",
+    "Stanley"
+   ],
+   "display": "Fryer, Stanley 2004",
+   "source": "2004_fryer.g_stanley.g.d",
+   "year": 2004
+  },
+  "folded": [
+   "windmerensis"
+  ],
+  "kind": "primary",
+  "name": "windmerensis",
+  "rank": "species"
+ },
  "withersi_gill_caster_1960": {
   "authority": {
    "authors": [
@@ -48252,6 +48802,37 @@
   "kind": "primary",
   "name": "zagoraensis",
   "rank": "species"
+ },
+ "zancleida": {
+  "authority": {
+   "authors": [
+    "Russell"
+   ],
+   "display": "Russell 1953",
+   "year": 1953
+  },
+  "folded": [
+   "zancleida"
+  ],
+  "kind": "altRankOf",
+  "name": "Zancleida",
+  "of": "zancleidae",
+  "rank": "Suborder"
+ },
+ "zancleidae": {
+  "authority": {
+   "authors": [
+    "Russell"
+   ],
+   "display": "Russell 1953",
+   "year": 1953
+  },
+  "folded": [
+   "zancleidae"
+  ],
+  "kind": "primary",
+  "name": "Zancleidae",
+  "rank": "Family"
  },
  "zhaoyuanlongensis_yang.z.c_lin.j.p_zhang.y.p_wu.y.s_meng.x.y_2015": {
   "authority": {
