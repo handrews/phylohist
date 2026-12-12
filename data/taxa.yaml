@@ -3895,6 +3895,18 @@ ctenoimbricata:
   authority:
     auth: [zamora, rahman, smith.a.b]
     year: 2012
+ctenophorae:
+  name: Ctenophorae
+  rank: Order
+  authority:
+    auth: [eschscholtz]
+    year: 1829
+ctenophora:
+  name: Ctenophora
+  rank: Phylum
+  altRankOf: ctenophorae
+  notes: >-
+    Elevated to Phylum, but much subequent debate about Phylum vs Subphylum.
 cuculanus:
   name: Cuculanus
   authority:

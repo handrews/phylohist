@@ -1,0 +1,65 @@
+taxonomies:
+- taxon: coelenterata
+  rank: Phylum
+  children:
+  - taxon: cnidaria
+    rank: Subphylum
+    authority:
+      auth: [Hatschek]
+      year: 1888
+    children:
+    - taxon: hydrozoa
+      rank: Class
+      children:
+      - taxon: siphophorida
+        rank: Order
+        children:
+        - taxon: calycophorina
+        - taxon: physophorina
+        - taxon: rhizophysaina
+        - taxon: chondrophorina
+          children:
+          - taxon: velellidae
+            children:
+            - taxon: velella
+              synonyms:
+              - taxon: velella_linnaeus_1758
+                rank: species
+                parents:
+                - taxon: medusa
+              children: null
+            - taxon: plectodiscus
+              type:
+                taxon: molestus_ruedemann_1916
+              children:
+              - taxon: molestus_ruedemann_1916
+          - taxon: porpitidae
+            non:
+            - taxon: porpitidae_moore_jeffords_1945
+              authority:
+                auth: [moore, jeffords]
+                year: 1945
+                notes: ex Porpites SCHLOTHEIM, 1820, rugose coral
+            children:
+            - taxon: porpita
+              synonyms:
+              - taxon: porpita_linnaeus_1758
+                rank: species
+                parents:
+                - taxon: medusa
+            - taxon: discophyllum
+              type:
+                taxon: peltatum_hall_1847
+              children:
+              - taxon: peltatum_hall_1847
+            - taxon: palacoscia
+              type:
+                taxon: discoidea_
+              children:
+              - taxon: discoidea_
+            - taxon: paropsonema
+              type:
+                taxon: cryptophya_clarke.j.m_1900
+              children:
+              - taxon: cryptophya_clarke.j.m_1900
+              - taxon: mmirabile_chapman.f_1926

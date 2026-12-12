@@ -3024,6 +3024,83 @@
   - hyman
   identifiers:
     url: https://archive.org/details/in.ernet.dli.2015.260496/page/n5/mode/2up
+1956_moore:
+  chapter: Introduction
+  book: treatise-f
+  pages:
+  - F2
+  - F4
+  pubDate:
+    year: 1956
+  authors:
+  - moore
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/507
+1956a_harrington_moore:
+  chapter: Protomedusae
+  book: treatise-f
+  pages:
+  - F21
+  - F23
+  pubDate:
+    year: 1956
+  authors:
+  - harrington
+  - moore
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/507
+1956b_harrington_moore:
+  chapter: Dipleurozoa
+  book: treatise-f
+  pages:
+  - F24
+  - F27
+  pubDate:
+    year: 1956
+  authors:
+  - harrington
+  - moore
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/507
+1956c_harrington_moore:
+  chapter: Scyphomedusae
+  book: treatise-f
+  pages:
+  - F38
+  - F53
+  pubDate:
+    year: 1956
+  authors:
+  - harrington
+  - moore
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/507
+1956f_harrington_moore:
+  chapter: Siphonophorida
+  book: treatise-f
+  pages:
+  - F145
+  - F152
+  pubDate:
+    year: 1956
+  authors:
+  - harrington
+  - moore
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/507
+1956g_harrington_moore:
+  chapter: Medusae incertae sedis and unrecognizable forms
+  book: treatise-f
+  pubDate:
+    year: 1956
+  pages:
+  - F153
+  - F161
+  authors:
+  - harrington
+  - moore
+  identifiers:
+    url: https://journals.ku.edu/InvertebratePaleo/issue/view/507
 1958_cabibel_termier.h_termier.g:
   title: Les Échinoderms mésocambriens de la Montagne Noire. Ann/s
   journal: annals

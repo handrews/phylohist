@@ -1,0 +1,45 @@
+taxonomies:
+- mergeInto: [1956_moore, 0]
+  taxon: coelenterata
+  children:
+  - taxon: cnidaria
+    children:
+    - taxon: scyphozoa
+      children:
+      - taxon: scyphomedusae
+        rank: Subclass
+        children:
+        - taxon: stauromedusida
+          rank: Order
+        - taxon: carybdeida
+          rank: Order
+        - taxon: coronatida
+          rank: Order
+          children:
+          - taxon: periphylidae
+          - taxon: ephyridae
+          - taxon: atorellidae
+          - taxon: collapsididae
+            children:
+            - taxon: atolla
+            - taxon: lorenzinia
+              provisional: true
+            - taxon: bassaenia
+              provisional: true
+            - taxon: cannostomites
+              provisional: true
+            - taxon: camptostroma
+              provisional: true
+              children:
+              - taxon: roddyi_ruedemann_1933
+              - taxon: germanicum_hundt_1938
+                provisional: true
+        - taxon: semaeostomatida
+          rank: Order
+        - taxon: lithorhizostomatida
+          rank: Order
+        - taxon: rhizostomatida
+          rank: Order
+        - taxon: scyphomedusae-incertae-sedis_harrington_moore_1956
+          new: true
+          provisional: true
