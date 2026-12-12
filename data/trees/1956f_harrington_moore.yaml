@@ -1,0 +1,114 @@
+taxonomies:
+- taxon: coelenterata
+  rank: Phylum
+  children:
+  - taxon: cnidaria
+    rank: Subphylum
+    authority:
+      auth: [hatschek]
+      year: 1888
+    children:
+    - taxon: hydrozoa
+      emendedBy:
+      - auth: [huxley.t.h]
+        year: 1852
+      rank: Class
+      children:
+      - taxon: siphonophorida
+        citedAs: >-
+          Order SIPHONOPHORIDA Eschscholtz, 1829
+          [nom. correct. HARRINGTON & MOORE, herein
+          (pro Siphonophora ESCH., 1829)]
+        corrected:
+          taxon: siphonophora
+        rank: Order
+        pages: F146
+        children:
+        - taxon: calycophorina
+          citedAs: >-
+            Suborder CALYCOPHORINA Leuckart, 1854
+            [nom. correct. HARRINGTON & MOORE. herein
+            (pro Calycophorae LEUCK., 1854) I
+          corrected:
+            taxon: calycophorae
+          rank: Suborder
+          pages: F146
+        - taxon: physophorina
+          citedAs: >-
+            Suborder PHYSOPHORINA Eschscholtz, 1829
+            [nom. correct. HARRINGTON &; MOORE, herein
+            (pro Physophorae ESCH., 1829)]
+          corrected:
+            taxon: physophorae
+            rank: Suborder
+          rank: Suborder
+          pages: F147
+          synonyms:
+          - taxon: physonectae
+            citedAs: Physonectae HAECKEL, 1888
+        - taxon: rhizophysaliina
+          citedAs: >-
+            Suborder RHIZOPHYSALIINA Chun, 1882
+            [nom. correct. HARRINGTON & MOORE, herein
+            (pro Rhizophysaliae CHUN, 1882)]
+          corrected:
+            taxon: rhizophysaliae
+          rank: Suborder
+          pages: F147
+        - taxon: chondrophorina
+          citedAs: >-
+            Suborder CHONDROPHORINA Chamisso & Eysenhardt, 1821
+            [nom. correct. HARRINGTON & MOORE, herein
+            (pro Chondrophorae CHAMISSO-E., 1821)]
+          corrected:
+            taxon: chondrophorae
+          rank: Suborder
+          pages: F148
+          synonyms:
+          - taxon: disconectae
+            citedAs: Disconectae HAECKEL, 1888
+          children:
+          - taxon: velellidae_brandt_1835
+            citedAs: Family VELELLIDAE Brandt, 1835
+            rank: Family
+            pages: F149
+            children:
+            - taxon: velella
+              citedAs: Velella LAMARCK, 1801
+              type:
+                taxon: velella_linnaeus_1758
+                parents:
+                - taxon: medusa
+            - taxon: plectodiscus
+              type:
+                taxon: molestus_ruedemann_1916
+            - taxon: paleonectris
+              type:
+                taxon: discoidea_rauff_1939
+          - taxon: porpitidae
+            non:
+            - taxon: porpitidae_moore_jeffords_1945
+              citedAs: >-
+                non Porpitidae MOORE & JEFFORDS, 1945
+                (ex Porpites SCHLOTHEIM, 1820, rugose coral)
+            children:
+            - taxon: porpita
+              synonyms:
+              - taxon: porpita_linnaeus_1758
+                rank: species
+                parents:
+                - taxon: medusa
+            - taxon: discophyllum
+              type:
+                taxon: peltatum_hall_1847
+              children:
+              - taxon: peltatum_hall_1847
+            - taxon: palaeoscia
+              type:
+                taxon: floweri_caster_1942
+            - taxon: paropsonema
+              type:
+                taxon: cryptophya_clarke.j.m_1900
+              children:
+              - taxon: cryptophya_clarke.j.m_1900
+              - taxon: mirabile_chapman.f_1926

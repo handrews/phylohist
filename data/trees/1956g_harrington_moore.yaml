@@ -1,0 +1,86 @@
+notes: >-
+  Only the incertae sedis genera and species relevant to Eldonids.
+taxonomies:
+- taxon: coelenterata
+  rank: Phylum
+  removed:
+  - taxon: actinophyllum
+    notes: >-
+      States "The weight of the evidence suggests that Actinophyllum
+      is a calcareous alga."
+    type:
+      taxon: plicatum_phillips.j_1848
+    children:
+    - taxon: plicatum_phillips.j_1848
+    - taxon: spinosum_straw_1926
+  children:
+  - taxon: cnidaria
+    rank: Subphylum
+    authority:
+      auth: [hatschek]
+      year: 1888
+    children:
+    - taxon: hydrozoa
+      emendedBy:
+      - auth: [huxley.t.h]
+        year: 1852
+      rank: Class
+      pages: F67
+      children:
+      - openTaxon: hydrozoa-incertae-sedis_harrington_moore_1956
+        pages: F153
+        new: true
+        children:
+        - taxon: peytoia
+          type:
+            taxon: nathorsti_walcott_1911
+        - taxon: protolyella
+          pages: F155
+          notes: Considered to be a "form genus".
+          synonyms:
+          - taxon: hydromedusites
+          type:
+            taxon: princeps_torell_1870
+          children:
+          - taxon: princeps_torell_1870
+            pages: F155
+            synonyms:
+            - taxon: favosus_nathorst_1881
+              parents:
+              - taxon: medusites
+          - taxon: radiata_linnarsson_1871
+            pages: F155
+            moved:
+              taxon: medusites
+              notes: Originally under Astylospongia? (provisionally)
+          - taxon: asteroides_sprigg_1949
+            pages: F155
+            moved:
+              taxon: medusina
+          - taxon: mawsoni_sprigg_1949
+            pages: F155
+            moved:
+              taxon: medusina
+          - taxon: filamenta_sprigg_1949
+            pages: F155
+            moved:
+              taxon: medusina
+          - taxon: resseri_ruedemann_1933
+            pages: F155
+            moved:
+              taxon: camptostroma
+          - taxon: bohemica_gortani_1920
+            pages: F156
+            moved:
+              taxon: medusina
+        - taxon: discophyllum
+          citedAs: >-
+            "Discophyllum plicatum" BARROIS, 1891
+          quoted: true
+          children:
+          - taxon: plicatum_phillips.j_1848
+            citedAs: >-
+              "Discophyllum plicatum" BARROIS, 1891
+            authority:
+              source: 1891_barrois
+            quoted: true

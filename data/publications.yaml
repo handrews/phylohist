@@ -458,6 +458,10 @@ tohoku:
   name: Tohoku Imperial University.Science Reports, 2nd Series, (geology)
 trans-r-soc-ed-earth:
   name: "Transactions of the Royal Society of Edinburgh: Earth Sciences"
+treatise-f:
+  name: "Treatise on Invertebrate Paleontology, Part F: Coelenterata"
+  editors:
+  - moore
 treatise-s:
   name: "Treatise on Invertebrate Paleontology, Part S: Echinodermata 1"
   editors:

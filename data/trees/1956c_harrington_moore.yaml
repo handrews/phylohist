@@ -1,0 +1,197 @@
+taxonomies:
+- mergeInto: [1956_moore, 0]
+  taxon: coelenterata
+  children:
+  - taxon: cnidaria
+    children:
+    - taxon: scyphozoa
+      children:
+      - taxon: scyphomedusae
+        rank: Subclass
+        pages: F40
+        children:
+        - taxon: stauromedusida
+          citedAs: >-
+            Order STAUROMEDUSIDA Haeckel, 1880
+            [nom. correct. HARRINGTON & MOORE, herein
+            (pro Stauromedusae HKL., 1880)]
+          rank: Order
+          pages: F40
+          corrected:
+            taxon: stauromedusae
+          synonyms:
+          - taxon: lucernaridae
+            pars: true
+            citedAs: Lucernaridae JOHNSTON, 1847 (partim)
+          - taxon: lucernaria_clark.h.j_1863
+            citedAs: Lucernaria CLARK, 1863
+        - taxon: carybdeida
+          citedAs: >-
+            Order CARYBDEIDA Claus, 1886
+            [nom. corrat. MAYER, 1910 (pro Charybdeida CLAUS, 1886)]
+          rank: Order
+          pages: F40
+          synonyms:
+          - taxon: marsupialidae
+            citedAs: Marsupialidae L. AGASSIZ, 1862
+          - taxon: cubomedusae
+            citedAs:  Cubomedusae HAECKLE, 1880
+        - taxon: coronatida
+          citedAs: >-
+            Order CORONATIDA Vanhöffen, 1892
+            [nom. correct. HARRINGTON & MOORE, herein
+            (pro Coronatae VANHÖFFEN, 1892]
+          notes: Unbalanced parens in original text.
+          rank: Order
+          corrected:
+            taxon: coronatae
+          pages: F41
+          synonyms:
+          - taxon: discomedusae
+            pars: true
+            citedAs: Discomedusae HAECKEL, 1866 (partim)
+          - taxon: coronata_maas_1903
+            citedAs: Coronata MAAS, 1903 (non JAEKEL, 1918)
+            non:
+            - taxon: coronata
+          children:
+          - taxon: periphylidae
+            citedAs: Family PERIPHYLLIDAE Claus, 1886
+            rank: Family
+            pages: F41
+            synonyms:
+            - taxon: peromedusae
+              pars: true
+              citedAs: Peromedusae HAECKEL, 1880 (partim)
+          - taxon: ephyridae
+            citedAs: >-
+              Family EPHYRIDAE Haeckel, 1880
+              [ex Ephyra HKL., 1880 (=Palephyra HKL., 1880)]
+            rank: Family
+            pages: F43
+            synonyms:
+            - openTaxon: cornatida-unnamed-group_harrington_moore_1956
+              citedAs: Ephyridae+Linergidae HKL., 1880
+              new: true
+              children:
+              - taxon: ephyridae
+              - taxon: linergidae
+            - taxon: ephyropsidae
+              citedAs: Ephyropsidae CLAUS, 1883
+          - taxon: atorellidae
+            citedAs: Family ATORELLIDAE Vanhöffen, 1902
+            rank: Family
+            pages: F43
+          - taxon: collaspididae
+            citedAs: >-
+              Family COLLASPIDIDAE Haeckel, 1880
+              [nom. correct. HARRINGTON & MOORE, herein
+              (pro Collaspidae HKL., 1880,
+              ex Collaspis HKL., 1880=Atolla HKL., 1880);
+              HAECKEL'S term Collaspidae was accepted as family name by
+              MAYER, 1910, and having priority, is valid according to
+              Copenhagen Decisions (1953)]
+            corrected:
+              taxon: collaspidae
+            rank: Family
+            pages: F43
+            synonyms:
+            - taxon: atollidae
+              citedAs: Atollidae BIGELOW, 1909)
+            children:
+            - taxon: atolla
+              citedAs: Atolla HAECKEL, 1880
+              pages: F43
+              synonyms:
+              - taxon: collaspis
+                citedAs: Collaspis HKL., 1880
+              type:
+                taxon: wyvillei_haeckel_1880
+            - taxon: lorenzinia
+              citedAs: >-
+                ?Lorenzinia GABELLI, 1900
+              provisional: true
+              pages: F43
+              type:
+                taxon: apenninica_gabelli_1900
+            - taxon: bassaenia
+              citedAs: >-
+                ?Bassaenia RENZ, 1925
+              provisional: true
+              pages: F43
+              type:
+                taxon: moreae_renz_1925
+                parents:
+                - taxon: bassaenia
+                  rank: subgenus
+                - taxon: lorenzinia
+            - taxon: cannostomites
+              citedAs: >-
+                ?Cannostomites MAAS, 1902
+              provisional: true
+              pages: F43
+              type:
+                taxon: multicirratus_maas_1902
+            - taxon: camptostroma
+              citedAs: >-
+                ?Camptostroma RUEDEMANN, 1933
+              provisional: true
+              pages: F43
+              children:
+              - taxon: roddyi_ruedemann_1933
+                citedAs: >-
+                  *C. roddyi
+              - taxon: germanicum_hundt_1938
+                citedAs: >-
+                  ?C. germanieum HUNDT
+                provisional: true
+        - taxon: semaeostomatida
+          citedAs: >-
+            Order SEMAEOSTOMATIDA L. Agassiz, 1862
+            [nom. correct. HARRINGTON & MOORE, herein
+            (pro Semaeostomae L. AGASSIZ, 1862)
+          corrected:
+            taxon: semaeostomae
+          synonyms:
+          - taxon: semostomae
+            citedAs: Semostomae HAECKEL, 1880
+          - taxon: discomedusae
+            pars: true
+            citedAs: Discomedusae HKL., 1880 (partim)
+          - taxon: semaeostomata
+            citedAs: Semaeostomata VANHÖFFEN, 1888
+          - taxon: semaeostomae
+            citedAs: Semaeostomae MAAS, 1907
+            authority:
+              auth: [Maas]
+              year: 1907
+          rank: Order
+          pages: F44
+        - taxon: lithorhizostomatida
+          citedAs: >-
+            Order LITHORHIZOSTOMATIDA von Ammon, 1886
+            [nom. transl. et correct. HARRINGTON & MOORE, herein
+            (ex Lithorhizostomae VON AMMON, 1886)]
+          corrected:
+            taxon: lithorhizostomae
+          translated:
+            taxon: lithorhizostomae
+          rank: Order
+          pages: F46  
+        - taxon: rhizostomatida
+          citedAs: >-
+            Order RHIZOSTOMATIDA Cuvier, 1799
+            [nom. correct. HARRINGTON & MOORE, (pro Rhizostomae CUVIER, 1799)]
+          rank: Order
+          pages: F48
+          synonyms:
+          - taxon: rhizostomidae
+            citedAs: Rhizostomidae ESCHSCHOLTZ, 1829
+          - taxon: rhizostomeaea
+            citedAs: Rhizostomeaea L.AGASSIZ, 1862
+          - taxon: rhizostomata
+            citedAs: Rhizostomata VANHÖFFEN, 1888
+        - openTaxon: scyphomedusae-incertae-sedis_harrington_moore_1956
+          provisional: true
+          pages: F51
+          new: true
