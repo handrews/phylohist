@@ -99,6 +99,8 @@ canadian-record-sci:
   name: The Canadian Record of Science
   publisher: Natural History Society of Montreal
   place: Montreal
+centralblatt:
+  name: Centralblatt für Mineralogie, Geologie und Paläontologie
 chi-sci-bull:
   name: Chinese Science Bulletin
 cl-olandska:
@@ -184,6 +186,8 @@ geo-survey-canada:
   name: Geological Survey of Canada. Report of Progress for the years 1853–54–55–56
 geo-survey-illinois:
   name: Geological Survey of Illinois
+geol-du-nord:
+  name: Annals de la société géologique du nord
 geology:
   name: Geology
 gff:
@@ -227,6 +231,8 @@ jofgeol-soc:
   name: Journal of the Geological Society
 jofgeol-london:
   name: The Quarterly Journal of the Geological Society of London
+jofiber:
+  name: Journal of Iberian Geology
 jofsystp:
   name: Journal of Systematic Palaeontology
 kansas:
@@ -268,13 +274,21 @@ mem-aust:
 mem-comp-zool:
   name: Memoirs of the Museum of Comparative Zoology at Harvard College
 mem-geol-gb:
-  name: Memoirs of the Geological Survey of Great Britain, and of the Museum of Practical Geology in London
+  name: >-
+    Memoirs of the Geological Survey of Great Britain,
+    and of the Museum of Practical Geology in London
+mem-geol-ec-geol:
+  name: >-
+    Memoirs of the Geological Survey of Great Britain,
+    and of the Museum of Economic Geology in London
 mem-q:
   name: Memoirs of the Queensland Museum
 methodique:
   name: Encyclopédie Méthodique. Histoire Naturelle des Vers.
 mitt:
-  name: Mitteilungen der Bayerischen Staatssammlung für Paläontologie und historische Geologie
+  name: >-
+    Mitteilungen der Bayerischen Staatssammlung für Paläontologie
+    und historische Geologie
 monograph-palaeo:
   name: Monograph of the Palaeontological Society
 monographs-usgs:
@@ -328,6 +342,8 @@ paleo-memoir:
   name: Paleontological Society Memoir
 papersinpalaeo:
   name: Papers in Palaeontology
+peerj:
+  name: PeerJ
 petrefacta-germaniae:
   name: >
     Petrefacta Germaniæ tam ea: quae in Museo Universitatis Regiae Borussicae

@@ -14,6 +14,7 @@
   "bailey.j.b": "Bailey",
   "banks": "Banks",
   "barrande": "Barrande",
+  "barrois": "Barrois",
   "bassler": "Bassler",
   "baster": "Baster",
   "bateson.w": "Bateson",
@@ -110,8 +111,11 @@
   "forsstrand": "Forsstrand",
   "franzen": "Franzen",
   "frest": "Frest",
+  "friend.d": "Friend",
   "frizzell": "Frizzell",
+  "fryer.g": "Fryer",
   "fu.x.p": "Fu",
+  "fuchs.t": "Fuchs",
   "gaertner": "Gaertner",
   "gahn": "Gahn",
   "gaines.r.r": "Gaines",
@@ -141,6 +145,7 @@
   "guo.j.f": "Guo",
   "guo.q.j": "Guo",
   "gurley": "Gurley",
+  "gutiérrez-marco": "Gutiérrez-Marco",
   "gyllenhaal": "Gyllenhaal",
   "haeckel": "Haeckel",
   "hahn": "Hahn",
@@ -186,6 +191,7 @@
   "kolata": "Kolata",
   "komiya.t": "Komiya",
   "kordule": "Kordule",
+  "kurkewicz": "Kurkewicz",
   "lamarck": "Lamarck",
   "lankester": "Lankester",
   "latreille": "Latreille",
@@ -290,12 +296,14 @@
   "rievers": "Rievers",
   "robison": "Robison",
   "rodríguez.c.m": "Rodríguez",
+  "romero.s": "Romero",
   "roux": "Roux",
   "rozhnov": "Rozhnov",
   "rudwick": "Rudwick",
   "ruedemann": "Ruedemann",
   "régnault": "Régnault",
   "salter": "Salter",
+  "samuelsson": "Samuelsson",
   "satterthwaite": "Satterthwaite",
   "savage": "Savage",
   "say": "Say",
@@ -305,6 +313,7 @@
   "schuchert": "Schuchert",
   "seibert.r": "Seibert",
   "selden": "Selden",
+  "shinogle": "Shinogle",
   "shu.d": "Shu",
   "siebold": "Siebold",
   "siveter.da.j": "Siveter",
@@ -312,12 +321,14 @@
   "skovsted.c.b": "Skovsted",
   "smith.a.b": "Smith",
   "sollas": "Sollas",
+  "solov'ev": "Solov'ev",
   "sowerby.g.b": "Sowerby",
   "sowerby.j.d.c": "Sowerby",
   "spencer": "Spencer",
   "springer": "Springer",
   "sprinkle": "Sprinkle",
   "st. john": "St. John",
+  "stanley.g.d": "Stanley",
   "stannius": "Stannius",
   "stasińska": "Stasińska",
   "steinmann.g": "Steinmann",
@@ -341,8 +352,10 @@
   "ubaghs": "Ubaghs",
   "ulrich": "Ulrich",
   "van phelsum": "van Phelsum",
+  "van roy": "Van Roy",
   "vanuxem": "Vanuxem",
   "vaucher": "Vaucher",
+  "vecoli": "Vecoli",
   "vizcaïno": "Vizcaïno",
   "volborth": "Volborth",
   "wachsmuth": "Wachsmuth",
@@ -397,6 +410,7 @@
   "zhou.j.r": "Zhou",
   "zhu.m.y": "Zhu",
   "zhu.x.j": "Zhu",
+  "zhuravlev": "Zhuravlev",
   "zittel": "Zittel",
   "álvaro": "Álvaro",
   "šinágl": "Šinágl"
@@ -5726,6 +5740,64 @@
    "material": {},
    "tree": true
   },
+  "1848_phillips.j_salter": {
+   "acts": {
+    "new": 2
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Phillips",
+     "Salter"
+    ],
+    "in": "Memoirs of the Geological Survey of Great Britain, and of the Museum of Economic Geology in London",
+    "number": 1,
+    "pages": [
+     331,
+     399
+    ],
+    "title": "Paleontological Appendix to Professor John Phillips' Memoir on the Malvern Hills compared with the Palæozoic Districts of Abberley",
+    "volume": 2,
+    "year": 1848
+   },
+   "claims": {
+    "act": 2,
+    "editorial": 1,
+    "material": 1,
+    "placement": 2,
+    "usage": 3
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 1,
+    "newTaxa": 2,
+    "skeleton": 4
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 1
+   },
+   "tree": true
+  },
   "1848a_forbes": {
    "acts": {},
    "audit": {
@@ -7820,6 +7892,59 @@
    "material": {},
    "tree": false
   },
+  "1891_barrois": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Barrois"
+    ],
+    "in": "Annals de la société géologique du nord",
+    "pages": [
+     134,
+     237
+    ],
+    "title": "Mèmoire sur la Faune du Grès armoricain",
+    "volume": 19,
+    "year": 1891
+   },
+   "claims": {
+    "acceptance": 5,
+    "material": 1,
+    "placement": 2,
+    "usage": 9
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 1,
+    "skeleton": 11,
+    "synonymy": 5
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 1
+   },
+   "tree": true
+  },
   "1891_bell.f.j": {
    "acts": {},
    "audit": {
@@ -8620,6 +8745,54 @@
    "inconsistencies": [],
    "material": {},
    "tree": false
+  },
+  "1905_fuchs.t": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Fuchs"
+    ],
+    "in": "Centralblatt für Mineralogie, Geologie und Paläontologie",
+    "number": 12,
+    "pages": [
+     357,
+     359
+    ],
+    "title": "Ueber Parapsonema oryptophysa Clarke und deren Stellung im System.",
+    "volume": "Jahrgang 1905",
+    "year": 1905
+   },
+   "claims": {
+    "placement": 2,
+    "usage": 3
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "skeleton": 5
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {},
+   "tree": true
   },
   "1908_bather": {
    "acts": {},
@@ -14808,6 +14981,77 @@
    "material": {},
    "tree": true
   },
+  "1993a_conway morris": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Conway Morris"
+    ],
+    "in": "Nature",
+    "pages": [
+     219,
+     225
+    ],
+    "title": "The fossil record and the early evolution of the Metazoa",
+    "volume": 361,
+    "year": 1993
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
+  "1993b_conway morris": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Conway Morris"
+    ],
+    "in": "Palaeontology",
+    "number": 3,
+    "pages": [
+     593,
+     635
+    ],
+    "title": "Ediacaran-like fossils in Cambrian Burgess Shale-type faunas of North America",
+    "volume": 36,
+    "year": 1993
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
   "1994_guensburg_sprinkle": {
    "acts": {
     "emended": 11,
@@ -15910,6 +16154,44 @@
    },
    "tree": true
   },
+  "2001_samuelsson_van roy_vecoli": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Samuelsson",
+     "Van Roy",
+     "Vecoli"
+    ],
+    "in": "Geobios",
+    "number": 4,
+    "pages": [
+     365,
+     373
+    ],
+    "title": "Micropalaeontology of a Moroccan Ordovician deposit yielding soft-bodied organisms showing Ediacara-like preservation",
+    "volume": 34,
+    "year": 2001
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
   "2001_shu.d_chen.l_han.j_zhang.x.l": {
    "acts": {
     "new": 2,
@@ -16182,6 +16464,44 @@
     ],
     "in": "Early Cambrian Chengjiang fauna in eastern Yunnan, China",
     "title": null,
+    "year": 2002
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
+  "2002_friend.d_zhuravlev_solov'ev": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Friend",
+     "Zhuravlev",
+     "Solov'ev"
+    ],
+    "in": "Paleontological Journal",
+    "number": 1,
+    "pages": [
+     20,
+     24
+    ],
+    "title": "Middle Cambrian Eldonia from the Siberian Platform",
+    "volume": 36,
     "year": 2002
    },
    "claims": {},
@@ -16554,6 +16874,69 @@
    },
    "inconsistencies": [],
    "material": {},
+   "tree": true
+  },
+  "2004_fryer.g_stanley.g.d": {
+   "acts": {
+    "new": 2,
+    "type": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Fryer",
+     "Stanley"
+    ],
+    "in": "Palaeontology",
+    "number": 5,
+    "pages": [
+     1109,
+     1119
+    ],
+    "title": "A Silurian porpitoid hydrozoan from Cumbria, England, and a note on porpitoid relationships",
+    "volume": 47,
+    "year": 2004
+   },
+   "claims": {
+    "act": 3,
+    "material": 5,
+    "placement": 7,
+    "usage": 9
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 3,
+    "material": 1,
+    "newTaxa": 2,
+    "occurrences": 1,
+    "skeleton": 16,
+    "types": 1
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 3,
+    "occurrence": 1,
+    "specimen": 1
+   },
    "tree": true
   },
   "2004_parsley_prokop": {
@@ -17919,7 +18302,7 @@
   },
   "2010_macgabhann_murray.j": {
    "acts": {
-    "new": 4,
+    "new": 2,
     "type": 1
    },
    "audit": {
@@ -17940,7 +18323,7 @@
     "year": 2010
    },
    "claims": {
-    "act": 5,
+    "act": 3,
     "material": 9,
     "placement": 14,
     "usage": 17
@@ -17958,7 +18341,7 @@
    "derived": {
     "illustrations": 6,
     "material": 2,
-    "newTaxa": 4,
+    "newTaxa": 2,
     "occurrences": 1,
     "skeleton": 31,
     "types": 1
@@ -19918,6 +20301,69 @@
    "material": {},
    "tree": true
   },
+  "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann": {
+   "acts": {
+    "placeholder": 2,
+    "type": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Lieberman",
+     "Kurkewicz",
+     "Shinogle",
+     "Kimmig",
+     "MacGabhann"
+    ],
+    "in": "PeerJ",
+    "title": "Disc-shaped fossils resembling porpitids or eldonids from the early Cambrian (Series 2: Stage 4) of western USA",
+    "volume": 5,
+    "year": 2017
+   },
+   "claims": {
+    "acceptance": 8,
+    "act": 3,
+    "material": 9,
+    "placement": 10,
+    "usage": 21
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 7,
+    "material": 1,
+    "newTaxa": 2,
+    "occurrences": 1,
+    "skeleton": 31,
+    "synonymy": 8,
+    "types": 1
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 7,
+    "occurrence": 1,
+    "specimen": 1
+   },
+   "tree": true
+  },
   "2017_nardin_lefebvre_fatka_nohejlová_kašiča_šinágl_szabad": {
    "acts": {
     "lapsus": 1,
@@ -21331,6 +21777,72 @@
    "material": {},
    "tree": false
   },
+  "2026_garcía-bellido_romero.s_gutiérrez-marco": {
+   "acts": {
+    "new": 2,
+    "nomNudum": 3,
+    "type": 2
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "García-Bellido",
+     "Romero",
+     "Gutiérrez-Marco"
+    ],
+    "in": "Journal of Iberian Geology",
+    "pages": [
+     633,
+     649
+    ],
+    "title": "Discophyllum, a common large eldonioid (problematic discoidal fossil) from sandstone strata bearing the Tafilalt Biota (Late Ordovician) of Morocco",
+    "volume": 52,
+    "year": 2026
+   },
+   "claims": {
+    "acceptance": 34,
+    "act": 7,
+    "material": 23,
+    "placement": 11,
+    "usage": 56
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 13,
+    "material": 7,
+    "newTaxa": 2,
+    "occurrences": 3,
+    "skeleton": 67,
+    "synonymy": 34,
+    "types": 2
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 13,
+    "occurrence": 3,
+    "specimen": 7
+   },
+   "tree": true
+  },
   "2026_he.k.y_mussini_han.j_reich.m_ou.q_cheng.m.r_shu.d": {
    "acts": {
     "new": 2,
@@ -21575,6 +22087,10 @@
   ],
   "actinocrinus-sp_hall_1847": [
    "1847_hall"
+  ],
+  "actinophyllum": [
+   "1848_phillips.j_salter",
+   "1891_barrois"
   ],
   "actinopoda": [
    "1911b_walcott"
@@ -22044,6 +22560,12 @@
   "ansticei_bather_1915": [
    "1935_bassler"
   ],
+  "anthoathecata": [
+   "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann"
+  ],
+  "anthomorpha": [
+   "1891_barrois"
+  ],
   "anticostensis_billings_1857": [
    "1857_billings",
    "1858a_billings"
@@ -22148,6 +22670,9 @@
   ],
   "archaeocrinidae": [
    "1975_kolata"
+  ],
+  "archaeocyathinae": [
+   "1891_barrois"
   ],
   "archaeocyathoides_dzik_orłowski_1995": [
    "1995_dzik_orłowski",
@@ -22442,6 +22967,9 @@
   "ateleocystites": [
    "1858a_billings"
   ],
+  "athecatae": [
+   "2004_fryer.g_stanley.g.d"
+  ],
   "athenacrinidae": [
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler"
   ],
@@ -22656,7 +23184,11 @@
   ],
   "berbera_alessandrello.a_bracchi.g_2003": [
    "2003_alessandrello.a_bracchi.g",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
+  ],
+  "berberum_alessandrello.a_bracchi.g_2003": [
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "beroe": [
    "1776_müller.o.f",
@@ -23144,6 +23676,7 @@
   "cambroernids": [
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
+   "2026_garcía-bellido_romero.s_gutiérrez-marco",
    "2026_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y"
   ],
   "camelus": [
@@ -23209,6 +23742,10 @@
   ],
   "capillaris_phillips.j_1839": [
    "1839_murchison"
+  ],
+  "capitata": [
+   "2004_fryer.g_stanley.g.d",
+   "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann"
   ],
   "capra": [
    "1758_linnaeus"
@@ -23460,6 +23997,12 @@
    "1758_linnaeus",
    "1761_linnaeus"
   ],
+  "cf-discophyllum-sp_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann_2017": [
+   "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann"
+  ],
+  "cf-discophyllum_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann_2017": [
+   "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann"
+  ],
   "chama": [
    "1758_linnaeus",
    "1766b_pallas",
@@ -23678,6 +24221,9 @@
   ],
   "cnemecrinus": [
    "2003_guensburg_sprinkle"
+  ],
+  "cnidaria": [
+   "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann"
   ],
   "coadunata": [
    "1821_miller.j.s"
@@ -24116,6 +24662,7 @@
   ],
   "cryptophya_clarke.j.m_1900": [
    "1900_clarke.j.m",
+   "1905_fuchs.t",
    "1916_ruedemann",
    "2010_macgabhann_murray.j",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
@@ -24790,10 +25337,16 @@
   ],
   "discophyllum": [
    "1847_hall",
+   "1891_barrois",
    "1898_walcott",
    "1916_ruedemann",
    "1926_chapman.f",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
+  ],
+  "discophyllum-sp_macgabhann_2014": [
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "disparida": [
    "1975_kolata",
@@ -25481,10 +26034,21 @@
    "2003_alessandrello.a_bracchi.g",
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
+  ],
+  "eldonia-sp_gutiérrez-marco_garcía-bellido_2015": [
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
+  ],
+  "eldonida": [
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
+  ],
+  "eldonida_macgabhann_2012": [
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "eldonids": [
-   "2010_macgabhann_murray.j"
+   "2010_macgabhann_murray.j",
+   "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann"
   ],
   "eldoniidae": [
    "1911b_walcott",
@@ -25492,7 +26056,8 @@
    "1991_dzik",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2003_alessandrello.a_bracchi.g",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "eldoniids": [
    "2010_caron_conway morris_shu.d",
@@ -27210,10 +27775,18 @@
    "1761_bohadsch",
    "1766b_pallas"
   ],
+  "hydroidolina": [
+   "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann"
+  ],
+  "hydroidomedusa": [
+   "2004_fryer.g_stanley.g.d"
+  ],
   "hydrozoa": [
    "1926_chapman.f",
    "1933_ruedemann",
-   "1960_stasińska"
+   "1960_stasińska",
+   "2004_fryer.g_stanley.g.d",
+   "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann"
   ],
   "hydrozoa-unknown-family_stasińska_1960": [
    "1960_stasińska"
@@ -29501,7 +30074,8 @@
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "pararotadiscus_zhu.m.y_erdtmann_zhao.y.l_1999": [
    "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
@@ -29536,15 +30110,35 @@
   ],
   "paropsonema": [
    "1900_clarke.j.m",
+   "1905_fuchs.t",
    "1916_ruedemann",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
+  ],
+  "paropsonemid-genus_van roy_2011": [
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
+  ],
+  "paropsonemid-sp_van roy_2011": [
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
+  ],
+  "paropsonemidae": [
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
+  ],
+  "paropsonemidae_macgabhann_2012": [
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "paropsonemids": [
    "2010_macgabhann_murray.j",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+  ],
+  "paropsonimid-genus_samuelsson_van roy_vecoli_2001": [
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
+  ],
+  "paropsonimid-sp_samuelsson_van roy_vecoli_2001": [
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "parsleya": [
    "2022_deshmukh"
@@ -29636,7 +30230,9 @@
    "1898_walcott",
    "1916_ruedemann",
    "1926_chapman.f",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann",
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "peltiformis_wahlenberg_1821": [
    "1821_wahlenberg"
@@ -30042,6 +30638,10 @@
   "pleyadella_lamarck_1816": [
    "1816a_lamarck"
   ],
+  "plicatum_phillips.j_1848": [
+   "1848_phillips.j_salter",
+   "1891_barrois"
+  ],
   "plinthotus_kesling_1967": [
    "2006_sumrall_gahn"
   ],
@@ -30133,6 +30733,13 @@
   "porpita": [
    "1816a_lamarck"
   ],
+  "porpitidae": [
+   "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann"
+  ],
+  "porpitoidea": [
+   "2004_fryer.g_stanley.g.d",
+   "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann"
+  ],
   "postibulla": [
    "1975_bell.b.m",
    "1976_bell.b.m",
@@ -30162,6 +30769,9 @@
   "poteriocrinus": [
    "1847_hall",
    "1975_kolata"
+  ],
+  "praeclarus_macgabhann_2012": [
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "praedicta_bassler_1950": [
    "1982a_parsley"
@@ -30322,6 +30932,10 @@
    "1854_müller.j.p",
    "1967_paul.c.r.c",
    "1968b_paul.c.r.c"
+  ],
+  "pseudodiscophyllum": [
+   "2004_fryer.g_stanley.g.d",
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "pseudogranatus_paul.c.r.c_1997": [
    "1997_paul.c.r.c"
@@ -31295,7 +31909,8 @@
   ],
   "seputus": [
    "2010_macgabhann_murray.j",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "serpentes": [
    "1758_linnaeus"
@@ -31403,6 +32018,9 @@
   "sinuatus_leske_1778": [
    "1778_leske",
    "1816b_lamarck"
+  ],
+  "siphonophoren": [
+   "1905_fuchs.t"
   ],
   "sipunculida": [
    "1848_leuckart"
@@ -31725,7 +32343,8 @@
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "stellérides": [
    "1801_lamarck",
@@ -32627,6 +33246,9 @@
   "variolata_bruzelius_1805": [
    "1816a_lamarck"
   ],
+  "vegetabilia": [
+   "1848_phillips.j_salter"
+  ],
   "velatus_barrande_1887": [
    "1935_bassler"
   ],
@@ -32642,10 +33264,12 @@
    "1960_stasińska",
    "1991_dzik",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "velumbrellida": [
-   "1991_dzik"
+   "1991_dzik",
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "veneris_lesueur_1813": [
    "1816a_lamarck"
@@ -32957,6 +33581,10 @@
   "wilsoni_raymond_1912": [
    "1975_kolata"
   ],
+  "windmerensis_fryer.g_stanley.g.d_2004": [
+   "2004_fryer.g_stanley.g.d",
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
+  ],
   "withersi_gill_caster_1960": [
    "1960_gill_caster"
   ],
@@ -33008,10 +33636,14 @@
    "1991_dzik",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "zagoraensis_chauvel_1971": [
    "2017_allaire_lefebvre_nardin_martin.e.l.o_vaucher_escarguel"
+  ],
+  "zancleida": [
+   "2004_fryer.g_stanley.g.d"
   ],
   "zhaoyuanlongensis_yang.z.c_lin.j.p_zhang.y.p_wu.y.s_meng.x.y_2015": [
    "2015_yang.z.c_lin.j.p_zhang.y.p_wu.y.s_meng.x.y"

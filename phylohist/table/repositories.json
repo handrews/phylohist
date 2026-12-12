@@ -23,6 +23,14 @@
   ],
   "type": "institution"
  },
+ "complutense": {
+  "name": "Palaeontological Collection of the School of Geological Sciences, Complutense University of Madrid",
+  "place": "Madrid",
+  "prefixes": [
+   "DPM"
+  ],
+  "type": "institution"
+ },
  "cpc": {
   "name": "Commonwealth Palaeontological Collection",
   "place": "Canberra",
@@ -46,7 +54,8 @@
    "FMNH",
    "CFM",
    "CFMP",
-   "CFMUC"
+   "CFMUC",
+   "UC"
   ],
   "type": "institution"
  },
@@ -156,6 +165,11 @@
   "prefixes": [
    "MCZ"
   ],
+  "type": "institution"
+ },
+ "mgm": {
+  "name": "Museo Geominero",
+  "place": "Madrid",
   "type": "institution"
  },
  "milan": {

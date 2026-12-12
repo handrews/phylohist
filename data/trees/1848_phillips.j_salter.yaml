@@ -1,0 +1,23 @@
+notes: >-
+  Only the plant part, containing only Actinophyllum, which at times
+  was synonymized with the paropsonemid Discophyllum.
+taxonomies:
+- taxon: vegetabilia
+  pages: 386
+  editorial:
+    inferred: true
+    basis: >-
+      This is under a heading of "Plants" without any clear assignment
+      to any particular plant group.  There is a vague discussion of
+      potentially similar fossils but nothing clear enough for an assigment.
+  children:
+  - taxon: actinophyllum
+    new: true
+    pages: 386
+    children:
+    - taxon: plicatum_phillips.j_1848
+      new: true
+      pages: 386
+      illustrations:
+      - plate: XXX
+        figures: 4

@@ -86,7 +86,7 @@ taxonomies:
   taxon: eldonids
   rank: null
   term: clade
-  new: true
+  group: informal
   pages: 4
   children:
   - taxon: eldoniids
@@ -116,7 +116,6 @@ taxonomies:
   - taxon: paropsonemids
     group: informal
     rank: null
-    new: true
     pages: 5
     children:
     - taxon: paropsonema

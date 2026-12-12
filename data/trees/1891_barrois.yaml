@@ -1,0 +1,70 @@
+notes: Only the Discophyllum part.
+taxonomies:
+- taxon: archaeocyathinae
+  citedAs: Archaeocyathinae (Bornemann 1884)
+  rank: null
+  authority:
+    auth: [Bornemann]
+    year: 1884
+  children:
+  - taxon: discophyllum
+    citedAs: Genus DISCOPHYLLUM, Hall, 1847
+    pages: 151
+    synonyms:
+    - citedAs: >-
+        Discophyllum, J. Hall, Paleontology of New York,
+        vol. 1, 1847, p. 277, pl. 75.
+      authority:
+        source: 1847_hall
+        pages: 277
+        illustrations:
+        - plate: 75
+    - taxon: actinophyllum
+      citedAs: >-
+        Actinophyllum, Phillips, Memoirs of the Geological Survey,
+        vol. 2, 1848, p. 386, pl. 30, fig. 4.
+      authority:
+        attributedTo: [phillips.j]
+        source: 1848_phillips.j_salter
+        pages: 386
+        illustrations:
+        - plate: 30
+          figures: 4
+    - taxon: anthomorpha
+      citedAs: >-
+        Anthomorpha, Bornemann 1884, Geologische Zeitschrift, p. 705.
+      authority:
+        auth: [Bornemann]
+        year: 1884
+        pages: 705
+    - taxon: anthomorpha
+      citedAs: >-
+        Bornemann 1886, Die Versteinerungen des Cambrischen Schichtensystems
+        der Insel Sardinien, Halle, p. 75, pl. 28.
+      authority:
+        auth: [Bornemann]
+        year: 1886
+        pages: 75
+        illustrations:
+        - plate: 28
+    children:
+    - taxon: plicatum_phillips.j_1848
+      citedAs: Discophyllum plicatum, Phillips, sp.
+      pages: 151
+      synonyms:
+      - citedAs: >-
+          Actinophyllum plicatum, Phillips, Memoirs of the Geological Survey,
+          vol. 2, 1848, p. 386, pl. 30, fig. 4.
+        parents:
+        - taxon: actinophyllum
+        authority:
+          attributedTo: [phillips.j]
+          source: 1848_phillips.j_salter
+          pages: 386
+          illustrations:
+          - plate: 30
+            figures: 4
+      illustrations:
+      - plate: V
+        figures:
+        - [1a, 1c]

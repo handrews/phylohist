@@ -1,0 +1,75 @@
+prefixes:
+  BMNH: nhmuk
+horizons:
+  bannisdale:
+    unit:
+    - Bannisdale Formation
+    series: Ludlow
+localities:
+  wind:
+    location:
+    - near the margin of Elleray Wood
+    - Windermere
+    - Cumbria
+    - England
+    landSurvey: National Grid ref.  SD 313 988
+    notes: >-
+      Found in stone used to build a wall, but lithology of two
+      nearby (50m and 120m) shallow abandoned quarries matches.
+taxonomies:
+- taxon: hydrozoa
+  citedAs: Superclass HYDROZOA Owen, 1843
+  rank: Superclass
+  children:
+  - taxon: hydroidomedusa
+    citedAs: Class HYDROIDOMEDUSA Claus, 1877
+    rank: Class
+    children:
+    - taxon: athecatae
+      citedAs: Subclass ATHECATAE Hinks, 1868
+      rank: Subclass
+      children:
+      - taxon: capitata
+        citedAs: Order CAPITATA Kuhn, 1913
+        rank: Order
+        children:
+        - taxon: zancleida
+          citedAs: Suborder ZANCLEIDA Russell, 1953
+          rank: Suborder
+          children:
+          - taxon: porpitoidea
+            citedAs: Superfamily PORPITOIDEA Goldfuss, 1818
+            rank: Superfamily
+            children:
+            - taxon: pseudodiscophyllum
+              citedAs: PSEUDODISCOPHYLLUM gen. nov.
+              new: true
+              pages: 1113
+              type:
+                taxon: windmerensis_fryer.g_stanley.g.d_2004
+                citedAs: Type species. Pseudodiscophyllum windermerensis sp. nov.
+              children:
+              - taxon: windmerensis_fryer.g_stanley.g.d_2004
+                citedAs: Pseudodiscophyllum windermerensis sp. nov.
+                new: true
+                pages: 1113
+                material:
+                - role: holotype
+                  prefix: BMNH
+                  numbers: ['R 54916']
+                  horizon: bannisdale
+                  locality: wind
+                illustrations:
+                - page: 1114
+                  textFigures: 2
+                  of: ['R 54916']
+                  depicts: drawing
+                - plate: 1
+                  figures:
+                  - [1, 3]
+                  of: 'R 54916'
+                  depicts: specimen
+                - page: 1116
+                  textFigures:
+                  - [3, 4]
+                  depicts: reconstruction
