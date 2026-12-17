@@ -1,7 +1,7 @@
 horizons:
   portage:
     unit:
-    - Portage sandstone
+    - Portage beds
     period: Devonian
 localities:
   west-hill:
@@ -14,6 +14,11 @@ localities:
     - Johnson's glen
     - Canandaigua lake
     - New York
+  ithaca:
+    location:
+    - a quarry one-quarter of a mile southeast of the fairground
+    - Ithaca
+    - New York
 taxonomies:
 - taxon: coelenterata
   rank: null
@@ -21,16 +26,42 @@ taxonomies:
   editorial:
     inferred: true
     basis: From plate titles and general mentions in the text.
-  notes: Only the eldonioids are entered so far.
+  notes: >-
+    Only the eldonioids and taxa sometimes associated with them have been
+    entered so far.
   children:
   - openTaxon: coelenterata-unknown-class_ruedemann_1916
     rank: Class
     new: true
     pages: 26
+    notes: >-
+      On page 26 it is stated that "there seems to us little doubt that
+      [Paropsonema and Discophyllum] are closely related organisms belonging
+      to the same class, whatever that may be.
+      On page 27 it is stated that it is "quite possible" that Plectodiscus
+      is "an organism related to Paropsonema."
+      Given that a class is high rank, it seems reasonable enough to include
+      Plectodiscus here.  The paper does not provide any higher taxa directly,
+      only genera and species discussed in prose.
     children:
     - taxon: paropsonema
       citedAs: Paropsonema cryptophya Clarke
       pages: 22
+      altPlacements:
+      - taxon: porpitidae
+      editorial:
+        inferred: [altPlacements]
+        basis: >-
+          Ruedemann notes that some aspects of Paropsonema "appear to favor
+          the suggestion advanced by Fuchs" of it being a siphonophore
+          related to Porpita.  The family Porpitidae is mentioned further on,
+          and seems the best way to express this although it is not claer.
+      notes: >-
+        Most sources seem to read this as confirming a porpitid affinity
+        for both Paropsenema and Discophyllum, but Ruedemann notes that
+        "there are still facts... that are not readily explained by the
+        reference to Porpita", so it seems more correct to emphasize
+        Ruedemann's "class, whatever that may be" comment.
       children:
       - taxon: cryptophya_clarke.j.m_1900
         citedAs: Paropsonema cryptophya Clarke
@@ -55,7 +86,47 @@ taxonomies:
     - taxon: discophyllum
       citedAs: Discophyllum peltatum Hall
       pages: 22
+      altPlacements:
+      - taxon: porpitidae
+      editorial:
+        inferred: [altPlacements]
+        basis: >-
+          While only Paropsonema is directly compared to Porpita, it is
+          compared even more closely to Discophyllum in the same passage,
+          so the same alternate placement would seem likely.
+      notes: >-
+        Most sources seem to read this as confirming a porpitid affinity
+        for both Paropsenema and Discophyllum, but Ruedemann notes that
+        "there are still facts... that are not readily explained by the
+        reference to Porpita", so it seems more correct to emphasize
+        Ruedemann's "class, whatever that may be" comment.
       children:
       - taxon: peltatum_hall_1847
         citedAs: Discophyllum peltatum Hall
         pages: 22
+    - taxon: plectodiscus
+      citedAs: Plectodiscus molestus nov.
+      new: true
+      notes: >-
+        Ruedemann states that "also the suggestion of Doctor Van Name,
+        the zoologist of the State Museum, that the specimen is the remains
+        of a compound soft coral and the knots are closed and contracted
+        apertures of polyps, has much to commend itself."  However, it is
+        not clear to what taxon "compound soft coral" would have referred
+        at the time so no altPlacements are given here.
+      type:
+        taxon: molestus_ruedemann_1916
+      children:
+      - taxon: molestus_ruedemann_1916
+        citedAs: Plectodiscus molestus nov.
+        new: true
+        material:
+        - labels: p-molestus-only-specimen
+          horizon: portage
+          locality: ithaca
+        illustrations:
+        - plate: 3
+          figures: 1
+          of: p-molestus-only-specimen
+          depicts: specimen
+          

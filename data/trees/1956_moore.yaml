@@ -1,0 +1,131 @@
+taxonomies:
+- taxon: coelenterata
+  rank: Phylum
+  children:
+  - taxon: cnidaria
+    rank: Subphylum
+    authority:
+      auth: [hatschek]
+      year: 1888
+    children:
+    - taxon: protomedusae
+      citedAs: Class PROTOMEDUSAE Caster, 1945
+      rank: Class
+      pages: F21
+    - taxon: dipleurozoa
+      citedAs: Class DIPLEUROZOA Harrington & Moore, 1955
+      rank: Class
+      pages: F24
+    - taxon: scyphozoa
+      citedAs: >-
+        Class SCYPHOZOA Gotte, 1887
+        [emend. HAECKEL, 1891, excluding Anthozoa, Ctenophora)
+      rank: Class
+      pages: F27
+      authority:
+        auth: [Götte]
+        year: 1887
+      emendedBy:
+      - auth: [haeckel]
+        year: 1891
+        notes: excluding Anthozoa, Ctenophora
+      synonyms:
+      - taxon: acraspeda
+        citedAs: Acraspeda GEGENBAUR, 1856
+      - taxon: scyphozoa
+        pars: true
+        citedAs: Scyphozoa HAECKEL, 1891 (partim)
+    - taxon: hydrozoa
+      citedAs: >-
+        Class HYDROZOA Owen, 1843
+        [Originally included hydroids only; extended by HUXLEY,
+        1859, to include siphonophores and trachylines but not milleporines]
+      emendedBy:
+      - auth: [huxley.t.h]
+        year: 1852
+      rank: Class
+      pages: F67
+      synonyms:
+      - taxon: anoecia
+        citedAs: Anoecia HUXLEY, 1852
+      - taxon: ectocarpen
+        citedAs: Ectocarpen O.HERTWIG & R.HERTWIG, 1879 (sine Ctenophora)
+      - taxon: aphacellae
+        citedAs: Aphacellae LENDENFELD, 1884
+      - taxon: hydromedusae
+        citedAs: Hydromedusae ZITTEL, 1900 (non VOGT, 1851)
+        authority:
+          auth: [zittel]
+          year: 1900
+        non:
+        - authority:
+            auth: [Vogt]
+            year: 1851
+      - taxon: hydrozoaria
+        citedAs: Hydrozoaria DELAGE & HÉROUARD, 1901
+    - taxon: anthozoa
+      citedAs: Class ANTHOZOA Ehrenberg, 1834 [Less hydroids]
+      rank: Class
+      pages: F164
+      synonyms:
+      - taxon: endoaria
+        citedAs: Endoaria RAPP, 1829
+      - taxon: actinozoa
+        pars: true
+        citedAs: Actinozoa DE BLAINVILLE, 1830 (partim)
+        authority:
+          auth: [blainville]
+          year: 1830
+      - taxon: actinoidea
+        citedAs: Actinoidea DANA, 1846
+      - taxon: corallaria
+        citedAs: Corallaria MILNE-EDWARDS & HAIME, 1850
+      - taxon: oecioa
+        citedAs: Oecioa HUXLEY, 1852
+      - taxon: coralliaria
+        pars: true
+        citedAs: Coralliaria M.EDW.-H., 1857 (partim)
+      - taxon: cnidaires
+        citedAs: Cnidaires M.EDW.-H., 1857
+      - taxon: actinoida
+        citedAs: Actinoida GOSSE, 1860
+      - taxon: polycyclia
+        citedAs: Polycyclia, Monocyclia (partim) BRONN. 1860
+      - taxon: monocyclia
+        pars: true
+        citedAs: Polycyclia, Monocyclia (partim) BRONN. 1860
+      - taxon: coralligena
+        citedAs: Coralligena HUXLEY, 1864
+      - taxon: cnidaria
+        citedAs: Cnidaria VERRILL, 1865
+        notes: Without the more common emendation from Haeckel, 1888
+        authority:
+          auth: [Verrill]
+          year: 1865
+      - taxon: coralla
+        citedAs: Coralla HAECKEL, 1866
+      - taxon: scyphopolypi
+        citedAs: Scyphopolypi, Scyphozoa (partim) GÖTTE, 1887
+      - taxon: scyphozoa
+        pars: true
+        citedAs: Scyphopolypi, Scyphozoa (partim) GÖTTE, 1887
+      - taxon: anthozoariae
+        citedAs: Anthozoariae DELAGE & HÉROUARD, 1901
+  - taxon: ctenophora
+    citedAs: >-
+      Subphylum CTENOPHORA Eschscholtz, 1829
+    rank: Subphylum
+    pages: F478
+    synonyms:
+    - taxon: ciliobranches
+      citedAs: Ciliobranches, Ciliogrades DE BLAINVILLE, 1830
+    - taxon: ciliogrades
+      citedAs: Ciliobranches, Ciliogrades DE BLAINVILLE, 1830
+    - taxon: acalèphes cténophores
+      citedAs: Acalephes cténophores MILNE·EDWARDS & HAIME, 1850
+    - taxon: ctenarea
+      citedAs: Ctenarea DELAGE & HÉROUARD, 1901
+    - taxon: ctenophoraria
+      citedAs: Ctenophoraria POCHE, 1911
+    - taxon: acnidaria
+      citedAs: Acnidaria PAX, 1924

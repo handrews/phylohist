@@ -59,6 +59,12 @@ acalèphes:
   name: Acalèphes
   lang: FR
   vulgarSpellingOf: acalephida
+acalèphes cténophores:
+  name: Acalèphes cténophores
+  rank: Order
+  authority:
+    auth: [Milne-Edwards, Haime]
+    year: 1850
 acanthalepis:
   name: Acanthalepis
   authority:
@@ -86,6 +92,22 @@ acéphales:
   name: Acéphales
   lang: FR
   vulgarSpellingOf: acephala
+acnidaria:
+  name: Acnidaria
+  rank: Subphylum
+  authority:
+    auth: [Pax]
+    year: 1914
+acraspeda:
+  name: Acraspeda
+  altSpellingOf: acraspedae
+acraspedae:
+  name: Acraspedae
+  rank: Division
+  authority:
+    auth: [gegenbaur]
+    year: 1856
+  notes: German rank Abtheilung
 acrita:
   name: Acrita
   rank: Phylum
@@ -158,6 +180,18 @@ actinocrinus-sp_hall_1847:
   rank: species
   authority:
     source: 1847_hall
+actinoida:
+  name: Actinoida
+  rank: Order
+  authority:
+    auth: [Gosse]
+    year: 1860
+actinoidea:
+  name: Actinoidea
+  rank: Order
+  authority:
+    auth: [Dana]
+    year: 1846
 actinopoda:
   name: Actinopoda
   rank: Order
@@ -174,12 +208,17 @@ actinophyllum:
     pages: 386
 actinozoa:
   name: Actinozoa
-  rank: Class
+  latinSpellingOf: actinozoaires
+  notes: >-
+    Latinized by Latreille, 1825, sometimes cited 1827 (the German translation).
+actinozoaires:
+  name: Actinozoaires
+  rank: Subkingdom
   authority:
-    source: 1825_latreille
-  notes: >
-    As used by Leuckart (1848), but cited there as 1827 as that is the date
-    of a German translation.
+    auth: [blainville]
+    year: 1816
+  lang: FR
+  notes: Defined more formally in 1830 so sometimes cited with that year.
 acutus_lamarck_1816:
   name: acutus
   authority:
@@ -713,6 +752,13 @@ anningense_chen.j.y_huang.d.y_peng.q.q_chi.h.m_wang.x.q_feng.m_2003:
       figures: 3
       depicts: reconstruction
   citedAs: Shankouclava anningense gen. et sp. nov.
+anoecia:
+  name: Anoecia
+  rank: Class
+  authority:
+    auth: [huxley.t.h]
+    year: 1852
+  notes: Not to be confused with the group of insects.
 anomia:
   name: Anomia
   rank: genus
@@ -841,6 +887,18 @@ anthomorpha:
   authority:
     auth: [Bornemann]
     year: 1884
+anthozoa:
+  name: Anthozoa
+  rank: Class
+  authority:
+    auth: [Ehrenberg]
+    year: 1834
+anthozoariae:
+  name: Anthozoariae
+  rank: Class
+  authority:
+    auth: [Delage, Hérouard]
+    year: 1901
 anticostensis_billings_1857:
   name: anticostensis
   authority:
@@ -877,6 +935,18 @@ apella_linnaeus_1758:
     source: 1758_linnaeus
     pages: 28
   citedAs: Apella. 17.
+apenninica_gabelli_1900:
+  name: apenninica
+  rank: species
+  authority:
+    auth: [Gabelli]
+    year: 1900
+aphacellae:
+  name: Aphacellae
+  rank: Class
+  authority:
+    auth: [Lendenfeld]
+    year: 1884
 aphrodita:
   name: Aphrodita
   rank: genus
@@ -1324,6 +1394,12 @@ asteroidea:
   authority:
     auth: [blainville]
     year: 1830
+asteroides_sprigg_1949:
+  name: asteroides
+  rank: species
+  authority:
+    auth: [Sprigg]
+    year: 1949
 asteroids:
   name: Asteroids
   rank: Group
@@ -1412,6 +1488,24 @@ athenacrinus:
   authority:
     auth: [guensburg, sprinkle, mooi, lefebvre, david, roux, derstler]
     year: 2020
+atolla:
+  name: Atolla
+  rank: genus
+  authority:
+    auth: [haeckel]
+    year: 1880
+atollidae:
+  name: Atollidae
+  rank: Family
+  authority:
+    auth: [Bigelow]
+    year: 1909
+atorellidae:
+  name: Atorellidae
+  rank: Family
+  authority:
+    auth: [Vanhöffen]
+    year: 1902
 atracta_jell_1983:
   name: atracta
   authority:
@@ -1607,6 +1701,12 @@ basaltiformis_miller.j.s_1821:
   name: basaltiformis
   authority:
     source: 1821_miller.j.s
+bassaenia:
+  name: bassaenia
+  rank: subgenus
+  authority:
+    auth: [Renz]
+    year: 1925
 bassleri_sprinkle_1982g:
   name: bassleri
   authority:
@@ -1965,6 +2065,12 @@ bohemicus_barrande_1887_trochocystites:
   authority:
     auth: [barrande]
     year: 1887
+bohemica_gortani_1920:
+  name: bohemica
+  rank: species
+  authority:
+    auth: [Gortani]
+    year: 1920
 bohemiellidae:
   name: Bohemiellidae
   rank: Family
@@ -2299,6 +2405,24 @@ calyciflora_gaertner_1762:
   citedAs: >
     Hydracalyciflora, tentaculis retradlilibus variegatis,
     corpore verrucoſo.
+calycophorae:
+  name: Calycophorae
+  rank: Suborder
+  altRankOf: calycophoriden
+calycophoridae:
+  name: Calycophoridae
+  latinSpellingOf: calycophoriden
+calycophoriden:
+  name: Calycophoriden
+  rank: Family
+  authority:
+    auth: [leuckart]
+    year: 1854
+  lang: DE
+calycophorina:
+  name: Calycophorina
+  altSpellingOf: calycophorae
+  notes: nom. correct. Harrington and Moore, 1956.
 camarocystites:
   name: Camarocystites
   altSpellingOf: comarocystites
@@ -2492,6 +2616,12 @@ cannati_miquel_1894:
   authority:
     auth: [Miquel]
     year: 1894
+cannostomites:
+  name: Cannostomites
+  rank: genus
+  authority:
+    auth: [Maas]
+    year: 1902
 capillaris_phillips.j_1839:
   name: capillaris
   authority:
@@ -2641,6 +2771,10 @@ carteri_bassler_1936:
   name: carteri
   authority:
     source: 1936_bassler
+carybdeida:
+  name: Carybdeida
+  altSpellingOf: charybdeida
+  notes: nom. correct. Meyer, 1910
 carychium:
   name: Carychium
   authority:
@@ -2899,6 +3033,17 @@ charltoni_kolata_1975:
   name: charltoni
   authority:
     source: 1975_kolata
+charybdeiden:
+  name: Charybdeiden
+  rank: Family
+  authority:
+    auth: [Claus]
+    year: 1886
+  lang: DE
+charybdeida:
+  name: Charybdeida
+  latinSpellingOf: charybdeiden
+  notes: see also Carybdeida (nom. correct. Meyer 1910)
 chatsworthia:
   name: Chatsworthia
   authority:
@@ -2957,6 +3102,16 @@ cheungkongella:
 chirocrinidae:
   name: Chirocrinidae
   altSpellingOf: cheirocrinidae
+chondrophorae:
+  name: Chondrophorae
+  rank: null
+  authority:
+    auth: [Chamisson, Eysenhardt]
+    year: 1821
+chondrophorina:
+  name: Chondrophorina
+  altSpellingOf: chondrophorae
+  notes: nom. correct. Harrington and Moore, 1956.
 chordata:
   name: Chordata
   latinSpellingOf: chordathiere
@@ -3026,6 +3181,20 @@ ciliati:
   rank: Order
   authority:
     source: 1816a_lamarck
+ciliobranches:
+  name: Ciliobranches
+  rank: Order
+  authority:
+    auth: [blainville]
+    year: 1830
+  lang: FR
+ciliogrades:
+  name: Ciliogrades
+  rank: Order
+  authority:
+    auth: [blainville]
+    year: 1830
+  lang: FR
 cincinnatidiscus:
   name: Cincinnatidiscus
   authority:
@@ -3187,14 +3356,18 @@ cnemecrinus:
   name: Cnemecrinus
   authority:
     source: 2003_guensburg_sprinkle
+cnidaires:
+  name: Cnidaires
+  rank: Subclass
+  authority:
+    auth: [Milne-Edwards, Haime]
+    year: 1857
+  lang: FR
 cnidaria:
   name: Cnidaria
-  rank: Suborder
-  authority:
-    auth: [Verrill]
-    year: 1865
+  latinSpellingOf: cnidaires
   notes: >-
-    Often credited to Hatschek, 1888 for the elevation to Phylum rank.
+    Latinized by Verrill, 1865, elevated to Phylum Hatscheck, 1888.
 coadunata:
   name: Coadunata
   rank: Division
@@ -3256,6 +3429,13 @@ collaspididae:
   authority:
     auth: [haeckel]
     year: 1889
+  notes: nom. correct. Harrington and Moore 1956
+collaspis:
+  name: Collaspis
+  rank: genus
+  authority:
+    auth: [haeckel]
+    year: 1880
 collinsi_caron_conway morris_shu.d_2010:
   name: collinsi
   rank: species
@@ -3519,6 +3699,28 @@ cor avium_lamarck_1816:
   name: cor avium
   authority:
     source: 1816b_lamarck
+coralla:
+  name: Coralla
+  rank: Class
+  authority:
+    auth: [haeckel]
+    year: 1866
+corallaria:
+  name: Corallaria
+  rank: Order
+  authority:
+    auth: [Milne-Edwards, Haime]
+    year: 1950
+coralliaria:
+  name: Coralliaria
+  latinSpellingOf: coralliaires
+coralliaires:
+  name: Coralliaires
+  rank: Order
+  authority:
+    auth: [Milne-Edwards, Haime]
+    year: 1957
+  lang: FR
 coralligènes:
   name: Coralligènes
   rank: section
@@ -3532,6 +3734,12 @@ corallina:
     source: 1758_linnaeus
     pages: 805
   citedAs: 307. CORALLINA.
+coralligena:
+  name: Coralligena
+  rank: Order
+  authority:
+    auth: [huxley.t.h]
+    year: 1864
 corallium:
   name: Corallium
   authority:
@@ -3628,6 +3836,32 @@ coronata:
   authority:
     auth: [jaekel]
     year: 1918
+coronata_vanhöffen_1892:
+  name: Coronata
+  needsQualification: true
+  rank: Order
+  authority:
+    auth: [Vanhöffen]
+    year: 1892
+coronata_maas_1903:
+  name: Coronata
+  needsQualification: true
+  rank: Order
+  authority:
+    auth: [Maas]
+    year: 1903
+coronatae:
+  name: Coronatae
+  altSpellingOf: coronata_vanhöffen_1892
+coronatida:
+  name: Coronatida
+  altSpellingOf: coronatae
+  notes: nom. correct. Harrington and Moore 1856
+cornatida-unnamed-group_harrington_moore_1956:
+  name: null
+  rank: null
+  authority:
+    source: 1956c_harrington_moore
 corraninum_leske_1778:
   name: corraninum
   authority:
@@ -3867,6 +4101,12 @@ crystallina_müller.o.f_1776:
   name: crystallina
   authority:
     source: 1776_müller.o.f
+ctenarea:
+  name: Ctenarea
+  rank: Sous-Embranchement
+  authority:
+    auth: [Milne-Edwards, Haime]
+    year: 1850
 ctenocystida:
   name: Ctenocystida
   rank: Order
@@ -3895,6 +4135,32 @@ ctenoimbricata:
   authority:
     auth: [zamora, rahman, smith.a.b]
     year: 2012
+ctenophorae:
+  name: Ctenophorae
+  rank: Order
+  authority:
+    auth: [eschscholtz]
+    year: 1829
+ctenophora:
+  name: Ctenophora
+  rank: Phylum
+  altRankOf: ctenophorae
+  notes: >-
+    Elevated to Phylum, but much subequent debate about Phylum vs Subphylum.
+ctenophoraria:
+  name: Ctenophoraria
+  rank: Subphylum
+  authority:
+    auth: [Poche]
+    year: 1911
+  notes: >
+    Rank apparenlty could be translated different ways from German.
+cubomedusae:
+  name: Cubomedusae
+  rank: Order
+  authority:
+    auth: [haeckel]
+    year: 1880
 cuculanus:
   name: Cuculanus
   authority:
@@ -4637,6 +4903,12 @@ diplosphaeronis:
   authority:
     auth: [paul.c.r.c]
     year: 1973
+dipleurozoa:
+  name: Dipleurozoa
+  rank: Class
+  authority:
+    auth: [harrington, moore]
+    year: 1955
 diptera:
   name: Diptera
   rank: Order
@@ -4692,6 +4964,24 @@ discoidea_lamarck_1816:
   name: discoidea
   authority:
     source: 1816a_lamarck
+discoidea_rauff_1939:
+  name: discoidea
+  rank: species
+  authority:
+    auth: [Rauff]
+    year: 1939
+discomedusae:
+  name: Discomedusae
+  rank: Order
+  authority:
+    auth: [haeckel]
+    year: 1866
+disconectae:
+  name: Disconectae
+  rank: Order
+  authority:
+    auth: [haeckel]
+    year: 1888
 discophora:
   name: Discophora
   altSpellingOf: discophorae
@@ -5238,6 +5528,13 @@ echmatocrinus:
   name: Echmatocrinus
   authority:
     source: 1973_sprinkle
+ectocarpen:
+  name: Ectocarpen
+  rank: Order
+  authority:
+    auth: [hertwig.o, hertwig.r]
+    year: 1879
+  lang: DE
 edenensis_bassler_1936:
   name: edenensis
   authority:
@@ -5675,6 +5972,17 @@ endeca_linnaeus_1771:
   authority:
     auth: [linnaeus]
     year: 1771
+endoaria:
+  name: Endoaria
+  latinSpellingOf: endoarier
+endoarier:
+  name: Endoarier
+  rank: null
+  lang: DE
+  notes: German rank of Abtheilung
+  authority:
+    auth: [Rapp]
+    year: 1829
 enterocoelia:
   name: Enterocoelia
   rank: Division
@@ -5908,6 +6216,18 @@ ephraemovianus_bogolubov_1926:
   authority:
     auth: [Bogolubov]
     year: 1926
+ephyridae:
+  name: Ephyridae
+  rank: Family
+  authority:
+    auth: [haeckel]
+    year: 1880
+ephyropsidae:
+  name: Ephyropsidae
+  rank: Family
+  authority:
+    auth: [Claus]
+    year: 1883
 episoma_conway morris_selden_2015:
   name: episoma
   rank: species
@@ -6223,6 +6543,12 @@ faunus_linnaeus_1758:
     source: 1758_linnaeus
     pages: 26
   citedAs: Faunus. 6.
+favosus_nathorst_1881:
+  name: favosus
+  rank: species
+  authority:
+    auth: [Nathorst]
+    year: 1881
 fayi_sprinkle_1973:
   name: fayi
   authority:
@@ -6281,6 +6607,15 @@ fibularis_lamarck_1816:
   authority:
     source: 1816b_lamarck
   notes: No info on this species anywhere, assuming new in Lamarck 1816b.
+filamenta_sprigg_1949:
+  name: filamenta
+  altGenderOf: filamentis_sprigg_1949
+filamentis_sprigg_1949:
+  name: filamentis
+  rank: species
+  authority:
+    auth: [Sprigg]
+    year: 1949
 filiformis_müller.o.f_1776:
   name: filiformis
   authority:
@@ -6418,6 +6753,12 @@ floscularia:
   name: Floscularia
   authority:
     source: 1798_cuvier
+floweri_caster_1942:
+  name: floweri
+  rank: species
+  authority:
+    auth: [caster]
+    year: 1942
 floweri_sprinkle_wahlman_1994:
   name: floweri
   authority:
@@ -6595,6 +6936,12 @@ germanica_müller.p_hahn_2010:
   name: germanica
   authority:
     source: 2010_müller.p_hahn
+germanicum_hundt_1938:
+  name: germanicum
+  rank: species
+  authority:
+    auth: [Hundt]
+    year: 1938
 germanus_bassler_1936_hemicystites:
   originalParent: hemicystites
   name: germanus
@@ -7958,6 +8305,22 @@ hydroidomedusae:
   authority:
     auth: [Claus]
     year: 1877
+hydromedusae:
+  name: Hydromedusae
+  latinSpellingOf: hydromedusen
+hydromedusen:
+  name: Hydromedusen
+  rank: Class
+  authority:
+    auth: [Vogt]
+    year: 1851
+  lang: DE
+hydromedusites:
+  name: Hydromedusites
+  rank: genus
+  authority:
+    auth: [Frech]
+    year: 1897
 hydrozoa:
   name: Hydrozoa
   rank: Class
@@ -7965,12 +8328,28 @@ hydrozoa:
     auth: [owen.r]
     year: 1843
   notes: Rank from modern usage, needs verification.
+hydrozoa-incertae-sedis_harrington_moore_1956:
+  name: null
+  rank: null
+  authority:
+    source: 1956g_harrington_moore
+    pages: F153
 hydrozoa-unknown-family_stasińska_1960:
   name: null
   rank: Family
   authority:
     source: 1960_stasińska
     pages: 343
+hydrozoaires:
+  name: Hydrozoaires
+  rank: Class
+  authority:
+    auth: [Delage, Hérouard]
+    year: 1901
+  lang: FR
+hydrozoaria:
+  name: Hydrozoaria
+  latinSpellingOf: hydrozoaires
 hymenoptera:
   name: Hymenoptera
   rank: Order
@@ -9010,6 +9389,12 @@ lindstroemi_regnéll_1945:
   authority:
     auth: [regnéll]
     year: 1945
+linergidae:
+  name: Linergidae
+  rank: Family
+  authority:
+    auth: [haeckel]
+    year: 1880
 linguatula_frölich_1789:
   name: Linguatula
   needsQualification: true
@@ -9085,6 +9470,20 @@ lithophyta:
     source: 1758_linnaeus
     pages: 789
   citedAs: IV. LITHOPHYTA.
+lithorhizostomae:
+  name: Lithorhizostomae
+  altSpellingOf: lithorhizostomeae
+lithorhizostomeae:
+  name: Lithorhizostomeae
+  rank: Family
+  authority:
+    auth: [von Ammon]
+    year: 1886
+    pages: 158
+lithorhizostomatida:
+  name: Lithorhizostomatida
+  rank: Order
+  altRankOf: lithorhizostomae
 lithozoa:
   name: Lithozoa
   rank: Order
@@ -9184,6 +9583,12 @@ lophophorates:
   name: Lophophorates
   vulgarSpellingOf: lophophorata
   lang: EN
+lorenzinia:
+  name: Lorenzinia
+  rank: genus
+  authority:
+    auth: [Gabelli]
+    year: 1900
 loricatus_say_1825:
   name: loricatus
   authority:
@@ -9209,6 +9614,29 @@ lucernaria:
   name: Lucernaria
   authority:
     source: 1776_müller.o.f
+lucernaria_clark.h.j_1863:
+  name: Lucernaria
+  needsQualification: true
+  altSpellingOf: lucernariae
+  notes: >-
+    Reason for this spelling at Order level unclear, used in Treatise F 1957.
+    Note that this name is also used for the type genus.
+lucernariae:
+  name: Lucernariae
+  rank: Order
+  authority:
+    auth: [clark.h.j]
+    year: 1863
+lucernaridae:
+  name: Lucernaridae
+  rank: Family
+  authority:
+    auth: [Johnston]
+    year: 1847
+lucernariidae:
+  name: Lucernariidae
+  altSpellingOf: lucernaridae
+  notes: nom. correct.
 luckae_nardin_lefebvre_fatka_nohejlová_kašiča_šinágl_szabad_2017:
   name: luckae
   authority:
@@ -9620,6 +10048,12 @@ marmorata_lamarck_1816:
   name: marmorata
   authority:
     source: 1816a_lamarck
+marsupialidae:
+  name: Marsupialidae
+  rank: Family
+  authority:
+    auth: [agassiz.l]
+    year: 1862
 marsupiocrinites:
   name: Marsupiocrinites
   authority:
@@ -9643,6 +10077,12 @@ matunita_hall_1847:
   name: matunita
   authority:
     source: 1847_hall
+mawsoni_sprigg_1949:
+  name: mawsoni
+  rank: species
+  authority:
+    auth: [Sprigg]
+    year: 1949
 maxima_forsskål_1775:
   name: maxima
   authority:
@@ -9710,9 +10150,6 @@ mediterranea_lamarck_1816:
   name: mediterranea
   authority:
     source: 1816a_lamarck
-medusida:
-  name: Medusida
-  latinSpellingOf: médusaires
 medusa_barrande_1887:
   name: medusa
   authority:
@@ -9742,6 +10179,17 @@ medusaires:
   name: Medusaires
   altSpellingOf: médusaires
   lang: FR
+medusida:
+  name: Medusida
+  latinSpellingOf: médusaires
+medusina:
+  name: Medusina
+  rank: genus
+  authority:
+    source: 1898_walcott
+    # auth: [walcott]
+    # year: 1898
+  notes: source 1989_walcott, this portion is not entered so no "new" flag.
 medusites:
   name: Medusites
   rank: genus
@@ -10030,6 +10478,11 @@ molasses_radiares:
   name: Molasses
   originalParent: radiares
   altSpellingOf: mollasses_radiares
+molestus_ruedemann_1916:
+  name: molestus
+  rank: species
+  authority:
+    source: 1916_ruedemann
 mollasses_radiares:
   name: Mollasses
   rank: Order
@@ -10154,10 +10607,12 @@ monocarpa_guo.j.f_li.y_han.h.p_ou.q_zhou.j.r_zheng.y.j_2012:
       figures: 3b
       of: HS18
       depicts: drawing
-monocyclica:
-  name: monocyclica
+monocyclia:
+  name: Monocyclia
+  rank: Order
   authority:
-    source: 1899_bather
+    auth: [Bronn]
+    year: 1860
 monodon:
   name: Monodon
   rank: genus
@@ -10188,6 +10643,12 @@ moorei_ubaghs_1969:
   authority:
     auth: [ubaghs]
     year: 1969
+moreae_renz_1925:
+  name: moreae
+  rank: species
+  authority:
+    auth: [Renz]
+    year: 1925
 moroccoensis_smith.a.b_zamora_2013:
   name: moroccoensis
   authority:
@@ -10232,6 +10693,12 @@ multibrachiatus_raymond_1915:
   authority:
     auth: [Raymond]
     year: 1915
+multicirratus_maas_1902:
+  name: multicirratus
+  rank: species
+  authority:
+    auth: [Maas]
+    year: 1902
 multifasciatus_hall_1859:
   name: multifasciatus
   authority:
@@ -10709,6 +11176,16 @@ odin_müller.p_hahn_2010:
   name: odin
   authority:
     source: 2010_müller.p_hahn
+oecia:
+  name: Oecia
+  rank: Class
+  authority:
+    auth: [huxley.t.h]
+    year: 1852
+oecioa:
+  name: Oecioa
+  altSpellingOf: oecia
+  notes: Apparently a lapsus calami for Oecia that propagated.
 oedipus_linnaeus_1758:
   name: oedipus
   rank: species
@@ -11061,9 +11538,21 @@ palaeocystitidae:
   authority:
     auth: [ubaghs]
     year: 1967
+palaeoscia:
+  name: Palaeoscia
+  rank: genus
+  authority:
+    auth: [caster]
+    year: 1942
 palasterina:
   name: Palasterina
   altSpellingOf: palaeasterina
+paleonectris:
+  name: Paleonectris
+  rank: genus
+  authority:
+    auth: [Rauff]
+    year: 1939
 palliata_bohadsch_1761:
   name: palliata
   rank: species
@@ -11568,6 +12057,12 @@ peridionitidae:
   rank: Family
   authority:
     source: 1941_whitehouse
+periphylidae:
+  name: Periphylidae
+  rank: Family
+  authority:
+    auth: [Claus]
+    year: 1886
 perischoechinoidea:
   name: Perischoechinoidea
   rank: Subclass
@@ -11593,6 +12088,12 @@ perneri_jaekel_1901:
   authority:
     auth: [jaekel]
     year: 1901
+peromedusae:
+  name: Peromedusae
+  rank: Order
+  authority:
+    auth: [haeckel]
+    year: 1880
 perspicillatus_linnaeus_1758:
   name: perspicillatus
   rank: species
@@ -11722,6 +12223,29 @@ physeter:
     source: 1758_linnaeus
     pages: 76
   citedAs: 38. PHYSETER.
+physonectae:
+  name: Physonectae
+  rank: Order
+  authority:
+    auth: [haeckel]
+    year: 1888
+physophorae:
+  name: Physophorae
+  rank: Family
+  authority:
+    auth: [eschscholtz]
+    year: 1829
+  notes: Corrected to -idae for Family, -ae re-used for Suborder.
+physophoridae:
+  name: Physophoridae
+  altSpellingOf: physophorae
+physophorina:
+  name: Physophorina
+  altSpellingOf: physophorae
+  notes: >-
+    nom. correct. from Suborder (rather than Family) Physophorae Harrington
+    and Moore 1956, but we don't have a way to express altSpellingOf
+    a re-ranked but otherwise unchanged name.
 physsophora:
   name: Physsophora
   authority:
@@ -11945,6 +12469,11 @@ plautinae_schmidt.c.f_1879:
   notes: |
     1879_schmidt.c.f is a pre-print; due to confusion over the pre-print,
     1880_schmidt.c.f, the proper publication, is often cited in error.
+plectodiscus:
+  name: plectodiscus
+  rank: genus
+  authority:
+    source: 1916_ruedemann
 pleiadae_sinclair_bolton_1965:
   name: pleiadae
   authority:
@@ -12047,6 +12576,12 @@ polycratica_forsskål_1775:
   authority:
     auth: [forsskål]
     year: 1775
+polycyclia:
+  name: Polycyclia
+  rank: Order
+  authority:
+    auth: [Bronn]
+    year: 1860
 polydactylus_miller.j.s_1821:
   name: polydactylus
   authority:
@@ -12162,8 +12697,14 @@ porosus_eichwald_1840:
     source: 1840_eichwald
 porpita:
   name: Porpita
+  rank: genus
   authority:
     source: 1801_lamarck
+porpita_linnaeus_1758:
+  name: porpita
+  rank: species
+  authority:
+    source: 1758_linnaeus
 porpitae:
   name: Porpitae
   rank: Family
@@ -12173,6 +12714,13 @@ porpitae:
 porpitidae:
   name: Porpitidae
   altSpellingOf: porpitae
+porpitidae_moore_jeffords_1945:
+  name: Porpitidae
+  homonym: true
+  authority:
+    auth: [moore, Jeffords]
+    year: 1945
+  notes: ex Porpites SCHLOTHEIM, 1820, rugose coral
 porpitoidea:
   name: Porpitoidea
   rank: Superfamily
@@ -12264,6 +12812,12 @@ primotica_henderson_shergold_1971:
   authority:
     auth: [Henderson, Shergold]
     year: 1971
+princeps_torell_1870:
+  name: princeps
+  rank: species
+  authority:
+    auth: [Torell]
+    year: 1870
 priscus_barrande_1846:
   name: priscus
   authority:
@@ -12381,6 +12935,18 @@ protogloboeocrinus:
   name: Protogloboeocrinus
   authority:
     source: 2015_zhao.y.l_peng.j_wu.m.y_luo.x.c_wen.r.q_liu.y.j
+protolyella:
+  name: Protolyella
+  rank: genus
+  authority:
+    auth: [Torell]
+    year: 1870
+protomedusae:
+  name: Protomedusae
+  rank: Class
+  authority:
+    auth: [caster]
+    year: 1945
 protorophus:
   name: Protorophus
   authority:
@@ -12733,6 +13299,12 @@ radiata_leske_1778:
   name: radiata
   authority:
     source: 1778_leske
+radiata_linnarsson_1871:
+  name: radiata
+  rank: species
+  authority:
+    auth: [Linnarsson]
+    year: 1871
 radiata_sprinkle_1973:
   name: radiata
   authority:
@@ -13103,12 +13675,51 @@ rhizophysa:
   authority:
     auth: [Péron, Lesuer]
     year: 1807
-rhizostomae:
-  name: Rhizostomae
-  rank: Order
+rhizophysaliae:
+  name: Rhizophysaliae
+  rank: Suborder
+  authority:
+    auth: [Chun]
+    year: 1882
+rhizophysaliina:
+  name: Rhizophysaliina
+  altSpellingOf: rhizophysaliae
+  notes: nom. correct. Harrington and Moore, 1956.
+rhizostomes:
+  name: Rhizostomes
+  rank: null
   authority:
     auth: [cuvier]
     year: 1799
+  lang: FR
+rhizostomae:
+  name: Rhizostomae
+  latinSpellingOf: rhizostomes
+rhizostomidae:
+  name: Rhizostomidae
+  rank: Family
+  authority:
+    auth: [eschscholtz]
+    year: 1829
+rhizostomeae:
+  name: Rhizostomeae
+  rank: Suborder
+  authority:
+    auth: [agassiz.l]
+    year: 1862
+rhizostomeaea:
+  name: Rhizostomeaea
+  altSpellingOf: rhizostomeae
+rhizostomata:
+  name: Rhizostomata
+  rank: Order
+  authority:
+    auth: [Vanhöffen]
+    year: 1888
+rhizostomatida:
+  name: Rhizostomatida
+  altSpellingOf: rhizostomae
+  notes: nom. correct. Harrington and Moore, 1956.
 rhizostome-family-undetermined_walcott_1911:
   name: null
   rank: Family
@@ -13724,6 +14335,31 @@ scyphocrinus:
   name: Scyphocrinus
   authority:
     source: 1847_hall
+scyphomedusae:
+  name: Scyphomedusae
+  rank: Subclass
+  authority:
+    auth: [lankester]
+    year: 1881
+  notes: Rank from modern usage, cannot locate original text currently.
+scyphomedusae-incertae-sedis_harrington_moore_1956:
+  name: null
+  rank: null
+  authority:
+    source: 1956c_harrington_moore
+    pages: F51
+scyphopolypi:
+  name: Scyphopolypi
+  rank: Class
+  authority:
+    auth: [Götte]
+    year: 1887
+scyphozoa:
+  name: Scyphozoa
+  rank: Class
+  authority:
+    auth: [Götte]
+    year: 1887
 scytactinota:
   name: Scytactinota
   rank: Class
@@ -13734,17 +14370,32 @@ scytodermata:
   rank: Class
   authority:
     source: 1837a_burmeister
-scyphomedusae:
-  name: Scyphomedusae
-  rank: Subclass
-  authority:
-    auth: [lankester]
-    year: 1881
-  notes: Rank from modern usage, cannot locate original text currently.
 segurae_gil cid_domínguez alonso_2002:
   name: segurae
   authority:
     source: 2002_gil cid_domínguez alonso
+semaeostomae:
+  name: Semaeostomae
+  altSpellingOf: semaeostomeae
+  notes: possibly a lapsus calami rather than intentional alternate name.
+semaeostomata:
+  name: Semaeostomata
+  rank: Order
+  authority:
+    auth: [Vanhöffen]
+    year: 1888
+semaeostomatida:
+  name: Semaeostomatida
+  rank: Order
+  altSpellingOf: semaeostomae
+  notes: nom. correct. Harrington and Moore 1956
+semaeostomeae:
+  name: Semaeostomeae
+  rank: Suborder
+  authority:
+    auth: [agassiz.l]
+    year: 1862
+  notes: Probably emended by Maas, 1907
 semiarticulata:
   name: Semiarticulata
   rank: Division
@@ -13768,6 +14419,12 @@ semilunaris_gmelin_1791a:
   name: semilunaris
   authority:
     source: 1791a_gmelin
+semostomae:
+  name: Semostomae
+  rank: Order
+  authority:
+    auth: [haeckel]
+    year: 1880
 senckenbergii_meyer_1826:
   name: senckenbergii
   authority:
@@ -13962,6 +14619,10 @@ sinuatus_leske_1778:
   name: sinuatus
   authority:
     source: 1778_leske
+siphonophora:
+  name: Siphonophora
+  altSpellingOf: siphonophorae
+  notes: Point of change unkonwn, but appears in the Treatise volume F, 1956.
 siphonophorae:
   name: Siphonophorae
   rank: Order
@@ -13977,6 +14638,10 @@ siphonophores:
   name: Siphonophores
   vulgarSpellingOf: siphonophorae
   lang: EN
+siphonophorida:
+  name: Siphonophorida
+  altSpellingOf: siphonophora
+  notes: nom. correct. Harrington and Moore, 1956.
 sipuncula:
   name: Sipuncula
   rank: Family
@@ -14185,6 +14850,12 @@ spinosissima_lamarck_1816:
   name: spinosissima
   authority:
     source: 1816b_lamarck
+spinosum_straw_1926:
+  name: spinosum
+  rank: species
+  authority:
+    auth: [Straw]
+    year: 1926
 spinosus_kolata_1975:
   name: spinosus
   authority:
@@ -14308,6 +14979,16 @@ staurocystis:
   authority:
     auth: [haeckel]
     year: 1896
+stauromedusae:
+  name: Stauromedusae
+  rank: Order
+  authority:
+    auth: [haeckel]
+    year: 1880
+stauromedusida:
+  name: Stauromedusida
+  altSpellingOf: stauromedusae
+  notes: nom. correct. Harrington and Moore, 1956
 stecki_sumrall_2010:
   name: stecki
   authority:
@@ -15658,8 +16339,31 @@ velatus_barrande_1887:
     year: 1887
 velella:
   name: Velella
+  rank: genus
   authority:
     source: 1801_lamarck
+velella_linnaeus_1758:
+  name: velella
+  rank: species
+  authority:
+    source: 1758_linnaeus
+velellae:
+  name: Velellae
+  rank: Subfamily
+  authority:
+    auth: [Brandt]
+    year: 1835
+velellidae:
+  name: Velellidae
+  rank: Family
+  authority:
+    auth: [eschscholtz]
+    year: 1829
+velellidae_brandt_1835:
+  name: Velellidae
+  rank: Family
+  needsQualification: true
+  altRankOf: velellae
 velumbrellida:
   name: Velumbrellida
   rank: Order
@@ -16132,6 +16836,12 @@ wudingeocrinus:
   authority:
     attributedTo: [hu.s.x, luo.h.l]
     source: 2008_luo.h.l_li.y_hu.s.x_fu.x.p_hou.s.g_liu.x.y_chen.l.z_li.f.j_pang.j.y_liu.q
+wyvillei_haeckel_1880:
+  name: wyvillei
+  rank: species
+  authority:
+    auth: [haeckel]
+    year: 1880
 ###################### X
 xenocystites:
   name: Xenocystites

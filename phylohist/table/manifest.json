@@ -1,5 +1,7 @@
 {
  "authors": {
+  "agassiz.e.c": "Agassiz",
+  "agassiz.l": "Agassiz",
   "alessandrello.a": "Alessandrello",
   "allaire": "Allaire",
   "anderson.r.p": "Anderson",
@@ -64,6 +66,7 @@
   "clark.a.m": "Clark",
   "clark.b.l": "Clark",
   "clark.h.e.s": "Clark",
+  "clark.h.j": "Clark",
   "clark.h.l": "Clark",
   "clarke.j.m": "Clarke",
   "clausen.s": "Clausen",
@@ -155,10 +158,13 @@
   "han.j": "Han",
   "han.n.r": "Han",
   "harland": "Harland",
+  "harrington": "Harrington",
   "hatschek": "Hatschek",
   "he.k.y": "He",
   "hecker": "Hecker",
   "heredia": "Heredia",
+  "hertwig.o": "Hertwig",
+  "hertwig.r": "Hertwig",
   "hisinger": "Hisinger",
   "holland": "Holland",
   "holloway": "Holloway",
@@ -9205,7 +9211,9 @@
   },
   "1916_ruedemann": {
    "acts": {
-    "placeholder": 1
+    "new": 2,
+    "placeholder": 1,
+    "type": 1
    },
    "audit": {
     "state": "unaudited"
@@ -9220,11 +9228,11 @@
     "year": 1916
    },
    "claims": {
-    "act": 1,
-    "editorial": 1,
-    "material": 6,
-    "placement": 5,
-    "usage": 6
+    "act": 4,
+    "editorial": 3,
+    "material": 9,
+    "placement": 7,
+    "usage": 11
    },
    "coverage": {
     "illustrations": null,
@@ -9237,11 +9245,12 @@
     "types": null
    },
    "derived": {
-    "illustrations": 2,
-    "material": 2,
-    "newTaxa": 1,
-    "occurrences": 2,
-    "skeleton": 10
+    "illustrations": 3,
+    "material": 3,
+    "newTaxa": 3,
+    "occurrences": 3,
+    "skeleton": 17,
+    "types": 1
    },
    "derivedCoverage": {
     "illustrations": null,
@@ -9253,9 +9262,9 @@
    },
    "inconsistencies": [],
    "material": {
-    "illustration": 2,
-    "occurrence": 2,
-    "specimen": 2
+    "illustration": 3,
+    "occurrence": 3,
+    "specimen": 3
    },
    "tree": true
   },
@@ -10017,6 +10026,298 @@
    "inconsistencies": [],
    "material": {},
    "tree": false
+  },
+  "1956_moore": {
+   "acts": {
+    "emended": 2
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Moore"
+    ],
+    "in": "Treatise on Invertebrate Paleontology, Part F: Coelenterata",
+    "pages": [
+     "F2",
+     "F4"
+    ],
+    "title": null,
+    "year": 1956
+   },
+   "claims": {
+    "acceptance": 30,
+    "act": 2,
+    "placement": 7,
+    "usage": 38
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "skeleton": 45,
+    "synonymy": 30
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {},
+   "tree": true
+  },
+  "1956a_harrington_moore": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Harrington",
+     "Moore"
+    ],
+    "in": "Treatise on Invertebrate Paleontology, Part F: Coelenterata",
+    "pages": [
+     "F21",
+     "F23"
+    ],
+    "title": null,
+    "year": 1956
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
+  "1956b_harrington_moore": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Harrington",
+     "Moore"
+    ],
+    "in": "Treatise on Invertebrate Paleontology, Part F: Coelenterata",
+    "pages": [
+     "F24",
+     "F27"
+    ],
+    "title": null,
+    "year": 1956
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
+  "1956c_harrington_moore": {
+   "acts": {
+    "corrected": 5,
+    "nomTransl": 1,
+    "placeholder": 2,
+    "type": 4
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Harrington",
+     "Moore"
+    ],
+    "in": "Treatise on Invertebrate Paleontology, Part F: Coelenterata",
+    "pages": [
+     "F38",
+     "F53"
+    ],
+    "title": null,
+    "year": 1956
+   },
+   "claims": {
+    "acceptance": 19,
+    "act": 12,
+    "placement": 27,
+    "usage": 55
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "newTaxa": 2,
+    "skeleton": 82,
+    "synonymy": 19,
+    "types": 4
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {},
+   "tree": true
+  },
+  "1956f_harrington_moore": {
+   "acts": {
+    "corrected": 5,
+    "emended": 1,
+    "type": 6
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Harrington",
+     "Moore"
+    ],
+    "in": "Treatise on Invertebrate Paleontology, Part F: Coelenterata",
+    "pages": [
+     "F145",
+     "F152"
+    ],
+    "title": null,
+    "year": 1956
+   },
+   "claims": {
+    "acceptance": 4,
+    "act": 12,
+    "placement": 23,
+    "usage": 37
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "skeleton": 60,
+    "synonymy": 4,
+    "types": 6
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {},
+   "tree": true
+  },
+  "1956g_harrington_moore": {
+   "acts": {
+    "emended": 1,
+    "moved": 6,
+    "placeholder": 1,
+    "removed": 1,
+    "type": 3
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Harrington",
+     "Moore"
+    ],
+    "in": "Treatise on Invertebrate Paleontology, Part F: Coelenterata",
+    "pages": [
+     "F153",
+     "F161"
+    ],
+    "title": null,
+    "year": 1956
+   },
+   "claims": {
+    "acceptance": 2,
+    "act": 12,
+    "placement": 17,
+    "rejection": 7,
+    "usage": 30
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "newTaxa": 1,
+    "skeleton": 54,
+    "synonymy": 2,
+    "types": 3
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {},
+   "tree": true
   },
   "1958_cabibel_termier.h_termier.g": {
    "acts": {},
@@ -22023,6 +22324,9 @@
   "acalèphes": [
    "1817d_cuvier"
   ],
+  "acalèphes cténophores": [
+   "1956_moore"
+  ],
   "acanthalepis": [
    "1997_paul.c.r.c"
   ],
@@ -22037,6 +22341,12 @@
   ],
   "acephala": [
    "1821_macleay"
+  ],
+  "acnidaria": [
+   "1956_moore"
+  ],
+  "acraspeda": [
+   "1956_moore"
   ],
   "acrita": [
    "1821_macleay"
@@ -22088,15 +22398,23 @@
   "actinocrinus-sp_hall_1847": [
    "1847_hall"
   ],
+  "actinoida": [
+   "1956_moore"
+  ],
+  "actinoidea": [
+   "1956_moore"
+  ],
   "actinophyllum": [
    "1848_phillips.j_salter",
-   "1891_barrois"
+   "1891_barrois",
+   "1956g_harrington_moore"
   ],
   "actinopoda": [
    "1911b_walcott"
   ],
   "actinozoa": [
-   "1848_leuckart"
+   "1848_leuckart",
+   "1956_moore"
   ],
   "aculeata_linnaeus_1758": [
    "1766b_pallas"
@@ -22541,6 +22859,9 @@
   "annélides": [
    "1817b_cuvier"
   ],
+  "anoecia": [
+   "1956_moore"
+  ],
   "anomales": [
    "1816a_lamarck",
    "1825i_gray.j.e"
@@ -22565,6 +22886,12 @@
   ],
   "anthomorpha": [
    "1891_barrois"
+  ],
+  "anthozoa": [
+   "1956_moore"
+  ],
+  "anthozoariae": [
+   "1956_moore"
   ],
   "anticostensis_billings_1857": [
    "1857_billings",
@@ -22591,6 +22918,12 @@
   ],
   "apella_linnaeus_1758": [
    "1758_linnaeus"
+  ],
+  "apenninica_gabelli_1900": [
+   "1956c_harrington_moore"
+  ],
+  "aphacellae": [
+   "1956_moore"
   ],
   "aphrodita": [
    "1758_linnaeus",
@@ -22906,6 +23239,9 @@
    "1975_kolata",
    "1980_sprinkle"
   ],
+  "asteroides_sprigg_1949": [
+   "1956g_harrington_moore"
+  ],
   "asteroids": [
    "1990_smith.a.b_jell"
   ],
@@ -22975,6 +23311,15 @@
   ],
   "athenacrinus": [
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler"
+  ],
+  "atolla": [
+   "1956c_harrington_moore"
+  ],
+  "atollidae": [
+   "1956c_harrington_moore"
+  ],
+  "atorellidae": [
+   "1956c_harrington_moore"
   ],
   "atracta_jell_1983": [
    "1983_jell"
@@ -23117,6 +23462,9 @@
   ],
   "basaltiformis_miller.j.s_1821": [
    "1821_miller.j.s"
+  ],
+  "bassaenia": [
+   "1956c_harrington_moore"
   ],
   "bassleri_sprinkle_1982g": [
    "1982g_sprinkle"
@@ -23383,6 +23731,9 @@
    "1985_fatka_kordule",
    "1999_domínguez alonso"
   ],
+  "bohemica_gortani_1920": [
+   "1956g_harrington_moore"
+  ],
   "bohemicus_barrande_1887_agelacrinites": [
    "1935_bassler"
   ],
@@ -23610,6 +23961,12 @@
    "1762_gaertner",
    "1766b_pallas"
   ],
+  "calycophorae": [
+   "1956f_harrington_moore"
+  ],
+  "calycophorina": [
+   "1956f_harrington_moore"
+  ],
   "cambraster": [
    "1985_jell_burrett_banks",
    "1985_smith.a.b",
@@ -23689,6 +24046,8 @@
   ],
   "camptostroma": [
    "1933_ruedemann",
+   "1956c_harrington_moore",
+   "1956g_harrington_moore",
    "1966_durham",
    "1968a_durham",
    "1980_bell.b.m",
@@ -23739,6 +24098,9 @@
    "1985_smith.a.b",
    "2013_zamora_sumrall_vizcaïno",
    "2021_jell_sprinkle"
+  ],
+  "cannostomites": [
+   "1956c_harrington_moore"
   ],
   "capillaris_phillips.j_1839": [
    "1839_murchison"
@@ -23857,6 +24219,9 @@
   ],
   "carunculata_pallas_1766": [
    "1766b_pallas"
+  ],
+  "carybdeida": [
+   "1956c_harrington_moore"
   ],
   "carychium": [
    "1774b_müller.o.f",
@@ -24078,6 +24443,12 @@
    "1767_linnaeus",
    "1776_müller.o.f"
   ],
+  "chondrophorae": [
+   "1956f_harrington_moore"
+  ],
+  "chondrophorina": [
+   "1956f_harrington_moore"
+  ],
   "chordata": [
    "2001_shu.d_chen.l_han.j_zhang.x.l"
   ],
@@ -24118,6 +24489,12 @@
   ],
   "ciliati": [
    "1816a_lamarck"
+  ],
+  "ciliobranches": [
+   "1956_moore"
+  ],
+  "ciliogrades": [
+   "1956_moore"
   ],
   "cincinnatidiscus": [
    "1935_bassler",
@@ -24222,7 +24599,14 @@
   "cnemecrinus": [
    "2003_guensburg_sprinkle"
   ],
+  "cnidaires": [
+   "1956_moore"
+  ],
   "cnidaria": [
+   "1956_moore",
+   "1956c_harrington_moore",
+   "1956f_harrington_moore",
+   "1956g_harrington_moore",
    "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann"
   ],
   "coadunata": [
@@ -24239,7 +24623,11 @@
   ],
   "coelenterata": [
    "1848_leuckart",
-   "1916_ruedemann"
+   "1916_ruedemann",
+   "1956_moore",
+   "1956c_harrington_moore",
+   "1956f_harrington_moore",
+   "1956g_harrington_moore"
   ],
   "coelenterata-unknown-class_ruedemann_1916": [
    "1916_ruedemann"
@@ -24253,8 +24641,15 @@
   "coleoptera": [
    "1758_linnaeus"
   ],
+  "collaspidae": [
+   "1956c_harrington_moore"
+  ],
   "collaspididae": [
+   "1956c_harrington_moore",
    "1966_durham"
+  ],
+  "collaspis": [
+   "1956c_harrington_moore"
   ],
   "collinsi_caron_conway morris_shu.d_2010": [
    "2010_caron_conway morris_shu.d",
@@ -24410,6 +24805,18 @@
   "cor avium_lamarck_1816": [
    "1816b_lamarck"
   ],
+  "coralla": [
+   "1956_moore"
+  ],
+  "corallaria": [
+   "1956_moore"
+  ],
+  "coralliaria": [
+   "1956_moore"
+  ],
+  "coralligena": [
+   "1956_moore"
+  ],
   "coralligènes": [
    "1801_lamarck"
   ],
@@ -24441,6 +24848,9 @@
   ],
   "corine": [
    "1798_cuvier"
+  ],
+  "cornatida-unnamed-group_harrington_moore_1956": [
+   "1956c_harrington_moore"
   ],
   "cornulites": [
    "1840_eichwald"
@@ -24477,7 +24887,17 @@
    "1778_leske"
   ],
   "coronata": [
+   "1956c_harrington_moore",
    "1983_brett_frest_sprinkle_clement.c.r"
+  ],
+  "coronata_maas_1903": [
+   "1956c_harrington_moore"
+  ],
+  "coronatae": [
+   "1956c_harrington_moore"
+  ],
+  "coronatida": [
+   "1956c_harrington_moore"
   ],
   "coronocystis": [
    "1975_kolata",
@@ -24664,6 +25084,7 @@
    "1900_clarke.j.m",
    "1905_fuchs.t",
    "1916_ruedemann",
+   "1956f_harrington_moore",
    "2010_macgabhann_murray.j",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
@@ -24672,6 +25093,9 @@
   ],
   "crystallina_müller.o.f_1776": [
    "1776_müller.o.f"
+  ],
+  "ctenarea": [
+   "1956_moore"
   ],
   "ctenocystida": [
    "1987_ubaghs",
@@ -24701,6 +25125,15 @@
    "1995_dzik_orłowski",
    "1999_domínguez alonso",
    "2015_rahman_stewart_zamora"
+  ],
+  "ctenophora": [
+   "1956_moore"
+  ],
+  "ctenophoraria": [
+   "1956_moore"
+  ],
+  "cubomedusae": [
+   "1956c_harrington_moore"
   ],
   "cuculanus": [
    "1789a_bruguière"
@@ -25259,6 +25692,9 @@
   "dinomischus": [
    "1991_dzik"
   ],
+  "dipleurozoa": [
+   "1956_moore"
+  ],
   "diplobathra": [
    "1975_kolata"
   ],
@@ -25332,6 +25768,15 @@
   "discoidea_lamarck_1816": [
    "1816a_lamarck"
   ],
+  "discoidea_rauff_1939": [
+   "1956f_harrington_moore"
+  ],
+  "discomedusae": [
+   "1956c_harrington_moore"
+  ],
+  "disconectae": [
+   "1956f_harrington_moore"
+  ],
   "discophora": [
    "1926_chapman.f"
   ],
@@ -25341,6 +25786,8 @@
    "1898_walcott",
    "1916_ruedemann",
    "1926_chapman.f",
+   "1956f_harrington_moore",
+   "1956g_harrington_moore",
    "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
@@ -25787,6 +26234,9 @@
   "echynorynchus": [
    "1789a_bruguière"
   ],
+  "ectocarpen": [
+   "1956_moore"
+  ],
   "edenensis_bassler_1936": [
    "1936_bassler"
   ],
@@ -26170,6 +26620,9 @@
   "endeca_linnaeus_1771": [
    "1816a_lamarck"
   ],
+  "endoaria": [
+   "1956_moore"
+  ],
   "enterocoela": [
    "1900_bather"
   ],
@@ -26356,6 +26809,12 @@
   ],
   "ephraemovianus_bogolubov_1926": [
    "1935_bassler"
+  ],
+  "ephyridae": [
+   "1956c_harrington_moore"
+  ],
+  "ephyropsidae": [
+   "1956c_harrington_moore"
   ],
   "epipaston": [
    "1983_holloway_jell",
@@ -26549,6 +27008,9 @@
   "faunus_linnaeus_1758": [
    "1758_linnaeus"
   ],
+  "favosus_nathorst_1881": [
+   "1956g_harrington_moore"
+  ],
   "fayi_sprinkle_1973": [
    "1973_sprinkle"
   ],
@@ -26584,6 +27046,9 @@
   ],
   "fibularis_lamarck_1816": [
    "1816b_lamarck"
+  ],
+  "filamenta_sprigg_1949": [
+   "1956g_harrington_moore"
   ],
   "filiformis_müller.o.f_1776": [
    "1776_müller.o.f"
@@ -26675,6 +27140,9 @@
   ],
   "floscularia": [
    "1798_cuvier"
+  ],
+  "floweri_caster_1942": [
+   "1956f_harrington_moore"
   ],
   "floweri_sprinkle_wahlman_1994": [
    "1994_sprinkle_wahlman"
@@ -26801,6 +27269,9 @@
   ],
   "germanica_müller.p_hahn_2010": [
    "2010_müller.p_hahn"
+  ],
+  "germanicum_hundt_1938": [
+   "1956c_harrington_moore"
   ],
   "germanus_bassler_1936_hemicystites": [
    "1936_bassler"
@@ -27781,15 +28252,30 @@
   "hydroidomedusa": [
    "2004_fryer.g_stanley.g.d"
   ],
+  "hydromedusae": [
+   "1956_moore"
+  ],
+  "hydromedusites": [
+   "1956g_harrington_moore"
+  ],
   "hydrozoa": [
    "1926_chapman.f",
    "1933_ruedemann",
+   "1956_moore",
+   "1956f_harrington_moore",
+   "1956g_harrington_moore",
    "1960_stasińska",
    "2004_fryer.g_stanley.g.d",
    "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann"
   ],
+  "hydrozoa-incertae-sedis_harrington_moore_1956": [
+   "1956g_harrington_moore"
+  ],
   "hydrozoa-unknown-family_stasińska_1960": [
    "1960_stasińska"
+  ],
+  "hydrozoaria": [
+   "1956_moore"
   ],
   "hymenoptera": [
    "1758_linnaeus"
@@ -28628,6 +29114,9 @@
   "lindstroemi_regnéll_1945": [
    "1966_kesling"
   ],
+  "linergidae": [
+   "1956c_harrington_moore"
+  ],
   "linguatula_frölich_1789": [
    "1798_cuvier"
   ],
@@ -28677,6 +29166,12 @@
   ],
   "lithophytes": [
    "1798_cuvier"
+  ],
+  "lithorhizostomae": [
+   "1956c_harrington_moore"
+  ],
+  "lithorhizostomatida": [
+   "1956c_harrington_moore"
   ],
   "lithozoa": [
    "1830_pander"
@@ -28743,6 +29238,9 @@
   "lophotocystis": [
    "1997_paul.c.r.c"
   ],
+  "lorenzinia": [
+   "1956c_harrington_moore"
+  ],
   "loricatus_say_1825": [
    "1825a_say",
    "1843_hall",
@@ -28764,6 +29262,12 @@
   "lucernaria": [
    "1776_müller.o.f",
    "1816a_lamarck"
+  ],
+  "lucernaria_clark.h.j_1863": [
+   "1956c_harrington_moore"
+  ],
+  "lucernaridae": [
+   "1956c_harrington_moore"
   ],
   "luckae_nardin_lefebvre_fatka_nohejlová_kašiča_šinágl_szabad_2017": [
    "2017_nardin_lefebvre_fatka_nohejlová_kašiča_šinágl_szabad"
@@ -29013,6 +29517,9 @@
   "marmorata_lamarck_1816": [
    "1816a_lamarck"
   ],
+  "marsupialidae": [
+   "1956c_harrington_moore"
+  ],
   "marsupiocrinites": [
    "1839_murchison",
    "1843_hall",
@@ -29030,6 +29537,9 @@
   ],
   "matunita_hall_1847": [
    "1847_hall"
+  ],
+  "mawsoni_sprigg_1949": [
+   "1956g_harrington_moore"
   ],
   "maxima_forsskål_1775": [
    "1789a_bruguière",
@@ -29057,7 +29567,8 @@
    "1767_linnaeus",
    "1776_müller.o.f",
    "1789a_bruguière",
-   "1798_cuvier"
+   "1798_cuvier",
+   "1956f_harrington_moore"
   ],
   "medusa_barrande_1887": [
    "1973_sprinkle"
@@ -29072,7 +29583,11 @@
    "1821_macleay",
    "1825i_gray.j.e"
   ],
+  "medusina": [
+   "1956g_harrington_moore"
+  ],
   "medusites": [
+   "1956g_harrington_moore",
    "1960_stasińska"
   ],
   "megapinacotus_ehlers_kesling_1958": [
@@ -29245,6 +29760,7 @@
   ],
   "mirabile_chapman.f_1926": [
    "1926_chapman.f",
+   "1956f_harrington_moore",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "mirabilis_bockelie_1981": [
@@ -29271,6 +29787,10 @@
   ],
   "molasses_radiares": [
    "1801_lamarck"
+  ],
+  "molestus_ruedemann_1916": [
+   "1916_ruedemann",
+   "1956f_harrington_moore"
   ],
   "mollasses_radiares": [
    "1816a_lamarck"
@@ -29346,6 +29866,9 @@
    "2012_guo.j.f_li.y_han.h.p_ou.q_zhou.j.r_zheng.y.j",
    "2019_topper.t.p_guo.j.f_clausen.s_skovsted.c.b_zhang.z.f"
   ],
+  "monocyclia": [
+   "1956_moore"
+  ],
   "monodon": [
    "1758_linnaeus"
   ],
@@ -29360,6 +29883,9 @@
   ],
   "moorei_ubaghs_1969": [
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler"
+  ],
+  "moreae_renz_1925": [
+   "1956c_harrington_moore"
   ],
   "moroccoensis_smith.a.b_zamora_2013": [
    "2013_smith.a.b_zamora"
@@ -29382,6 +29908,9 @@
   "multibrachiatus_raymond_1915": [
    "1936_bassler",
    "1976_bell.b.m"
+  ],
+  "multicirratus_maas_1902": [
+   "1956c_harrington_moore"
   ],
   "multifasciatus_hall_1859": [
    "1968b_paul.c.r.c"
@@ -29498,7 +30027,8 @@
    "1821_macleay"
   ],
   "nathorsti_walcott_1911": [
-   "1911b_walcott"
+   "1911b_walcott",
+   "1956g_harrington_moore"
   ],
   "natus_strimple_1953": [
    "1975_kolata"
@@ -29708,6 +30238,9 @@
   ],
   "odin_müller.p_hahn_2010": [
    "2010_müller.p_hahn"
+  ],
+  "oecioa": [
+   "1956_moore"
   ],
   "oedipus_linnaeus_1758": [
    "1758_linnaeus"
@@ -29967,9 +30500,15 @@
    "1982_broadhead",
    "1982h_sprinkle"
   ],
+  "palaeoscia": [
+   "1956f_harrington_moore"
+  ],
   "palasterina": [
    "1858b_billings",
    "1975_kolata"
+  ],
+  "paleonectris": [
+   "1956f_harrington_moore"
   ],
   "pallidus_lamarck_1816": [
    "1816b_lamarck"
@@ -30112,6 +30651,7 @@
    "1900_clarke.j.m",
    "1905_fuchs.t",
    "1916_ruedemann",
+   "1956f_harrington_moore",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
@@ -30230,6 +30770,7 @@
    "1898_walcott",
    "1916_ruedemann",
    "1926_chapman.f",
+   "1956f_harrington_moore",
    "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
@@ -30344,6 +30885,9 @@
    "1982_smith.a.b",
    "2021_jell_sprinkle"
   ],
+  "periphylidae": [
+   "1956c_harrington_moore"
+  ],
   "perishoechinoidea": [
    "1975_kolata"
   ],
@@ -30355,6 +30899,9 @@
   ],
   "perneri_jaekel_1901": [
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler"
+  ],
+  "peromedusae": [
+   "1956c_harrington_moore"
   ],
   "perspicillatus_linnaeus_1758": [
    "1758_linnaeus"
@@ -30380,7 +30927,8 @@
    "1858b_billings"
   ],
   "peytoia": [
-   "1911b_walcott"
+   "1911b_walcott",
+   "1956g_harrington_moore"
   ],
   "phaenoschismatidae": [
    "1983_jell"
@@ -30429,6 +30977,15 @@
   ],
   "physeter": [
    "1758_linnaeus"
+  ],
+  "physonectae": [
+   "1956f_harrington_moore"
+  ],
+  "physophorae": [
+   "1956f_harrington_moore"
+  ],
+  "physophorina": [
+   "1956f_harrington_moore"
   ],
   "physsophora": [
    "1789a_bruguière",
@@ -30583,6 +31140,10 @@
   "plautini_schmidt.c.f_1879": [
    "1935_bassler"
   ],
+  "plectodiscus": [
+   "1916_ruedemann",
+   "1956f_harrington_moore"
+  ],
   "pleiadae_sinclair_bolton_1965": [
    "1976_bell.b.m"
   ],
@@ -30640,7 +31201,8 @@
   ],
   "plicatum_phillips.j_1848": [
    "1848_phillips.j_salter",
-   "1891_barrois"
+   "1891_barrois",
+   "1956g_harrington_moore"
   ],
   "plinthotus_kesling_1967": [
    "2006_sumrall_gahn"
@@ -30661,6 +31223,9 @@
   ],
   "polycratica_forsskål_1775": [
    "1789a_bruguière"
+  ],
+  "polycyclia": [
+   "1956_moore"
   ],
   "polydactylus_miller.j.s_1821": [
    "1821_miller.j.s"
@@ -30731,10 +31296,19 @@
    "1840_eichwald"
   ],
   "porpita": [
-   "1816a_lamarck"
+   "1816a_lamarck",
+   "1956f_harrington_moore"
+  ],
+  "porpita_linnaeus_1758": [
+   "1956f_harrington_moore"
   ],
   "porpitidae": [
+   "1916_ruedemann",
+   "1956f_harrington_moore",
    "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann"
+  ],
+  "porpitidae_moore_jeffords_1945": [
+   "1956f_harrington_moore"
   ],
   "porpitoidea": [
    "2004_fryer.g_stanley.g.d",
@@ -30820,6 +31394,9 @@
    "1985_smith.a.b",
    "1990_smith.a.b_jell"
   ],
+  "princeps_torell_1870": [
+   "1956g_harrington_moore"
+  ],
   "priscus_barrande_1846": [
    "1896_pompeckj",
    "1973_sprinkle",
@@ -30898,6 +31475,12 @@
   ],
   "protogloboeocrinus": [
    "2015_zhao.y.l_peng.j_wu.m.y_luo.x.c_wen.r.q_liu.y.j"
+  ],
+  "protolyella": [
+   "1956g_harrington_moore"
+  ],
+  "protomedusae": [
+   "1956_moore"
   ],
   "protorophus": [
    "2010_zamora_smith.a.b",
@@ -31177,6 +31760,9 @@
    "1778_leske",
    "1816b_lamarck"
   ],
+  "radiata_linnarsson_1871": [
+   "1956g_harrington_moore"
+  ],
   "radiata_sprinkle_1973": [
    "1973_sprinkle",
    "2006_sprinkle_collins.d",
@@ -31302,7 +31888,8 @@
    "1997_sumrall_sprinkle_guensburg"
   ],
   "resseri_ruedemann_1933": [
-   "1933_ruedemann"
+   "1933_ruedemann",
+   "1956g_harrington_moore"
   ],
   "resseri_ulrich_1929": [
    "1973_sprinkle",
@@ -31423,11 +32010,29 @@
   "rhizophysa": [
    "1816a_lamarck"
   ],
+  "rhizophysaliae": [
+   "1956f_harrington_moore"
+  ],
+  "rhizophysaliina": [
+   "1956f_harrington_moore"
+  ],
   "rhizostomae": [
    "1911b_walcott"
   ],
+  "rhizostomata": [
+   "1956c_harrington_moore"
+  ],
+  "rhizostomatida": [
+   "1956c_harrington_moore"
+  ],
   "rhizostome-family-undetermined_walcott_1911": [
    "1911b_walcott"
+  ],
+  "rhizostomeaea": [
+   "1956c_harrington_moore"
+  ],
+  "rhizostomidae": [
+   "1956c_harrington_moore"
   ],
   "rhodocrinites": [
    "1821_miller.j.s"
@@ -31523,6 +32128,7 @@
   ],
   "roddyi_ruedemann_1933": [
    "1933_ruedemann",
+   "1956c_harrington_moore",
    "1966_durham",
    "1968a_durham",
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler"
@@ -31842,7 +32448,18 @@
    "1975_kolata"
   ],
   "scyphomedusae": [
-   "1926_chapman.f"
+   "1926_chapman.f",
+   "1956c_harrington_moore"
+  ],
+  "scyphomedusae-incertae-sedis_harrington_moore_1956": [
+   "1956c_harrington_moore"
+  ],
+  "scyphopolypi": [
+   "1956_moore"
+  ],
+  "scyphozoa": [
+   "1956_moore",
+   "1956c_harrington_moore"
   ],
   "scytactinota": [
    "1900_bather"
@@ -31854,6 +32471,15 @@
   "segurae_gil cid_domínguez alonso_2002": [
    "2002_gil cid_domínguez alonso",
    "2015_sumrall_zamora"
+  ],
+  "semaeostomae": [
+   "1956c_harrington_moore"
+  ],
+  "semaeostomata": [
+   "1956c_harrington_moore"
+  ],
+  "semaeostomatida": [
+   "1956c_harrington_moore"
   ],
   "semi-globus_lamarck_1816_ananchytes": [
    "1816b_lamarck"
@@ -31869,6 +32495,9 @@
   ],
   "semilunaris_gmelin_1791a": [
    "1816b_lamarck"
+  ],
+  "semostomae": [
+   "1956c_harrington_moore"
   ],
   "senckenbergii_meyer_1826": [
    "1826_meyer",
@@ -32019,8 +32648,14 @@
    "1778_leske",
    "1816b_lamarck"
   ],
+  "siphonophora": [
+   "1956f_harrington_moore"
+  ],
   "siphonophoren": [
    "1905_fuchs.t"
+  ],
+  "siphonophorida": [
+   "1956f_harrington_moore"
   ],
   "sipunculida": [
    "1848_leuckart"
@@ -32178,6 +32813,9 @@
   "spinosissima_lamarck_1816": [
    "1816b_lamarck"
   ],
+  "spinosum_straw_1926": [
+   "1956g_harrington_moore"
+  ],
   "spinosus_kolata_1975": [
    "1975_kolata"
   ],
@@ -32275,6 +32913,12 @@
   "staurocystis": [
    "1967_paul.c.r.c",
    "1968b_paul.c.r.c"
+  ],
+  "stauromedusae": [
+   "1956c_harrington_moore"
+  ],
+  "stauromedusida": [
+   "1956c_harrington_moore"
   ],
   "stecki_sumrall_2010": [
    "2010_sumrall"
@@ -33253,7 +33897,14 @@
    "1935_bassler"
   ],
   "velella": [
-   "1816a_lamarck"
+   "1816a_lamarck",
+   "1956f_harrington_moore"
+  ],
+  "velella_linnaeus_1758": [
+   "1956f_harrington_moore"
+  ],
+  "velellidae_brandt_1835": [
+   "1956f_harrington_moore"
   ],
   "velieuxicystis": [
    "1999_ubaghs",
@@ -33596,6 +34247,9 @@
   ],
   "wudingeocrinus": [
    "2008_luo.h.l_li.y_hu.s.x_fu.x.p_hou.s.g_liu.x.y_chen.l.z_li.f.j_pang.j.y_liu.q"
+  ],
+  "wyvillei_haeckel_1880": [
+   "1956c_harrington_moore"
   ],
   "xenocystites": [
    "1936_bassler",

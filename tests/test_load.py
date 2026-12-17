@@ -746,6 +746,7 @@ def test_the_ranks_are_the_tables_and_the_schemas():
     'typus',
     'subtypus',
     'embranchement',
+    'sous-embranchement',
     'branch',
     'unranked',
   }
