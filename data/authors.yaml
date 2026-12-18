@@ -587,6 +587,9 @@ hall:
   given: James
   birth: 1811
   death: 1898
+hallissy:
+  surname: Hallissy
+  given: T.
 han.h.p:
   surname: Han
   given: Hui-Ping
@@ -1142,6 +1145,9 @@ ruedemann:
   given: Rudolph
   bitth: 1864
   death: 1956
+ryan.w.j:
+  surname: Ryan
+  given: W. J.
 salter:
   surname: Salter
   given: John William

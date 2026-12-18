@@ -1,0 +1,44 @@
+notes: >-
+  There is a fossil comparable to either Sidneyia inexpectans Walcott
+  or Louisella pedunculata Walcott, but it is unclear how to express
+  that vagueness so it is left out.  There is also a vaguely identified
+  mabye-trilobite.
+horizons:
+  bray-howth:
+    unit:
+    - Bray and Howth series
+    series: Middle Cambrian
+localities:
+  bray-head:
+    location:
+    - Brandy Hole, at the southern end of a shingle beach at...
+    - Bray Head
+    - County Wicklow
+    - Ireland
+taxonomies:
+- taxon: eldonia
+  type:
+    taxon: ludwigi_walcott_1911
+  children:
+  - taxon: antonii_ryan.w.j_hallissy_1912
+    pages: 249
+    provisional: true
+    questionable: true
+    new: true
+    material:
+    - labels: [first-mentioned, second-mentioned]
+      horizon: bray-howth
+      locality: bray-head
+    illustrations:
+    - plate: XXIII
+      figures: 5
+      of: first-mentioned
+      depicts: specimen
+    - plate: XXIV
+      figures: 6
+      of: first-mentioned
+      depicts: specimen
+    - plate: XXIV
+      figures: 8
+      of: second-mentioned
+      depicts: specimen

@@ -377,10 +377,12 @@ proc-usa:
     of the United States of America
 proc-usnm:
   name: Proceedings of the United States National Museum
-procrsocb:
-  name: Proceedings of the Royal Society B
 proclinn-nsw:
   name: Proceedings of the Linnaean Society of New South Wales
+procrsocb:
+  name: Proceedings of the Royal Society B
+procrsocire:
+  name: Proceedings of the Royal Irish Academy
 proc-vic:
   name: Proceedings of the Royal Society of Victoria
 pworld:

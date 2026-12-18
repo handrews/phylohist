@@ -154,6 +154,7 @@
   "hahn": "Hahn",
   "halgedahl": "Halgedahl",
   "hall": "Hall",
+  "hallissy": "Hallissy",
   "han.h.p": "Han",
   "han.j": "Han",
   "han.n.r": "Han",
@@ -307,6 +308,7 @@
   "rozhnov": "Rozhnov",
   "rudwick": "Rudwick",
   "ruedemann": "Ruedemann",
+  "ryan.w.j": "Ryan",
   "régnault": "Régnault",
   "salter": "Salter",
   "samuelsson": "Samuelsson",
@@ -9015,6 +9017,69 @@
    },
    "inconsistencies": [],
    "material": {},
+   "tree": true
+  },
+  "1912_ryan.w.j_hallissy": {
+   "acts": {
+    "new": 1,
+    "type": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Ryan",
+     "Hallissy"
+    ],
+    "in": "Proceedings of the Royal Irish Academy",
+    "number": 9,
+    "pages": [
+     246,
+     251
+    ],
+    "title": "Preliminary notice of some new fossils from Bray Head, County Wicklow",
+    "volume": "29 B",
+    "year": 1912
+   },
+   "claims": {
+    "act": 2,
+    "material": 5,
+    "placement": 2,
+    "usage": 3
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 3,
+    "material": 1,
+    "newTaxa": 1,
+    "occurrences": 1,
+    "skeleton": 5,
+    "types": 1
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 3,
+    "occurrence": 1,
+    "specimen": 1
+   },
    "tree": true
   },
   "1913_clark.a.h": {
@@ -22902,6 +22967,9 @@
    "1798_cuvier",
    "1801_lamarck"
   ],
+  "antonii_ryan.w.j_hallissy_1912": [
+   "1912_ryan.w.j_hallissy"
+  ],
   "anulocrinus": [
    "1975_kolata"
   ],
@@ -26477,6 +26545,7 @@
   "eldonia": [
    "1911b_walcott",
    "1912_clark.h.l",
+   "1912_ryan.w.j_hallissy",
    "1913_clark.a.h",
    "1991_dzik",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
@@ -29283,6 +29352,7 @@
   ],
   "ludwigi_walcott_1911": [
    "1911b_walcott",
+   "1912_ryan.w.j_hallissy",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d",
