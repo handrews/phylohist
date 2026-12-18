@@ -907,6 +907,25 @@ antipathes:
   name: Antipathes
   authority:
     source: 1766a_pallas
+antonii_ryan.w.j_hallissy_1912:
+  name: antonii
+  rank: species
+  authority:
+    source: 1912_ryan.w.j_hallissy
+    pages: 249
+    illustrations:
+    - plate: XXIII
+      figures: 5
+      of: first-mentioned
+      depicts: specimen
+    - plate: XXIV
+      figures: 6
+      of: first-mentioned
+      depicts: specimen
+    - plate: XXIV
+      figures: 8
+      of: second-mentioned
+      depicts: specimen
 anulocrinus:
   name: Anulocrinus
   authority:

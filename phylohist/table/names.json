@@ -2470,6 +2470,23 @@
   "name": "Antipathes",
   "rank": "genus"
  },
+ "antonii_ryan.w.j_hallissy_1912": {
+  "authority": {
+   "authors": [
+    "Ryan",
+    "Hallissy"
+   ],
+   "display": "Ryan, Hallissy 1912",
+   "source": "1912_ryan.w.j_hallissy",
+   "year": 1912
+  },
+  "folded": [
+   "antonii"
+  ],
+  "kind": "primary",
+  "name": "antonii",
+  "rank": "species"
+ },
  "anulocrinus": {
   "authority": {
    "authors": [
