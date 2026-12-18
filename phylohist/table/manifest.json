@@ -12523,6 +12523,60 @@
    "material": {},
    "tree": false
   },
+  "1973_durham": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Durham"
+    ],
+    "in": "Journal of Paleontology",
+    "number": 4,
+    "pages": [
+     750,
+     755
+    ],
+    "title": "Systematic Position of Eldonia ludwigi Walcott",
+    "volume": 48,
+    "year": 1973
+   },
+   "claims": {
+    "material": 10,
+    "placement": 3,
+    "usage": 4
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 8,
+    "material": 2,
+    "skeleton": 7
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 8,
+    "specimen": 2
+   },
+   "tree": true
+  },
   "1973_sprinkle": {
    "acts": {
     "moved": 19,
@@ -26116,6 +26170,7 @@
    "1968b_fay",
    "1968e_ubaghs",
    "1969_robison_sprinkle",
+   "1973_durham",
    "1973_sprinkle",
    "1975_kolata",
    "1980_sprinkle",
@@ -26607,6 +26662,7 @@
    "1912_ryan.w.j_hallissy",
    "1913_clark.a.h",
    "1962_madsen.f.j",
+   "1973_durham",
    "1991_dzik",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
@@ -28233,6 +28289,9 @@
    "1842_müller.j.p_troschel",
    "1848_leuckart"
   ],
+  "holothurians": [
+   "1973_durham"
+  ],
   "holothuriidae": [
    "1911b_walcott"
   ],
@@ -29419,6 +29478,7 @@
    "1911b_walcott",
    "1912_ryan.w.j_hallissy",
    "1962_madsen.f.j",
+   "1973_durham",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d",

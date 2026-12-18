@@ -23734,6 +23734,23 @@
   "name": "Holothuriae",
   "rank": "Order"
  },
+ "holothurians": {
+  "authority": {
+   "authors": [
+    "Blainville"
+   ],
+   "display": "Blainville 1834",
+   "year": 1834
+  },
+  "folded": [
+   "holothurians"
+  ],
+  "kind": "vulgarSpellingOf",
+  "lang": "EN",
+  "name": "Holothurians",
+  "of": "holothuroidea",
+  "rank": "Class"
+ },
  "holothuridae": {
   "authority": {
    "authors": [
