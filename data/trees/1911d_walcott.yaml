@@ -205,10 +205,10 @@ taxonomies:
                 authority:
                   auth: [walcott]
                   year: 1908
-                pages: 246
-                illustrations:
-                - plate: I
-                  figures: II
+                  pages: 246
+                  illustrations:
+                  - plate: I
+                    figures: II
             - taxon: fragilis_walcott_1911
               citedAs: SELKIRKIA FRAGILIS, new species
               new: true
@@ -245,6 +245,10 @@ taxonomies:
                 authority:
                   auth: [Matthew]
                   year: 1899
+                  pages: 42
+                  illustrations:
+                  - plate: I
+                    figures: 3
               - citedAs: >-
                   Orthotheca corrngata Walcott, 1908, Canadian Alpine Journal,
                   Vol. I, No. 2, p. 246, pl. I, fig. II.
@@ -253,10 +257,10 @@ taxonomies:
                 authority:
                   auth: [walcott]
                   year: 1908
-                pages: 246
-                illustrations:
-                - plate: I
-                  figures: II
+                  pages: 246
+                  illustrations:
+                  - plate: I
+                    figures: II
           - taxon: pollingeria
             citedAs: POLLINGERIA, new genus
             new: true
