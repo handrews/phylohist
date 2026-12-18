@@ -16941,6 +16941,22 @@
   "of": "eldoniidae",
   "rank": "Family"
  },
+ "eldoniina": {
+  "authority": {
+   "authors": [
+    "Madsen"
+   ],
+   "display": "Madsen 1962",
+   "source": "1962_madsen.f.j",
+   "year": 1962
+  },
+  "folded": [
+   "eldoniina"
+  ],
+  "kind": "primary",
+  "name": "Eldoniina",
+  "rank": "Suborder"
+ },
  "eldonioidea": {
   "authority": {
    "authors": [

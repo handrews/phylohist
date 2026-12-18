@@ -5805,6 +5805,12 @@ eldoniids:
   name: Eldoniids
   vulgarSpellingOf: eldoniidae
   lang: EN
+eldoniina:
+  name: Eldoniina
+  rank: Suborder
+  authority:
+    source: 1962_madsen.f.j
+    pages: 87
 eldonioidea:
   name: Eldonioidea
   rank: Class

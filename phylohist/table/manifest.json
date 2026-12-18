@@ -231,6 +231,7 @@
   "ma.x.y": "Ma",
   "macgabhann": "MacGabhann",
   "macleay": "Macleay",
+  "madsen.f.j": "Madsen",
   "makhlouf": "Makhlouf",
   "mantell": "Mantell",
   "martin.e.l.o": "Martin",
@@ -10789,6 +10790,63 @@
    },
    "inconsistencies": [],
    "material": {
+    "specimen": 2
+   },
+   "tree": true
+  },
+  "1962_madsen.f.j": {
+   "acts": {
+    "new": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Madsen"
+    ],
+    "in": "Meddelelser fra Dansk geologisk Forening",
+    "pages": [
+     87,
+     89
+    ],
+    "title": "The systematic position of the Middle Cambrian fossil Eldonia",
+    "volume": 15,
+    "year": 1962
+   },
+   "claims": {
+    "act": 1,
+    "material": 5,
+    "placement": 6,
+    "usage": 7
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 3,
+    "material": 2,
+    "newTaxa": 1,
+    "skeleton": 13
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 3,
     "specimen": 2
    },
    "tree": true
@@ -24675,6 +24733,7 @@
    "1956c_harrington_moore",
    "1956f_harrington_moore",
    "1956g_harrington_moore",
+   "1962_madsen.f.j",
    "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann"
   ],
   "coadunata": [
@@ -26547,6 +26606,7 @@
    "1912_clark.h.l",
    "1912_ryan.w.j_hallissy",
    "1913_clark.a.h",
+   "1962_madsen.f.j",
    "1991_dzik",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
@@ -26572,6 +26632,7 @@
   "eldoniidae": [
    "1911b_walcott",
    "1913_clark.a.h",
+   "1962_madsen.f.j",
    "1991_dzik",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2003_alessandrello.a_bracchi.g",
@@ -26581,6 +26642,9 @@
   "eldoniids": [
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j"
+  ],
+  "eldoniina": [
+   "1962_madsen.f.j"
   ],
   "eldonioidea": [
    "1991_dzik",
@@ -28334,6 +28398,7 @@
    "1956f_harrington_moore",
    "1956g_harrington_moore",
    "1960_stasińska",
+   "1962_madsen.f.j",
    "2004_fryer.g_stanley.g.d",
    "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann"
   ],
@@ -29353,6 +29418,7 @@
   "ludwigi_walcott_1911": [
    "1911b_walcott",
    "1912_ryan.w.j_hallissy",
+   "1962_madsen.f.j",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d",
@@ -32725,7 +32791,8 @@
    "1905_fuchs.t"
   ],
   "siphonophorida": [
-   "1956f_harrington_moore"
+   "1956f_harrington_moore",
+   "1962_madsen.f.j"
   ],
   "sipunculida": [
    "1848_leuckart"
