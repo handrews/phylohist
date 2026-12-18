@@ -3798,6 +3798,21 @@
     year: 1972
   authors:
   - paul.c.r.c
+1973_durham:
+  title: Systematic Position of Eldonia ludwigi Walcott
+  journal: jofpaleo
+  volume: 48
+  number: 4
+  pages:
+  - 750
+  - 755
+  pubDate:
+    year: 1973
+    month: 7
+  authors:
+  - durham
+  identifiers:
+    jstor: 1303225
 1973_sprinkle:
   title: Morphology and Evolution of Blastozoan Echinoderms
   journal: sp-pub-harvard

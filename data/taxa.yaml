@@ -8103,6 +8103,20 @@ holothuria:
   name: Holothuria
   authority:
     source: 1767_linnaeus
+holothuriae:
+  name: Holothuriae
+  rank: Order
+  authority:
+    source: 1842_müller.j.p_troschel
+    pages: 1
+holothurians:
+  name:  Holothurians
+  vulgarSpellingOf: holothuroidea
+  lang: EN
+  notes: >-
+    As in Durham, 1973.  Despite the mismatched spelling, Holothuroidea
+    is the only feasible meaning. as this was well-settled by the time
+    of the Treatise, which Durham cites (and was involved in).
 holothuridae:
   name: Holothuridae
   rank: Family
@@ -8123,12 +8137,6 @@ holothuroidea:
   authority:
     auth: [blainville]
     year: 1834
-holothuriae:
-  name: Holothuriae
-  rank: Order
-  authority:
-    source: 1842_müller.j.p_troschel
-    pages: 1
 holothuroidea-genus_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y_1999:
   name: null
   rank: genus

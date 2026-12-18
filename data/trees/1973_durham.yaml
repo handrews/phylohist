@@ -1,0 +1,62 @@
+prefixes:
+  USNM: usnm
+taxonomies:
+- taxon: echinodermata
+  rank: Phylum
+  authority: null
+  children:
+  - taxon: holothurians
+    rank: null
+    authority: null
+    children:
+    - taxon: eldonia
+      children:
+      - taxon: ludwigi_walcott_1911
+        material:
+        - role: lectotype
+          prefix: USNM
+          numbers: [57540]
+        - role: paralectotype
+          prefix: USNM
+          numbers:
+          - [188552, 188556]
+        illustrations:
+        - page: 750
+          plate: I
+          figures: 1
+          of: 188553
+          depicts: specimen
+        - page: 750
+          plate: I
+          figures: 2
+          of: 57540
+          depicts: specimen
+        - page: 750
+          plate: I
+          figures:
+          - 3
+          - 5
+          of: 188554
+          depicts: specimen
+        - page: 750
+          plate: I
+          figures: 4
+          of: 188556
+          depicts: specimen
+        - page: 750
+          plate: I
+          figures: 6
+          of: 188552
+          depicts: specimen
+        - page: 750
+          plate: I
+          figures: 7
+          of: 188555
+          depicts: specimen
+        - page: 753
+          textFigures: 1
+          of: 57540
+          depicts: specimen
+        - page: 754
+          textFigures: 2
+          depicts: reconstruction
