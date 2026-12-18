@@ -819,13 +819,19 @@ animaux:
 annelida:
   name: Annelida
   latinSpellingOf: annélides
+  notes: Latinized by Lamarck as alternative to Annulata
 annélides:
   name: Annélides
   rank: Class
   lang: FR
   authority:
     auth: [lamarck]
-    year: 1809
+    year: 1802
+    notes: Bulletin du Muséum d'Histoire Naturelle
+annulata:
+  name: Annulata
+  latinSpellingOf: annélides
+  notes: Latinized by Fischer von Waldheim in 1813.
 annulifera_lamarck_1816:
   name: annulifera
   authority:
@@ -2473,7 +2479,7 @@ cambraster-sp_jell_sprinkle_2021:
   rank: species
   authority:
     source: 2021_jell_sprinkle
-cambria_walcott_1911:
+cambria_walcott_1911b:
   name: cambria
   rank: species
   authority:
@@ -11922,7 +11928,7 @@ pedunculata_pennant_1777:
   authority:
     auth: [Pennant]
     year: 1777
-pedunculata_walcott_1911:
+pedunculata_walcott_1911b:
   name: pedunculata
   rank: species
   authority:
