@@ -1,0 +1,62 @@
+taxonomies:
+- taxon: cnidaria
+  rank: null
+  authority: null
+  pages: 87
+  children:
+  - taxon: hydrozoa
+    rank: Class
+    authority: null
+    pages: 87
+    children:
+    - taxon: siphonophorida
+      rank: Order
+      authority: null
+      pages: 87
+      children:
+      - taxon: eldoniina
+        rank: Suborder
+        new: true
+        pages: 87
+        children:
+        - taxon: eldoniidae
+          rank: Family
+          authority: null
+          pages: 87
+          children:
+          - taxon: eldonia
+            pages: 87
+            children:
+            - taxon: ludwigi_walcott_1911
+              pages: 87
+              material:
+              - role: holotype
+                repository: usnm
+                numbers: [57537]
+                editorial:
+                  corrections:
+                    role: null
+                  inferred: [repository, numbers]
+                  basis: >-
+                    Walcott did not designate a holotype.  The catalog number
+                    is based on matching specimen photographs in Walcott, 1911.
+              - repository: usnm
+                numbers: [57545]
+                editorial:
+                  inferred: [repository, numbers]
+                  basis: >-
+                    The catalog number is based on matching specimen
+                    photographs in Walcott, 1911.
+              illustrations:
+              - page: 88
+                textFigures: 1
+                of: 57537
+                depicts: specimen
+              - page: 88
+                textFigures: 2
+                of: 57545
+                depicts: specimen
+              - page: 88
+                textFigures:
+                - [3, 4]
+                depicts: reconstruction
