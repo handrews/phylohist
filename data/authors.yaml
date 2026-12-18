@@ -542,6 +542,11 @@ grobben:
   given: Karl
   birth: 1854
   death: 1945
+grube:
+  surname: Grube
+  given: Adolph Eduard
+  birth: 1812
+  death: 1880
 guensburg:
   surname: Guensburg
   given: Thomas E.
@@ -1089,6 +1094,14 @@ prokop:
 qian.y:
   surname: Qian
   given: Yi
+quatrefages:
+  surname: Quatrefages
+  given: Jean Louis Armand de
+  birth: 1810
+  death: 1882
+  notes: >-
+    Full name Jean Louis Armand de Quatrefages de Bréau, but often referenced
+    as just Armand de Quatrefages.
 rafinesque:
   surname: Rafinesque
   given: Constantine Samuel

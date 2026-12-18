@@ -156,10 +156,10 @@ taxonomies:
         new: true
         pages: 52
         type:
-          taxon: cambria_walcott_1911
+          taxon: cambria_walcott_1911b
           citedAs: Genotype.—Laggania cambria, new species.
         children:
-        - taxon: cambria_walcott_1911
+        - taxon: cambria_walcott_1911b
           citedAs: LAGGANIA CAMBRIA, new species
           new: true
           pages: 52
@@ -178,10 +178,10 @@ taxonomies:
         new: true
         pages: 53
         type:
-          taxon: pedunculata_walcott_1911
+          taxon: pedunculata_walcott_1911b
           citedAs: Genotype.—Louisella pedunculata, new species.
         children:
-        - taxon: pedunculata_walcott_1911
+        - taxon: pedunculata_walcott_1911b
           citedAs: LOUISELLA PEDUNCULATA, new species
           new: true
           pages: 53

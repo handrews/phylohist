@@ -1,0 +1,635 @@
+horizons:
+  burgess:
+    unit:
+    - dark siliceous shale
+    - Burgess shale member
+    - Stephen formation
+    series: Middle Cambrian
+  ogy:
+    unit:
+    - at the great "fossil bed"
+    - 2300 ft above Lower Cambrian, 2700 ft below Upper Cambrian
+    - Stephen formation
+    series: Middle Cambrian
+    biozone: Ogygopsis
+localities:
+  35k:
+    localityNumbers:
+    - register: walcott-l
+      number: (35k)
+    location:
+    - on the west slope of the ridge between Mount Field and Wapta Peak
+    - one mile (1.6 km.) northeast of Burgess Pass
+    - above Field
+    - on the line of the Canadian Pacific Railway
+    - British Columbia
+    - Canada
+  i4s:
+    localityNumbers:
+    - register: walcott-l
+      number: (i4s)
+    location:
+    - northwest slope of Mount Stephen
+    - above Field
+    - on the Canadian Pacific Railway
+    - British Columbia
+    - Canada
+taxonomies:
+- taxon: annulata
+  citedAs: ANNULATA
+  rank: null
+  authority: null
+  pages: 112
+  children:
+  - taxon: chaetognatha
+    citedAs: Class CHÆTOGNATHA
+    rank: Class
+    authority: null
+    pages: 112
+    children:
+    - taxon: amiskwidae
+      citedAs: AMISKWIDÆ, new family
+      rank: Family
+      new: true
+      pages: 112
+      children:
+      - taxon: amiskwia
+        citedAs: AMISKWIA, new genus
+        new: true
+        pages: 112
+        type:
+          taxon: sagittiformis_walcott_1911
+        children:
+        - taxon: sagittiformis_walcott_1911
+          citedAs: AMISKWIA SAGITTIFORMIS, new species
+          new: true
+          pages: 112
+          material:
+          - repository: usnm
+            numbers:
+            - [57644, 67645]
+            editorial:
+              corrections:
+                numbers:
+                - [57644, 57645]
+              basis: >-
+                The plates and figures are otherwise in strict specimen
+                number order, but this one inexplicably has one starting
+                with "6" instead of "5" but otherwise in order.  The expected
+                order is assumed to be correct.  Ironicaly, those numbers are
+                incorrectly listed for the previous caption without the "6"
+                typo, but the previous caption is only for one specimen and
+                should be 57643.
+            horizon: burgess
+            locality: 35k
+          illustrations:
+          - plate: 22
+            figures: 3
+            of: 57644
+            depicts: specimen
+          - plate: 22
+            figures: 4
+            of: 57645
+            depicts: specimen
+  - taxon: chaetopoda
+    citedAs: Class CHÆTOPODA
+    rank: Class
+    authority: null
+    pages: 113
+    children:
+    - taxon: polychaeta
+      citedAs: SUB-CLASS POLYCHÆTA
+      rank: Subclass
+      authority: null
+      pages: 113
+      children:
+      - taxon: miskoa
+        citedAs: MISKOA, new order
+        rank: Order
+        new: true
+        pages: 113
+        children:
+        - taxon: miskoidae
+          citedAs: MISKOIDÆ, new family
+          rank: Family
+          new: true
+          pages: 113
+          children:
+          - taxon: miskoia
+            citedAs: MISKOIA, new genus
+            new: true
+            pages: 114
+            type:
+              taxon: preciosa_walcott_1911
+            children:
+            - taxon: preciosa_walcott_1911
+              citedAs: MISKOIA PRECIOSA, new species
+              new: true
+              pages: 114
+              material:
+              - repository: usnm
+                numbers:
+                - [57616, 57618]
+                horizon: burgess
+                locality: 35k
+              illustrations:
+              - plate: 18
+                figures:
+                - [1, 2]
+                of: 57616
+                depicts: specimen
+              - plate: 18
+                figures:
+                - [3, 4]
+                of: 57617
+                depicts: specimen
+              - plate: 18
+                figures:
+                - [5, 6]
+                of: 57618
+                depicts: specimen
+        - taxon: aysheaidae
+          citedAs: AYSHEAIDÆ, new family
+          rank: Family
+          new: true
+          pages: 116
+          children:
+          - taxon: aysheaia
+            citedAs: AYSHEAIA, new genus
+            new: true
+            pages: 116
+            type:
+              taxon: pedunculata_walcott_1911d
+            children:
+            - taxon: pedunculata_walcott_1911d
+              citedAs: AYSHEAIA PEDUNCULATA, new species
+              new: true
+              pages: 117
+              material:
+              - role: holotype
+                repository: usnm
+                numbers: [57655]
+                horizon: burgess
+                locality: 35k
+                notes: Plate caption says "the type specimen".
+              illustrations:
+              - plate: 23
+                figures:
+                - [8, 9]
+                of: 57655
+                depicts: specimen
+        - taxon: canadidae
+          citedAs: CANADIDÆ, new family
+          rank: Family
+          new: true
+          pages: 117
+          children:
+          - taxon: canadia
+            citedAs: CANADIA, new genus
+            new: true
+            pages: 118
+            type:
+              taxon: spinosa_walcott_1911
+            children:
+            - taxon: spinosa_walcott_1911
+              citedAs: CANADIA SPINOSA, new species
+              new: true
+              pages: 118
+              material:
+              - repository: usnm
+                numbers:
+                - [57651, 57654]
+                horizon: burgess
+                locality: 35k
+              illustrations:
+              - plate: 23
+                figures: 4
+                of: 57651
+                depicts: specimen
+              - plate: 23
+                figures: 5
+                of: 57652
+                depicts: specimen
+              - plate: 23
+                figures: 6
+                of: 57653
+                depicts: specimen
+              - plate: 23
+                figures: 7
+                of: 57654
+                depicts: specimen
+            - taxon: setigera_walcott_1911
+              citedAs: CANADIA SETIGERA, new species
+              new: true
+              pages: 119
+              material:
+              - repository: usnm
+                numbers:
+                - [57648, 57650]
+                horizon: burgess
+                locality: 35k
+              illustrations:
+              - plate: 23
+                figures: 1
+                of: 57648
+                depicts: specimen
+              - plate: 23
+                figures: 2
+                of: 57649
+                depicts: specimen
+              - plate: 23
+                figures: 3
+                of: 57650
+                depicts: specimen
+            - taxon: sparsa_walcott_1911
+              citedAs: CANADIA SPARSA, new species
+              new: true
+              pages: 119
+              notes: not figured
+              material:
+              - repository: usnm
+                count: 1
+                horizon: burgess
+                locality: 35k
+            - taxon: dubia_walcott_1911
+              citedAs: CANADIA DUBIA, new species
+              new: true
+              pages: 119
+              notes: not figured
+              material:
+              - repository: usnm
+                count: 1
+                horizon: burgess
+                locality: 35k
+            - taxon: irregularis_walcott_1911
+              citedAs: CANADIA IRREGULARIS, new species
+              new: true
+              pages: 120
+              notes: not figured
+              material:
+              - repository: usnm
+                count: 1
+                horizon: burgess
+                locality: 35k
+          - taxon: selkirkia
+            citedAs: SELKIRKIA, new genus
+            new: true
+            pages: 120
+            type:
+              taxon: major_walcott_1908
+              citedAs: Genotype.—Selkirkia major (Walcott)
+            children:
+            - taxon: major_walcott_1908
+              citedAs: SELKIRKIA MAJOR (Walcott)
+              pages: 120
+              synonyms:
+              - citedAs: >-
+                  Orthotheca major Walcott, 1908, Canadian Alpine Journal,
+                  Vol. I, p. 246, pl. I, fig. II.
+                parents:
+                - taxon: orthotheca
+                authority:
+                  auth: [walcott]
+                  year: 1908
+                  pages: 246
+                  illustrations:
+                  - plate: I
+                    figures: II
+              material:
+              - repository: usnm
+                numbers: [57624]
+                horizon: burgess
+                locality: 35k
+                notes: Additional material at horizon ogy, locality i4s.
+              illustrations:
+              - plate: 19
+                figures: 6
+                of: 57624
+                depicts: specimen
+            - taxon: fragilis_walcott_1911
+              citedAs: SELKIRKIA FRAGILIS, new species
+              new: true
+              pages: 122
+              material:
+              - repository: usnm
+                numbers: [57626]
+                horizon: ogy
+                locality: i4s
+              illustrations:
+              - plate: 19
+                figures: 8
+                of: 57626
+                depicts: specimen
+            - taxon: gracilis_walcott_1911
+              citedAs: SELKIRKIA GRACILIS, new species
+              new: true
+              pages: 122
+              material:
+              - repository: usnm
+                numbers: [57627]
+                horizon: burgess
+                locality: 35k
+                notes: Additional material at horizon ogy, locality i4s.
+              illustrations:
+              - plate: 19
+                figures: 9
+                of: 57627
+                depicts: specimen
+        - taxon: wiwaxidae
+          citedAs: WIWAXIDÆ, new family
+          rank: Family
+          new: true
+          pages: 123
+          children:
+          - taxon: wiwaxia
+            citedAs: WIWAXIA, new genus
+            new: true
+            pages: 123
+            type:
+              taxon: corrugata_matthew_1899
+              citedAs: Genotype.—Wiwaxia corrugata (Matthew)
+            children:
+            - taxon: corrugata_matthew_1899
+              citedAs: WIWAXIA CORRUGATA (Matthew)
+              authority:
+                auth: [Matthew]
+                year: 1899
+              synonyms:
+              - citedAs: >-
+                  Orthotheca corrngata MATTHEW 1899, Trans. Roy. Soc. Canada,
+                  2d ser., Vol. 5, sec. 4. p. 42, pl. I, fig. 3.
+                parents:
+                - taxon: orthotheca
+                authority:
+                  auth: [Matthew]
+                  year: 1899
+                  pages: 42
+                  illustrations:
+                  - plate: I
+                    figures: 3
+              - citedAs: >-
+                  Orthotheca corrngata Walcott, 1908, Canadian Alpine Journal,
+                  Vol. I, No. 2, p. 246, pl. I, fig. II.
+                parents:
+                - taxon: orthotheca
+                authority:
+                  auth: [walcott]
+                  year: 1908
+                  pages: 246
+                  illustrations:
+                  - plate: I
+                    figures: II
+              material:
+              - repository: usnm
+                numbers:
+                - [57633, 57636]
+                horizon: burgess
+                locality: 35k
+                notes: Additional material at horizon ogy, locality i4s.
+              illustrations:
+              - plate: 21
+                figures: 1
+                of: 57633
+                depicts: specimen
+              - plate: 21
+                figures: 2
+                of: 57634
+                depicts: specimen
+              - plate: 21
+                figures: 3
+                of: 57635
+                depicts: specimen
+              - plate: 21
+                figures: 4
+                of: 57636
+                depicts: specimen
+          - taxon: pollingeria
+            citedAs: POLLINGERIA, new genus
+            new: true
+            pages: 124
+            type:
+              taxon: grandis_walcott_1911
+            children:
+            - taxon: grandis_walcott_1911
+              citedAs: POLLINGERIA GRANDIS, new species
+              pages: 125
+              new: true
+              material:
+              - repository: usnm
+                numbers:
+                - [57639, 57641]
+                horizon: burgess
+                locality: 35k
+              illustrations:
+              - plate: 21
+                figures: 7
+                of: 57639
+                depicts: specimen
+              - plate: 21
+                figures: 8
+                of: 57640
+                depicts: specimen
+              - plate: 21
+                figures: 9
+                of: 57641
+                depicts: specimen
+          - taxon: worthenella
+            citedAs: WORTHENELLA, new genus
+            new: true
+            pages: 125
+            type:
+              taxon: cambria_walcott_1911d
+            children:
+            - taxon: cambria_walcott_1911d
+              citedAs: WORTHENELLA CAMBRIA, new species
+              new: true
+              pages: 126
+              material:
+              - repository: usnm
+                numbers:
+                - [57644, 57645]
+                editorial:
+                  corrections:
+                    numbers: [57643]
+                  basis: >-
+                    The plates and figures are otherwise in strict specimen
+                    number order, but this one skips a number and then
+                    gives two numbers for one slab with one fossil.  The two
+                    numbers are correct for the next caption (which ironically
+                    has a typo in the first digit of the second number). The
+                    skipped number is assumed to be correct.
+                horizon: burgess
+                locality: 35k
+              illustrations:
+              - plate: 22
+                figures: 2
+                of: 57643
+                depicts: specimen
+  - taxon: gephyrea
+    citedAs: Class GEPHYREA—Quatrefages
+    rank: Class
+    pages: 127
+    notes: Also says "Class II.— GEPHYREA." on the next line but unclear why.
+    children:
+    - openTaxon: gephyrea-indeterminate-order_walcott_1911
+      rank: Order
+      new: true
+      pages: 128
+      children:
+      - taxon: ottoidae
+        citedAs: OTTOIDÆ, new family
+        rank: Family
+        new: true
+        pages: 128
+        children:
+        - taxon: ottoia
+          citedAs: OTTOIA, new genus
+          new: true
+          pages: 128
+          type:
+            taxon: prolifica_walcott_1911
+          children:
+          - taxon: prolifica_walcott_1911
+            citedAs: OTTOIA PROLIFICA, new species
+            new: true
+            pages: 128
+            material:
+            - repository: usnm
+              numbers:
+              - [57619, 57623]
+              horizon: burgess
+              locality: 35k
+            illustrations:
+            - plate: 19
+              figures: 1
+              of: 57619
+              depicts: specimen
+            - plate: 19
+              figures: 2
+              of: 57620
+              depicts: specimen
+            - plate: 19
+              figures: 3
+              of: 57621
+              depicts: specimen
+            - plate: 19
+              figures: 4
+              of: 57622
+              depicts: specimen
+            - plate: 19
+              figures: 5
+              of: 57623
+              depicts: specimen
+          - taxon: minor_walcott_1911
+            citedAs: OTTOIA MINOR, new species
+            new: true
+            pages: 129
+            material:
+            - repository: usnm
+              numbers:
+              - [57646, 57647]
+              horizon: burgess
+              locality: 35k
+            illustrations:
+            - plate: 22
+              figures: 5
+              of: 57646
+              depicts: specimen
+            - plate: 22
+              figures: 6
+              of: 57647
+              depicts: specimen
+          - taxon: tenuis_walcott_1911
+            citedAs: OTTOIA TENUIS, new species
+            new: true
+            pages: 130
+            notes: not figured
+        - taxon: banffia
+          citedAs: BANFFIA, new genus
+          provisional: true
+          new: true
+          pages: 130
+          type:
+            taxon: constricta_walcott_1911
+          children:
+          - taxon: constricta_walcott_1911
+            citedAs: BANFFIA CONSTRICTA, new species
+            new: true
+            pages: 130
+            material:
+            - repository: usnm
+              numbers:
+              - [57637, 57638]
+              horizon: burgess
+              locality: 35k
+            illustrations:
+            - plate: 21
+              figures: 5
+              of: 57637
+              depicts: specimen
+            - plate: 21
+              figures: 6
+              of: 57638
+              depicts: specimen
+      - taxon: pikaidae
+        citedAs: PIKAIDÆ, new family
+        rank: Family
+        new: true
+        pages: 131
+        children:
+        - taxon: pikaia
+          citedAs: PIKAIA, new genus
+          new: true
+          pages: 131
+          type:
+            taxon: gracilens_walcott_1911
+          children:
+          - taxon: gracilens_walcott_1911
+            citedAs: PIKAIA GRACILENS, new species
+            new: true
+            pages: 132
+            material:
+            - repository: usnm
+              numbers:
+              - [57628, 57629]
+              horizon: burgess
+              locality: 35k
+            illustrations:
+            - plate: 20
+              figures: 1
+              of: 57628
+              depicts: specimen
+            - plate: 20
+              figures: 2
+              of: 57629
+              depicts: specimen
+        - taxon: oesia
+          citedAs: OESIA, new genus
+          new: true
+          pages: 132
+          type:
+            taxon: disjuncta_walcott_1911
+          children:
+          - taxon: disjuncta_walcott_1911
+            citedAs: OESIA DISJUNCTA, new species
+            new: true
+            pages: 133
+            material:
+            - repository: usnm
+              numbers:
+              - [57630, 57632]
+              horizon: burgess
+              locality: 35k
+            illustrations:
+            - plate: 20
+              figures: 3
+              of: 57630
+              depicts: specimen
+            - plate: 20
+              figures: 4
+              of: 57631
+              depicts: specimen
+            - plate: 20
+              figures: 5
+              of: 57632
+              depicts: specimen

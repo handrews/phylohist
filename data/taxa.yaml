@@ -542,6 +542,20 @@ ametabola:
   rank: Class
   authority:
     source: 1821_macleay
+amiskwia:
+  name: Amiskwia
+  rank: genus
+  authority:
+    source: 1911d_walcott
+    pages: 112
+  citedAs: AMISKWIA, new genus
+amiskwidae:
+  name: Amiskwidae
+  rank: Family
+  authority:
+    source: 1911d_walcott
+    pages: 112
+  citedAs: AMISKWIDÆ, new family
 amorphes:
   name: Amorphes
   rank: Order
@@ -819,13 +833,19 @@ animaux:
 annelida:
   name: Annelida
   latinSpellingOf: annélides
+  notes: Latinized by Lamarck as alternative to Annulata
 annélides:
   name: Annélides
   rank: Class
   lang: FR
   authority:
     auth: [lamarck]
-    year: 1809
+    year: 1802
+    notes: Bulletin du Muséum d'Histoire Naturelle
+annulata:
+  name: Annulata
+  latinSpellingOf: annélides
+  notes: Latinized by Fischer von Waldheim in 1813.
 annulifera_lamarck_1816:
   name: annulifera
   authority:
@@ -1608,6 +1628,20 @@ aygula_linnaeus_1758:
     source: 1758_linnaeus
     pages: 27
   citedAs: Aygula. 10.
+aysheaia:
+  name: Aysheaia
+  rank: genus
+  authority:
+    source: 1911d_walcott
+    pages: 116
+  citedAs: AYSHEAIA, new genus
+aysheaidae:
+  name: Aysheaidae
+  rank: Family
+  authority:
+    source: 1911d_walcott
+    pages: 116
+  citedAs: AYSHEAIDÆ, new family
 azaisei_thoral_1935:
   name: azaisei
   authority:
@@ -2473,7 +2507,7 @@ cambraster-sp_jell_sprinkle_2021:
   rank: species
   authority:
     source: 2021_jell_sprinkle
-cambria_walcott_1911:
+cambria_walcott_1911b:
   name: cambria
   rank: species
   authority:
@@ -2485,6 +2519,18 @@ cambria_walcott_1911:
       of: 57555
       depicts: specimen
   citedAs: LAGGANIA CAMBRIA, new species
+cambria_walcott_1911d:
+  name: cambria
+  rank: species
+  authority:
+    source: 1911d_walcott
+    pages: 126
+    illustrations:
+    - plate: 22
+      figures: 2
+      of: 57643
+      depicts: specimen
+  citedAs: WORTHENELLA CAMBRIA, new species
 cambriensis_ubaghs_1999:
   name: cambriensis
   authority:
@@ -2611,6 +2657,20 @@ canadensis_whiteaves_1898:
     species "Astrocystites Canadensis" and "Steganoblastus Canadensis"
     while retaining "the original specific name", and Bather 1914 (p. 193)
     calls it an inadvertent slip. Not a synonym and not an available name.
+canadia:
+  name: Canadia
+  rank: genus
+  authority:
+    source: 1911d_walcott
+    pages: 118
+  citedAs: CANADIA, new genus
+canadidae:
+  name: Canadidae
+  rank: Family
+  authority:
+    source: 1911d_walcott
+    pages: 117
+  citedAs: CANADIDÆ, new family
 canaliculatus_hall_1852:
   name: canaliculatus
   authority:
@@ -3028,6 +3088,19 @@ cete:
     source: 1758_linnaeus
     pages: 75
   citedAs: VIII. CETE.
+chaetognatha:
+  name: Chaetognatha
+  altSpellingOf: chaetognathi
+  notes: Standardized to neuter gender.
+chaetognathi:
+  name: Chaetognathi
+  rank: null
+  authority:
+    auth: [leuckart]
+    year: 1854
+chaetopoda:
+  name: Chaetopoda
+  latinSpellingOf: chétopodes
 chama:
   name: Chama
   rank: genus
@@ -3111,6 +3184,13 @@ cheirocystis:
   authority:
     auth: [paul.c.r.c]
     year: 1972
+chétopodes:
+  name: Chétopodes
+  rank: Class
+  authority:
+    auth: [blainville]
+    year: 1816
+  lang: FR
 cheungkongella:
   name: Cheungkongella
   rank: genus
@@ -3683,7 +3763,12 @@ constricta_walcott_1911:
     pages: 130
     illustrations:
     - plate: 21
-      figures: [5, 6]
+      figures: 5
+      of: 57637
+      depicts: specimen
+    - plate: 21
+      figures: 6
+      of: 57638
       depicts: specimen
   citedAs: BANFFIA CONSTRICTA, new species
 convergentes_andreae_1763:
@@ -3885,6 +3970,12 @@ corraninum_leske_1778:
   name: corraninum
   authority:
     source: 1778_leske
+corrugata_matthew_1899:
+  name: corrugata
+  rank: species
+  authority:
+    auth: [Matthew]
+    year: 1899
 corrugata_müller.o.f_1776:
   name: corrugata
   authority:
@@ -5073,6 +5164,26 @@ cf-discophyllum-sp_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann_2017:
       depicts: specimen
       notes: Element maps
   citedAs: cf. Discophyllum sp. Hall, 1847
+disjuncta_walcott_1911:
+  name: disjuncta
+  rank: species
+  authority:
+    source: 1911d_walcott
+    pages: 133
+    illustrations:
+    - plate: 20
+      figures: 3
+      of: 57630
+      depicts: specimen
+    - plate: 20
+      figures: 4
+      of: 57631
+      depicts: specimen
+    - plate: 20
+      figures: 5
+      of: 57632
+      depicts: specimen
+  citedAs: OESIA DISJUNCTA, new species
 disparida:
   name: Disparida
   rank: Subclass
@@ -5146,6 +5257,13 @@ droebachiensis_müller.o.f_1776:
   name: droebachiensis
   authority:
     source: 1776_müller.o.f
+dubia_walcott_1911:
+  name: dubia
+  rank: species
+  authority:
+    source: 1911d_walcott
+    pages: 119
+  citedAs: CANADIA DUBIA, new species
 dubius_angelin_1878:
   name: dubius
   authority:
@@ -6846,6 +6964,18 @@ fragilis_barrande_1887:
   authority:
     auth: [barrande]
     year: 1887
+fragilis_walcott_1911:
+  name: fragilis
+  rank: species
+  authority:
+    source: 1911d_walcott
+    pages: 122
+    illustrations:
+    - plate: 19
+      figures: 8
+      of: 57626
+      depicts: specimen
+  citedAs: SELKIRKIA FRAGILIS, new species
 frondosa_gunnerus_1767:
   name: frondosa
   rank: species
@@ -6925,10 +7055,6 @@ gebhardii_conrad.t.a_1840:
   name: gebhardii
   altSpellingOf: gebhardi_conrad.t.a_1840
   notes: original spelling
-gemmiformis_hall_1852:
-  name: gemmiformis
-  authority:
-    source: 1852_hall
 gelasinus_sumrall_bowsher_1996:
   name: gelasinus
   authority:
@@ -6953,6 +7079,22 @@ gelatinosum_bohadsch_1761:
     illustrations:
     - plate: X
       figures: 3
+gemmiformis_hall_1852:
+  name: gemmiformis
+  authority:
+    source: 1852_hall
+gephyrea:
+  name: Gephyrea
+  rank: Class
+  authority:
+    auth: [quatrefages]
+    year: 1847
+gephyrea-indeterminate-order_walcott_1911:
+  name: null
+  rank: Order
+  authority:
+    source: 1911d_walcott
+    pages: 128
 geranioides_lamarck_1816:
   name: geranioides
   authority:
@@ -7354,6 +7496,22 @@ goshutensis_sumrall_sprinkle_guensburg_1997:
   name: goshutensis
   authority:
     source: 1997_sumrall_sprinkle_guensburg
+gracilens_walcott_1911:
+  name: gracilens
+  rank: species
+  authority:
+    source: 1911d_walcott
+    pages: 132
+    illustrations:
+    - plate: 20
+      figures: 1
+      of: 57628
+      depicts: specimen
+    - plate: 20
+      figures: 2
+      of: 57629
+      depicts: specimen
+  citedAs: PIKAIA GRACILENS, new species
 gracilis_billings_1858:
   name: gracilis
   rank: variety
@@ -7374,6 +7532,18 @@ gracilis_hecker_1939:
   authority:
     auth: [hecker]
     year: 1939
+gracilis_walcott_1911:
+  name: gracilis
+  rank: species
+  authority:
+    source: 1911d_walcott
+    pages: 122
+    illustrations:
+    - plate: 19
+      figures: 9
+      of: 57627
+      depicts: specimen
+  citedAs: SELKIRKIA GRACILIS, new species
 graffhami_sprinkle_1982:
   name: graffhami
   authority:
@@ -7415,6 +7585,26 @@ grandis_sun.w.g_hou.x.g_1987:
   rank: species
   authority:
     source: 1987_sun.w.g_hou.x.g
+grandis_walcott_1911:
+  name: grandis
+  rank: species
+  authority:
+    source: 1911d_walcott
+    pages: 125
+    illustrations:
+    - plate: 21
+      figures: 7
+      of: 57639
+      depicts: specimen
+    - plate: 21
+      figures: 8
+      of: 57640
+      depicts: specimen
+    - plate: 21
+      figures: 9
+      of: 57641
+      depicts: specimen
+  citedAs: POLLINGERIA GRANDIS, new species
 granifera_lamarck_1816:
   name: granifera
   authority:
@@ -8641,6 +8831,13 @@ iowacystis:
   authority:
     auth: [Thomas, Ladd]
     year: 1926
+irregularis_walcott_1911:
+  name: irregularis
+  rank: species
+  authority:
+    source: 1911d_walcott
+    pages: 120
+  citedAs: CANADIA IRREGULARIS, new species
 ischadites:
   name: Ischadites
   authority:
@@ -9908,6 +10105,12 @@ major_leske_1778:
   rank: variety
   authority:
     source: 1778_leske
+major_walcott_1908:
+  name: major
+  rank: species
+  authority:
+    auth: [walcott]
+    year: 1908
 malaisei_regnéll_1951:
   name: malaisei
   authority:
@@ -10171,6 +10374,27 @@ mirabilis_bockelie_1981:
   name: mirabilis
   authority:
     source: 1981_bockelie
+miskoa:
+  name: Miskoa
+  rank: Order
+  authority:
+    source: 1911d_walcott
+    pages: 113
+  citedAs: MISKOA, new order
+miskoia:
+  name: Miskoia
+  rank: genus
+  authority:
+    source: 1911d_walcott
+    pages: 114
+  citedAs: MISKOIA, new genus
+miskoidae:
+  name: Miskoidae
+  rank: Family
+  authority:
+    source: 1911d_walcott
+    pages: 113
+  citedAs: MISKOIDÆ, new family
 mckenziensis_sumrall_brett_mckinney_2009:
   name: mckenziensis
   authority:
@@ -10462,6 +10686,22 @@ minor_sprinkle_1973:
   name: minor
   authority:
     source: 1973_sprinkle
+minor_walcott_1911:
+  name: minor
+  rank: species
+  authority:
+    source: 1911d_walcott
+    pages: 129
+    illustrations:
+    - plate: 22
+      figures: 5
+      of: 57646
+      depicts: specimen
+    - plate: 22
+      figures: 6
+      of: 57647
+      depicts: specimen
+  citedAs: OTTOIA MINOR, new species
 minus_zhao.y.l_huang.y.z_gong.x.y_1994:
   name: minus
   authority:
@@ -11226,6 +11466,13 @@ oedipus_linnaeus_1758:
     source: 1758_linnaeus
     pages: 28
   citedAs: Oedipus. 13.
+oesia:
+  name: Oesia
+  rank: genus
+  authority:
+    source: 1911d_walcott
+    pages: 132
+  citedAs: OESIA, new genus
 oiseaux:
   name: Oiseaux
   vulgarSpellingOf: aves
@@ -11398,6 +11645,12 @@ orthokolus_bell.b.m_1976:
   name: orthokolus
   authority:
     source: 1976_bell.b.m
+orthotheca:
+  name: Orthotheca
+  rank: genus
+  authority:
+    auth: [Novak]
+    year: 1886
 orties de mer:
   name: Orties de mer
   rank: section
@@ -11439,6 +11692,20 @@ ottawacrinus:
   name: Ottawacrinus
   authority:
     source: 1887_billings.w.r
+ottoia:
+  name: Ottoia
+  rank: genus
+  authority:
+    source: 1911d_walcott
+    pages: 128
+  citedAs: OTTOIA, new genus
+ottoidae:
+  name: Ottoidae
+  rank: Family
+  authority:
+    source: 1911d_walcott
+    pages: 128
+  citedAs: OTTOIDÆ, new family
 ova:
   name: Ova
   authority:
@@ -11922,7 +12189,7 @@ pedunculata_pennant_1777:
   authority:
     auth: [Pennant]
     year: 1777
-pedunculata_walcott_1911:
+pedunculata_walcott_1911b:
   name: pedunculata
   rank: species
   authority:
@@ -11934,6 +12201,19 @@ pedunculata_walcott_1911:
       of: 57558
       depicts: specimen
   citedAs: LOUISELLA PEDUNCULATA, new species
+pedunculata_walcott_1911d:
+  name: pedunculata
+  rank: species
+  authority:
+    source: 1911d_walcott
+    pages: 117
+    illustrations:
+    - plate: 23
+      figures:
+      - [8, 9]
+      of: 57655
+      depicts: specimen
+  citedAs: AYSHEAIA PEDUNCULATA, new species
 pelmatozoa:
   name: Pelmatozoa
   bracket: Pelmatozoans
@@ -12291,6 +12571,20 @@ picae:
     source: 1758_linnaeus
     pages: 96
   citedAs: II. PICÆ.
+pikaia:
+  name: Pikaia
+  rank: genus
+  authority:
+    source: 1911d_walcott
+    pages: 131
+  citedAs: PIKAIA, new genus
+pikaidae:
+  name: Pikaidae
+  rank: Family
+  authority:
+    source: 1911d_walcott
+    pages: 131
+  citedAs: PIKAIDÆ, new family
 pilea_hall_1866:
   name: pilea
   authority:
@@ -12604,6 +12898,19 @@ politus_lamarck_1816:
   name: politus
   authority:
     source: 1816b_lamarck
+pollingeria:
+  name: Pollingeria
+  rank: genus
+  authority:
+    source: 1911d_walcott
+    pages: 124
+  citedAs: POLLINGERIA, new genus
+polychaeta:
+  name: Polychaeta
+  rank: Order
+  authority:
+    auth: [grube]
+    year: 1850
 polycratica_forsskål_1775:
   name: polycratica
   authority:
@@ -12802,6 +13109,29 @@ praepleurocystis-sp_kolata_1975:
   rank: species
   authority:
     source: 1975_kolata
+preciosa_walcott_1911:
+  name: preciosa
+  rank: species
+  authority:
+    source: 1911d_walcott
+    pages: 114
+    illustrations:
+    - plate: 18
+      figures:
+      - [1, 2]
+      of: 57616
+      depicts: specimen
+    - plate: 18
+      figures:
+      - [3, 4]
+      of: 57617
+      depicts: specimen
+    - plate: 18
+      figures:
+      - [5, 6]
+      of: 57618
+      depicts: specimen
+  citedAs: MISKOIA PRECIOSA, new species
 prescheri_grigo_2000:
   name: prescheri
   authority:
@@ -12900,6 +13230,34 @@ proexenocrinus:
   authority:
     auth: [strimple, McGinnis]
     year: 1972
+prolifica_walcott_1911:
+  name: prolifica
+  rank: species
+  authority:
+    source: 1911d_walcott
+    pages: 128
+    illustrations:
+    - plate: 19
+      figures: 1
+      of: 57619
+      depicts: specimen
+    - plate: 19
+      figures: 2
+      of: 57620
+      depicts: specimen
+    - plate: 19
+      figures: 3
+      of: 57621
+      depicts: specimen
+    - plate: 19
+      figures: 4
+      of: 57622
+      depicts: specimen
+    - plate: 19
+      figures: 5
+      of: 57623
+      depicts: specimen
+  citedAs: OTTOIA PROLIFICA, new species
 prolifica_walcott_1917:
   name: prolifica
   authority:
@@ -14114,6 +14472,22 @@ sagittaria_thomas_ladd_1926:
   authority:
     auth: [Thomas, Ladd]
     year: 1926
+sagittiformis_walcott_1911:
+  name: sagittiformis
+  rank: species
+  authority:
+    source: 1911d_walcott
+    pages: 112
+    illustrations:
+    - plate: 22
+      figures: 3
+      of: 57644
+      depicts: specimen
+    - plate: 22
+      figures: 4
+      of: 57645
+      depicts: specimen
+  citedAs: AMISKWIA SAGITTIFORMIS, new species
 salpa:
   name: Salpa
   authority:
@@ -14407,6 +14781,13 @@ segurae_gil cid_domínguez alonso_2002:
   name: segurae
   authority:
     source: 2002_gil cid_domínguez alonso
+selkirkia:
+  name: Selkirkia
+  rank: genus
+  authority:
+    source: 1911d_walcott
+    pages: 120
+  citedAs: SELKIRKIA, new genus
 semaeostomae:
   name: Semaeostomae
   altSpellingOf: semaeostomeae
@@ -14533,6 +14914,26 @@ sertularia:
     source: 1758_linnaeus
     pages: 807
   citedAs: 308. SERTULARIA.
+setigera_walcott_1911:
+  name: setigera
+  rank: species
+  authority:
+    source: 1911d_walcott
+    pages: 119
+    illustrations:
+    - plate: 23
+      figures: 1
+      of: 57648
+      depicts: specimen
+    - plate: 23
+      figures: 2
+      of: 57649
+      depicts: specimen
+    - plate: 23
+      figures: 3
+      of: 57650
+      depicts: specimen
+  citedAs: CANADIA SETIGERA, new species
 setosa_leske_1778:
   name: setosa
   rank: variety
@@ -14737,6 +15138,13 @@ southworthi_bassler_1936:
   name: southworthi
   authority:
     source: 1936_bassler
+sparsa_walcott_1911:
+  name: sparsa
+  rank: species
+  authority:
+    source: 1911d_walcott
+    pages: 119
+  citedAs: CANADIA SPARSA, new species
 spaskii_eichwald_1840:
   name: spaskii
   authority:
@@ -14870,6 +15278,30 @@ spinosa_smith.a.b_jell_1990:
   name: spinosa
   authority:
     source: 1990_smith.a.b_jell
+spinosa_walcott_1911:
+  name: spinosa
+  rank: species
+  authority:
+    source: 1911d_walcott
+    pages: 118
+    illustrations:
+    - plate: 23
+      figures: 4
+      of: 57651
+      depicts: specimen
+    - plate: 23
+      figures: 5
+      of: 57652
+      depicts: specimen
+    - plate: 23
+      figures: 6
+      of: 57653
+      depicts: specimen
+    - plate: 23
+      figures: 7
+      of: 57654
+      depicts: specimen
+  citedAs: CANADIA SPINOSA, new species
 spinosa_wang.d.z_nohejlová_sun.z.x_zeng.h_lefebvre_yang.x.l_zhao.f.c_2024:
   name: spinosa
   authority:
@@ -15582,6 +16014,13 @@ tenuis_miller.j.s_1821:
   name: tenuis
   authority:
     source: 1821_miller.j.s
+tenuis_walcott_1911:
+  name: tenuis
+  rank: species
+  authority:
+    source: 1911d_walcott
+    pages: 130
+  citedAs: OTTOIA TENUIS, new species
 tenuispina_lamarck_1816:
   name: tenuispina
   authority:
@@ -16855,10 +17294,31 @@ withersi_gill_caster_1960:
   name: withersi
   authority:
     source: 1960_gill_caster
+wiwaxia:
+  name: Wiwaxia
+  rank: genus
+  authority:
+    source: 1911d_walcott
+    pages: 123
+  citedAs: WIWAXIA, new genus
+wiwaxidae:
+  name: Wiwaxidae
+  rank: Family
+  authority:
+    source: 1911d_walcott
+    pages: 123
+  citedAs: WIWAXIDÆ, new family
 woodi_broadhead_strimple_1975:
   name: woodi
   authority:
     source: 1975_broadhead_strimple
+worthenella:
+  name: Worthenella
+  rank: genus
+  authority:
+    source: 1911d_walcott
+    pages: 125
+  citedAs: WORTHENELLA, new genus
 wrighti_begg_1939:
   name: wrighti
   authority:

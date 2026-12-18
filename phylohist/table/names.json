@@ -1530,6 +1530,38 @@
   "name": "Ametabola",
   "rank": "Class"
  },
+ "amiskwia": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "amiskwia"
+  ],
+  "kind": "primary",
+  "name": "Amiskwia",
+  "rank": "genus"
+ },
+ "amiskwidae": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "amiskwidae"
+  ],
+  "kind": "primary",
+  "name": "Amiskwidae",
+  "rank": "Family"
+ },
  "amorphes": {
   "authority": {
    "authors": [
@@ -2171,8 +2203,8 @@
    "authors": [
     "Lamarck"
    ],
-   "display": "Lamarck 1809",
-   "year": 1809
+   "display": "Lamarck 1802",
+   "year": 1802
   },
   "folded": [
    "annelida"
@@ -2202,6 +2234,22 @@
   "kind": "primary",
   "name": "anningense",
   "rank": "species"
+ },
+ "annulata": {
+  "authority": {
+   "authors": [
+    "Lamarck"
+   ],
+   "display": "Lamarck 1802",
+   "year": 1802
+  },
+  "folded": [
+   "annulata"
+  ],
+  "kind": "latinSpellingOf",
+  "name": "Annulata",
+  "of": "annélides",
+  "rank": "Class"
  },
  "annulifera_lamarck_1816": {
   "authority": {
@@ -2256,8 +2304,8 @@
    "authors": [
     "Lamarck"
    ],
-   "display": "Lamarck 1809",
-   "year": 1809
+   "display": "Lamarck 1802",
+   "year": 1802
   },
   "folded": [
    "annelides"
@@ -4511,6 +4559,38 @@
   "kind": "primary",
   "name": "aygula",
   "rank": "species"
+ },
+ "aysheaia": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "aysheaia"
+  ],
+  "kind": "primary",
+  "name": "Aysheaia",
+  "rank": "genus"
+ },
+ "aysheaidae": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "aysheaidae"
+  ],
+  "kind": "primary",
+  "name": "Aysheaidae",
+  "rank": "Family"
  },
  "azaisei_thoral_1935": {
   "authority": {
@@ -7175,13 +7255,29 @@
   "name": "Cambrasteridae",
   "rank": "Family"
  },
- "cambria_walcott_1911": {
+ "cambria_walcott_1911b": {
   "authority": {
    "authors": [
     "Walcott"
    ],
    "display": "Walcott 1911",
    "source": "1911b_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "cambria"
+  ],
+  "kind": "primary",
+  "name": "cambria",
+  "rank": "species"
+ },
+ "cambria_walcott_1911d": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
    "year": 1911
   },
   "folded": [
@@ -7568,6 +7664,38 @@
   "kind": "primary",
   "name": "canadensis",
   "rank": "species"
+ },
+ "canadia": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "canadia"
+  ],
+  "kind": "primary",
+  "name": "Canadia",
+  "rank": "genus"
+ },
+ "canadidae": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "canadidae"
+  ],
+  "kind": "primary",
+  "name": "Canadidae",
+  "rank": "Family"
  },
  "canaliculatus_hall_1852": {
   "authority": {
@@ -8750,6 +8878,53 @@
   "placeholder": "open",
   "rank": "genus"
  },
+ "chaetognatha": {
+  "authority": {
+   "authors": [
+    "Leuckart"
+   ],
+   "display": "Leuckart 1854",
+   "year": 1854
+  },
+  "folded": [
+   "chaetognatha"
+  ],
+  "kind": "altSpellingOf",
+  "name": "Chaetognatha",
+  "of": "chaetognathi",
+  "rank": null
+ },
+ "chaetognathi": {
+  "authority": {
+   "authors": [
+    "Leuckart"
+   ],
+   "display": "Leuckart 1854",
+   "year": 1854
+  },
+  "folded": [
+   "chaetognathi"
+  ],
+  "kind": "primary",
+  "name": "Chaetognathi",
+  "rank": null
+ },
+ "chaetopoda": {
+  "authority": {
+   "authors": [
+    "Blainville"
+   ],
+   "display": "Blainville 1816",
+   "year": 1816
+  },
+  "folded": [
+   "chaetopoda"
+  ],
+  "kind": "latinSpellingOf",
+  "name": "Chaetopoda",
+  "of": "chétopodes",
+  "rank": "Class"
+ },
  "chama": {
   "authority": {
    "authors": [
@@ -9195,6 +9370,22 @@
   "kind": "primary",
   "name": "chrysalis",
   "rank": "species"
+ },
+ "chétopodes": {
+  "authority": {
+   "authors": [
+    "Blainville"
+   ],
+   "display": "Blainville 1816",
+   "year": 1816
+  },
+  "folded": [
+   "chetopodes"
+  ],
+  "kind": "primary",
+  "lang": "FR",
+  "name": "Chétopodes",
+  "rank": "Class"
  },
  "cidaridae": {
   "authority": {
@@ -11242,6 +11433,21 @@
   ],
   "kind": "primary",
   "name": "corraninum",
+  "rank": "species"
+ },
+ "corrugata_matthew_1899": {
+  "authority": {
+   "authors": [
+    "Matthew"
+   ],
+   "display": "Matthew 1899",
+   "year": 1899
+  },
+  "folded": [
+   "corrugata"
+  ],
+  "kind": "primary",
+  "name": "corrugata",
   "rank": "species"
  },
  "corrugata_müller.o.f_1776": {
@@ -14682,6 +14888,22 @@
   "placeholder": "open",
   "rank": "species"
  },
+ "disjuncta_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "disjuncta"
+  ],
+  "kind": "primary",
+  "name": "disjuncta",
+  "rank": "species"
+ },
  "disparida": {
   "authority": {
    "authors": [
@@ -14896,6 +15118,22 @@
   "kind": "altSpellingOf",
   "name": "dröbachiensis",
   "of": "droebachiensis_müller.o.f_1776",
+  "rank": "species"
+ },
+ "dubia_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "dubia"
+  ],
+  "kind": "primary",
+  "name": "dubia",
   "rank": "species"
  },
  "dubius_angelin_1878": {
@@ -19963,6 +20201,22 @@
   "name": "fragilis",
   "rank": "species"
  },
+ "fragilis_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "fragilis"
+  ],
+  "kind": "primary",
+  "name": "fragilis",
+  "rank": "species"
+ },
  "frondosa_gunnerus_1767": {
   "authority": {
    "authors": [
@@ -20287,6 +20541,36 @@
   "kind": "primary",
   "name": "gemmiformis",
   "rank": "species"
+ },
+ "gephyrea": {
+  "authority": {
+   "authors": [
+    "Quatrefages"
+   ],
+   "display": "Quatrefages 1847",
+   "year": 1847
+  },
+  "folded": [
+   "gephyrea"
+  ],
+  "kind": "primary",
+  "name": "Gephyrea",
+  "rank": "Class"
+ },
+ "gephyrea-indeterminate-order_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "uncertain",
+  "rank": "Order"
  },
  "geranioides_lamarck_1816": {
   "authority": {
@@ -21542,6 +21826,22 @@
   "name": "goshutensis",
   "rank": "species"
  },
+ "gracilens_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "gracilens"
+  ],
+  "kind": "primary",
+  "name": "gracilens",
+  "rank": "species"
+ },
  "gracilis_billings_1858": {
   "authority": {
    "authors": [
@@ -21599,6 +21899,22 @@
    ],
    "display": "Hecker 1939",
    "year": 1939
+  },
+  "folded": [
+   "gracilis"
+  ],
+  "kind": "primary",
+  "name": "gracilis",
+  "rank": "species"
+ },
+ "gracilis_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
   },
   "folded": [
    "gracilis"
@@ -21724,6 +22040,22 @@
    "display": "Sun, Hou 1987",
    "source": "1987_sun.w.g_hou.x.g",
    "year": 1987
+  },
+  "folded": [
+   "grandis"
+  ],
+  "kind": "primary",
+  "name": "grandis",
+  "rank": "species"
+ },
+ "grandis_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
   },
   "folded": [
    "grandis"
@@ -25361,6 +25693,22 @@
   "name": "Iowacystis",
   "rank": "genus"
  },
+ "irregularis_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "irregularis"
+  ],
+  "kind": "primary",
+  "name": "irregularis",
+  "rank": "species"
+ },
  "ischadites": {
   "authority": {
    "authors": [
@@ -28997,6 +29345,21 @@
   "name": "major",
   "rank": "variety"
  },
+ "major_walcott_1908": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1908",
+   "year": 1908
+  },
+  "folded": [
+   "major"
+  ],
+  "kind": "primary",
+  "name": "major",
+  "rank": "species"
+ },
  "malaisei_regnéll_1951": {
   "authority": {
    "authors": [
@@ -30626,6 +30989,22 @@
   "name": "minor",
   "rank": "species"
  },
+ "minor_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "minor"
+  ],
+  "kind": "primary",
+  "name": "minor",
+  "rank": "species"
+ },
  "minus_zhao.y.l_huang.y.z_gong.x.y_1994": {
   "authority": {
    "authors": [
@@ -30722,6 +31101,54 @@
   "kind": "primary",
   "name": "mirabilis",
   "rank": "species"
+ },
+ "miskoa": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "miskoa"
+  ],
+  "kind": "primary",
+  "name": "Miskoa",
+  "rank": "Order"
+ },
+ "miskoia": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "miskoia"
+  ],
+  "kind": "primary",
+  "name": "Miskoia",
+  "rank": "genus"
+ },
+ "miskoidae": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "miskoidae"
+  ],
+  "kind": "primary",
+  "name": "Miskoidae",
+  "rank": "Family"
  },
  "mitralis_pander_1830": {
   "authority": {
@@ -32941,6 +33368,22 @@
   "name": "oedipus",
   "rank": "species"
  },
+ "oesia": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "oesia"
+  ],
+  "kind": "primary",
+  "name": "Oesia",
+  "rank": "genus"
+ },
  "oiseaux": {
   "authority": {
    "authors": [
@@ -33500,6 +33943,21 @@
   "name": "orthokolus",
   "rank": "species"
  },
+ "orthotheca": {
+  "authority": {
+   "authors": [
+    "Novak"
+   ],
+   "display": "Novak 1886",
+   "year": 1886
+  },
+  "folded": [
+   "orthotheca"
+  ],
+  "kind": "primary",
+  "name": "Orthotheca",
+  "rank": "genus"
+ },
  "orties de mer": {
   "authority": {
    "authors": [
@@ -33610,6 +34068,38 @@
   "kind": "primary",
   "name": "ottawaensis",
   "rank": "species"
+ },
+ "ottoia": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "ottoia"
+  ],
+  "kind": "primary",
+  "name": "Ottoia",
+  "rank": "genus"
+ },
+ "ottoidae": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "ottoidae"
+  ],
+  "kind": "primary",
+  "name": "Ottoidae",
+  "rank": "Family"
  },
  "ova": {
   "authority": {
@@ -35183,13 +35673,29 @@
   "name": "pedunculata",
   "rank": "species"
  },
- "pedunculata_walcott_1911": {
+ "pedunculata_walcott_1911b": {
   "authority": {
    "authors": [
     "Walcott"
    ],
    "display": "Walcott 1911",
    "source": "1911b_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "pedunculata"
+  ],
+  "kind": "primary",
+  "name": "pedunculata",
+  "rank": "species"
+ },
+ "pedunculata_walcott_1911d": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
    "year": 1911
   },
   "folded": [
@@ -36262,6 +36768,38 @@
   "name": "Picae",
   "rank": "Order"
  },
+ "pikaia": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "pikaia"
+  ],
+  "kind": "primary",
+  "name": "Pikaia",
+  "rank": "genus"
+ },
+ "pikaidae": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "pikaidae"
+  ],
+  "kind": "primary",
+  "name": "Pikaidae",
+  "rank": "Family"
+ },
  "pilea_hall_1866": {
   "authority": {
    "authors": [
@@ -37221,6 +37759,37 @@
   "name": "politus",
   "rank": "species"
  },
+ "pollingeria": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "pollingeria"
+  ],
+  "kind": "primary",
+  "name": "Pollingeria",
+  "rank": "genus"
+ },
+ "polychaeta": {
+  "authority": {
+   "authors": [
+    "Grube"
+   ],
+   "display": "Grube 1850",
+   "year": 1850
+  },
+  "folded": [
+   "polychaeta"
+  ],
+  "kind": "primary",
+  "name": "Polychaeta",
+  "rank": "Order"
+ },
  "polycratica_forsskål_1775": {
   "authority": {
    "authors": [
@@ -37762,6 +38331,22 @@
   "placeholder": "open",
   "rank": "species"
  },
+ "preciosa_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "preciosa"
+  ],
+  "kind": "primary",
+  "name": "preciosa",
+  "rank": "species"
+ },
  "prescheri_grigo_2000": {
   "authority": {
    "authors": [
@@ -38075,6 +38660,22 @@
   "kind": "primary",
   "name": "Proexenocrinus",
   "rank": "genus"
+ },
+ "prolifica_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "prolifica"
+  ],
+  "kind": "primary",
+  "name": "prolifica",
+  "rank": "species"
  },
  "prolifica_walcott_1917": {
   "authority": {
@@ -41897,6 +42498,22 @@
   "name": "sagittaria",
   "rank": "species"
  },
+ "sagittiformis_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "sagittiformis"
+  ],
+  "kind": "primary",
+  "name": "sagittiformis",
+  "rank": "species"
+ },
  "salpa": {
   "authority": {
    "authors": [
@@ -42782,6 +43399,22 @@
   "name": "segurae",
   "rank": "species"
  },
+ "selkirkia": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "selkirkia"
+  ],
+  "kind": "primary",
+  "name": "Selkirkia",
+  "rank": "genus"
+ },
  "semaeostomae": {
   "authority": {
    "authors": [
@@ -43165,6 +43798,22 @@
   "kind": "primary",
   "name": "Sertularia",
   "rank": "genus"
+ },
+ "setigera_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "setigera"
+  ],
+  "kind": "primary",
+  "name": "setigera",
+  "rank": "species"
  },
  "setosa_leske_1778": {
   "authority": {
@@ -43889,6 +44538,22 @@
   "name": "southworthi",
   "rank": "species"
  },
+ "sparsa_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "sparsa"
+  ],
+  "kind": "primary",
+  "name": "sparsa",
+  "rank": "species"
+ },
  "spaskii_eichwald_1840": {
   "authority": {
    "authors": [
@@ -44299,6 +44964,22 @@
    "display": "Smith, Jell 1990",
    "source": "1990_smith.a.b_jell",
    "year": 1990
+  },
+  "folded": [
+   "spinosa"
+  ],
+  "kind": "primary",
+  "name": "spinosa",
+  "rank": "species"
+ },
+ "spinosa_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
   },
   "folded": [
    "spinosa"
@@ -46572,6 +47253,22 @@
    "display": "Miller 1821",
    "source": "1821_miller.j.s",
    "year": 1821
+  },
+  "folded": [
+   "tenuis"
+  ],
+  "kind": "primary",
+  "name": "tenuis",
+  "rank": "species"
+ },
+ "tenuis_walcott_1911": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
   },
   "folded": [
    "tenuis"
@@ -50438,6 +51135,38 @@
   "name": "withersi",
   "rank": "species"
  },
+ "wiwaxia": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "wiwaxia"
+  ],
+  "kind": "primary",
+  "name": "Wiwaxia",
+  "rank": "genus"
+ },
+ "wiwaxidae": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "wiwaxidae"
+  ],
+  "kind": "primary",
+  "name": "Wiwaxidae",
+  "rank": "Family"
+ },
  "woodi_broadhead_strimple_1975": {
   "authority": {
    "authors": [
@@ -50454,6 +51183,22 @@
   "kind": "primary",
   "name": "woodi",
   "rank": "species"
+ },
+ "worthenella": {
+  "authority": {
+   "authors": [
+    "Walcott"
+   ],
+   "display": "Walcott 1911",
+   "source": "1911d_walcott",
+   "year": 1911
+  },
+  "folded": [
+   "worthenella"
+  ],
+  "kind": "primary",
+  "name": "Worthenella",
+  "rank": "genus"
  },
  "wrighti_begg_1939": {
   "authority": {
