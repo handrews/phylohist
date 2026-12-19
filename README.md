@@ -164,7 +164,9 @@ as text, Markdown, or JSON based on the `--style` argument.
 The CLI has one subcommand per tool:
 
     poetry run phylohist resolve "Palæaster"
-    poetry run phylohist contents 1994_guensburg_sprinkle astrocystitidae --synonymy
+    poetry run phylohist contents astrocystitidae --sources 1994_guensburg_sprinkle --synonymy
+    poetry run phylohist contents rhenopyrgidae pyrgocystidae -s 1983_holloway_jell
+    poetry run phylohist contents --sources 1983_holloway_jell
     poetry run phylohist descendants edrioblastoidea
     poetry run phylohist ancestors astrocystitidae cyathocystidae rhenopyrgidae
     poetry run phylohist history rhenopyrgus --style markdown
@@ -186,7 +188,7 @@ and the tools.
 
 What one paper places in a family, showing only what the paper included:
 
-    $ poetry run phylohist contents 1994_guensburg_sprinkle astrocystitidae
+    $ poetry run phylohist contents astrocystitidae -s 1994_guensburg_sprinkle -f descendants
     Guensburg & Sprinkle 1994
       Family Astrocystitidae emend.
         Genus Astrocystites
@@ -198,6 +200,25 @@ What one paper places in a family, showing only what the paper included:
 The emendation, the new genus and species, and the type species are the
 paper's own statements; nothing here is inferred, and a source whose
 listing is not yet entered says so instead.
+
+`contents` takes any number of records, and `--sources` (`-s`) keeps the
+answer to the sources named; with sources and no record it prints every
+tree of each source. `--filter` (`-f`) says how much of a tree a record
+keeps: `branch` (`b`, the default) is the line from the tree's root down
+to the record and everything under it, `ancestors` (`a`) that line alone,
+`descendants` (`d`) the record and everything under it, and `all` (`l`)
+the whole tree. A record placed under another of the records in the same
+tree is covered by the one nearest the root. Records apart from each
+other print as one tree cut to their branches, or as a listing each with
+`descendants`:
+
+    $ poetry run phylohist contents rhenopyrgidae pyrgocystidae -s 1983_holloway_jell -f ancestors
+    Holloway & Jell 1983, p. 1002
+      Class Edrioasteroidea
+        Order uncertain
+          Family Rhenopyrgidae fam. nov.
+        Order Isorophida
+          Family Pyrgocystidae
 
 See [`docs/walkthrough.md`](https://github.com/handrews/phylohist/blob/main/docs/walkthrough.md) for additional examples.
 

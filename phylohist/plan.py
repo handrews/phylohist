@@ -95,6 +95,9 @@ def validate(plan):
     for name in spec['input_schema'].get('required', ()):
       if name not in params:
         problems.append(f'{where}: {block["tool"]} needs {name}')
+    one_of = tools.ONE_OF.get(block['tool'])
+    if one_of and not any(params.get(name) for name in one_of):
+      problems.append(f'{where}: {block["tool"]} needs one of {", ".join(one_of)}')
   return problems
 
 

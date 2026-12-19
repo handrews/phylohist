@@ -1,7 +1,9 @@
 """The command line: one subcommand per tool, output in a style.
 
     phylohist resolve "Palæaster"
-    phylohist contents 1994_guensburg_sprinkle astrocystitidae --synonymy
+    phylohist contents astrocystitidae --sources 1994_guensburg_sprinkle --synonymy
+    phylohist contents rhenopyrgidae pyrgocystidae -s 1983_holloway_jell -f descendants
+    phylohist contents --sources 1983_holloway_jell
     phylohist descendants edrioblastoidea
     phylohist placements astrocystitidae rhenopyrgidae --years 1990 2020
     phylohist ancestors astrocystitidae cyathocystidae rhenopyrgidae
@@ -51,6 +53,9 @@ SUBCOMMANDS = {
   'printed': 'printed_forms',
 }
 
+# The one-letter forms of the `contents` filters.
+CONTENTS_FILTER_LETTERS = {'l': 'all', 'b': 'branch', 'a': 'ancestors', 'd': 'descendants'}
+
 
 def _print_blocks(result, style):
   if isinstance(result, list):
@@ -87,9 +92,35 @@ def build_parser():
   p = add_parser('source', help='the sources a citation can mean')
   p.add_argument('query')
 
-  p = add_parser('contents', help='what a source places under a record')
-  p.add_argument('source', nargs='?', help='a source key, or - for every source')
-  p.add_argument('record')
+  p = add_parser(
+    'contents',
+    help='what sources place under records, or every tree of the sources',
+    description=(
+      'Each tree that holds one of the records, cut as --filter says; with --sources and no '
+      'record, every tree of each source. A record under another of the records in the same '
+      'tree is covered by the one nearest the root.'
+    ),
+  )
+  p.add_argument('records', nargs='*', metavar='record')
+  p.add_argument(
+    '-s',
+    '--sources',
+    nargs='+',
+    action='extend',
+    metavar='SOURCE',
+    help='only these sources; put the records first, or repeat -s',
+  )
+  p.add_argument(
+    '-f',
+    '--filter',
+    choices=[*tools.CONTENTS_FILTERS, *CONTENTS_FILTER_LETTERS],
+    default='branch',
+    help=(
+      'how much of a tree a record keeps: all (l), branch (b, the default: the line from the '
+      'root down to the record and everything under it), ancestors (a, that line alone), '
+      'descendants (d, the record and everything under it)'
+    ),
+  )
   p.add_argument('--depth', type=int)
   p.add_argument('--synonymy', action='store_true')
 
@@ -190,9 +221,27 @@ def _arguments(args, tool):
   """The tool's parameters, from the parsed arguments of the same names."""
   properties = next(s for s in tools.TOOL_SPECS if s['name'] == tool)['input_schema']['properties']
   arguments = {name: getattr(args, name) for name in properties if hasattr(args, name)}
-  if tool == 'contents' and arguments.get('source') == '-':
-    arguments['source'] = None
+  if tool == 'contents':
+    arguments['filter'] = CONTENTS_FILTER_LETTERS.get(args.filter, args.filter)
+    if not args.records and not args.sources:
+      raise ValueError('contents needs a record or --sources')
+    _refuse_a_source_among_records(args.records)
   return arguments
+
+
+def _refuse_a_source_among_records(records):
+  """A source used to be the first positional argument; one given there
+  now would read as a record no source carries, so it is refused."""
+  store = tools.store()
+  for value in records:
+    if store.resolver.key(value) in store.names:
+      continue
+    try:
+      source = store.resolver.source_key(value)
+    except ValueError:
+      continue
+    if source in store.sources:
+      raise ValueError(f'contents: "{value}" is a source; give it with --sources')
 
 
 def _main(argv):

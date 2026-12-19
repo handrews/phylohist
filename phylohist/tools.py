@@ -9,6 +9,7 @@ which applies the caller's style and names the tool on each block.
 """
 
 from .acts import ACT_KINDS as ACT_KINDS
+from .store import CONTENTS_FILTERS as CONTENTS_FILTERS
 from .store import STATEMENT_KINDS as STATEMENT_KINDS
 from .store import ClaimStore as ClaimStore
 from .words import COVERAGE_WORDS as COVERAGE_WORDS
@@ -34,8 +35,26 @@ def resolve_source(query):
   return store().resolve_source(query)
 
 
-def contents(source=None, record=None, depth=None, synonymy=False, style='text'):
-  return store().contents(source, record, depth=depth, synonymy=synonymy, style=style)
+def contents(
+  source=None,
+  record=None,
+  depth=None,
+  synonymy=False,
+  sources=None,
+  records=None,
+  filter='descendants',
+  style='text',
+):
+  return store().contents(
+    source,
+    record,
+    depth=depth,
+    synonymy=synonymy,
+    sources=sources,
+    records=records,
+    filter=filter,
+    style=style,
+  )
 
 
 def placements(
@@ -138,7 +157,7 @@ TOOL_DESCRIPTIONS = {
     'list means no source in the corpus is that paper.'
   ),
   'contents': (
-    'What one source places under a record, as the source prints it: a '
+    'What a source places under a record, as the source prints it: a '
     'classification block laid out as a Systematic Paleontology section '
     "(rank words on the headings, the source's own where the tree records "
     'one, else the genus a genus-group name is used as when no rank is '
@@ -148,7 +167,15 @@ TOOL_DESCRIPTIONS = {
     'where printed), optionally '
     "with each name's synonymy. Use it to see the genera a source puts in a family, the "
     'species in a genus, or a whole scheme. With no source, one block per '
-    "source that places the record. When a source's declared coverage of "
+    'source that places the record; with sources and no record, every '
+    'tree each source prints. filter says how much of the tree a record '
+    'keeps: descendants (the default: the record and everything under '
+    "it), ancestors (the line from the tree's root down to the record), "
+    'branch (both) or all (the whole tree the record is in). Several '
+    'records may be given: one placed under another in the same tree is '
+    'covered by the one nearest the root; records apart from each other '
+    'are separate blocks as descendants, and one block per tree, cut to '
+    "their branches, otherwise. When a source's declared coverage of "
     'new taxa is complete, everything it names sits in this block; look '
     'here before concluding that something has not been entered.'
   ),
@@ -346,11 +373,24 @@ TOOL_SPECS = [
       'record': {'type': 'string', 'description': 'a record key'},
       'depth': {
         'type': ['integer', 'null'],
-        'description': 'levels below the record; omit for all',
+        'description': (
+          'levels below the record (below the root of the tree with filter all); omit for all'
+        ),
       },
       'synonymy': {'type': 'boolean', 'description': "include each name's synonymy"},
+      'sources': {
+        'type': 'array',
+        'items': {'type': 'string'},
+        'description': 'several sources, keys or citations, with or in place of source',
+      },
+      'records': {**_RECORDS, 'description': 'several record keys, with or in place of record'},
+      'filter': {
+        'type': 'string',
+        'enum': list(CONTENTS_FILTERS),
+        'description': 'how much of the tree a record keeps; default descendants',
+      },
     },
-    ['record'],
+    [],
   ),
   _spec(
     'placements',
@@ -491,6 +531,9 @@ TOOL_SPECS = [
 # a value given as a printed name or a citation resolves to a key.
 RECORD_PARAMETERS = frozenset({'record', 'records', 'parent'})
 SOURCE_PARAMETERS = frozenset({'source', 'sources'})
+
+# The tools that need one of several parameters, none of them alone.
+ONE_OF = {'contents': ('record', 'records', 'source', 'sources')}
 
 # The tools that answer a lookup rather than a reader: no block, no style.
 LOOKUPS = frozenset({'resolve_name', 'resolve_source', 'source_coverage'})

@@ -18,7 +18,7 @@ def test_validate_rejects_what_the_tools_lack():
     'blocks': [
       {'tool': 'bogus', 'parameters': {}},
       {'tool': 'history', 'parameters': {'record': 'rhenopyrgus', 'colour': 'red'}},
-      {'tool': 'contents', 'parameters': {'source': '1961_dehm'}},
+      {'tool': 'contents', 'parameters': {'depth': 1}},
       {'tool': 'resolve_name', 'parameters': {'query': 'x'}},
       {'tool': 'history', 'parameters': {'record': 'rhenopyrgus', 'years': True}},
     ],
@@ -27,7 +27,7 @@ def test_validate_rejects_what_the_tools_lack():
   assert problems[:4] == [
     'block 1: unknown tool bogus',
     'block 2: history has no parameter colour',
-    'block 3: contents needs record',
+    'block 3: contents needs one of record, records, source, sources',
     'block 4: resolve_name answers a lookup, not a reader; it is not a block',
   ]
   assert problems[4].startswith(
