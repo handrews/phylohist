@@ -70,9 +70,24 @@ def resolve_source(query: str) -> list[dict]:
 
 @server.tool(description=D['contents'])
 def contents(
-  record: str, source: str | None = None, depth: int | None = None, synonymy: bool = False
+  record: str | None = None,
+  source: str | None = None,
+  depth: int | None = None,
+  synonymy: bool = False,
+  records: list[str] | None = None,
+  sources: list[str] | None = None,
+  filter: str = 'descendants',
 ) -> list[dict]:
-  return _call('contents', source=source, record=record, depth=depth, synonymy=synonymy)
+  return _call(
+    'contents',
+    source=source,
+    record=record,
+    depth=depth,
+    synonymy=synonymy,
+    records=records,
+    sources=sources,
+    filter=filter,
+  )
 
 
 @server.tool(description=D['placements'])

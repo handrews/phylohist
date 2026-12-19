@@ -23,7 +23,7 @@ def run(capsys, *argv):
   'argv, expected, shows',
   [
     (
-      ['contents', '1994_guensburg_sprinkle', 'astrocystitidae'],
+      ['contents', 'astrocystitidae', '-s', '1994_guensburg_sprinkle', '-f', 'descendants'],
       lambda: tools.contents('1994_guensburg_sprinkle', 'astrocystitidae')[0]['rendered'],
       'Genus Lampteroblastus gen. nov.',
     ),
@@ -101,10 +101,52 @@ def test_resolve_and_absence(capsys):
   assert code == 0 and out.splitlines()[0].startswith('palaeaster  Palaeaster (genus, primary)')
   code, out = run(capsys, 'resolve', 'Rhenoblastus')
   assert code == 0 and out == '(no record in the corpus carries this name)'
-  code, out = run(capsys, 'contents', '1994_guensburg_sprinkle', 'no_such_record')
+  code, out = run(capsys, 'contents', 'no_such_record', '-s', '1994_guensburg_sprinkle')
   assert code == 0 and out == '(nothing in the corpus)'
   code, out = run(capsys, 'coverage', '1898_bather')
   assert code == 0 and json.loads(out)['entered'] is False
+
+
+H_J = '1983_holloway_jell'
+TWO_FAMILIES = ['rhenopyrgidae', 'pyrgocystidae']
+
+
+def test_contents_takes_records_sources_and_a_filter(capsys):
+  # The branch is the default, and several records in one tree print it
+  # once, cut to their branches.
+  code, out = run(capsys, 'contents', *TWO_FAMILIES, '-s', H_J)
+  [branch] = tools.contents(records=TWO_FAMILIES, sources=[H_J], filter='branch')
+  assert code == 0 and out == branch['rendered']
+  assert out.splitlines()[1:4] == [
+    '  Class Edrioasteroidea',
+    '    Order uncertain',
+    '      Family Rhenopyrgidae fam. nov.',
+  ]
+  # Each filter by its word and by its letter.
+  for word, letter in (('all', 'l'), ('branch', 'b'), ('ancestors', 'a'), ('descendants', 'd')):
+    expected = '\n\n'.join(
+      b['rendered'] for b in tools.contents(records=TWO_FAMILIES, sources=[H_J], filter=word)
+    )
+    assert run(capsys, 'contents', *TWO_FAMILIES, '-s', H_J, '--filter', word) == (0, expected)
+    assert run(capsys, 'contents', *TWO_FAMILIES, '-s', H_J, '-f', letter) == (0, expected)
+
+
+def test_contents_of_sources_alone_is_every_tree(capsys):
+  # `-s` repeated or with several values, in year order whatever the order given.
+  expected = '\n\n'.join(b['rendered'] for b in tools.contents(sources=['1961_dehm', H_J]))
+  assert run(capsys, 'contents', '-s', H_J, '-s', '1961_dehm') == (0, expected)
+  assert run(capsys, 'contents', '--sources', H_J, '1961_dehm') == (0, expected)
+  assert expected.startswith('Dehm 1961\n') and '\n\nHolloway & Jell 1983' in expected
+
+
+def test_contents_refuses_what_it_cannot_read(capsys):
+  # The old form, a source as the first positional argument.
+  assert cli.main(['contents', H_J, 'rhenopyrgidae']) == 2
+  assert 'is a source; give it with --sources' in capsys.readouterr().err
+  assert cli.main(['contents']) == 2
+  assert 'needs a record or --sources' in capsys.readouterr().err
+  assert cli.main(['contents', 'rhenopyrgidae', '-f', 'a', '--depth', '1']) == 2
+  assert 'ancestors filter' in capsys.readouterr().err
 
 
 def test_source_subcommand_and_citations(capsys):

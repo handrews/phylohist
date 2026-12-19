@@ -275,6 +275,117 @@ def test_contents_of_a_family_in_a_source(store):
   assert [b['source'] for b in every][:2] == ['1935_bassler', '1967a_fay']
 
 
+H_J = '1983_holloway_jell'
+RHENOPYRGIDAE = [
+  'Family Rhenopyrgidae fam. nov.',
+  '  Genus Rhenopyrgus',
+  '    Type species. Rhenopyrgus coronaeformis',
+  '    Rhenopyrgus coronaeformis',
+  '    Rhenopyrgus grayae',
+  '    Rhenopyrgus whitei sp. nov.',
+]
+PYRGOCYSTIDAE = [
+  'Family Pyrgocystidae',
+  '  Genus Pyrgocystis',
+  '    Type species. Pyrgocystis sardesoni',
+  '    Pyrgocystis sardesoni',
+  '  ? Pyrgocystis petalus sp. nov.',
+]
+
+
+def _listing(block):
+  """The listing under its source heading, the heading's indent removed."""
+  return [line[2:] for line in block['rendered'].splitlines()[1:]]
+
+
+def _indented(lines, levels):
+  return ['  ' * levels + line for line in lines]
+
+
+def test_contents_of_a_record_under_another_is_the_upper_records(store):
+  # Pyrgocystis sits under Isorophida in Holloway & Jell 1983: the two
+  # asked together are Isorophida's listing, once.
+  both = store.contents(sources=[H_J], records=['isorophida', 'pyrgocystis'])
+  assert [b['rendered'] for b in both] == [b['rendered'] for b in store.contents(H_J, 'isorophida')]
+  assert both[0]['root'] == 'isorophida'
+  # In either order, and the singular and plural parameters together.
+  assert store.contents(H_J, 'pyrgocystis', records=['isorophida']) == both
+
+
+def test_contents_of_records_apart_is_a_listing_each(store):
+  blocks = store.contents(sources=[H_J], records=['pyrgocystidae', 'rhenopyrgidae'])
+  # In printed order, whatever the order asked.
+  assert [b['root'] for b in blocks] == ['rhenopyrgidae', 'pyrgocystidae']
+  assert [_listing(b) for b in blocks] == [RHENOPYRGIDAE, PYRGOCYSTIDAE]
+  # One listing is the block the record alone gives.
+  assert blocks[0] == store.contents(H_J, 'rhenopyrgidae')[0]
+
+
+def test_contents_filters_cut_one_tree_to_its_branches(store):
+  records = ['rhenopyrgidae', 'pyrgocystidae']
+  [branch] = store.contents(sources=[H_J], records=records, filter='branch')
+  assert branch['rendered'].splitlines()[0] == 'Holloway & Jell 1983'
+  assert _listing(branch) == [
+    'Class Edrioasteroidea',
+    '  Order uncertain',
+    *_indented(RHENOPYRGIDAE, 2),
+    '  Order Isorophida',
+    *_indented(PYRGOCYSTIDAE, 2),
+  ]
+  assert branch['root'] == 'edrioasteroidea'
+  assert branch['parameters']['records'] == records and branch['parameters']['filter'] == 'branch'
+  [ancestors] = store.contents(sources=[H_J], records=records, filter='ancestors')
+  assert _listing(ancestors) == [
+    'Class Edrioasteroidea',
+    '  Order uncertain',
+    '    Family Rhenopyrgidae fam. nov.',
+    '  Order Isorophida',
+    '    Family Pyrgocystidae',
+  ]
+  # The whole tree once, however many records it holds.
+  [whole] = store.contents(sources=[H_J], records=records, filter='all')
+  [tree] = store.contents(sources=[H_J])
+  assert whole['nodes'] == tree['nodes']
+  assert len(tree['nodes']) > len(branch['nodes']) > len(ancestors['nodes'])
+  # A record under another is not a branch of its own.
+  [nested] = store.contents(sources=[H_J], records=['isorophida', 'pyrgocystis'], filter='branch')
+  assert _listing(nested)[:2] == ['Class Edrioasteroidea', '  Order Isorophida']
+  assert [n['key'] for n in nested['nodes'][1:]] == [
+    n['key'] for n in store.contents(H_J, 'isorophida')[0]['nodes']
+  ]
+
+
+def test_contents_depth_counts_from_the_record_or_the_root(store):
+  [branch] = store.contents(sources=[H_J], records=['pyrgocystidae'], filter='branch', depth=1)
+  assert [n['key'] for n in branch['nodes']] == [
+    'edrioasteroidea',
+    'isorophida',
+    'pyrgocystidae',
+    'pyrgocystis',
+  ]
+  [whole] = store.contents(sources=[H_J], records=['pyrgocystidae'], filter='all', depth=1)
+  assert max(n['depth'] for n in whole['nodes']) == 1
+  with pytest.raises(ValueError, match='ancestors filter'):
+    store.contents(sources=[H_J], records=['pyrgocystidae'], filter='ancestors', depth=1)
+
+
+def test_contents_of_sources_alone_and_what_it_refuses(store):
+  # Every tree of each source, the sources in year order.
+  blocks = store.contents(sources=[H_J, '1961_dehm'])
+  assert [b['source'] for b in blocks] == ['1961_dehm', H_J]
+  assert all(b['nodes'][0]['depth'] == 0 and b['parameters']['filter'] == 'all' for b in blocks)
+  # With no source, every source that uses any of the records.
+  either = store.contents(records=['rhenopyrgidae', 'astrocystitidae'])
+  assert {b['source'] for b in either} == {
+    b['source'] for r in ('rhenopyrgidae', 'astrocystitidae') for b in store.contents(None, r)
+  }
+  assert store.contents(sources=['no_such_source']) == []
+  with pytest.raises(ValueError, match='needs a record or a source'):
+    store.contents()
+  with pytest.raises(ValueError, match='filter must be one of'):
+    store.contents(H_J, 'rhenopyrgidae', filter='twigs')
+
+
 def test_a_listing_prints_the_rank_its_node_writes(store):
   # Whiteaves 1897 prints his cystoid groups as orders where the records
   # say Group; Guensburg & Sprinkle 2003 print Protocrinoida as a plesion

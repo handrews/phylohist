@@ -252,6 +252,15 @@ _GENUS_LEVEL_CONTENT = frozenset({'type'})
 _ABOVE_SPECIES_CONTENT = frozenset({'members'})
 
 
+# How much of a tree `contents` keeps for a matched record.
+CONTENTS_FILTERS = ('all', 'branch', 'ancestors', 'descendants')
+
+
+def _path_order(path):
+  """A node path as its positions, so paths sort in printed order."""
+  return [int(part) for part in path.split('/children/')]
+
+
 def _with_style(block, style):
   if style != 'json':
     block['rendered'] = render(block, style)
@@ -670,31 +679,131 @@ class ClaimStore:
         paths.append(node_path)
     return paths
 
-  def contents(self, source, record, depth=None, synonymy=False, style='text'):
-    """What a source places under a record, as the source prints it."""
-    source, record = self.resolver.source_key(source), self.resolver.key(record)
-    parameters = {'source': source, 'record': record, 'depth': depth, 'synonymy': synonymy}
-    if source is None:
-      out = []
-      sources = sorted(
-        {c['source'] for c in self.by_subject.get(record, ()) if c['kind'] == 'usage'},
-        key=lambda s: (self.source_year(s), s),
-      )
-      for source_key in sources:
-        out += self.contents(source_key, record, depth, synonymy, style)
-      return out
+  def _tree_roots(self, source_key, trees=TAXONOMY):
+    """The root path of each tree a source prints, in printed order."""
+    roots = []
+    for path, claims in self.at_path[source_key].items():
+      if '/' in path:
+        continue
+      if any(
+        c['kind'] == 'usage' and c.get('axis') == 'root' and c.get('tree') in trees for c in claims
+      ):
+        roots.append(path)
+    return sorted(roots, key=_path_order)
+
+  def _branches(self, source_key, path, depth, matched, below, max_depth, synonymy):
+    """The tree from `path` down, cut to the lines that lead to a matched
+    path: a line above a match is the heading alone, and a match carries
+    everything under it when `below` is set."""
+    if path in matched:
+      if below:
+        limit = None if max_depth is None else depth + max_depth
+        return self._subtree(source_key, path, depth, limit, synonymy)
+      node = self._node(source_key, path, depth)
+      if node is None:
+        return []
+      if synonymy and (entries := self._synonymy_entries(source_key, path)):
+        node['synonymy'] = entries
+      return [node]
+    node = self._node(source_key, path, depth)
+    nodes = [node] if node else []
+    for child in self._children_paths(source_key, path):
+      if any(m == child or m.startswith(child + '/') for m in matched):
+        nodes += self._branches(source_key, child, depth + 1, matched, below, max_depth, synonymy)
+    return nodes
+
+  def contents(
+    self,
+    source=None,
+    record=None,
+    depth=None,
+    synonymy=False,
+    style='text',
+    sources=None,
+    records=None,
+    filter='descendants',
+  ):
+    """What sources place under records, as each source prints it.
+
+    `filter` says how much of a tree a matched record keeps: its
+    `descendants` (the record and all below it), its `ancestors` (the line
+    from the tree's root down to it), the `branch` (both), or `all` of the
+    tree. A record under another matched record in the same tree is the
+    other's, so the one nearest the root is the match. Records apart from
+    each other are separate listings as `descendants`, and one tree cut to
+    their branches otherwise. With no record, every tree of each source."""
+    if filter not in CONTENTS_FILTERS:
+      raise ValueError(f'filter must be one of {", ".join(CONTENTS_FILTERS)}, not {filter!r}')
+    sources = ([source] if source is not None else []) + list(sources or ())
+    records = ([record] if record is not None else []) + list(records or ())
+    sources = list(dict.fromkeys(self.resolver.source_keys(sources)))
+    records = list(dict.fromkeys(self.resolver.keys(records)))
+    if not sources and not records:
+      raise ValueError('contents needs a record or a source')
+    if records and filter == 'ancestors' and depth is not None:
+      raise ValueError('depth counts the levels below a record; the ancestors filter prints none')
+    if not sources:
+      sources = {
+        c['source'] for r in records for c in self.by_subject.get(r, ()) if c['kind'] == 'usage'
+      }
+    sources = sorted(sources, key=lambda s: (self.source_year(s), s))
     result = []
-    for path in self._record_paths(source, record):
-      nodes = self._subtree(source, path, 0, depth, synonymy)
+    for source_key in sources:
+      result += self._contents_of(source_key, records, filter, depth, synonymy, style)
+    return result
+
+  def _contents_of(self, source, records, filter, depth, synonymy, style):
+    extra = {'cite': self.cite(source), 'year': self.source_year(source)}
+
+    def block(nodes, parameters, root):
+      made = blocks.classification(
+        nodes,
+        {'source': source, **parameters, 'depth': depth, 'synonymy': synonymy},
+        source=source,
+        root=root,
+        extra=extra,
+      )
+      return _with_style(made, style)
+
+    result = []
+    if not records:
+      for path in self._tree_roots(source):
+        nodes = self._subtree(source, path, 0, depth, synonymy)
+        if nodes:
+          parameters = {'records': [], 'filter': 'all', 'path': path}
+          result.append(block(nodes, parameters, nodes[0]['key']))
+      return result
+    # Each matched path with the record that matched it; a path under
+    # another matched path belongs to that one.
+    record_at = {}
+    for record in records:
+      for path in self._record_paths(source, record):
+        record_at.setdefault(path, record)
+    matched = sorted(
+      (p for p in record_at if not any(p.startswith(q + '/') for q in record_at)),
+      key=_path_order,
+    )
+    if filter == 'descendants':
+      for path in matched:
+        nodes = self._subtree(source, path, 0, depth, synonymy)
+        if nodes:
+          result.append(block(nodes, {'record': record_at[path], 'path': path}, record_at[path]))
+      return result
+    by_tree = collections.defaultdict(list)
+    for path in matched:
+      by_tree[path.split('/', 1)[0]].append(path)
+    for root, paths in by_tree.items():
+      if filter == 'all':
+        nodes = self._subtree(source, root, 0, depth, synonymy)
+      else:
+        nodes = self._branches(source, root, 0, set(paths), filter == 'branch', depth, synonymy)
       if nodes:
-        block = blocks.classification(
-          nodes,
-          {**parameters, 'source': source, 'path': path},
-          source=source,
-          root=record,
-          extra={'cite': self.cite(source), 'year': self.source_year(source)},
-        )
-        result.append(_with_style(block, style))
+        parameters = {
+          'records': list(dict.fromkeys(record_at[p] for p in paths)),
+          'filter': filter,
+          'path': root,
+        }
+        result.append(block(nodes, parameters, nodes[0]['key']))
     return result
 
   def placements(
