@@ -28,6 +28,7 @@ import yaml
 from phylohist import plan
 from phylohist.claims import (
   citation,
+  claim_as_read,
   corrected_node,
   derived_coverage,
   extract,
@@ -2170,3 +2171,113 @@ def test_a_range_with_editorial_inferred_keeps_its_own_claim_shape(records):
   claims = _claims_of(records, {'taxon': _SPECIES, 'ranges': [rng]}, 320)
   [claim] = [c for c in claims if c.get('materialKind') == 'range']
   assert claim['range'] == rng
+
+
+# -- corrections to numbers, labels and `of` -----------------------------------
+
+
+def _fix(**corrections):
+  return {'corrections': corrections, 'basis': 'the plate runs in number order'}
+
+
+def _corrected_node(records, position, material, illustrations, **node):
+  sister = {'taxon': _SISTER, 'illustrations': None}
+  species = {'taxon': _SPECIES, 'material': material, 'illustrations': illustrations, **node}
+  claims = _claims_of(
+    records,
+    {'taxon': 'rhenopyrgus', 'children': [species, sister]},
+    position,
+    file_prefixes={'USNM': 'usnm'},
+  )
+  mine = [c for c in claims if c['kind'] == 'material' and c['subject'] == _SPECIES]
+  return (
+    [c for c in mine if c['materialKind'] == 'specimen'],
+    [c for c in mine if c['materialKind'] == 'illustration'],
+  )
+
+
+def test_a_figure_is_tied_to_the_entry_as_corrected(records):
+  material = [
+    {'prefix': 'USNM', 'numbers': [[57644, 57645]], 'editorial': _fix(numbers=[57643])},
+    {'prefix': 'USNM', 'numbers': [57650]},
+  ]
+  figures = [{'plate': 22, 'figures': 2, 'of': 57643}, {'plate': 22, 'figures': 9, 'of': 57650}]
+  [fixed, plain], [figure, _] = _corrected_node(records, 400, material, figures)
+  # The claim keeps what the paper prints; the editor's reading rides beside.
+  assert fixed['numbers'] == [[57644, 57645]] and fixed['rangeJoin'] is True
+  assert fixed['joinKeys'] == ['usnm:57644', 'usnm:57645']
+  assert fixed['corrected'] == {'numbers': [57643]}
+  assert fixed['correctedJoinKeys'] == ['usnm:57643']
+  assert fixed['specimenIllustrations'] == [figure['illustration']]
+  assert figure['ofClaim'] == [fixed['id']] and 'figured' not in fixed
+  assert 'corrected' not in figure and 'corrected' not in plain
+  assert 'correctedJoinKeys' not in plain
+  assert claim_as_read(plain) is plain
+  assert claim_as_read(fixed)['numbers'] == [57643]
+  assert specimen_keys(fixed) == ['usnm:57643']
+  assert specimen_keys(fixed, printed=True) == ['usnm:57644', 'usnm:57645']
+
+
+def test_a_printed_number_the_editor_sets_aside_ties_no_figure(records):
+  material = [{'prefix': 'USNM', 'numbers': [57644], 'editorial': _fix(numbers=[57643])}]
+  [specimen], [figure] = _corrected_node(records, 401, material, [{'plate': 1, 'of': 57644}])
+  assert 'ofClaim' not in figure and specimen['figured'] is False
+
+
+def test_a_figure_of_is_read_as_corrected(records):
+  material = [{'labels': 'A'}, {'labels': 'B', 'editorial': _fix(labels=None, prefix='USNM')}]
+  figures = [{'plate': 1, 'of': 'C', 'editorial': _fix(of='A')}]
+  [a, b], [figure] = _corrected_node(records, 402, material, figures)
+  assert figure['of'] == 'C' and figure['corrected'] == {'of': 'A'}
+  assert figure['ofClaim'] == [a['id']]
+  assert b['corrected'] == {'labels': None, 'prefix': 'USNM'}
+  assert 'labels' not in claim_as_read(b) and claim_as_read(figure)['of'] == 'A'
+
+
+def test_a_node_level_correction_replaces_the_array(records):
+  material = [
+    {'labels': 'A', 'editorial': _fix(labels='Z')},
+    {'labels': 'B'},
+    {'labels': 'C'},
+  ]
+  figures = [{'plate': 1, 'of': 'X'}, {'plate': 2, 'of': 'B'}]
+  editorial = _fix(
+    material=[{'labels': 'A'}, {'labels': 'Y', 'editorial': _fix(labels='X')}],
+    illustrations=[{'plate': 1, 'of': 'X'}],
+  )
+  [a, b, c], [first, second] = _corrected_node(records, 403, material, figures, editorial=editorial)
+  # The printed entries' own corrections went with the printed array; the
+  # replacement's entries stand for the printed ones in order.
+  assert 'corrected' not in a
+  assert b['corrected'] == {'labels': ['X']} and c['corrected'] == {'labels': None}
+  assert first['ofClaim'] == [b['id']] and 'corrected' not in first
+  # The second figure is past the end of the replacement: read as no figure.
+  assert second['corrected'] == {'of': None} and 'ofClaim' not in second
+  assert 'figured' not in c and a['figured'] is False
+
+
+def test_a_same_as_link_is_resolved_over_corrected_claims(records):
+  earlier = Tree(
+    {
+      'taxon': _SPECIES,
+      'material': [
+        {'prefix': 'USNM', 'numbers': [[57644, 57645]], 'editorial': _fix(numbers=[57643])}
+      ],
+    },
+    {**_BASE, 'position': 404, 'file_prefixes': {'USNM': 'usnm'}},
+    corpus=records,
+  )
+  later = Tree(
+    {
+      'taxon': _SPECIES,
+      'material': [{'labels': 'the slab', 'sameAs': {'source': '1961_dehm', 'numbers': [57643]}}],
+    },
+    {'source_key': '1973_sprinkle', 'type': 'taxonomy', 'position': 404},
+    corpus=records,
+  )
+  claims = extract(records, {'1961_dehm': [earlier], '1973_sprinkle': [later]})
+  [target] = [c for c in claims['1961_dehm'] if c.get('materialKind') == 'specimen']
+  [linked] = [c for c in claims['1973_sprinkle'] if c.get('materialKind') == 'specimen']
+  assert linked['sameAsLinks'] == [
+    {'key': f'{linked["id"]}#theslab', 'claim': target['id'], 'targetKey': 'usnm:57643'}
+  ]

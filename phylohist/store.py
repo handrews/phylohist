@@ -19,7 +19,7 @@ import re
 
 from . import blocks
 from .acts import ACT_KINDS
-from .claims import specimen_key, specimen_keys
+from .claims import claim_as_read, specimen_key, specimen_keys
 from .closure import TAXONOMY, Closure, in_years
 from .derivatives import KINDS as DERIVATIVE_KINDS
 from .loader.material import in_run
@@ -353,21 +353,30 @@ class ClaimStore:
   def _index_specimen(self, claim):
     """File a specimen claim under each of its join keys and specimen
     keys, its `sameAs` pairs under both of their keys and, for each range
-    pair it prints, under the holder of the pair's endpoints."""
-    for key in claim.get('joinKeys') or ():
-      self.by_join_key[key].append(claim)
-    for key in specimen_keys(claim):
-      self.by_specimen_key[key].append(claim)
+    pair, under the holder of the pair's endpoints. A claim whose numbers
+    or labels the editor corrects is filed under both readings, so the
+    number the paper prints and the number the editor reads each find it."""
+    read = claim_as_read(claim)
+    for view in (claim, read) if read is not claim else (claim,):
+      for key in view.get('joinKeys') or ():
+        if not any(filed is claim for filed in self.by_join_key[key]):
+          self.by_join_key[key].append(claim)
+      for key in specimen_keys(view, printed=True):
+        if not any(filed is claim for filed in self.by_specimen_key[key]):
+          self.by_specimen_key[key].append(claim)
+      self._index_runs(claim, view)
     for link in claim.get('sameAsLinks') or ():
       self.same_as_edges[link['key']].append((link['targetKey'], claim))
       self.same_as_edges[link['targetKey']].append((link['key'], claim))
-    if not claim.get('rangeJoin'):
-      return
-    join_keys = claim.get('joinKeys') or ()
-    # The claim's runs carry the numbers as printed, for the words, and
-    # folded, to compare.
+
+  def _index_runs(self, claim, view):
+    """File `claim` under the holder of each range pair of `view`, the
+    claim as printed or as read."""
+    join_keys = view.get('joinKeys') or ()
+    # The runs carry the numbers as written, for the words, and folded, to
+    # compare.
     position = 0
-    for number in claim['numbers']:
+    for number in view.get('numbers') or ():
       pair = number if isinstance(number, list) else [number]
       holders = join_keys[position : position + len(pair)]
       position += len(pair)
@@ -375,7 +384,10 @@ class ClaimStore:
         continue
       holder = holders[0].split(':', 1)[0]
       pair = [str(end) for end in pair]
-      self.runs[holder].append((*pair, *map(fold, pair), claim))
+      run = (*pair, *map(fold, pair))
+      # A run the correction leaves as printed is filed once.
+      if not any(filed[4] is claim and filed[:4] == run for filed in self.runs[holder]):
+        self.runs[holder].append((*run, claim))
 
   @property
   def closure(self):

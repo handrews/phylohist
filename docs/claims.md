@@ -33,7 +33,7 @@ Every claim carries:
 | `inferred` | `true` when the editorial block says the editor supplied the field this claim comes from (`inferred: true`, or a list naming it). The claim is then the editor's, not the paper's, and the manifest does not count it |
 | `erroneous` | `true` when the editorial block's `corrections` touch the field this claim comes from. The claim stays the paper's and is counted; what the editor reads instead is in `corrected` |
 | `printedErrors` | the printed attribution fields the editorial block's `corrections` touch, by the names the claim uses: `citedAs` on the node; inside `authority`, `auth`, `year` and `in` under their own names and any other key (`source`, `pages`, ...) as `authority`. A key counts only when the node prints it: a correction that adds a field corrects nothing printed |
-| `corrected` | the attribution as the editor reads it, when the editorial block gives `corrections`: the same keys as the printed attribution (`printed`, `citesSource`, `citedPages`, ...) for whichever differ. The corrections are a JSON Merge Patch over the node; only the attribution is derived here |
+| `corrected` | the attribution as the editor reads it, when the editorial block gives `corrections`: the same keys as the printed attribution (`printed`, `citesSource`, `citedPages`, ...) for whichever differ. The corrections are a JSON Merge Patch over the node; only the attribution is derived here. On a specimen or illustration claim it also carries the reference fields the entry's own corrections change (see `material`, "Corrections") |
 | `notes` | the node's `notes`, copied through verbatim |
 
 A claim whose subject is a placeholder (an `openTaxon` key) carries
@@ -464,6 +464,42 @@ nothing. One node emits them in a fixed order, which fixes the claim ids
   verbatim, a `tentative` or `editorial` it carries included. It counts under the `occurrences` coverage kind, and
   `statements(kind='occurrences')` returns it with the `occurrence` claims.
 
+#### Corrections
+
+A material entry or an illustration may carry its own `editorial` block,
+and its `corrections` are a JSON Merge Patch over that entry: `numbers:
+[57643]` on an entry the paper prints as 57644–57645, `of: 57643` on a
+figure whose caption misprints the number. A node-level `corrections`
+that names `material` or `illustrations` replaces the printed array whole,
+the printed entries' editorial blocks with it, so the entry-level
+corrections read are then those of the replacement's own entries; its
+entries stand for the printed ones in order, and a printed entry past its
+end is read as no entry.
+
+Every reference to a material entry is matched corrected against
+corrected: a figure's `of`, a `castOf`, a `fragmentOf` and a `sameAs`
+link, on both of its sides, in the loader's checks and in the links the
+claims carry (`ofClaim`, `specimenIllustrations`, `illustrationClaims`,
+`figured: false`, `sameAsLinks`). A printed number the editor sets aside
+names no entry.
+
+The claims keep what the paper prints: `numbers`, `labels`, `ids`,
+`joinKeys` and `of` are the printed ones, and the entry's block is the
+claim's `editorial`. The editor's reading rides beside them:
+
+- `corrected` on a specimen claim holds each of `prefix`, `numbers`,
+  `labels`, `sameAs`, `castOf` and `fragmentOf` that the editor reads
+  otherwise, a null for one the editor removes; on an illustration claim,
+  `of`.
+- `correctedJoinKeys` are the join keys of the numbers as corrected, when
+  they are not the printed `joinKeys` (an empty list when the editor reads
+  no number).
+
+A specimen's key (`sameAsLinks`, the holotype comparison) is taken from
+the corrected reading. The store files a claim under the join keys and
+runs of both readings, so `specimen_history` finds it by the number the
+paper prints and by the number the editor reads.
+
 ### `secondhand`
 
 A source's statement about what another source did, accurate or not: "P.
@@ -799,7 +835,7 @@ eval runner all go through `tools.call`:
 | `history(record, include_related, synonymy)` | a timeline: one line per source in year order with the name as used, its position, the acts and the page; the measurement as the heading (the papers, the positions given and the ranks used, each paper at the rank its node sits at); each source's synonymy with `synonymy`; with `years`, only the sources in that span: the parameters report the span asked, the heading the span found |
 | `synonymy(record, source)` | the synonymy a source prints under a record, as a list |
 | `statements(record, source, kind, act_kind)` | every claim about a record as a sentence with source, year and page, the drill-down; with a source named and nothing of that kind entered, the gap block for it ("nothing of this kind" when the source holds other claims about the record), and with no kind asked the gap names every kind of the source not yet entered; with a source and `kind='absence'`, a table of what the source gives for the record per content kind (members, specimens, occurrences, figures, synonymy, type; one group per node), each `N entered`, `none printed` (the auditor's `absence` claim, or a source coverage of `na` or `all` that leaves none to enter) or `not entered`; above species rank the specimens and figures rows appear only when the node carries some, since those kinds are cited for species, and the type row appears for a genus or subgenus, and at another rank only with a type statement (a `type` node, or a child marked `isType`) or a `types` absence, and the members row (the placements of the node's children, `N entered`, or a `skeleton` absence) appears for a named node above the species level, and at species level only with children entered or a `skeleton` absence; with no kind and an `act_kind` of `type`, or `kind='act'`, the `types` absence is selected too, and `kind='placement'` selects the `skeleton` absence; `kind` is one of the claim kinds other than `section` and `secondhand`, or `occurrences`, `illustrations`, `specimens` for one kind of material, and `act_kind` one of the act kinds: any other value is refused |
-| `specimen_history(number, repository, source, label)` | every citation of one specimen, by catalog number as a paper prints it ("UQF 5404", "F. 5404"): a list of the specimen claims whose `joinKeys` hold the number's key (`<repository>:<folded bare number>`, built as the extractor builds it) and those whose printed range contains it, one line per claim in year order: the role ("holotype of X") or, with none, "cited under X", "(doubtfully assigned)", the number as printed when it is not the one asked about (or "in the run …"), and the figures tied to it (locator notes left out) or "not figured"; for an entry with a run or several numbers only the figures whose own `of` names the number asked about, and nothing about figures when none does unless the claim is `figured: false`. The prefix names the repository; a number without one, or with a shared prefix, takes `repository` (a registry key, name or prefix, or an institution with one specimen register within it; the block's parameter is the register's key), and without it the result is the `absent` statement, naming the competing repositories when the prefix is shared. A specimen with no number is asked for by `source` and `label` (the specimen claim of that source one of whose labels matches, folded; no match is the `absent` statement, worded `the specimen "A" of Bather 1914`); with neither a number nor both of them the call is refused. The heading names what was asked (`Specimen UQF 5404 (holder)` or `Specimen "A" of Bather 1914`). Either way every claim carrying the key asked for or a key tied to it is listed (a `sameAsLinks` pair in either direction, directly or through a chain; a join key is one specimen in every claim that carries it), with the claims whose printed run holds one of those join keys, still in year order. A line reached only through a link names the one number (with its prefix) or label (in double quotes) the link ties, as `as ELI HS18` or `as "A"`, shows only that specimen's figures when the claim lists several numbers or labels, and ends `(the same specimen according to Bather 1914)`, naming the source that carries the link, or `(the same specimen, editor's inference)` when the carrying claim's `inferredFields` lists `sameAs`. By source and label, a claim with several labels shows only the figures whose `of` names the label asked about |
+| `specimen_history(number, repository, source, label)` | every citation of one specimen, by catalog number as a paper prints it ("UQF 5404", "F. 5404"): a list of the specimen claims whose `joinKeys` hold the number's key (`<repository>:<folded bare number>`, built as the extractor builds it) and those whose printed range contains it, one line per claim in year order: the role ("holotype of X") or, with none, "cited under X", "(doubtfully assigned)", the number as printed when it is not the one asked about (or "in the run …"), and the figures tied to it (locator notes left out) or "not figured"; for an entry with a run or several numbers only the figures whose own `of` names the number asked about, and nothing about figures when none does unless the claim is `figured: false`. The prefix names the repository; a number without one, or with a shared prefix, takes `repository` (a registry key, name or prefix, or an institution with one specimen register within it; the block's parameter is the register's key), and without it the result is the `absent` statement, naming the competing repositories when the prefix is shared. A specimen with no number is asked for by `source` and `label` (the specimen claim of that source one of whose labels matches, folded; no match is the `absent` statement, worded `the specimen "A" of Bather 1914`); with neither a number nor both of them the call is refused. The heading names what was asked (`Specimen UQF 5404 (holder)` or `Specimen "A" of Bather 1914`). Either way every claim carrying the key asked for or a key tied to it is listed (a `sameAsLinks` pair in either direction, directly or through a chain; a join key is one specimen in every claim that carries it), with the claims whose printed run holds one of those join keys, still in year order. A line reached only through a link names the one number (with its prefix) or label (in double quotes) the link ties, as `as ELI HS18` or `as "A"`, shows only that specimen's figures when the claim lists several numbers or labels, and ends `(the same specimen according to Bather 1914)`, naming the source that carries the link, or `(the same specimen, editor's inference)` when the carrying claim's `inferredFields` lists `sameAs`. By source and label, a claim with several labels shows only the figures whose `of` names the label asked about. A claim whose numbers or labels the editor corrects (`corrected`) is found by either reading and gives both, `as USNM 57644–57645, printed in error; read as USNM 57643`, in place of the number or run wording; its figures are those of the corrected reading (a figure's `of` as corrected), so a line found by a number only the printed reading holds says nothing of figures |
 | `gap(source, kind)` / `gap(name=…)` | the contract's sentence for what is not yet entered, or for a name no source carries |
 | `printed_forms(record, source)` | each form a source prints, verbatim (folded to one line in text and markdown; the claim keeps its line breaks), with the page; the usages of the record's spelling variants, since a variant is itself a printed form of the name, whichever spelling is asked for; when the named source recorded no verbatim form, the heading as its listing is entered, marked as such |
 | `source_coverage(key)` | the raw coverage view |

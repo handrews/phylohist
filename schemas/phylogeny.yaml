@@ -1382,6 +1382,15 @@ $defs:
         type: string
         enum: [specimen, cast, reconstruction, drawing]
         default: specimen
+      editorial:
+        description: |
+          The editor's layer for this figure on a primary node:
+          `corrections` is a patch over the figure (`{of: 57643}` when the
+          caption misprints the number), with the `basis`. The `of` is
+          matched as corrected against the material entries as corrected.
+          Not allowed inside an `authority` (the loader checks that); a
+          cited locator is corrected by the node's own `corrections`.
+        $ref: "#/$defs/editorialObject"
       uncertain:
         description: |
           If true, the assignment of the figured specimen to the taxon is
@@ -2023,6 +2032,10 @@ $defs:
           The editor's layer for this entry: `inferred` names the entry's
           fields that are the editor's reading and not the source's words
           (`[role]` when the source says only "the type"), with the `basis`.
+          `corrections` is a patch over the entry (`{numbers: [57643]}`
+          when the paper misprints the number); a figure's `of`, a `castOf`,
+          a `fragmentOf` and a `sameAs` are matched against the entry as
+          corrected.
         $ref: "#/$defs/editorialObject"
       notes:
         type: string

@@ -15,9 +15,11 @@ import collections
 from .acts import RELATED_ACTS
 from .loader.material import (
   OCCURRENCE_SIDES,
+  as_read_list,
   entries_named,
   entry_labels,
   flat_numbers,
+  merge_patch,
   same_as_list,
   same_as_pairs,
 )
@@ -45,20 +47,6 @@ _PRINTED_FIELDS = ('citedAs', 'auth', 'year', 'in')
 _PRINTED_CREDIT = ('auth', 'year', 'in')
 # The node fields a correction can touch that bear on attribution.
 _ATTRIBUTION_FIELDS = tuple(_PRINTED_FIELDS) + ('authority',)
-
-
-def merge_patch(target, patch):
-  """RFC 7396 JSON Merge Patch: an object patch merges member by member, a
-  null member deletes, anything else replaces."""
-  if not isinstance(patch, dict):
-    return patch
-  result = dict(target) if isinstance(target, dict) else {}
-  for key, value in patch.items():
-    if value is None:
-      result.pop(key, None)
-    else:
-      result[key] = merge_patch(result.get(key), value)
-  return result
 
 
 def _printed_errors(data, corrections):
@@ -147,6 +135,10 @@ _MATERIAL_FIELDS = (
   'uncertain',
   'roleUncertain',
 )
+# The fields a reference to a specimen is matched on (a figure's `of`, a
+# `castOf`, a `fragmentOf`, a `sameAs`): a claim's `corrected` gives each
+# of them the editor reads otherwise, a null for one the editor removes.
+_REFERENCE_FIELDS = ('prefix', 'numbers', 'labels', 'sameAs', 'castOf', 'fragmentOf')
 # `material` coverage counts only the species-group nodes, below which
 # specimens are cited, and `illustrations` counts them too, since figures
 # are of species; `types` counts only the named genus-group nodes (a
@@ -846,12 +838,49 @@ class _NodeClaims:
     else:
       claim['repository'] = None
 
+  def _as_read(self, field):
+    """Each printed entry of the node's `material` or `illustrations`
+    beside the entry as the editor reads it (`as_read_list`). A node-level
+    correction replaces the array whole, so its entries stand for the
+    printed ones in order, and a printed entry past its end has `None`: the
+    editor reads no such entry."""
+    printed = self.data.get(field) or ()
+    read = as_read_list(self.data, field)
+    return [(entry, read[i] if i < len(read) else None) for i, entry in enumerate(printed)]
+
+  def _entry_corrections(self, entry, read, claim):
+    """`corrected` and `correctedJoinKeys` on the claim of a material entry
+    the editor reads otherwise (`read`, or `None`): the reference fields
+    that differ, and the join keys of the numbers as corrected when they
+    are not the printed ones."""
+    if read is entry:
+      return
+    read = read or {}
+    changed = {}
+    for field in _REFERENCE_FIELDS:
+      if field == 'labels':
+        before, after = entry_labels(entry), entry_labels(read)
+      elif field == 'sameAs':
+        before, after = same_as_list(entry), same_as_list(read)
+      else:
+        before, after = entry.get(field), read.get(field)
+      if before != after:
+        changed[field] = after or None
+    if changed:
+      claim.setdefault('corrected', {}).update(changed)
+    keys = []
+    if read.get('numbers') and (register := self._numbers_register(read)) is not None:
+      keys = [f'{register}:{fold(str(n))}' for n in flat_numbers(read)]
+    if keys != claim.get('joinKeys', []):
+      claim['correctedJoinKeys'] = keys
+
   def _entries(self):
-    """One claim per `material` entry; `self._entry_claims` keeps each
-    beside its entry for the illustrations' `of`."""
+    """One claim per `material` entry, as printed; `self._entry_claims`
+    keeps each beside its entry as the editor reads it, for the
+    illustrations' `of`."""
     data = self.data
     self._entry_claims = []
-    for entry in data.get('material') or ():
+    for entry, read in self._as_read('material'):
       claim = self._base('material')
       claim['materialKind'] = 'specimen'
       if 'role' in entry:
@@ -893,27 +922,34 @@ class _NodeClaims:
         claim['rangeJoin'] = True
       if keys := self._locality_keys(entry):
         claim['localityKeys'] = keys
+      self._entry_corrections(entry, read, claim)
       self._emit(claim, 'material')
-      self._entry_claims.append((entry, claim))
+      self._entry_claims.append((read, claim))
 
   def _illustrations(self):
     """One claim per `illustrations` entry on a primary node (this
     source's figures); `self._illustration_links` keeps each beside the
-    material claims its `of` names, for the link made once ids exist."""
+    material claims its `of` names, for the link made once ids exist. The
+    `of` is matched as the editor reads it against the entries as the
+    editor reads them; the claim keeps the printed `of`, with the other in
+    `corrected` when they differ."""
     self._illustration_links = []
-    for figure in self.data.get('illustrations') or ():
+    entries = [entry for entry, _ in self._entry_claims if entry is not None]
+    for figure, read in self._as_read('illustrations'):
       claim = self._base('material')
       claim['materialKind'] = 'illustration'
       claim['illustration'] = {k: v for k, v in figure.items() if k in _ILLUSTRATION_LOCATOR_FIELDS}
       for field in ('of', 'depicts'):
         if field in figure:
           claim[field] = figure[field]
-      of = figure.get('of')
+      of = (read or {}).get('of')
+      if of != figure.get('of'):
+        claim.setdefault('corrected', {})['of'] = of
       named = []
       for value in of if isinstance(of, list) else [of] if of is not None else ():
-        entries = entries_named([entry for entry, _ in self._entry_claims], value)
+        hits = entries_named(entries, value)
         for entry, specimen in self._entry_claims:
-          if any(entry is hit for hit in entries) and specimen not in named:
+          if any(entry is hit for hit in hits) and specimen not in named:
             named.append(specimen)
       for specimen in named:
         specimen.setdefault('specimenIllustrations', []).append(claim['illustration'])
@@ -935,7 +971,8 @@ class _NodeClaims:
     figure may show the specimen, so nothing is said). An entry whose role
     is `figured` (the source calls it a figured specimen) is never marked,
     nor is one whose cast, another entry's `castOf` naming it, a figure
-    names: a figure of the cast shows the original."""
+    names: a figure of the cast shows the original. Roles and `castOf` are
+    read as corrected, and an entry the editor reads away is not marked."""
     coverage = (self.audit.get('coverage') or {}).get('illustrations')
     if coverage != 'all' or 'illustrations' not in self.data:
       return
@@ -947,14 +984,15 @@ class _NodeClaims:
     def is_named(claim):
       return any(claim is hit for hit in named)
 
-    entries = [entry for entry, _ in self._entry_claims]
+    entries = [entry for entry, _ in self._entry_claims if entry is not None]
     for entry, specimen in self._entry_claims:
-      if is_named(specimen) or entry.get('role') == 'figured':
+      if entry is None or is_named(specimen) or entry.get('role') == 'figured':
         continue
       casts = [
         cast
         for other, cast in self._entry_claims
-        if other.get('castOf') is not None
+        if other is not None
+        and other.get('castOf') is not None
         and any(entry is hit for hit in entries_named(entries, other['castOf']))
       ]
       if not any(is_named(cast) for cast in casts):
@@ -1159,12 +1197,33 @@ def specimen_key(claim, value=None):
   return f'{claim["id"]}#{fold(str(value))}'
 
 
-def specimen_keys(claim):
-  """The keys of the specimens a specimen claim lists, in printed order: one
-  per number (a run's two ends; a number inside the run is no key of the
-  claim) or per label, or the claim's id alone."""
-  values = [*flat_numbers(claim), *entry_labels(claim)]
-  return list(dict.fromkeys(specimen_key(claim, value) for value in values)) or [claim['id']]
+def claim_as_read(claim):
+  """A specimen or illustration claim as the editor reads it: the
+  reference fields of its `corrected` in place of the printed ones (a null
+  removes one) and `correctedJoinKeys` as its `joinKeys`. The claim itself
+  when the editor corrects none of them."""
+  corrected = {
+    k: v for k, v in (claim.get('corrected') or {}).items() if k in (*_REFERENCE_FIELDS, 'of')
+  }
+  if not corrected and 'correctedJoinKeys' not in claim:
+    return claim
+  view = {k: v for k, v in claim.items() if k not in corrected}
+  view.update((k, v) for k, v in corrected.items() if v is not None)
+  if 'correctedJoinKeys' in claim:
+    view['joinKeys'] = claim['correctedJoinKeys']
+  return view
+
+
+def specimen_keys(claim, printed=False):
+  """The keys of the specimens a specimen claim lists, in order: one per
+  number (a run's two ends; a number inside the run is no key of the
+  claim) or per label, or the claim's id alone. The numbers and labels are
+  those the editor reads (`claim_as_read`), which are the specimens the
+  claim is about; with `printed`, those the paper prints, which a
+  correction may have set aside."""
+  view = claim if printed else claim_as_read(claim)
+  values = [*flat_numbers(view), *entry_labels(view)]
+  return list(dict.fromkeys(specimen_key(view, value) for value in values)) or [claim['id']]
 
 
 def specimen_item(claim, key):
@@ -1183,20 +1242,27 @@ def _link_same_as(claims_by_source):
   over the claims). `key` is this claim's specimen, `claim` the earlier
   claim's id and `targetKey` its specimen (`specimen_key`). A pair whose
   source is not in `claims_by_source`, or that does not resolve, is left
-  out, and a claim with none has no `sameAsLinks`."""
-  specimens = {key: _specimen_claims(claims) for key, claims in claims_by_source.items()}
+  out, and a claim with none has no `sameAsLinks`. The claims on both
+  sides are read as corrected (`claim_as_read`)."""
+  # Both sides are read as corrected: the link as the editor reads it, and
+  # the earlier claims' numbers and labels as the editor reads them.
+  specimens = {
+    key: [(claim, claim_as_read(claim)) for claim in _specimen_claims(claims)]
+    for key, claims in claims_by_source.items()
+  }
+  views = {key: [view for _, view in pairs] for key, pairs in specimens.items()}
   for claims in specimens.values():
-    for claim in claims:
+    for claim, view in claims:
       links = []
-      for link in claim.get('sameAs') or ():
-        pairs, _ = same_as_pairs(claim, link)
+      for link in view.get('sameAs') or ():
+        pairs, _ = same_as_pairs(view, link)
         for own, ref in pairs:
-          matches = entries_named(specimens.get(link['source'], ()), ref)
+          matches = entries_named(views.get(link['source'], ()), ref)
           if len(matches) == 1:
             value = ref['number'] if 'number' in ref else ref['label']
             links.append(
               {
-                'key': specimen_key(claim, own),
+                'key': specimen_key(view, own),
                 'claim': matches[0]['id'],
                 'targetKey': specimen_key(matches[0], value),
               }

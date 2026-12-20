@@ -9,7 +9,8 @@ loader (`load.py`) runs them over the corpus's own documents, both from the
 tables in `checks.py`. Each check returns a list of ``(level, message)``
 pairs, ``level`` being ``'error'`` or ``'warning'``; the caller adds the
 source key and, for a per-node check, the node path. `OCCURRENCE_SIDES`,
-`flat_numbers`, `entries_named` and `same_as_pairs` are exported for the
+`flat_numbers`, `entries_named`, `same_as_pairs`, `merge_patch` and
+`as_read_list` are exported for the
 claims extractor (`phylohist.claims`), and `in_run` for the store
 (`phylohist.store`, `specimen_history`).
 """
@@ -43,6 +44,48 @@ def _locality_objects(localities, entries=()):
     yield from (locality or {}).get('localityNumbers') or ()
   for entry in entries or ():
     yield from (entry or {}).get('localityNumbers') or ()
+
+
+def merge_patch(target, patch):
+  """RFC 7396 JSON Merge Patch: an object patch merges member by member, a
+  null member deletes, anything else replaces."""
+  if not isinstance(patch, dict):
+    return patch
+  result = dict(target) if isinstance(target, dict) else {}
+  for key, value in patch.items():
+    if value is None:
+      result.pop(key, None)
+    else:
+      result[key] = merge_patch(result.get(key), value)
+  return result
+
+
+def as_read(entry):
+  """A material entry or an illustration as the editor reads it: its own
+  `editorial.corrections` merged in and the editorial block left out. The
+  entry itself when it gives no corrections."""
+  if not isinstance(entry, dict):
+    return entry
+  corrections = (entry.get('editorial') or {}).get('corrections')
+  if not isinstance(corrections, dict):
+    return entry
+  return merge_patch({k: v for k, v in entry.items() if k != 'editorial'}, corrections)
+
+
+def as_read_list(node, field):
+  """The `material` or `illustrations` array of `node` as the editor reads
+  it, each entry by `as_read`. A node-level `editorial.corrections` that
+  names the array replaces it whole (a null deletes it), the printed
+  entries and their editorial blocks with it, so the entry-level
+  corrections read are those of the replacement's own entries. Every
+  reference to a material entry is matched over these: corrected against
+  corrected."""
+  corrections = (node.get('editorial') or {}).get('corrections')
+  if isinstance(corrections, dict) and field in corrections:
+    entries = corrections[field]
+  else:
+    entries = node.get(field)
+  return [as_read(entry) for entry in entries or ()]
 
 
 def flat_numbers(entry):
@@ -310,7 +353,8 @@ def _match_error(field, value, entries):
 
 def same_as_links(documents, source_year):
   """Every `sameAs` link on a material entry anywhere in `documents`
-  (source key to raw tree document) names a source that has a tree, not
+  (source key to raw tree document), the entries read as corrected
+  (`as_read_list`) on both sides, names a source that has a tree, not
   the entry's own, published no later than the entry's (`source_year` maps
   a source key to its year, or `None` when unknown, which is not checked);
   the link pairs this entry's specimens with its targets by the rules of
@@ -324,13 +368,14 @@ def same_as_links(documents, source_year):
       targets[key] = [
         entry
         for _, node, _ in walk_document(documents[key])
-        for entry in node.get('material') or ()
+        for entry in as_read_list(node, 'material')
+        if isinstance(entry, dict)
       ]
     return targets[key]
 
   for source_key, document in documents.items():
     for path, node, _ in walk_document(document):
-      for entry in node.get('material') or ():
+      for entry in as_read_list(node, 'material'):
         if not isinstance(entry, dict):
           continue
         where = f'{source_key} at {path}'
@@ -364,9 +409,9 @@ def same_as_links(documents, source_year):
 
 def label_lists(node):
   """The labels of one material entry are distinct specimens, so two that
-  fold alike are an error."""
+  fold alike are an error, in the entry as corrected."""
   messages = []
-  for entry in node.get('material') or ():
+  for entry in as_read_list(node, 'material'):
     if not isinstance(entry, dict):
       continue
     seen = set()
@@ -383,14 +428,15 @@ def figure_refs(node, is_cited=False):
   material entry on the node, by a number (either range endpoint) or the
   label, or else by a number inside a range pair's run (an exact match
   takes precedence), or by an `entryRef` object, whose `prefix` narrows the
-  match; no match or several is an error.
+  match; no match or several is an error. Figures and entries are both
+  read as corrected (`as_read_list`).
   A cited entry's locators name nothing on the node (`null_material`
   rejects an `of` there), so they are not read."""
   if is_cited:
     return []
   messages = []
-  entries = node.get('material') or ()
-  for figure in node.get('illustrations') or ():
+  entries = [e for e in as_read_list(node, 'material') if isinstance(e, dict)]
+  for figure in as_read_list(node, 'illustrations'):
     if not isinstance(figure, dict):
       continue
     of = figure.get('of')
@@ -407,9 +453,9 @@ def cast_refs(node):
   the node, by the same rule as figure `of` (a number, a range endpoint
   included, or a `label`, else a number inside a range pair's run, or an
   `entryRef` object); no match or several is an error, and an entry naming
-  itself is an error."""
+  itself is an error. The entries are read as corrected (`as_read_list`)."""
   messages = []
-  entries = node.get('material') or ()
+  entries = [e for e in as_read_list(node, 'material') if isinstance(e, dict)]
   for entry in entries:
     for field in ('castOf', 'fragmentOf'):
       value = entry.get(field)
@@ -635,13 +681,14 @@ NULLABLE_FIELDS = ('material', 'illustrations', 'occurrences', 'ranges')
 # reads only `NULLABLE_FIELDS` (`nomenclature.type_node` has `type: null`,
 # `nomenclature.children_null` `children: null`); `draft_nulls` reads it all.
 ALL_NULLABLE_FIELDS = (*NULLABLE_FIELDS, 'synonyms', 'type', 'children')
-_PRIMARY_ONLY_KEYS = ('of', 'depicts')
+_PRIMARY_ONLY_KEYS = ('of', 'depicts', 'editorial')
 
 
 def _locator_errors(locators, where):
-  """One error for each `of` or `depicts` on each entry of `locators`, the
-  locators of a figure in a cited work, which depict nothing of this
-  node's own."""
+  """One error for each `of`, `depicts` or `editorial` on each entry of
+  `locators`, the locators of a figure in a cited work, which depict
+  nothing of this node's own; a cited locator is corrected by the node's
+  `editorial.corrections`, inside `authority`."""
   return [
     ('error', f'{where} entry carries `{key}`')
     for locator in locators or ()
@@ -662,14 +709,16 @@ def _authorities(node):
 def null_material(node, is_cited):
   """A cited entry (a synonymy entry, an earlier state) locates the cited
   work's own material, so it carries none of `material`, `occurrences`,
-  `horizons`, `localities` or `ranges`, null or not, and none of `pages` or `illustrations` either:
-  the cited work's locators go inside its `authority`, where `of` and
-  `depicts` are not allowed, on any node. A primary node's own page and
-  figures sit on the node, so its `authority` never carries locators
-  alone. A `material: null` node beside an illustration that still names
-  one (`of` set) contradicts itself. A `synonyms: null` (the source prints
-  no synonymy for the node) is an error on a cited entry, which lists
-  synonymy of its own, and beside a `non` list, which is a synonymy."""
+  `horizons`, `localities` or `ranges`, null or not, and none of `pages`
+  or `illustrations` either: the cited work's locators go inside its
+  `authority`, where `of`, `depicts` and an entry's own `editorial` are
+  not allowed, on any node. A primary node's own page and figures sit on
+  the node, so its `authority` never carries locators alone. A `material:
+  null` node beside an illustration that still names one (`of` set, the
+  figure read as corrected) contradicts itself. A `synonyms: null` (the
+  source prints no synonymy for the node) is an error on a cited entry,
+  which lists synonymy of its own, and beside a `non` list, which is a
+  synonymy."""
   messages = []
   block = node.get('authority')
   if is_cited:
@@ -695,7 +744,7 @@ def null_material(node, is_cited):
     messages.extend(_locator_errors(authority.get('illustrations'), '`authority.illustrations`'))
   if not is_cited and 'material' in node and node.get('material') is None:
     if any(
-      isinstance(f, dict) and f.get('of') is not None for f in node.get('illustrations') or ()
+      isinstance(f, dict) and f.get('of') is not None for f in as_read_list(node, 'illustrations')
     ):
       messages.append(('error', '`material: null` beside a figure whose `of` names one'))
   if 'synonyms' in node and node['synonyms'] is None:

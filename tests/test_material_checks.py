@@ -534,6 +534,117 @@ def test_figure_refs_object_of_disambiguates_prefix():
   ]
 
 
+# -- corrections: corrected is compared with corrected -------------------------
+
+
+def _fix(**corrections):
+  return {'corrections': corrections, 'basis': 'the plate runs in number order'}
+
+
+def test_as_read_merges_an_entrys_own_corrections():
+  entry = {'prefix': 'USNM', 'numbers': [[57644, 57645]], 'editorial': _fix(numbers=[57643])}
+  assert material.as_read(entry) == {'prefix': 'USNM', 'numbers': [57643]}
+  plain = {'numbers': [1], 'editorial': {'inferred': ['numbers'], 'basis': 'b'}}
+  assert material.as_read(plain) is plain
+  assert material.as_read('text') == 'text'
+
+
+def test_as_read_list_takes_a_node_level_array_whole():
+  printed = {'numbers': [1], 'editorial': _fix(numbers=[2])}
+  node = {'material': [printed]}
+  assert material.as_read_list(node, 'material') == [{'numbers': [2]}]
+  assert material.as_read_list({}, 'material') == []
+  # The node's replacement stands in place of the printed array, its
+  # entries' editorial blocks gone with it; the replacement's own apply.
+  node['editorial'] = _fix(
+    material=[{'numbers': [7]}, {'numbers': [8], 'editorial': _fix(numbers=[9])}]
+  )
+  assert material.as_read_list(node, 'material') == [{'numbers': [7]}, {'numbers': [9]}]
+  node['editorial'] = _fix(material=None)
+  assert material.as_read_list(node, 'material') == []
+  assert material.as_read_list(node, 'illustrations') == []
+
+
+def test_figure_refs_reads_the_material_as_corrected():
+  node = {
+    'material': [{'prefix': 'USNM', 'numbers': [[57644, 57645]]}],
+    'illustrations': [{'plate': 22, 'figures': 2, 'of': 57643}],
+  }
+  assert material.figure_refs(node) == [
+    ('error', 'figure "of" value "57643" matches 0 material entries, not 1'),
+  ]
+  node['material'][0]['editorial'] = _fix(numbers=[57643])
+  assert material.figure_refs(node) == []
+  # The printed number no longer names the entry.
+  node['illustrations'][0]['of'] = 57644
+  assert material.figure_refs(node) == [
+    ('error', 'figure "of" value "57644" matches 0 material entries, not 1'),
+  ]
+
+
+def test_figure_refs_reads_the_figure_as_corrected():
+  node = {
+    'material': [{'labels': 'A'}],
+    'illustrations': [{'plate': 1, 'of': 'B', 'editorial': _fix(of='A')}],
+  }
+  assert material.figure_refs(node) == []
+  # A node-level correction restates the array, and its entries are read.
+  node = {
+    'material': [{'labels': 'A'}],
+    'illustrations': [{'plate': 1, 'of': 'B'}],
+    'editorial': _fix(illustrations=[{'plate': 1, 'of': 'A'}]),
+  }
+  assert material.figure_refs(node) == []
+  node['editorial'] = _fix(material=[{'labels': 'B'}])
+  assert material.figure_refs(node) == []
+
+
+def test_cast_refs_and_label_lists_read_the_entries_as_corrected():
+  node = {
+    'material': [
+      {'numbers': [198], 'editorial': _fix(numbers=[199])},
+      {'labels': 'cast', 'castOf': 198, 'editorial': _fix(castOf=199)},
+    ]
+  }
+  assert material.cast_refs(node) == []
+  del node['material'][1]['editorial']
+  assert material.cast_refs(node) == [('error', 'castOf "198" matches 0 material entries, not 1')]
+  doubled = {'material': [{'labels': ['A', 'a'], 'editorial': _fix(labels=['A', 'B'])}]}
+  assert material.label_lists(doubled) == []
+
+
+def test_same_as_links_read_both_sides_as_corrected():
+  def documents(earlier, later):
+    def tree(entry):
+      return {'taxonomies': [{'taxon': 'x', 'material': [entry]}]}
+
+    return {'early': tree(earlier), 'late': tree(later)}
+
+  link = {'source': 'early', 'numbers': [57643]}
+  misprint = {'numbers': [[57644, 57645]]}
+  years = {'early': 1911, 'late': 1962}.get
+  [(level, message)] = material.same_as_links(
+    documents(misprint, {'numbers': [5], 'sameAs': link}), years
+  )
+  assert level == 'error' and '"57643" matches 0 entries in "early"' in message
+  fixed = {**misprint, 'editorial': _fix(numbers=[57643])}
+  assert material.same_as_links(documents(fixed, {'numbers': [5], 'sameAs': link}), years) == []
+  # The link itself is read as corrected too.
+  wrong = {'numbers': [5], 'sameAs': {'source': 'early', 'numbers': [1]}}
+  wrong['editorial'] = _fix(sameAs=link)
+  assert material.same_as_links(documents(fixed, wrong), years) == []
+
+
+def test_a_cited_locator_carries_no_editorial_of_its_own():
+  node = {'authority': {'source': 's', 'illustrations': [{'plate': 1, 'editorial': _fix(plate=2)}]}}
+  assert material.null_material(node, True) == [
+    ('error', '`authority.illustrations` entry carries `editorial`'),
+  ]
+  # `material: null` beside a figure whose `of` the editor removes is quiet.
+  node = {'material': None, 'illustrations': [{'plate': 1, 'of': 5, 'editorial': _fix(of=None)}]}
+  assert material.null_material(node, False) == []
+
+
 # -- cast_refs -------------------------------------------------------------------
 
 
