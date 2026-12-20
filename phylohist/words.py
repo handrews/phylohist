@@ -12,9 +12,10 @@ import re
 
 from . import blocks
 from .acts import RELATED_ACTS
-from .claims import specimen_item, specimen_keys
+from .claims import claim_as_read, specimen_item, specimen_keys
 from .closure import Closure
 from .derivatives import BY_FIELD
+from .loader.material import in_run
 from .names import fold, fold_forms, key_stem
 from .ranks import GENUS_GROUP, SPECIES_GROUP, fold_rank
 
@@ -106,6 +107,24 @@ def _numbers_words(claim, numbers=None):
   just the numbers. `numbers` overrides the claim's own (a printed run)."""
   words = _range_words(claim['numbers'] if numbers is None else numbers)
   return f'{claim["prefix"]} {words}' if claim.get('prefix') else words
+
+
+def _identity_words(claim):
+  """The numbers of a claim (`_numbers_words`) and its labels, each label
+  quoted, or `None` when it has neither."""
+  parts = [_numbers_words(claim)] if claim.get('numbers') else []
+  parts += [f'"{label}"' for label in claim.get('labels') or ()]
+  return ', '.join(parts) or None
+
+
+def _holds(claim, item):
+  """Whether the folded number or label `item` is one of the claim's
+  numbers, lies inside one of its runs, or is one of its labels."""
+  for number in claim.get('numbers') or ():
+    ends = [fold(str(end)) for end in (number if isinstance(number, list) else [number])]
+    if item in ends or (len(ends) == 2 and in_run(item, *ends)):
+      return True
+  return any(fold(str(label)) == item for label in claim.get('labels') or ())
 
 
 def _illustration_words(illustration):
@@ -829,12 +848,12 @@ class Words:
   def _figures_of(self, claim, key):
     """The locators of the figures that name the specimen `key` stands for
     among the several numbers or labels a claim carries: each
-    `illustrationClaims` figure whose `of` has a value equal, folded, to
-    the key's number or label."""
+    `illustrationClaims` figure whose `of`, as the editor reads it, has a
+    value equal, folded, to the key's number or label."""
     wanted = specimen_item(claim, key)
     found = []
     for figure in map(self.store.by_id.get, claim.get('illustrationClaims') or ()):
-      of = figure.get('of')
+      of = claim_as_read(figure).get('of')
       values = of if isinstance(of, list) else [of]
       named = [v.get('number', v.get('label')) if isinstance(v, dict) else v for v in values]
       if any(n is not None and fold(str(n)) == wanted for n in named):
@@ -869,7 +888,11 @@ class Words:
     nothing. A claim reached only through a `sameAs` link (`carrier` is the
     claim that carries it) names the one number or label the link ties,
     and ends with whose statement the link is: the carrier's source, or the
-    editor's inference."""
+    editor's inference. A claim whose numbers or labels the editor corrects
+    gives them as printed, "printed in error", and then as the editor reads
+    them, whichever of the two was asked for; its figures are those of the
+    corrected reading, so asked for by a number the correction sets aside
+    it says nothing of figures."""
     role = claim.get('role')
     taxon = self.display(claim['subject'], claim['source'], claim['path'])
     if role:
@@ -883,18 +906,32 @@ class Words:
     printed = _numbers_words(claim) if claim.get('numbers') else None
     run_words = [_numbers_words(claim, [run]) for run in runs or ()]
     own = self._own_words(claim, key) if carrier is not None and key is not None else None
-    if runs:
+    read = claim_as_read(claim)
+    corrected = claim.get('corrected') or {}
+    misprinted = any(field in corrected for field in ('prefix', 'numbers', 'labels'))
+    # Asked for by a number or label only the printed reading has.
+    set_aside = misprinted and key is not None and not _holds(read, specimen_item(claim, key))
+    if misprinted:
+      as_printed, as_read = _identity_words(claim), _identity_words(read)
+      if as_printed:
+        words += f' as {as_printed}, printed in error'
+      if as_read:
+        words += f'{";" if as_printed else ","} read as {as_read}'
+    elif runs:
       words += ' in the run ' + ', '.join(run_words)
     elif own:
       words += f' as {own}'
     elif printed and printed != number:
       words += f' as {printed}'
-    several = claim.get('rangeJoin') or len(specimen_keys(claim)) > 1
-    figures = (
-      self._figures_of(claim, key)
-      if several and key is not None
-      else claim.get('specimenIllustrations') or ()
+    several = (
+      any(isinstance(n, list) for n in read.get('numbers') or ()) or len(specimen_keys(claim)) > 1
     )
+    if set_aside:
+      figures = ()
+    elif several and key is not None:
+      figures = self._figures_of(claim, key)
+    else:
+      figures = claim.get('specimenIllustrations') or ()
     figures = [
       _illustration_words({k: v for k, v in figure.items() if k != 'notes'})
       + ('?' if figure.get('uncertain') else '')
@@ -902,7 +939,7 @@ class Words:
     ]
     if figures:
       words += '; figured ' + '; '.join(figures)
-    elif claim.get('figured') is False:
+    elif claim.get('figured') is False and not set_aside:
       words += '; not figured'
     if carrier is not None:
       if carrier.get('inferred') or 'sameAs' in (carrier.get('inferredFields') or ()):

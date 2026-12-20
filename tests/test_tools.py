@@ -2510,3 +2510,93 @@ def test_printed_attribution_joins_the_author_names(store):
   forms = [e['printed'] for e in block['entries']]
   assert 'Pompeckj, 1896' in forms
   assert not any('[' in f for f in forms)
+
+
+# -- specimen_history over corrected numbers -----------------------------------
+
+_FIX = {'basis': 'the plate runs in number order'}
+CORRECTED = {
+  'taxon': 'rhenopyrgus',
+  'children': [
+    {
+      'taxon': 'grayae_bather_1915',
+      'material': [
+        {
+          'prefix': 'USNM',
+          'numbers': [[57644, 67645]],
+          'editorial': {**_FIX, 'corrections': {'numbers': [[57644, 57645]]}},
+        }
+      ],
+      'illustrations': [
+        {'plate': 22, 'figures': 3, 'of': 57644},
+        {'plate': 22, 'figures': 4, 'of': 57645},
+      ],
+    },
+    {
+      'taxon': 'sardesoni_bather_1915',
+      'material': [
+        {
+          'prefix': 'USNM',
+          'numbers': [[57644, 57645]],
+          'editorial': {**_FIX, 'corrections': {'numbers': [57643]}},
+        }
+      ],
+      'illustrations': [{'plate': 22, 'figures': 2, 'of': 57643}],
+    },
+  ],
+}
+
+
+@pytest.fixture(scope='module')
+def corrected(corpus, tmp_path_factory):
+  """A `ClaimStore` over a copy of `phylohist/table/` whose `1961_dehm` file is
+  replaced by the claims of one synthetic tree with two misprinted entries."""
+  directory = tmp_path_factory.mktemp('corrected')
+  shutil.copytree(corpus.claims, directory, dirs_exist_ok=True)
+  root = Tree(
+    CORRECTED,
+    {
+      'source_key': '1961_dehm',
+      'type': 'taxonomy',
+      'position': 240,
+      'file_prefixes': {'USNM': 'usnm'},
+    },
+    corpus=corpus.records,
+  )
+  claims = extract(corpus.records, {'1961_dehm': [root]})['1961_dehm']
+  (directory / '1961_dehm.jsonl').write_text(''.join(json.dumps(c) + '\n' for c in claims))
+  return ClaimStore(directory)
+
+
+def _dehm_sentences(store, number):
+  block = store.specimen_history(number)
+  return [e['sentence'] for e in block.get('entries', ()) if e['source'] == '1961_dehm']
+
+
+def test_specimen_history_finds_a_claim_by_its_corrected_number(corrected):
+  # One slab printed under the next caption's two numbers, read as 57643.
+  slab = (
+    'cited under Rhenopyrgus sardesoni as USNM 57644–57645, printed in error; read as USNM 57643'
+  )
+  assert _dehm_sentences(corrected, 'USNM 57643') == [slab + '; figured pl. 22, fig. 2']
+  # The run whose second end is misprinted: each specimen of the corrected
+  # run has its own figure.
+  run = (
+    'cited under Rhenopyrgus grayae as USNM 57644–67645, printed in error; read as USNM 57644–57645'
+  )
+  assert _dehm_sentences(corrected, 'USNM 57645') == [run + '; figured pl. 22, fig. 4', slab]
+
+
+def test_specimen_history_finds_a_claim_by_its_printed_number(corrected):
+  slab = (
+    'cited under Rhenopyrgus sardesoni as USNM 57644–57645, printed in error; read as USNM 57643'
+  )
+  run = (
+    'cited under Rhenopyrgus grayae as USNM 57644–67645, printed in error; read as USNM 57644–57645'
+  )
+  # 57644 is in both readings of the run, and only in the printed slab.
+  assert _dehm_sentences(corrected, 'USNM 57644') == [run + '; figured pl. 22, fig. 3', slab]
+  # A number only the misprint holds, at its end or inside it, finds the
+  # claim and says nothing of figures.
+  assert _dehm_sentences(corrected, 'USNM 67645') == [run]
+  assert _dehm_sentences(corrected, 'USNM 60000') == [run]
