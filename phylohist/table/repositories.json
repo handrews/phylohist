@@ -553,6 +553,13 @@
   ],
   "type": "institution"
  },
+ "uwipg-unknown": {
+  "name": "unknown",
+  "prefixes": [
+   "UWIPG"
+  ],
+  "type": "institution"
+ },
  "vmm": {
   "name": "Victoria Memorial Museum",
   "place": "Ottawa",

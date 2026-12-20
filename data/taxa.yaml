@@ -12445,6 +12445,21 @@ peytoia:
     source: 1911b_walcott
     pages: 55
   citedAs: Genus PEYTOIA, new genus
+peytoyia-anomalocaris-sp_masiak_żylińska_1994:
+  name: null
+  rank: species
+  authority:
+    source: 1994_masiak_żylińska
+    pages: 334
+    illustrations:
+    - page: 338
+      figures: A
+      of: B/III/1
+      depicts: specimen
+    - page: 338
+      figures: B
+      of: B/III/1
+      depicts: drawing
 phaenoschismatidae:
   name: Phaenoschismatidae
   rank: Family
@@ -14340,8 +14355,31 @@ rotadiscus-sp_masiak_żylińska_1994:
   name: null
   rank: species
   authority:
-    auth: [Masiak, Żylińska]
-    year: 1994
+    source: 1994_masiak_żylińska
+    pages: 331
+    illustrations:
+    - page: 337
+      figures:
+      - [A, B]
+      of: B/I/2
+      depicts: specimen
+    - page: 337
+      figures: C
+      of: B/II/23
+      depicts: specimen
+    - page: 337
+      figures: D
+      of: B/II/24
+      depicts: specimen
+      notes: >-
+        Captions for both V. czarnockii and R. sp. claim B/II/24b is depicted,
+        but the specimens are very different.  B/II/24b is also listed in the
+        V. czarnockii text so that is probably the correct caption, but there
+        is no other indication of what the R. sp. speciman might be called.
+        Given that this specimen appears to fit the caption given for figure C
+        (peripheral fragment) while figure C appears to fit this figure's
+        caption (juvenile specimen), the identity of these specimens is
+        quite unclear.
 rotalaria_lamarck_1816:
   name: rotalaria
   authority:

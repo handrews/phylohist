@@ -36450,6 +36450,22 @@
   "name": "Peytoia",
   "rank": "genus"
  },
+ "peytoyia-anomalocaris-sp_masiak_żylińska_1994": {
+  "authority": {
+   "authors": [
+    "Masiak",
+    "Żylińska"
+   ],
+   "display": "Masiak, Żylińska 1994",
+   "source": "1994_masiak_żylińska",
+   "year": 1994
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
+ },
  "phaenoschismatidae": {
   "authority": {
    "authors": [
@@ -42056,6 +42072,7 @@
     "Żylińska"
    ],
    "display": "Masiak, Żylińska 1994",
+   "source": "1994_masiak_żylińska",
    "year": 1994
   },
   "folded": [],

@@ -373,6 +373,11 @@ uu:
   type: institution
   place: Salt Lake City
   prefixes: [UU]
+uwipg-unknown:
+  name: unknown
+  type: institution
+  prefixes: [UWIPG]
+  notes: from 1994_masiak_żylińska
 vmm:
   name: Victoria Memorial Museum
   type: institution
