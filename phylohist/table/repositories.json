@@ -562,6 +562,11 @@
   "type": "institution",
   "within": "gsc"
  },
+ "walcott-l": {
+  "name": "Charles Doolittle Walcott",
+  "subject": "localities",
+  "type": "person"
+ },
  "ypm": {
   "name": "Yale Peabody Museum of Natural History",
   "prefixes": [

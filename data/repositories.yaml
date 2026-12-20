@@ -383,6 +383,13 @@ vmm:
     The Geological Survey of Canada's museum under its 1910s name (Bather
     1914); later the National Museum of Canada, now the Canadian Museum of
     Nature.
+walcott-l:
+  name: Charles Doolittle Walcott
+  type: person
+  subject: localities
+  notes: >
+    Walcott apparently had his own locality numbering/labeling system,
+    at least for his Burgess Shale work.
 ypm:
   name: Yale Peabody Museum of Natural History
   type: institution
