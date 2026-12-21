@@ -257,6 +257,18 @@ def main(argv):
     action='store_true',
     help='show only the load errors when there are any, else its warnings',
   )
+  parser.add_argument(
+    '-o',
+    '--output',
+    choices=('basic', 'detailed', 'verbose', 'list', 'hierarchical'),
+    default='hierarchical',
+    help='set the JSON Schema output format',
+  )
+  parser.add_argument(
+    '--trace',
+    action='store_true',
+    help='enable JSON Schema trace behavior',
+  )
   # The expected-warnings file to prune; by default the committed one, and
   # only on a full run over data/ into phylohist/table/.
   parser.add_argument('--expected', type=pathlib.Path, help=argparse.SUPPRESS)
@@ -271,7 +283,7 @@ def main(argv):
   failure = None
   with _holding(args.errors_only), collecting() as logged:
     try:
-      corpus = load(drafts=args.draft, tolerate=args.tolerate, data_dir=args.data)
+      corpus = load(drafts=args.draft, tolerate=args.tolerate, data_dir=args.data, out=args.output)
     except LoadError as exc:
       failure = exc
   if failure:
