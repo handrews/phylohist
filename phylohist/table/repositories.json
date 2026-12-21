@@ -23,6 +23,14 @@
   ],
   "type": "institution"
  },
+ "chernyshev": {
+  "name": "Chernyshev Central Research Geological Museum",
+  "place": "St. Petersburg, Russia",
+  "prefixes": [
+   "TsNIGR"
+  ],
+  "type": "institution"
+ },
  "complutense": {
   "name": "Palaeontological Collection of the School of Geological Sciences, Complutense University of Madrid",
   "place": "Madrid",

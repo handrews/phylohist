@@ -1,0 +1,96 @@
+prefixes:
+  TsNIGR: chernyshev
+horizons:
+  sinsk:
+    unit:
+    - Sinsk Formation
+    series: Lower Cambrian
+    localStage: Botomian
+  siligir:
+    unit:
+    - Siligir Formation
+    series: Middle Cambrian
+    localStage: Mayan
+    biozone: Lejopyge laevigata-Aldanaspis truncata
+  orakta:
+    unit:
+    - Orakta Formation
+    series: Upper Cambrian
+    localStage: Ayusokkanian
+localities:
+  anabar:
+    location:
+    - southeastern slope of the Anabar Massif
+    - Siberian Platform
+  kulyumbe:
+    location:
+    - Kulyumbe River
+    - northwestern Siberian Platform
+  lena:
+    location:
+    - near right bank of Lena river
+    - south of Yakutsk
+    - Russia
+taxonomies:
+- taxon: lophophorates
+  children:
+  - openTaxon: unknown-group_friend.d_zhuravlev_solov'ev_2002
+    new: true
+    provisional: true
+    altPlacements:
+    - taxon: deuterostomia
+      group: total
+      editorial:
+        inferred: [group]
+        basis: on page 23, "a group of preechinoderm deuterostomes"
+    editorial:
+      inferred: true
+      basis: >-
+        The paper discusses the similarities of Eomedusa (as a paropsonemid)
+        and Eldonia (as an eldoniid).  There are no formal trees in the paper.
+    children:
+    - taxon: eldoniids
+      provisional: true
+      type:
+        taxon: eldonia
+      children:
+      - taxon: eldonia
+        children:
+        - taxon: ludwigi_walcott_1911
+          material:
+          - prefix: TsNIGR
+            numbers: [1/12886]
+            horizon: siligir
+            locality: anabar
+          illustrations:
+          - page: 22
+            figures: 2a
+            of: 1/12886
+            depicts: specimen
+          - page: 22
+            figures: 2b
+            of: 1/12886
+            depicts: drawing
+        - openTaxon: eldonia-sp-1_friend.d_zhuravlev_solov'ev_2002
+          new: true
+          notes: Actual source unclear, not a new specimen in this paper.
+          occurrences:
+          - horizon: sinsk
+            locality: lena
+        - openTaxon: eldonia-sp-2_friend.d_zhuravlev_solov'ev_2002
+          new: true
+          notes: Actual source unclear, not a new specimen in this paper.
+          occurrences:
+          - horizon: siligir
+            locality: anabar
+    - taxon: paropsonemids
+      provisional: true
+      type:
+        taxon: paropsonema
+      children:
+      - taxon: eomedusa
+        children:
+        - taxon: datsenkoi_popov_1967
+          occurrences:
+          - horizon: orakta
+            locality: kulyumbe

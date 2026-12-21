@@ -17061,7 +17061,10 @@
    "tree": false
   },
   "2002_friend.d_zhuravlev_solov'ev": {
-   "acts": {},
+   "acts": {
+    "placeholder": 3,
+    "type": 2
+   },
    "audit": {
     "state": "unaudited"
    },
@@ -17081,7 +17084,13 @@
     "volume": 36,
     "year": 2002
    },
-   "claims": {},
+   "claims": {
+    "act": 5,
+    "editorial": 2,
+    "material": 7,
+    "placement": 10,
+    "usage": 13
+   },
    "coverage": {
     "illustrations": null,
     "material": null,
@@ -17092,11 +17101,29 @@
     "synonymy": null,
     "types": null
    },
-   "derived": {},
-   "derivedCoverage": {},
+   "derived": {
+    "illustrations": 2,
+    "material": 1,
+    "newTaxa": 2,
+    "occurrences": 4,
+    "skeleton": 21,
+    "types": 2
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
    "inconsistencies": [],
-   "material": {},
-   "tree": false
+   "material": {
+    "illustration": 2,
+    "occurrence": 4,
+    "specimen": 1
+   },
+   "tree": true
   },
   "2002_gil cid_domínguez alonso": {
    "acts": {
@@ -25837,6 +25864,7 @@
    "1758_linnaeus"
   ],
   "datsenkoi_popov_1967": [
+   "2002_friend.d_zhuravlev_solov'ev",
    "2012_macgabhann"
   ],
   "davisii_mccoy_1848": [
@@ -25969,6 +25997,7 @@
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler"
   ],
   "deuterostomia": [
+   "2002_friend.d_zhuravlev_solov'ev",
    "2015_conway morris_halgedahl_selden_jarrard",
    "2019_kimmig.j_meyer.r.c_lieberman.b.s",
    "2020_yang.x.f_kimmig.j_lieberman.b.s_peng.s.c",
@@ -26872,6 +26901,7 @@
    "1973_durham",
    "1991_dzik",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
+   "2002_friend.d_zhuravlev_solov'ev",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2003_alessandrello.a_bracchi.g",
    "2010_caron_conway morris_shu.d",
@@ -26879,6 +26909,12 @@
    "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
+  ],
+  "eldonia-sp-1_friend.d_zhuravlev_solov'ev_2002": [
+   "2002_friend.d_zhuravlev_solov'ev"
+  ],
+  "eldonia-sp-2_friend.d_zhuravlev_solov'ev_2002": [
+   "2002_friend.d_zhuravlev_solov'ev"
   ],
   "eldonia-sp_gutiérrez-marco_garcía-bellido_2015": [
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
@@ -26912,6 +26948,7 @@
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "eldoniids": [
+   "2002_friend.d_zhuravlev_solov'ev",
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j"
   ],
@@ -27210,6 +27247,7 @@
    "1973_sprinkle"
   ],
   "eomedusa": [
+   "2002_friend.d_zhuravlev_solov'ev",
    "2012_macgabhann"
   ],
   "eopostibulla": [
@@ -29669,7 +29707,8 @@
   ],
   "lophophorates": [
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
-   "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y"
+   "1999_zhao.y.l_yuan.j.l_zhu.m.y_yang.r.d_guo.q.j_qian.y_huang.y.z_pan.y",
+   "2002_friend.d_zhuravlev_solov'ev"
   ],
   "lophotocystis": [
    "1997_paul.c.r.c"
@@ -29723,6 +29762,7 @@
    "1962_madsen.f.j",
    "1973_durham",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
+   "2002_friend.d_zhuravlev_solov'ev",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
@@ -31131,6 +31171,7 @@
    "1916_ruedemann",
    "1956f_harrington_moore",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
+   "2002_friend.d_zhuravlev_solov'ev",
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
    "2012_macgabhann",
@@ -31151,6 +31192,7 @@
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "paropsonemids": [
+   "2002_friend.d_zhuravlev_solov'ev",
    "2010_macgabhann_murray.j",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
@@ -34351,6 +34393,9 @@
   "unicolor_leske_1778": [
    "1778_leske",
    "1816b_lamarck"
+  ],
+  "unknown-group_friend.d_zhuravlev_solov'ev_2002": [
+   "2002_friend.d_zhuravlev_solov'ev"
   ],
   "unnamed-genus_linnaeus_1741": [
    "1741_linnaeus"

@@ -273,6 +273,11 @@ tmf:
   type: institution
   prefixes: [TMF]
   notes: Possibly in Hobart, Tasmania; Jell, Burrett & Banks 1985.
+chernyshev:
+  name: Chernyshev Central Research Geological Museum
+  type: institution
+  prefixes: [TsNIGR]
+  place: St. Petersburg, Russia
 u-cincinnati:
   name: University of Cincinnati
   type: institution
