@@ -239,6 +239,7 @@
   "martin.m": "Martin",
   "martin.w": "Martin",
   "maruyama.s": "Maruyama",
+  "masiak": "Masiak",
   "matsumoto": "Matsumoto",
   "mccoy": "McCoy",
   "mckinney": "McKinney",
@@ -424,7 +425,8 @@
   "zhuravlev": "Zhuravlev",
   "zittel": "Zittel",
   "álvaro": "Álvaro",
-  "šinágl": "Šinágl"
+  "šinágl": "Šinágl",
+  "żylińska": "Żylińska"
  },
  "holotypeConflicts": [],
  "sources": {
@@ -15633,6 +15635,69 @@
    "material": {},
    "tree": true
   },
+  "1994_masiak_żylińska": {
+   "acts": {
+    "placeholder": 2
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Masiak",
+     "Żylińska"
+    ],
+    "in": "Acta Palaeontologica Polonica",
+    "number": 4,
+    "pages": [
+     329,
+     340
+    ],
+    "title": "Burgess Shale-type fossils in Cambrian sandstones of the Holy Cross Mountains",
+    "volume": 39,
+    "year": 1994
+   },
+   "claims": {
+    "acceptance": 1,
+    "act": 2,
+    "material": 17,
+    "placement": 3,
+    "usage": 8
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 9,
+    "material": 5,
+    "newTaxa": 2,
+    "occurrences": 3,
+    "skeleton": 11,
+    "synonymy": 1
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 9,
+    "occurrence": 3,
+    "specimen": 5
+   },
+   "tree": true
+  },
   "1994_sprinkle_wahlman": {
    "acts": {
     "emended": 2,
@@ -24096,7 +24161,8 @@
   ],
   "brzechowia": [
    "1960_stasińska",
-   "1991_dzik"
+   "1991_dzik",
+   "1994_masiak_żylińska"
   ],
   "brzechowia-sp_czarnocki_1941": [
    "1991_dzik",
@@ -25687,6 +25753,7 @@
   "czarnockii_stasińska_1960": [
    "1960_stasińska",
    "1991_dzik",
+   "1994_masiak_żylińska",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "céphalopodes": [
@@ -31247,7 +31314,11 @@
   ],
   "peytoia": [
    "1911b_walcott",
-   "1956g_harrington_moore"
+   "1956g_harrington_moore",
+   "1994_masiak_żylińska"
+  ],
+  "peytoyia-anomalocaris-sp_masiak_żylińska_1994": [
+   "1994_masiak_żylińska"
   ],
   "phaenoschismatidae": [
    "1983_jell"
@@ -32515,6 +32586,7 @@
   ],
   "rotadiscus": [
    "1991_dzik",
+   "1994_masiak_żylińska",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d",
@@ -32522,6 +32594,7 @@
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "rotadiscus-sp_masiak_żylińska_1994": [
+   "1994_masiak_żylińska",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "rotalaria_lamarck_1816": [
@@ -34270,6 +34343,7 @@
   "velumbrella": [
    "1960_stasińska",
    "1991_dzik",
+   "1994_masiak_żylińska",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"

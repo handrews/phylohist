@@ -882,6 +882,9 @@ martin.w:
 maruyama.s:
   surname: Maruyama
   given: Shigenori
+masiak:
+  surname: Masiak
+  given: Monika
 matsumoto:
   surname: Matsumoto
   given: Hikoshichirō
@@ -1573,3 +1576,6 @@ zittel:
   given: Karl Alfred von
   birth: 1839
   death: 1904
+żylińska:
+  surname: Żylińska
+  given: Anna

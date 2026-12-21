@@ -1,0 +1,150 @@
+prefixes:
+  UWIPG: uwipg-unknown
+horizons:
+  ociesięki:
+    unit:
+    - slope debris
+    - Ociesięki Sandstone Formation
+    series: Lower Cambrian
+    biozone: Holmia-Schmidtiellus
+  słowiec:
+    unit:
+    - unbedded coarse sandstones
+    - Słowiec Sandstone Formation
+    series: Middle Cambrian
+    biozone: Paradoxides insularis and Paradoxides pinus
+  klonówka:
+    unit:
+    - Klonówka Shale Formation
+    series: Upper Cambrian
+    biozone: Protopeltura
+localities:
+  malkowska:
+    location:
+    - Malkowska Hill
+    - near Malkowice,
+    - about 8 km southwestwards from Iwaniska
+    - Wygietzów range
+    - Holy Cross Mountains
+    - Poland
+  brzechów:
+    location:
+    - heaps of stones on fields and field balks
+    - in the vicinity of Brzechów
+    - Holy Cross Mountains
+    - Poland
+  wiśniówka:
+    location:
+    - Wiśniówka quarries
+    - Holy Cross Mountains
+    - Poland
+taxonomies:
+- taxon: velumbrella
+  authority: null
+  pages: 330
+  children:
+  - taxon: czarnockii_stasińska_1960
+    material:
+    - prefix: UWIPG
+      numbers:
+      - B/II/1
+      horizon: ociesięki
+      locality: malkowska
+    - prefix: UWIPG
+      numbers:
+      - B/II/3
+      - B/II/5
+      - B/II/24
+      horizon: słowiec
+      locality: brzechów
+    - prefix: UWIPG
+      numbers:
+      - B/II/6
+      - B/II/18
+    illustrations:
+    - page: 335
+      figures: A
+      of: B/II/1
+      depicts: specimen
+    - page: 335
+      figures: B
+      of: B/II/5
+      depicts: specimen
+    - page: 335
+      figures: C
+      of: B/II/24
+      depicts: specimen
+      notes: >-
+        Captions for both V. czarnockii and R. sp. claim B/II/24b is depicted,
+        but the specimens are very different.  B/II/24b is also listed in the
+        V. czarnockii text so that is probably the correct caption, but there
+        is no other indication of what the R. sp. speciman might be called.
+    - page: 335
+      figures: D
+      of: B/II/3
+      depicts: specimen
+- taxon: rotadiscus
+  authority: null
+  pages: 331
+  children:
+  - openTaxon: rotadiscus-sp_masiak_żylińska_1994
+    new: true
+    pages: 331
+    synonyms:
+    - parents:
+      - taxon: brzechowia
+        quoted: true
+    material:
+    - prefix: UWIPG
+      numbers:
+      - B/I/2
+      - B/II/23
+      - B/II/24
+    illustrations:
+    - page: 337
+      figures:
+      - [A, B]
+      of: B/I/2
+      depicts: specimen
+    - page: 337
+      figures: C
+      of: B/II/23
+      depicts: specimen
+    - page: 337
+      figures: D
+      of: B/II/24
+      depicts: specimen
+      notes: >-
+        Captions for both V. czarnockii and R. sp. claim B/II/24b is depicted,
+        but the specimens are very different.  B/II/24b is also listed in the
+        V. czarnockii text so that is probably the correct caption, but there
+        is no other indication of what the R. sp. speciman might be called.
+        Given that this specimen appears to fit the caption given for figure C
+        (peripheral fragment) while figure C appears to fit this figure's
+        caption (juvenile specimen), the identity of these specimens is
+        quite unclear.
+- taxon: peytoia
+  quoted: true
+  authority: null
+  pages: 334
+  notes: >
+    The genus 'Peytoia' is now believed to be the mouthparts of the arthropod
+    Anomalocaris (Whittington & Briggs 1985).
+  children:
+  - openTaxon: peytoyia-anomalocaris-sp_masiak_żylińska_1994
+    new: true
+    pages: 334
+    material:
+    - prefix: UWIPG
+      numbers: [B/III/1]
+      horizon: klonówka
+      locality: wiśniówka
+    illustrations:
+    - page: 338
+      figures: A
+      of: B/III/1
+      depicts: specimen
+    - page: 338
+      figures: B
+      of: B/III/1
+      depicts: drawing
