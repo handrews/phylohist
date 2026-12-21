@@ -1,0 +1,161 @@
+notes: >-
+  Only the skeleton so far.  The extensive synonym lists and
+  materials still need to be added.
+taxonomies:
+- taxon: cambroernids
+  citedAs: Unranked stem-group CAMBROERNIDS Caron et al., 2010
+  rank: Unranked
+  term: stem
+  pages: 66
+  children:
+  - taxon: eldoniata_macgabhann_2012
+    citedAs: Class ELDONIATA class nov.
+    rank: Class
+    new: true
+    nudum: true
+    pages: 66
+    children:
+    - taxon: eldonida_macgabhann_2012
+      citedAs: Order ELDONIDA ord. nov.
+      rank: Order
+      new: true
+      nudum: true
+      pages: 67
+      removed:
+      - taxon: astropolichnus
+      children:
+      - taxon: eldoniidae
+        citedAs: Family ELDONIIDAE Walcott, 1911
+        rank: Family
+        pages: 68
+        type:
+          taxon: eldonia
+        children:
+        - taxon: eldonia
+          citedAs: Genus ELDONIA Walcott, 1911
+          non:
+          - taxon: eldonia_tanasevitch_1995
+            citedAs: non Eldonia Tanasevitch, 1995
+          pages: 68
+          type:
+            taxon: ludwigi_walcott_1911
+          children:
+          - taxon: ludwigi_walcott_1911
+            citedAs: ELDONIA LUDWIGI Walcott, 1911
+            pages: 69
+          - taxon: eumorpha_sun.w.g_hou.x.g_1987
+            citedAs: ELDONIA EUMORPHA (Sun and Hou, 1987)
+            pages: 69
+      - taxon: maoyanidiscidae_macgabhann_2012
+        citedAs: Family MAOYANIDISCIDAE nom. nov.
+        rank: Family
+        substituted:
+          taxon: rotadiscidae
+        new: true
+        nudum: true
+        pages: 83
+        type:
+          taxon: maoyanidiscus_macgabhann_2012
+        children:
+        - taxon: maoyanidiscus_macgabhann_2012
+          citedAs: Genus MAOYANIDISCUS nom. nov.
+          substituted:
+            taxon: rotadiscus
+          new: true
+          nudum: true
+          pages: 84
+          type:
+            taxon: grandis_sun.w.g_hou.x.g_1987
+            parents:
+            - taxon: rotadiscus
+          children:
+          - taxon: grandis_sun.w.g_hou.x.g_1987
+            citedAs: MAOYANIDISCUS GRANDIS (Sun and Hou, 1987)
+            pages: 85
+          - openTaxon: maoyanidiscus-sp_macgabhann_2012
+            citedAs: MAOYANIDISCUS SP.
+            new: true
+            pages: 86
+        - taxon: pararotadiscus
+          citedAs: Genus PARAROTADISCUS Zhu, Zhao and Chen, 2002
+          pages: 87
+          type:
+            taxon: guizhouensis_zhao.y.l_zhu.m.y_1994
+            notes: >-
+              Original parent Rotadiscus not mentioned here but included
+              in the synonymy list under the main taxon entry.
+          children:
+          - taxon: guizhouensis_zhao.y.l_zhu.m.y_1994
+            citedAs: PARAROTADISCUS GUIZHOUENSIS (Zhao and Zhu, 1994)
+            pages: 88
+        - taxon: velumbrella
+          citedAs: Genus VELUMBRELLA Stasińska, 1960
+          provisional: true
+          pages: 89
+          type:
+            taxon: czarnockii_stasińska_1960
+          children:
+          - taxon: czarnockii_stasińska_1960
+            citedAs: VELUMBRELLA CZARNOCKII Stasińska, 1960
+            pages: 90
+        - taxon: seputus
+          citedAs: Genus SEPUTUS MacGabhann and Murray, 2010
+          provisional: true
+          pages: 91
+          type:
+            taxon: pomeroii_macgabhann_murray.j_2010
+          children:
+          - taxon: pomeroii_macgabhann_murray.j_2010
+            citedAs: SEPUTUS POMEROII MacGabhann and Murray, 2010
+            pages: 91
+      - taxon: paropsonemidae_macgabhann_2012
+        citedAs: Family PAROPSONEMIDAE fam. nov.
+        rank: Family
+        new: true
+        nudum: true
+        pages: 94
+        type:
+          taxon: paropsonema
+        children:
+        - taxon: paropsonema
+          citedAs: Genus PAROPSONEMA Clarke, 1900
+          pages: 95
+          type:
+            taxon: cryptophya_clarke.j.m_1900
+          children:
+          - taxon: cryptophya_clarke.j.m_1900
+            citedAs: PAROPSONEMA CRYTOPHYA Clarke, 1900
+            pages: 95
+          - taxon: mirabile_chapman.f_1926
+            citedAs: PAROPSONEMA MIRABILE (Chapman, 1926b)
+            pages: 105
+        - taxon: praeclarus_macgabhann_2012
+          citedAs: Genus PRAECLARUS gen. nov.
+          new: true
+          nudum: true
+          pages: 110
+          type:
+            taxon: vanroii_macgabhann_2012
+          children:
+          - taxon: vanroii_macgabhann_2012
+            citedAs: PRAECLARUS VANROII sp. nov.
+            new: true
+            nudum: true
+            pages: 111
+          - openTaxon: praeclarus-sp_macgabhann_2012
+            citedAs: PRAECLARUS SP.
+            new: true
+            pages: 117
+        - taxon: discophyllum
+          citedAs: Genus DISCOPHYLLUM Hall, 1847
+          pages: 121
+          type:
+            taxon: peltatum_hall_1847
+          children:
+          - taxon: peltatum_hall_1847
+            citedAs: DISCOPHYLLUM PELTATUM Hall, 1847
+            pages: 124
+      - taxon: eomedusa
+        provisional: true
+        children:
+        - taxon: datsenkoi_popov_1967

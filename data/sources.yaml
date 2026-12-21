@@ -6055,6 +6055,13 @@ inprep_sprinkle_strimple:
   - zheng.y.j
   identifiers:
     doi: 10.1111/j.1755-6724.2012.00706.x
+2012_macgabhann:
+  book: dar-dil
+  pubDate:
+    year: 2012
+  authors:
+  - macgabhann
+  notes: Unpublished thesis.
 2012_zamora_rahman_smith.a.b:
   title: Plated Cambrian Bilaterians Reveal the Earliest Stages of Echinoderm Evolution
   journal: plos-one
