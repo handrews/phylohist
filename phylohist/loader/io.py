@@ -144,12 +144,12 @@ class Validator:
     self._uri = uri
     self._validate = compile_validator(engine, uri).validate
 
-  def check(self, instance, where=None):
+  def check(self, instance, where=None, out='hierarchical'):
     """True, or False once the reasons have been logged, each headed by
     `where` (the file the instance came from) when given."""
     if self._validate(instance):
       return True
-    result = self._engine.evaluate(self._uri, instance, output='hierarchical')
+    result = self._engine.evaluate(self._uri, instance, output=out)
     log_schema_errors(result, where)
     return False
 
@@ -230,17 +230,17 @@ def data_files(drafts=False, data_dir=DATA_DIR):
   )
 
 
-def load_checked(path, validator, fast=False):
+def load_checked(path, validator, fast=False, out='hierarchical'):
   """One data file, checked; LoadError naming the file if it fails."""
   logger.info(f'Checking "{path}"...')
   document = load_yaml(path, fast=fast)
-  if not validator.check(document, where=display_path(path)):
+  if not validator.check(document, where=display_path(path), out=out):
     raise LoadError(f'"{path}" is not valid against the schema')
   logger.debug(f'"{path}" is valid.')
   return document
 
 
-def load_files(drafts=False, data_dir=DATA_DIR, fast=False):
+def load_files(drafts=False, data_dir=DATA_DIR, fast=False, out='hierarchical'):
   """Load and schema-check every data file.
 
   The record files load under their stems, the package's rank table and roles
@@ -255,14 +255,17 @@ def load_files(drafts=False, data_dir=DATA_DIR, fast=False):
   schema = build_schema()
   logger.debug('Schema is valid.')
 
-  data = {path.stem: load_checked(path, schema[path.stem], fast) for path in record_files(data_dir)}
+  data = {
+    path.stem: load_checked(path, schema[path.stem], fast, out=out)
+    for path in record_files(data_dir)
+  }
   for name, path in SHARED_FILES:
-    data[name] = load_checked(path, schema[name], fast)
+    data[name] = load_checked(path, schema[name], fast, out)
   data['trees'] = {}
   for path in tree_files(drafts, data_dir):
     if path.stem in data['trees']:
       logger.warning(f'File "{path}" overwrites another tree file.')
-    data['trees'][path.stem] = load_checked(path, schema[TREE_DEF], fast)
+    data['trees'][path.stem] = load_checked(path, schema[TREE_DEF], fast, out=out)
   return data
 
 

@@ -568,7 +568,7 @@ def collecting():
     package.removeHandler(collector)
 
 
-def load(drafts=False, tolerate=False, data_dir=DATA_DIR, fast=False):
+def load(drafts=False, tolerate=False, data_dir=DATA_DIR, fast=False, out='hierarchical'):
   """The loaded `Corpus`, a new one each call: its records, the data files
   as loaded (`data`) and ``{source: [roots]}`` (`roots`). Raises
   `LoadError` when any integrity check logged an error, with the count, so
@@ -578,7 +578,7 @@ def load(drafts=False, tolerate=False, data_dir=DATA_DIR, fast=False):
   once, ``tolerate`` or not (`io.fail`). ``data_dir`` and ``fast`` are
   `load_files`'s: another directory shaped like `data/`, and libyaml."""
   with collecting() as logged:
-    data = load_files(drafts=drafts, data_dir=data_dir, fast=fast)
+    data = load_files(drafts=drafts, data_dir=data_dir, fast=fast, out=out)
     corpus = Corpus(data.get('repositories'), RankTable(data['ranks'], data['rankExceptions']))
     corpus.data = data
     _basic_load(corpus, 'authors', corpus.add_author)
