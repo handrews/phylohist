@@ -315,6 +315,9 @@ dames:
   given: Wilhelm
   birth: 1843
   death: 1898
+datsenko:
+  surname: Datsenko
+  given: V. A.
 david:
   surname: David
   given: Bruno
@@ -1091,6 +1094,9 @@ pope.j.k:
 pope.j.p:
   surname: Pope
   given: John Paul
+popov:
+  surname: Popov
+  given: Yuri Alexandrovich
 prokop:
   surname: Prokop
   given: Rudolf J.
@@ -1571,6 +1577,9 @@ zhu.x.j:
 zhuravlev:
   surname: Zhuravlev
   given: A. Yu.
+zhuravleva:
+  surname: Zhuravleva
+  given: I. T.
 zittel:
   surname: Zittel
   given: Karl Alfred von

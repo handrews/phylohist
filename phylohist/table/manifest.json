@@ -80,6 +80,7 @@
   "cuevas-castell": "Cuevas-Castell",
   "cuvier": "Cuvier",
   "dames": "Dames",
+  "datsenko": "Datsenko",
   "david": "David",
   "dean.j": "Dean",
   "dehm": "Dehm",
@@ -293,6 +294,7 @@
   "pompeckj": "Pompeckj",
   "pope.j.k": "Pope",
   "pope.j.p": "Pope",
+  "popov": "Popov",
   "prokop": "Prokop",
   "qian.y": "Qian",
   "quatrefages": "Quatrefages",
@@ -423,6 +425,7 @@
   "zhu.m.y": "Zhu",
   "zhu.x.j": "Zhu",
   "zhuravlev": "Zhuravlev",
+  "zhuravleva": "Zhuravleva",
   "zittel": "Zittel",
   "álvaro": "Álvaro",
   "šinágl": "Šinágl",
@@ -6740,7 +6743,7 @@
     "authors": [
      "Bronn"
     ],
-    "in": "Die Klassen und Ordnungen des Thier-Reichs, wissenschaftlich dargestellt\n",
+    "in": "Die Klassen und Ordnungen des Thier-Reichs, wissenschaftlich dargestellt",
     "title": null,
     "volume": 2,
     "year": 1860
@@ -19482,6 +19485,61 @@
    },
    "tree": true
   },
+  "2012_macgabhann": {
+   "acts": {
+    "new": 7,
+    "nomNudum": 7,
+    "placeholder": 2,
+    "removed": 1,
+    "substituted": 2,
+    "type": 11
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "MacGabhann"
+    ],
+    "in": "A Solution to Darwin’s Dilemma: Differential taphonomy of Palaeozoic and Ediacaran nonmineralised discoidal fossils",
+    "title": null,
+    "year": 2012
+   },
+   "claims": {
+    "acceptance": 1,
+    "act": 30,
+    "placement": 27,
+    "rejection": 1,
+    "usage": 44
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "newTaxa": 9,
+    "skeleton": 72,
+    "synonymy": 1,
+    "types": 11
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {},
+   "tree": true
+  },
   "2012_zamora_rahman_smith.a.b": {
    "acts": {},
    "audit": {
@@ -23573,6 +23631,9 @@
    "1994_guensburg_sprinkle",
    "2015_sprinkle_sumrall"
   ],
+  "astropolichnus": [
+   "2012_macgabhann"
+  ],
   "astropyga": [
    "1825i_gray.j.e"
   ],
@@ -24329,6 +24390,7 @@
   "cambroernids": [
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
+   "2012_macgabhann",
    "2026_garcía-bellido_romero.s_gutiérrez-marco",
    "2026_li.g.r_wei.f_wen.w.w_wang.x.d_lei.x.t_anderson.r.p_zhao.y_dunn.f.s_parry.l.a_cong.p.y"
   ],
@@ -25399,6 +25461,7 @@
    "1916_ruedemann",
    "1956f_harrington_moore",
    "2010_macgabhann_murray.j",
+   "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "crystalensis_guensburg_sprinkle_1994": [
@@ -25754,6 +25817,7 @@
    "1960_stasińska",
    "1991_dzik",
    "1994_masiak_żylińska",
+   "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "céphalopodes": [
@@ -25771,6 +25835,9 @@
   ],
   "dasypus": [
    "1758_linnaeus"
+  ],
+  "datsenkoi_popov_1967": [
+   "2012_macgabhann"
   ],
   "davisii_mccoy_1848": [
    "1848b_forbes",
@@ -26102,6 +26169,7 @@
    "1926_chapman.f",
    "1956f_harrington_moore",
    "1956g_harrington_moore",
+   "2012_macgabhann",
    "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
@@ -26808,16 +26876,24 @@
    "2003_alessandrello.a_bracchi.g",
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
+   "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "eldonia-sp_gutiérrez-marco_garcía-bellido_2015": [
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
+  "eldonia_tanasevitch_1995": [
+   "2012_macgabhann"
+  ],
+  "eldoniata_macgabhann_2012": [
+   "2012_macgabhann"
+  ],
   "eldonida": [
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "eldonida_macgabhann_2012": [
+   "2012_macgabhann",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "eldonids": [
@@ -26831,6 +26907,7 @@
    "1991_dzik",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2003_alessandrello.a_bracchi.g",
+   "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
@@ -27132,6 +27209,9 @@
   "eocystites?-sp_walcott_1917": [
    "1973_sprinkle"
   ],
+  "eomedusa": [
+   "2012_macgabhann"
+  ],
   "eopostibulla": [
    "2010_müller.p_hahn"
   ],
@@ -27228,6 +27308,7 @@
   "eumorpha_sun.w.g_hou.x.g_1987": [
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
+   "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "eumorphocystidae": [
@@ -27966,6 +28047,7 @@
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
+   "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "grandis_walcott_1911": [
@@ -28047,6 +28129,7 @@
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
+   "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "guizhoueocrinus": [
@@ -29643,6 +29726,7 @@
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
+   "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "lui_zhao.y.l_huang.y.z_gong.x.y_1994": [
@@ -29848,6 +29932,15 @@
   ],
   "mansfieldi_guensburg_2010": [
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler"
+  ],
+  "maoyanidiscidae_macgabhann_2012": [
+   "2012_macgabhann"
+  ],
+  "maoyanidiscus-sp_macgabhann_2012": [
+   "2012_macgabhann"
+  ],
+  "maoyanidiscus_macgabhann_2012": [
+   "2012_macgabhann"
   ],
   "margaritaceus_lamarck_1816": [
    "1816b_lamarck"
@@ -30123,6 +30216,7 @@
   "mirabile_chapman.f_1926": [
    "1926_chapman.f",
    "1956f_harrington_moore",
+   "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "mirabilis_bockelie_1981": [
@@ -30996,6 +31090,7 @@
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
+   "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
@@ -31038,6 +31133,7 @@
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
+   "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
@@ -31051,6 +31147,7 @@
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "paropsonemidae_macgabhann_2012": [
+   "2012_macgabhann",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "paropsonemids": [
@@ -31157,6 +31254,7 @@
    "1916_ruedemann",
    "1926_chapman.f",
    "1956f_harrington_moore",
+   "2012_macgabhann",
    "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
@@ -31662,6 +31760,7 @@
   ],
   "pomeroii_macgabhann_murray.j_2010": [
    "2010_macgabhann_murray.j",
+   "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "pomum_gyllenhaal_1772": [
@@ -31746,7 +31845,11 @@
    "1847_hall",
    "1975_kolata"
   ],
+  "praeclarus-sp_macgabhann_2012": [
+   "2012_macgabhann"
+  ],
   "praeclarus_macgabhann_2012": [
+   "2012_macgabhann",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "praedicta_bassler_1950": [
@@ -32579,6 +32682,7 @@
   "rotadiscidae": [
    "1991_dzik",
    "2010_macgabhann_murray.j",
+   "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "rotadiscids": [
@@ -32591,6 +32695,7 @@
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
+   "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a"
   ],
   "rotadiscus-sp_masiak_żylińska_1994": [
@@ -32954,6 +33059,7 @@
   ],
   "seputus": [
    "2010_macgabhann_murray.j",
+   "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
@@ -34306,6 +34412,9 @@
   "vampyrus_linnaeus_1758": [
    "1758_linnaeus"
   ],
+  "vanroii_macgabhann_2012": [
+   "2012_macgabhann"
+  ],
   "variegata_leske_1778": [
    "1778_leske",
    "1816b_lamarck"
@@ -34345,6 +34454,7 @@
    "1991_dzik",
    "1994_masiak_żylińska",
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
+   "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],

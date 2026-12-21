@@ -1485,6 +1485,12 @@ astrocystitidae:
   rank: Family
   authority:
     source: 1935_bassler
+astropolichnus:
+  name: Astropolichnus
+  rank: genus
+  authority:
+    auth: [Crimes, Anderson]
+    year: 1985
 astropyga:
   name: Astropyga
   authority:
@@ -4631,6 +4637,13 @@ darraghi_jell_1983:
   name: darraghi
   authority:
     source: 1983_jell
+datsenkoi_popov_1967:
+  name: datsenkoi
+  rank: species
+  authority:
+    auth: [popov]
+    year: 1967
+  notes: Originally Camptostroma datsenkoi, then Eomedusa datsenkoi.
 davisii_mccoy_1848:
   name: davisii
   authority:
@@ -5883,12 +5896,38 @@ eldonia:
     source: 1911b_walcott
     pages: 45
   citedAs: Genus ELDONIA, new genus
+eldonia_tanasevitch_1995:
+  name: Eldonia
+  needsQualification: true
+  rank: genus
+  authority:
+    auth: [Tanasevitch]
+    year: 1995
+  notes: Original invalid name of Eldonnia Tanasevitch, 2008
 eldonia-sp_gutiérrez-marco_garcía-bellido_2015:
   name: null
   rank: species
   authority:
     auth: [gutiérrez-marco, garcía-bellido]
     year: 2015
+eldoniata_macgabhann_2012:
+  name: Eldoniata
+  needsQualification: true
+  rank: Class
+  authority:
+    source: 2012_macgabhann
+    pages: 66
+  citedAs: Class ELDONIATA class nov.
+  notes: Nomen nudum; unpublished dissertation.
+eldonida_macgabhann_2012:
+  name: Eldonida
+  needsQualification: true
+  rank: Order
+  authority:
+    source: 2012_macgabhann
+    pages: 67
+  citedAs: Order ELDONIDA ord. nov.
+  notes: Nomen nudum; unpublished dissertation.
 eldonida:
   name: Eldonida
   rank: Order
@@ -5896,14 +5935,6 @@ eldonida:
     source: 2026_garcía-bellido_romero.s_gutiérrez-marco
     pages: 638
   citedAs: Order Eldonida nov.
-eldonida_macgabhann_2012:
-  name: Eldonida
-  needsQualification: true
-  rank: Order
-  authority:
-    auth: [macgabhann]
-    year: 2012
-  notes: Nomen nudum; unpublished dissertation.
 eldonids:
   name: Eldonids
   rank: null
@@ -5935,6 +5966,13 @@ eldonioidea:
   authority:
     source: 1991_dzik
     pages: 51
+eldonnia:
+  name: Eldonnia
+  rank: genus
+  authority:
+    auth: [Tanasevitch]
+    year: 2008
+  notes: Original invalid spelling was Eldonia Tanasevitch, 1995.
 elegans_billings_1857_lecanocrinus:
   name: elegans
   originalParent: lecanocrinus
@@ -6345,6 +6383,13 @@ eocystis:
   authority:
     source: 1900_bather
   notes: Junior synonym of Eocystites (instead of alternate spelling?)
+eomedusa:
+  name: Eomedusa
+  rank: genus
+  authority:
+    auth: [popov]
+    in: [datsenko, zhuravleva]
+    year: 1968
 eoorthis:
   name: Eoorthis
   authority:
@@ -10225,6 +10270,31 @@ mansfieldi_guensburg_2010:
   authority:
     auth: [guensburg]
     year: 2010
+maoyanidiscidae_macgabhann_2012:
+  name: Maoyanidiscidae
+  needsQualification: true
+  rank: Family
+  authority:
+    source: 2012_macgabhann
+    pages: 83
+  citedAs: Family MAOYANIDISCIDAE nom. nov.
+  notes: Nomen nudum; unpublished dissertation.
+maoyanidiscus_macgabhann_2012:
+  name: Maoyanidiscus
+  needsQualification: true
+  rank: genus
+  authority:
+    source: 2012_macgabhann
+    pages: 84
+  citedAs: Genus MAOYANIDISCUS nom. nov.
+  notes: Nomen nudum; unpublished dissertation.
+maoyanidiscus-sp_macgabhann_2012:
+  name: null
+  rank: species
+  authority:
+    source: 2012_macgabhann
+    pages: 86
+  citedAs: MAOYANIDISCUS SP.
 margaretia:
   name: Margaretia
   rank: genus
@@ -12050,8 +12120,9 @@ paropsonemidae_macgabhann_2012:
   needsQualification: true
   rank: Family
   authority:
-    auth: [macgabhann]
-    year: 2012
+    source: 2012_macgabhann
+    pages: 94
+  citedAs: Family PAROPSONEMIDAE fam. nov.
   notes: Nomen nudum; unpublished dissertation.
 paropsonemids:
   name: Paropsonemids
@@ -13105,10 +13176,19 @@ poteriocrinus:
 praeclarus_macgabhann_2012:
   name: Praeclarus
   needsQualification: true
+  rank: genus
   authority:
-    auth: [macgabhann]
-    year: 2012
+    source: 2012_macgabhann
+    pages: 110
+  citedAs: Genus PRAECLARUS gen. nov.
   notes: Nomen nudum; unpublished dissertation
+praeclarus-sp_macgabhann_2012:
+  name: null
+  rank: species
+  authority:
+    source: 2012_macgabhann
+    pages: 117
+  citedAs: PRAECLARUS SP.
 praedicta_bassler_1950:
   name: praedicta
   authority:
@@ -16814,6 +16894,15 @@ vampyrus_linnaeus_1758:
     source: 1758_linnaeus
     pages: 31
   citedAs: Vampyrus. 1.
+vanroii_macgabhann_2012:
+  name: vanroii
+  needsQualification: true
+  rank: species
+  authority:
+    source: 2012_macgabhann
+    pages: 111
+  citedAs: PRAECLARUS VANROII sp. nov.
+  notes: Nomen nudum; unpublished dissertation.
 variegata_leske_1778:
   name: variegata
   authority:

@@ -4109,6 +4109,22 @@
   "name": "Astrocystitidae",
   "rank": "Family"
  },
+ "astropolichnus": {
+  "authority": {
+   "authors": [
+    "Crimes",
+    "Anderson"
+   ],
+   "display": "Crimes, Anderson 1985",
+   "year": 1985
+  },
+  "folded": [
+   "astropolichnus"
+  ],
+  "kind": "primary",
+  "name": "Astropolichnus",
+  "rank": "genus"
+ },
  "astropyga": {
   "authority": {
    "authors": [
@@ -13430,6 +13446,21 @@
   "name": "Dasypus",
   "rank": "genus"
  },
+ "datsenkoi_popov_1967": {
+  "authority": {
+   "authors": [
+    "Popov"
+   ],
+   "display": "Popov 1967",
+   "year": 1967
+  },
+  "folded": [
+   "datsenkoi"
+  ],
+  "kind": "primary",
+  "name": "datsenkoi",
+  "rank": "species"
+ },
  "davisii_mccoy_1848": {
   "authority": {
    "authors": [
@@ -17092,6 +17123,37 @@
   "placeholder": "open",
   "rank": "species"
  },
+ "eldonia_tanasevitch_1995": {
+  "authority": {
+   "authors": [
+    "Tanasevitch"
+   ],
+   "display": "Tanasevitch 1995",
+   "year": 1995
+  },
+  "folded": [
+   "eldonia"
+  ],
+  "kind": "primary",
+  "name": "Eldonia",
+  "rank": "genus"
+ },
+ "eldoniata_macgabhann_2012": {
+  "authority": {
+   "authors": [
+    "MacGabhann"
+   ],
+   "display": "MacGabhann 2012",
+   "source": "2012_macgabhann",
+   "year": 2012
+  },
+  "folded": [
+   "eldoniata"
+  ],
+  "kind": "primary",
+  "name": "Eldoniata",
+  "rank": "Class"
+ },
  "eldonida": {
   "authority": {
    "authors": [
@@ -17116,6 +17178,7 @@
     "MacGabhann"
    ],
    "display": "MacGabhann 2012",
+   "source": "2012_macgabhann",
    "year": 2012
   },
   "folded": [
@@ -17210,6 +17273,21 @@
   "kind": "primary",
   "name": "Eldonioidea",
   "rank": "Class"
+ },
+ "eldonnia": {
+  "authority": {
+   "authors": [
+    "Tanasevitch"
+   ],
+   "display": "Tanasevitch 2008",
+   "year": 2008
+  },
+  "folded": [
+   "eldonnia"
+  ],
+  "kind": "primary",
+  "name": "Eldonnia",
+  "rank": "genus"
  },
  "elegans_billings_1857_lecanocrinus": {
   "authority": {
@@ -18353,6 +18431,25 @@
   "name": null,
   "placeholder": "open",
   "rank": "species"
+ },
+ "eomedusa": {
+  "authority": {
+   "authors": [
+    "Popov"
+   ],
+   "display": "Popov in Datsenko, Zhuravleva 1968",
+   "in": [
+    "Datsenko",
+    "Zhuravleva"
+   ],
+   "year": 1968
+  },
+  "folded": [
+   "eomedusa"
+  ],
+  "kind": "primary",
+  "name": "Eomedusa",
+  "rank": "genus"
  },
  "eoorthis": {
   "authority": {
@@ -29734,6 +29831,53 @@
   "name": "mansfieldi",
   "rank": "species"
  },
+ "maoyanidiscidae_macgabhann_2012": {
+  "authority": {
+   "authors": [
+    "MacGabhann"
+   ],
+   "display": "MacGabhann 2012",
+   "source": "2012_macgabhann",
+   "year": 2012
+  },
+  "folded": [
+   "maoyanidiscidae"
+  ],
+  "kind": "primary",
+  "name": "Maoyanidiscidae",
+  "rank": "Family"
+ },
+ "maoyanidiscus-sp_macgabhann_2012": {
+  "authority": {
+   "authors": [
+    "MacGabhann"
+   ],
+   "display": "MacGabhann 2012",
+   "source": "2012_macgabhann",
+   "year": 2012
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
+ },
+ "maoyanidiscus_macgabhann_2012": {
+  "authority": {
+   "authors": [
+    "MacGabhann"
+   ],
+   "display": "MacGabhann 2012",
+   "source": "2012_macgabhann",
+   "year": 2012
+  },
+  "folded": [
+   "maoyanidiscus"
+  ],
+  "kind": "primary",
+  "name": "Maoyanidiscus",
+  "rank": "genus"
+ },
  "margaretia": {
   "authority": {
    "authors": [
@@ -35291,6 +35435,7 @@
     "MacGabhann"
    ],
    "display": "MacGabhann 2012",
+   "source": "2012_macgabhann",
    "year": 2012
   },
   "folded": [
@@ -38287,12 +38432,28 @@
   "name": "Poteriocrinus",
   "rank": "genus"
  },
+ "praeclarus-sp_macgabhann_2012": {
+  "authority": {
+   "authors": [
+    "MacGabhann"
+   ],
+   "display": "MacGabhann 2012",
+   "source": "2012_macgabhann",
+   "year": 2012
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
+ },
  "praeclarus_macgabhann_2012": {
   "authority": {
    "authors": [
     "MacGabhann"
    ],
    "display": "MacGabhann 2012",
+   "source": "2012_macgabhann",
    "year": 2012
   },
   "folded": [
@@ -49604,6 +49765,22 @@
   ],
   "kind": "primary",
   "name": "vampyrus",
+  "rank": "species"
+ },
+ "vanroii_macgabhann_2012": {
+  "authority": {
+   "authors": [
+    "MacGabhann"
+   ],
+   "display": "MacGabhann 2012",
+   "source": "2012_macgabhann",
+   "year": 2012
+  },
+  "folded": [
+   "vanroii"
+  ],
+  "kind": "primary",
+  "name": "vanroii",
   "rank": "species"
  },
  "variegata_leske_1778": {

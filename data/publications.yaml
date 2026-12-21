@@ -109,8 +109,12 @@ coloquios:
   name: Coloquios de Paleontología
 curr-bio:
   name: Current Biology
+dar-dil:
+  name: >-
+    A Solution to Darwin’s Dilemma: Differential taphonomy of Palaeozoic and
+    Ediacaran nonmineralised discoidal fossils
 die-klassen:
-  name: >
+  name: >-
     Die Klassen und Ordnungen des Thier-Reichs, wissenschaftlich dargestellt
 doklady:
   name: Doklady Akademii Nauk SSSR
