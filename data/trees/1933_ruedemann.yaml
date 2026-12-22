@@ -29,6 +29,8 @@ taxonomies:
   - taxon: camptostroma
     pages: 5
     new: true
+    type:
+      taxon: roddyi_ruedemann_1933
     children:
     - taxon: roddyi_ruedemann_1933
       pages: 5
