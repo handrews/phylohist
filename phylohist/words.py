@@ -127,6 +127,18 @@ def _holds(claim, item):
   return any(fold(str(label)) == item for label in claim.get('labels') or ())
 
 
+def _misprint_words(printed, read):
+  """The clause after words the editor corrects: " (printed in error; read
+  as <read>)", without the reading when the editor removes them, and
+  " (read as <read>)" when the paper prints none. Empty when the two are
+  the same words."""
+  if printed == read:
+    return ''
+  if not printed:
+    return f' (read as {read})'
+  return f' (printed in error; read as {read})' if read else ' (printed in error)'
+
+
 def _illustration_words(illustration):
   parts = []
   for field, word in (
@@ -810,25 +822,34 @@ class Words:
 
   def _specimen_words(self, claim):
     """ "role: numbers" as printed (a range pair "a–b"), the labels, or "N
-    specimens" for a bare count."""
-    if claim.get('numbers'):
-      numbers = _numbers_words(claim)
-    elif claim.get('labels'):
-      numbers = ', '.join(claim['labels'])
-    elif 'count' in claim:
+    specimens" for a bare count. Numbers or labels the editor corrects
+    (`corrected`) are followed by "(printed in error; read as …)", and so
+    is a corrected `castOf` or `fragmentOf`."""
+
+    def identity(view):
+      if view.get('numbers'):
+        return _numbers_words(view)
+      return ', '.join(view.get('labels') or ())
+
+    read = claim_as_read(claim)
+    numbers = identity(claim)
+    if not numbers and 'count' in claim:
       numbers = f'{claim["count"]} specimens'
+      misprint = _misprint_words('', identity(read))
     else:
-      numbers = ''
+      misprint = _misprint_words(numbers, identity(read))
     role = claim.get('role')
     if role and claim.get('roleUncertain'):
       role += '?'
-    words = f'{role or "specimens"}: {numbers}'.rstrip()
+    words = f'{role or "specimens"}: {numbers}'.rstrip() + misprint
     if claim.get('preparation'):
       words += f' ({claim["preparation"]})'
-    if claim.get('castOf'):
-      words += f' cast of {" ".join(_flat_words(claim["castOf"]))}'
-    if claim.get('fragmentOf'):
-      words += f' fragment of {" ".join(_flat_words(claim["fragmentOf"]))}'
+    for field, noun in (('castOf', 'cast'), ('fragmentOf', 'fragment')):
+      printed, corrected = (' '.join(_flat_words(view.get(field))) for view in (claim, read))
+      if printed:
+        words += f' {noun} of {printed}{_misprint_words(printed, corrected)}'
+      elif corrected:
+        words += f' (read as {noun} of {corrected})'
     if claim.get('repositoryVia') == 'explicit' and claim.get('repository'):
       words += f' [{claim["repository"]}]'
     for side in claim.get('tentativeFields') or ():
@@ -979,15 +1000,20 @@ class Words:
 
   def _illustration_claim_words(self, claim):
     """ "illustration: pl. 2, figs. 1–4", then "of <of>" and the medium
-    when it is not a specimen."""
+    when it is not a specimen. An `of` the editor corrects (`corrected`) is
+    followed by "(printed in error; read as …)"."""
     illustration = claim.get('illustration') or {}
     words = 'illustration: ' + _illustration_words(illustration)
     if illustration.get('uncertain'):
       words += '?'
-    of = claim.get('of')
-    if of:
-      # A number may be a bare integer or an `entryRef` object in the tree.
-      words += f' of {", ".join(_flat_words(of))}'
+    # A number may be a bare integer or an `entryRef` object in the tree.
+    printed, corrected = (
+      ', '.join(_flat_words(view.get('of'))) for view in (claim, claim_as_read(claim))
+    )
+    if printed:
+      words += f' of {printed}{_misprint_words(printed, corrected)}'
+    elif corrected:
+      words += f' (read as of {corrected})'
     if claim.get('depicts') not in (None, 'specimen'):
       words += f' ({claim["depicts"]})'
     return words
