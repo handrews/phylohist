@@ -49,7 +49,7 @@ even when its parent is also unreached, so read parents first.
 `data %` is the share of that container's instances carrying the
 property.
 
-### `actAndModifierFields` -- 6798 instances in `data/`
+### `actAndModifierFields` -- 6799 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -130,7 +130,7 @@ property.
 | `ex` | 15 | 0.4% |
 | `auctt` | 3 | 0.1% |
 
-### `citationFields` -- 10816 instances in `data/`
+### `citationFields` -- 10817 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -184,11 +184,11 @@ property.
 | `biozones` | 0 | 0.0% |
 | `sources` | 0 | 0.0% |
 
-### `identificationFields` -- 7591 instances in `data/`
+### `identificationFields` -- 7592 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `taxon` | 6829 | 90.0% |
+| `taxon` | 6830 | 90.0% |
 | `openTaxon` | 326 | 4.3% |
 | `cf` | 19 | 0.3% |
 | `aff` | 18 | 0.2% |
@@ -243,7 +243,7 @@ property.
 | `prefix` | 29 | 46.8% |
 | `register` | 2 | 3.2% |
 
-### `locationFields` -- 7591 instances in `data/`
+### `locationFields` -- 7592 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -282,7 +282,7 @@ property.
 | `roleUncertain` | 0 | 0.0% |
 | `tentative` | 0 | 0.0% |
 
-### `materialsFields` -- 6798 instances in `data/`
+### `materialsFields` -- 6799 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -292,7 +292,7 @@ property.
 | `localities` | 58 | 0.9% |
 | `horizons` | 56 | 0.8% |
 
-### `metaFields` -- 7591 instances in `data/`
+### `metaFields` -- 7592 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -391,12 +391,12 @@ property.
 | `ranks/items.endings/items.before` | 1 | 25.0% |
 | `suffixes` | 1 | 100.0% |
 
-### `relationalFields` -- 6798 instances in `data/`
+### `relationalFields` -- 6799 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
 | `synonyms` | 435 | 6.4% |
-| `type` | 99 | 1.5% |
+| `type` | 100 | 1.5% |
 | `moved` | 89 | 1.3% |
 | `corrected` | 15 | 0.2% |
 | `non` | 11 | 0.2% |
@@ -439,7 +439,7 @@ property.
 | `of` | 0 | 0.0% |
 | `prefix` | 0 | 0.0% |
 
-### `sectionFields` -- 6798 instances in `data/`
+### `sectionFields` -- 6799 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -518,7 +518,7 @@ property.
 |---|---|---|
 | `by` | 1 | 5.9% |
 
-### `tree` -- 7591 instances in `data/`
+### `tree` -- 7592 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
@@ -546,14 +546,14 @@ property.
 | `assumptions` | 1 | 0.4% |
 | `localityRegister` | 1 | 0.4% |
 
-### `typeNode` -- 99 instances in `data/`
+### `typeNode` -- 100 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
 | `fixation` | 2 | 2.0% |
 | `fixedBy` | 0 | 0.0% |
 
-### `uncertaintyFields` -- 7591 instances in `data/`
+### `uncertaintyFields` -- 7592 instances in `data/`
 
 | property | data | data % |
 |---|---|---|

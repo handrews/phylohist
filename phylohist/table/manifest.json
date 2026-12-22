@@ -9730,7 +9730,8 @@
   },
   "1933_ruedemann": {
    "acts": {
-    "new": 3
+    "new": 3,
+    "type": 1
    },
    "audit": {
     "state": "unaudited"
@@ -9750,10 +9751,10 @@
     "year": 1933
    },
    "claims": {
-    "act": 3,
+    "act": 4,
     "material": 10,
     "placement": 3,
-    "usage": 4
+    "usage": 5
    },
    "coverage": {
     "illustrations": null,
@@ -9770,7 +9771,8 @@
     "material": 2,
     "newTaxa": 3,
     "occurrences": 2,
-    "skeleton": 7
+    "skeleton": 8,
+    "types": 1
    },
    "derivedCoverage": {
     "illustrations": null,
