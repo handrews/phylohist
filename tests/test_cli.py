@@ -131,6 +131,14 @@ def test_contents_takes_records_sources_and_a_filter(capsys):
     assert run(capsys, 'contents', *TWO_FAMILIES, '-s', H_J, '-f', letter) == (0, expected)
 
 
+def test_contents_takes_a_lowest_rank(capsys):
+  [block] = tools.contents(sources=[H_J], lowest='Family')
+  for flag in ('-l', '--lowest'):
+    assert run(capsys, 'contents', '-s', H_J, flag, 'family') == (0, block['rendered'])
+  assert cli.main(['contents', '-s', H_J, '-l', 'Tribe']) == 2
+  assert 'lowest must be one of' in capsys.readouterr().err
+
+
 def test_contents_of_sources_alone_is_every_tree(capsys):
   # `-s` repeated or with several values, in year order whatever the order given.
   expected = '\n\n'.join(b['rendered'] for b in tools.contents(sources=['1961_dehm', H_J]))

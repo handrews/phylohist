@@ -122,6 +122,15 @@ def build_parser():
     ),
   )
   p.add_argument('--depth', type=int)
+  p.add_argument(
+    '-l',
+    '--lowest',
+    metavar='RANK',
+    help=(
+      'the lowest rank shown, in any case: a taxon at it is printed without what is under it, '
+      'and one at a lower rank is left out'
+    ),
+  )
   p.add_argument('--synonymy', action='store_true')
 
   for name, help_text in (

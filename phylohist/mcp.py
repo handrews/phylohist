@@ -77,6 +77,7 @@ def contents(
   records: list[str] | None = None,
   sources: list[str] | None = None,
   filter: str = 'descendants',
+  lowest: str | None = None,
 ) -> list[dict]:
   return _call(
     'contents',
@@ -87,6 +88,7 @@ def contents(
     records=records,
     sources=sources,
     filter=filter,
+    lowest=lowest,
   )
 
 
