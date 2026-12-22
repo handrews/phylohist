@@ -4,6 +4,7 @@
   "agassiz.l": "Agassiz",
   "alessandrello.a": "Alessandrello",
   "allaire": "Allaire",
+  "allmon": "Allmon",
   "anderson.r.p": "Anderson",
   "andreae": "Andreae",
   "andres.a": "Andres",
@@ -153,6 +154,7 @@
   "gutiérrez-marco": "Gutiérrez-Marco",
   "gyllenhaal": "Gyllenhaal",
   "haeckel": "Haeckel",
+  "hagadorn": "Hagadorn",
   "hahn": "Hahn",
   "halgedahl": "Halgedahl",
   "hall": "Hall",
@@ -21317,6 +21319,66 @@
    },
    "tree": true
   },
+  "2019_hagadorn_allmon": {
+   "acts": {
+    "nomNudum": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Hagadorn",
+     "Allmon"
+    ],
+    "in": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+    "pages": [
+     208,
+     214
+    ],
+    "title": "Paleobiology of a three-dimensionally preserved paropsonemid from the Devonian of New York",
+    "volume": 513,
+    "year": 2019
+   },
+   "claims": {
+    "act": 1,
+    "editorial": 1,
+    "material": 3,
+    "placement": 12,
+    "usage": 13
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 1,
+    "material": 1,
+    "occurrences": 1,
+    "skeleton": 25
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 1,
+    "occurrence": 1,
+    "specimen": 1
+   },
+   "tree": true
+  },
   "2019_kimmig.j_meyer.r.c_lieberman.b.s": {
    "acts": {},
    "audit": {
@@ -25489,7 +25551,8 @@
    "1956f_harrington_moore",
    "2010_macgabhann_murray.j",
    "2012_macgabhann",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2019_hagadorn_allmon"
   ],
   "crystalensis_guensburg_sprinkle_1994": [
    "1994_guensburg_sprinkle"
@@ -26201,6 +26264,7 @@
    "2012_macgabhann",
    "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2019_hagadorn_allmon",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "discophyllum-sp_macgabhann_2014": [
@@ -26908,6 +26972,7 @@
    "2010_macgabhann_murray.j",
    "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2019_hagadorn_allmon",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "eldonia-sp-1_friend.d_zhuravlev_solov'ev_2002": [
@@ -26934,7 +26999,8 @@
   ],
   "eldonids": [
    "2010_macgabhann_murray.j",
-   "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann"
+   "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann",
+   "2019_hagadorn_allmon"
   ],
   "eldoniidae": [
    "1911b_walcott",
@@ -27347,7 +27413,8 @@
    "1995_chen.j.y_zhu.m.y_zhou.g.q",
    "2002_zhu.m.y_zhao.y.l_chen.j.y",
    "2012_macgabhann",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2019_hagadorn_allmon"
   ],
   "eumorphocystidae": [
    "1982c_parsley",
@@ -28086,7 +28153,8 @@
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
    "2012_macgabhann",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2019_hagadorn_allmon"
   ],
   "grandis_walcott_1911": [
    "1911d_walcott"
@@ -28168,7 +28236,8 @@
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
    "2012_macgabhann",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2019_hagadorn_allmon"
   ],
   "guizhoueocrinus": [
    "2007_zhao.y.l_parsley_peng.j",
@@ -29767,7 +29836,8 @@
    "2010_caron_conway morris_shu.d",
    "2010_macgabhann_murray.j",
    "2012_macgabhann",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2019_hagadorn_allmon"
   ],
   "lui_zhao.y.l_huang.y.z_gong.x.y_1994": [
    "2006_parsley_zhao.y.l"
@@ -29980,7 +30050,8 @@
    "2012_macgabhann"
   ],
   "maoyanidiscus_macgabhann_2012": [
-   "2012_macgabhann"
+   "2012_macgabhann",
+   "2019_hagadorn_allmon"
   ],
   "margaritaceus_lamarck_1816": [
    "1816b_lamarck"
@@ -30257,7 +30328,8 @@
    "1926_chapman.f",
    "1956f_harrington_moore",
    "2012_macgabhann",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2019_hagadorn_allmon"
   ],
   "mirabilis_bockelie_1981": [
    "1981_bockelie",
@@ -31132,6 +31204,7 @@
    "2010_macgabhann_murray.j",
    "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2019_hagadorn_allmon",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "pararotadiscus_zhu.m.y_erdtmann_zhao.y.l_1999": [
@@ -31176,6 +31249,7 @@
    "2010_macgabhann_murray.j",
    "2012_macgabhann",
    "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2019_hagadorn_allmon",
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "paropsonemid-genus_van roy_2011": [
@@ -31194,7 +31268,8 @@
   "paropsonemids": [
    "2002_friend.d_zhuravlev_solov'ev",
    "2010_macgabhann_murray.j",
-   "2018_schroeder.n.i_paterson.j.r_brock.g.a"
+   "2018_schroeder.n.i_paterson.j.r_brock.g.a",
+   "2019_hagadorn_allmon"
   ],
   "paropsonimid-genus_samuelsson_van roy_vecoli_2001": [
    "2026_garcía-bellido_romero.s_gutiérrez-marco"

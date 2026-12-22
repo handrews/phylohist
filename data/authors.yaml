@@ -14,6 +14,9 @@ alessandrello.a:
 allaire:
   surname: Allaire
   given: Ninon
+allmon:
+  surname: Allmon
+  given: Warren D.
 álvaro:
   surname: Álvaro
   given: J. Javier
@@ -584,6 +587,9 @@ haeckel:
   given: Ernst
   birth: 1834
   death: 1919
+hagadorn:
+  surname: Hagadorn
+  given: James W.
 hahn:
   surname: Hahn
   given: Gerhard

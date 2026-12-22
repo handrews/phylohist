@@ -1,0 +1,52 @@
+prefixes:
+  PRI: pri
+horizons:
+  float:
+    unit:
+    - float
+    seriesRange: [Middle Devonian, Upper Devonian]
+localities:
+  freeville:
+    location:
+    - near Freeville
+    - near Ithaca
+    - Tompkins County
+    - New York
+taxonomies:
+- taxon: eldonids
+  group: informal
+  children:
+  - taxon: eldonia
+    children:
+    - taxon: ludwigi_walcott_1911
+    - taxon: eumorpha_sun.w.g_hou.x.g_1987
+  - taxon: maoyanidiscus_macgabhann_2012
+    nudum: true
+    editorial:
+      inferred: [nudum]
+      basis: >-
+        Only named such in an unpublished dissertation.  Otherwise known
+        as Rotadiscus
+    children:
+    - taxon: grandis_sun.w.g_hou.x.g_1987
+  - taxon: pararotadiscus
+    children:
+    - taxon: guizhouensis_zhao.y.l_zhu.m.y_1994
+  - taxon: paropsonemids
+    children:
+    - taxon: paropsonema
+      children:
+      - taxon: cryptophya_clarke.j.m_1900
+        material:
+        - prefix: PRI
+          numbers: [42122]
+          horizon: float
+          locality: freeville
+        illustrations:
+        - page: 210
+          figures:
+          - [2a, 2d]
+          of: 42122
+          depicts: specimen
+      - taxon: mirabile_chapman.f_1926
+    - taxon: discophyllum
