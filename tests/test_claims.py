@@ -2281,3 +2281,37 @@ def test_a_same_as_link_is_resolved_over_corrected_claims(records):
   assert linked['sameAsLinks'] == [
     {'key': f'{linked["id"]}#theslab', 'claim': target['id'], 'targetKey': 'usnm:57643'}
   ]
+
+
+def test_statement_words_give_a_corrected_number_and_of(store):
+  words = store.words.claim_words
+  specimen = {'kind': 'material', 'materialKind': 'specimen', 'prefix': 'USNM'}
+  slab = {**specimen, 'numbers': [[57644, 57645]], 'corrected': {'numbers': [57643]}}
+  assert words(slab) == 'specimens: USNM 57644–57645 (printed in error; read as USNM 57643)'
+  assert words({**slab, 'role': 'holotype', 'figured': False}) == (
+    'holotype: USNM 57644–57645 (printed in error; read as USNM 57643) (not figured)'
+  )
+  removed = {**specimen, 'numbers': [5], 'corrected': {'numbers': None, 'prefix': None}}
+  assert words(removed) == 'specimens: USNM 5 (printed in error)'
+  counted = {**specimen, 'count': 3, 'corrected': {'numbers': [5]}}
+  assert words(counted) == 'specimens: 3 specimens (read as USNM 5)'
+  labelled = {'kind': 'material', 'materialKind': 'specimen', 'labels': ['A']}
+  assert words({**labelled, 'corrected': {'labels': ['B']}}) == (
+    'specimens: A (printed in error; read as B)'
+  )
+  cast = {**specimen, 'numbers': [7], 'castOf': 198, 'corrected': {'castOf': 199}}
+  assert words(cast) == 'specimens: USNM 7 cast of 198 (printed in error; read as 199)'
+  added = {**specimen, 'numbers': [7], 'corrected': {'fragmentOf': 199}}
+  assert words(added) == 'specimens: USNM 7 (read as fragment of 199)'
+  # A correction of another field, or none, leaves the words as they were.
+  assert words({**specimen, 'numbers': [7], 'corrected': {'citedPages': 3}}) == 'specimens: USNM 7'
+
+  figure = {'kind': 'material', 'materialKind': 'illustration', 'illustration': {'plate': 22}}
+  assert words({**figure, 'of': 57644, 'corrected': {'of': 57643}}) == (
+    'illustration: pl. 22 of 57644 (printed in error; read as 57643)'
+  )
+  assert words({**figure, 'of': 57644, 'corrected': {'of': None}}) == (
+    'illustration: pl. 22 of 57644 (printed in error)'
+  )
+  assert words({**figure, 'corrected': {'of': 57643}}) == 'illustration: pl. 22 (read as of 57643)'
+  assert words({**figure, 'of': 57644}) == 'illustration: pl. 22 of 57644'

@@ -498,7 +498,13 @@ claim's `editorial`. The editor's reading rides beside them:
 A specimen's key (`sameAsLinks`, the holotype comparison) is taken from
 the corrected reading. The store files a claim under the join keys and
 runs of both readings, so `specimen_history` finds it by the number the
-paper prints and by the number the editor reads.
+paper prints and by the number the editor reads. A `statements` line
+gives the printed words and then the editor's reading: `specimens: USNM
+57644–57645 (printed in error; read as USNM 57643)`, `illustration: pl.
+22, fig. 2 of 57644 (printed in error; read as 57643)`, and the same
+after a corrected `castOf` or `fragmentOf`; `(printed in error)` alone
+when the editor removes the words, `(read as …)` when the paper prints
+none.
 
 ### `secondhand`
 
