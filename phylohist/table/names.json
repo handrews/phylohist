@@ -17108,6 +17108,40 @@
   "name": "Eldonia",
   "rank": "genus"
  },
+ "eldonia-sp-1_friend.d_zhuravlev_solov'ev_2002": {
+  "authority": {
+   "authors": [
+    "Friend",
+    "Zhuravlev",
+    "Solov'ev"
+   ],
+   "display": "Friend, Zhuravlev, Solov'ev 2002",
+   "source": "2002_friend.d_zhuravlev_solov'ev",
+   "year": 2002
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
+ },
+ "eldonia-sp-2_friend.d_zhuravlev_solov'ev_2002": {
+  "authority": {
+   "authors": [
+    "Friend",
+    "Zhuravlev",
+    "Solov'ev"
+   ],
+   "display": "Friend, Zhuravlev, Solov'ev 2002",
+   "source": "2002_friend.d_zhuravlev_solov'ev",
+   "year": 2002
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
+ },
  "eldonia-sp_gutiérrez-marco_garcía-bellido_2015": {
   "authority": {
    "authors": [
@@ -49484,6 +49518,23 @@
   "kind": "primary",
   "name": "unicolor",
   "rank": "variety"
+ },
+ "unknown-group_friend.d_zhuravlev_solov'ev_2002": {
+  "authority": {
+   "authors": [
+    "Friend",
+    "Zhuravlev",
+    "Solov'ev"
+   ],
+   "display": "Friend, Zhuravlev, Solov'ev 2002",
+   "source": "2002_friend.d_zhuravlev_solov'ev",
+   "year": 2002
+  },
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": null
  },
  "unnamed-genus_linnaeus_1741": {
   "authority": {

@@ -5904,6 +5904,16 @@ eldonia_tanasevitch_1995:
     auth: [Tanasevitch]
     year: 1995
   notes: Original invalid name of Eldonnia Tanasevitch, 2008
+eldonia-sp-1_friend.d_zhuravlev_solov'ev_2002:
+  name: null
+  rank: species
+  authority:
+    source: 2002_friend.d_zhuravlev_solov'ev
+eldonia-sp-2_friend.d_zhuravlev_solov'ev_2002:
+  name: null
+  rank: species
+  authority:
+    source: 2002_friend.d_zhuravlev_solov'ev
 eldonia-sp_gutiérrez-marco_garcía-bellido_2015:
   name: null
   rank: species
@@ -16792,6 +16802,11 @@ unicolor_leske_1778:
   rank: variety
   authority:
     source: 1778_leske
+unknown-group_friend.d_zhuravlev_solov'ev_2002:
+  name: null
+  rank: null
+  authority:
+    source: 2002_friend.d_zhuravlev_solov'ev
 unnamed-genus_linnaeus_1741:
   name: null
   rank: genus
