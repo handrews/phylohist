@@ -218,6 +218,10 @@ nysm:
   place: Albany
   prefixes: [NYSM]
   otherNames: [Collection New York State Museum]
+pri:
+  name: Paleontological Research Institution
+  type: institution
+  prefixes: [PRI]
 qm:
   name: Queensland Museum
   type: institution

@@ -336,6 +336,13 @@
   ],
   "type": "institution"
  },
+ "pri": {
+  "name": "Paleontological Research Institution",
+  "prefixes": [
+   "PRI"
+  ],
+  "type": "institution"
+ },
  "qm": {
   "name": "Queensland Museum",
   "place": "Brisbane",

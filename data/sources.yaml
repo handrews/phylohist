@@ -6655,6 +6655,25 @@ inprep_sprinkle_strimple:
   - brock.g.a
   identifiers:
     doi: 10.1017/jpa.2018.6
+2019_hagadorn_allmon:
+  title: >-
+    Paleobiology of a three-dimensionally preserved paropsonemid from the
+    Devonian of New York
+  journal: ppp
+  volume: 513
+  pages:
+  - 208
+  - 214
+  pubDate:
+    year: 2019
+  processDates:
+    received: 2018-06-29
+    revised: 2018-08-12
+    accepted: 2018-08-12
+    online: 2018-07-25
+  authors:
+  - hagadorn
+  - allmon
 2019_kimmig.j_meyer.r.c_lieberman.b.s:
   title: >-
     Herpetogaster from the early Cambrian of Nevada (Series 2, Stage 4)
