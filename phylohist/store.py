@@ -24,7 +24,7 @@ from .closure import TAXONOMY, Closure, in_years
 from .derivatives import KINDS as DERIVATIVE_KINDS
 from .loader.material import in_run
 from .names import fold
-from .ranks import GENUS_GROUP, SPECIES_GROUP, fold_rank, rank_order, unwritten_rank
+from .ranks import GENUS_GROUP, RANKS, SPECIES_GROUP, TABLE, fold_rank, rank_order, unwritten_rank
 from .render import node_label, pages_text, render
 from .resolve import Resolver
 from .words import COVERAGE_WORDS, PLURAL_KINDS, Words, short_citation, years_span
@@ -259,6 +259,17 @@ CONTENTS_FILTERS = ('all', 'branch', 'ancestors', 'descendants')
 def _path_order(path):
   """A node path as its positions, so paths sort in printed order."""
   return [int(part) for part in path.split('/children/')]
+
+
+def _against_lowest(node, lowest):
+  """Where the rank a node sits at falls against the `lowest` rank asked
+  of `contents`: negative above it, zero at it, positive below. The rank
+  table orders the formal ranks alone, so a node at an informal rank or
+  with no rank word counts as above, as every node does with no `lowest`."""
+  rank = fold_rank(node.get('rankWord'))
+  if lowest is None or rank in TABLE.informal or rank_order(rank) == len(RANKS):
+    return -1
+  return rank_order(rank) - rank_order(lowest)
 
 
 def _with_style(block, style):
@@ -641,18 +652,21 @@ class ClaimStore:
     entries.sort(key=lambda e: (e.get('year') or 0, e.get('cite') or ''))
     return entries
 
-  def _subtree(self, source_key, path, depth, max_depth, synonymy):
+  def _subtree(self, source_key, path, depth, max_depth, synonymy, lowest=None):
     node = self._node(source_key, path, depth)
     if node is None:
+      return []
+    against = _against_lowest(node, lowest)
+    if against > 0:
       return []
     if synonymy:
       entries = self._synonymy_entries(source_key, path)
       if entries:
         node['synonymy'] = entries
     nodes = [node]
-    if max_depth is None or depth < max_depth:
+    if against < 0 and (max_depth is None or depth < max_depth):
       for child in self._children_paths(source_key, path):
-        nodes += self._subtree(source_key, child, depth + 1, max_depth, synonymy)
+        nodes += self._subtree(source_key, child, depth + 1, max_depth, synonymy, lowest)
     # The type as its own line under the taxon, as a Systematic Paleontology
     # section prints it, named as this source combines it: the taxon's own
     # `type` node first, else a child marked `isType`. It never replaces
@@ -703,25 +717,33 @@ class ClaimStore:
         roots.append(path)
     return sorted(roots, key=_path_order)
 
-  def _branches(self, source_key, path, depth, matched, below, max_depth, synonymy):
+  def _branches(self, source_key, path, depth, matched, below, max_depth, synonymy, lowest=None):
     """The tree from `path` down, cut to the lines that lead to a matched
     path: a line above a match is the heading alone, and a match carries
-    everything under it when `below` is set."""
+    everything under it when `below` is set. `lowest` cuts every line, so
+    one at that rank above a match ends the branch there."""
     if path in matched:
       if below:
         limit = None if max_depth is None else depth + max_depth
-        return self._subtree(source_key, path, depth, limit, synonymy)
+        return self._subtree(source_key, path, depth, limit, synonymy, lowest)
       node = self._node(source_key, path, depth)
-      if node is None:
+      if node is None or _against_lowest(node, lowest) > 0:
         return []
       if synonymy and (entries := self._synonymy_entries(source_key, path)):
         node['synonymy'] = entries
       return [node]
     node = self._node(source_key, path, depth)
+    against = _against_lowest(node, lowest) if node else -1
+    if against > 0:
+      return []
     nodes = [node] if node else []
+    if against == 0:
+      return nodes
     for child in self._children_paths(source_key, path):
       if any(m == child or m.startswith(child + '/') for m in matched):
-        nodes += self._branches(source_key, child, depth + 1, matched, below, max_depth, synonymy)
+        nodes += self._branches(
+          source_key, child, depth + 1, matched, below, max_depth, synonymy, lowest
+        )
     return nodes
 
   def contents(
@@ -734,6 +756,7 @@ class ClaimStore:
     sources=None,
     records=None,
     filter='descendants',
+    lowest=None,
   ):
     """What sources place under records, as each source prints it.
 
@@ -743,7 +766,13 @@ class ClaimStore:
     tree. A record under another matched record in the same tree is the
     other's, so the one nearest the root is the match. Records apart from
     each other are separate listings as `descendants`, and one tree cut to
-    their branches otherwise. With no record, every tree of each source."""
+    their branches otherwise. With no record, every tree of each source.
+
+    `lowest` is the lowest rank shown, in any case: a taxon at that rank
+    is printed without what is under it, and one at a rank below it is
+    left out with all under it. A taxon at an informal rank or with no
+    rank word has no place in the order, so it is printed and read
+    through. It cuts every line of a tree, those above a record too."""
     if filter not in CONTENTS_FILTERS:
       raise ValueError(f'filter must be one of {", ".join(CONTENTS_FILTERS)}, not {filter!r}')
     sources = ([source] if source is not None else []) + list(sources or ())
@@ -754,6 +783,11 @@ class ClaimStore:
       raise ValueError('contents needs a record or a source')
     if records and filter == 'ancestors' and depth is not None:
       raise ValueError('depth counts the levels below a record; the ancestors filter prints none')
+    if lowest is not None:
+      formal = {fold_rank(r): r for r in RANKS if fold_rank(r) not in TABLE.informal}
+      if fold_rank(lowest) not in formal:
+        raise ValueError(f'lowest must be one of {", ".join(formal.values())}, not {lowest!r}')
+      lowest = formal[fold_rank(lowest)]
     if not sources:
       sources = {
         c['source'] for r in records for c in self.by_subject.get(r, ()) if c['kind'] == 'usage'
@@ -761,16 +795,16 @@ class ClaimStore:
     sources = sorted(sources, key=lambda s: (self.source_year(s), s))
     result = []
     for source_key in sources:
-      result += self._contents_of(source_key, records, filter, depth, synonymy, style)
+      result += self._contents_of(source_key, records, filter, depth, synonymy, style, lowest)
     return result
 
-  def _contents_of(self, source, records, filter, depth, synonymy, style):
+  def _contents_of(self, source, records, filter, depth, synonymy, style, lowest=None):
     extra = {'cite': self.cite(source), 'year': self.source_year(source)}
 
     def block(nodes, parameters, root):
       made = blocks.classification(
         nodes,
-        {'source': source, **parameters, 'depth': depth, 'synonymy': synonymy},
+        {'source': source, **parameters, 'depth': depth, 'lowest': lowest, 'synonymy': synonymy},
         source=source,
         root=root,
         extra=extra,
@@ -780,7 +814,7 @@ class ClaimStore:
     result = []
     if not records:
       for path in self._tree_roots(source):
-        nodes = self._subtree(source, path, 0, depth, synonymy)
+        nodes = self._subtree(source, path, 0, depth, synonymy, lowest)
         if nodes:
           parameters = {'records': [], 'filter': 'all', 'path': path}
           result.append(block(nodes, parameters, nodes[0]['key']))
@@ -797,7 +831,7 @@ class ClaimStore:
     )
     if filter == 'descendants':
       for path in matched:
-        nodes = self._subtree(source, path, 0, depth, synonymy)
+        nodes = self._subtree(source, path, 0, depth, synonymy, lowest)
         if nodes:
           result.append(block(nodes, {'record': record_at[path], 'path': path}, record_at[path]))
       return result
@@ -806,9 +840,11 @@ class ClaimStore:
       by_tree[path.split('/', 1)[0]].append(path)
     for root, paths in by_tree.items():
       if filter == 'all':
-        nodes = self._subtree(source, root, 0, depth, synonymy)
+        nodes = self._subtree(source, root, 0, depth, synonymy, lowest)
       else:
-        nodes = self._branches(source, root, 0, set(paths), filter == 'branch', depth, synonymy)
+        nodes = self._branches(
+          source, root, 0, set(paths), filter == 'branch', depth, synonymy, lowest
+        )
       if nodes:
         parameters = {
           'records': list(dict.fromkeys(record_at[p] for p in paths)),

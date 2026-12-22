@@ -44,6 +44,7 @@ def contents(
   records=None,
   filter='descendants',
   style='text',
+  lowest=None,
 ):
   return store().contents(
     source,
@@ -54,6 +55,7 @@ def contents(
     records=records,
     filter=filter,
     style=style,
+    lowest=lowest,
   )
 
 
@@ -375,6 +377,14 @@ TOOL_SPECS = [
         'type': ['integer', 'null'],
         'description': (
           'levels below the record (below the root of the tree with filter all); omit for all'
+        ),
+      },
+      'lowest': {
+        'type': ['string', 'null'],
+        'description': (
+          'the lowest rank shown ("Family", in any case): a taxon at it is printed without what '
+          'is under it, one at a lower rank is left out with all under it, and one at an '
+          'informal rank or with no rank word is printed and read through; omit for all'
         ),
       },
       'synonymy': {'type': 'boolean', 'description': "include each name's synonymy"},

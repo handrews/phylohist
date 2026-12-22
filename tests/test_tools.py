@@ -369,6 +369,59 @@ def test_contents_depth_counts_from_the_record_or_the_root(store):
     store.contents(sources=[H_J], records=['pyrgocystidae'], filter='ancestors', depth=1)
 
 
+def test_contents_lowest_cuts_each_line_at_a_rank(store):
+  # The families sit at different depths: under a suborder, and under an order.
+  [bell] = store.contents(sources=['1976_bell.b.m'], lowest='family')
+  assert bell['parameters']['lowest'] == 'Family'
+  assert bell['rendered'].splitlines()[1:] == [
+    '  Class Edrioasteroidea',
+    '    Order Isorophida ord. nov.',
+    '      Suborder Lebetodiscina subord. nov.',
+    '        Family Lebetodiscidae fam. nov.',
+    '        Family Carneyellidae fam. nov.',
+    '      Suborder Isorophina subord. nov.',
+    '        Family Isorophidae fam. nov.',
+    '        Family Agelacrinitidae',
+    '        Family uncertain',
+    '      Suborder uncertain',
+    '        Family uncertain',
+    '    Order Edrioasterida ord. nov.',
+    '      Family Edrioasteridae',
+  ]
+  # A genus straight under an order is below the rank, and left out.
+  [h_j] = store.contents(sources=[H_J], lowest='Family')
+  assert {n['rankWord'] for n in h_j['nodes']} == {'Class', 'Order', 'Family'}
+  assert len(h_j['nodes']) == 7
+  # An informal rank has no place in the order: its line is printed and
+  # read through, to the genera under it or past them.
+  miller = '1821_miller.j.s'
+  [genera] = store.contents(sources=[miller], lowest='GENUS')
+  words = [n['rankWord'] for n in genera['nodes']]
+  assert words.count('Division') == 4 and 'Species' not in words
+  assert words[words.index('Division') + 1] == 'Genus'
+  [divisions] = store.contents(sources=[miller], lowest='Subfamily')
+  assert {n['rankWord'] for n in divisions['nodes']} == {'Order', 'Family', 'Division'}
+  # Whichever of depth and lowest stops first.
+  [shallow] = store.contents(sources=[H_J], lowest='Family', depth=1)
+  assert [n['rankWord'] for n in shallow['nodes']] == ['Class', 'Order', 'Order']
+
+
+def test_contents_lowest_cuts_the_line_above_a_record_too(store):
+  for filter in ('branch', 'ancestors'):
+    [block] = store.contents(sources=[H_J], records=['pyrgocystis'], filter=filter, lowest='Family')
+    assert [n['key'] for n in block['nodes']] == ['edrioasteroidea', 'isorophida', 'pyrgocystidae']
+  # A record below the rank has nothing to show of its own.
+  assert store.contents(sources=[H_J], records=['pyrgocystis'], lowest='Family') == []
+  [at] = store.contents(sources=[H_J], records=['pyrgocystidae'], lowest='Family')
+  assert [n['key'] for n in at['nodes']] == ['pyrgocystidae']
+
+
+def test_contents_lowest_is_a_formal_rank(store):
+  for word in ('Tribe', 'group', ''):
+    with pytest.raises(ValueError, match='lowest must be one of Domain, .*variety, not'):
+      store.contents(sources=[H_J], lowest=word)
+
+
 def test_contents_of_sources_alone_and_what_it_refuses(store):
   # Every tree of each source, the sources in year order.
   blocks = store.contents(sources=[H_J, '1961_dehm'])
