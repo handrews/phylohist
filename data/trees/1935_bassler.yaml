@@ -97,10 +97,13 @@ taxonomies:
           taxon: hemicystites
     - taxon: carneyella
       citedAs: CARNEYELLA Foerste, 1916
+      type:
+        taxon: pileus_hall_1866
+        parents:
+        - taxon: lepidodiscus
       children:
       - taxon: pilea_hall_1866
         citedAs: Agelacrinus (Lepidodiscus) pileus Hall, 1866.
-        isType: true
         synonyms:
         - taxon: pileus_hall_1866
           parents:
@@ -160,27 +163,36 @@ taxonomies:
           - taxon: agelacrinus
     - taxon: isorophusella
       new: true
+      type:
+        taxon: inconditus_raymond_1915
+        parents:
+        - taxon: lebetodiscus
       children:
       - taxon: inconditus_raymond_1915
-        isType: true
         synonyms:
         - taxon: inconditus_raymond_1915
           parents:
           - taxon: lebetodiscus
     - taxon: streptaster
+      type:
+        taxon: vorticellatus_hall_1866
+        parents:
+        - taxon: agelacrinus
       children:
       - taxon: vorticellatus_hall_1866
-        isType: true
         synonyms:
-        - taxon: vorticellata_hall_1866
+        - taxon: vorticellatus_hall_1866
           parents:
           - taxon: agelacrinus
       - taxon: reversatus_foerste_1914
       - taxon: septembrachiatus_miller.s.a_dyer_1878
     - taxon: lebetodiscus
+      type:
+        taxon: dicksoni_billings_1857
+        parents:
+        - taxon: agelacrinites
       children:
       - taxon: dicksoni_billings_1857
-        isType: true
         synonyms:
         - taxon: dicksoni_billings_1857
           parents:
@@ -188,14 +200,16 @@ taxonomies:
       - taxon: loriformis_raymond_1915
     - taxon: foerstediscus
       new: true
+      type:
+        taxon: grandis_bassler_1935
       children:
       - taxon: grandis_bassler_1935
-        isType: true
         new: true
     - taxon: pyrgocystis
+      type:
+        taxon: sardesoni_bather_1915
       children:
       - taxon: sardesoni_bather_1915
-        isType: true
       - taxon: sulcatum_aurivillius_1892
         synonyms:
         - taxon: sulcatum_aurivillius_1892
@@ -218,9 +232,10 @@ taxonomies:
     - taxon: hemicystites
       synonyms:
       - taxon: hemicystis
+      type:
+        taxon: parasitica_hall_1852
       children:
       - taxon: parasitica_hall_1852
-        isType: true
       - taxon: bellulus_barrande_1887
         synonyms:
         - taxon: bellulus_barrande_1887
@@ -277,9 +292,10 @@ taxonomies:
           parents:
           - taxon: lebetodiscus
     - taxon: thresherodiscus
+      type:
+        taxon: ramosus_foerste_1914
       children:
       - taxon: ramosus_foerste_1914
-        isType: true
     - taxon: agelacrinites
       synonyms:
       - taxon: agelacystis
@@ -292,9 +308,10 @@ taxonomies:
           changed the generic endings to suit their ideas as to the
           relationships of the group, Agelacrinites, for example, becoming
           first Agelacrinus and later Agelacystis."
+      type:
+        taxon: hamiltonensis_vanuxem_1842
       children:
       - taxon: hamiltonensis_vanuxem_1842
-        isType: true
       - taxon: ephraemovianus_bogolubov_1926
       - taxon: hanoveri_thomas_1924
       - taxon: rhenanus_roemer.f_1851
@@ -303,17 +320,22 @@ taxonomies:
       - taxon: echinodiscus_worthen_miller.s.a_1883
         notes: Worthen and Miller 1883 (not Agassiz)
       - taxon: ageladiscus
+      type:
+        taxon: optatus_worthen_miller.s.a_1883
+        parents:
+          - taxon: echinodiscus_worthen_miller.s.a_1883
+        notes: >-
+          It is unclear why Bassler cites E. optatus as the type species
+          instead of its senior synonym A. kaskaskiensis.  Possibly
+          because the first genus defined was Echinodiscus, which was
+          apparently preoccupied as a name by Echinodiscus Agassiz?
+          Or Echinodiscus Leske, 1778, which is a sand dollar?
       children:
-      - taxon: optatus_worthen_miller.s.a_1883
-        isType: true
+      - taxon: kaskaskiensis_hall_1858
         synonyms:
         - taxon: optatus_worthen_miller.s.a_1883
           parents:
           - taxon: echinodiscus_worthen_miller.s.a_1883
-        - taxon: kaskaskiensis_hall_1858
-          citedAs: D. (Agelacrinus) kaskaskiensis Hall, 1858
-          parents:
-          - taxon: discocystis
         - taxon: kaskaskiensis_hall_1858
           citedAs: D. (Agelacrinus) kaskaskiensis Hall, 1858
           parents:
@@ -326,17 +348,23 @@ taxonomies:
           - taxon: echinodiscus_worthen_miller.s.a_1883
     - taxon: cooperidiscus
       new: true
+      type:
+        taxon: alleganius_clarke_1901
+        parents:
+          - taxon: lepidodiscus
       children:
       - taxon: alleganius_clarke_1901
-        isType: true
         synonyms:
         - taxon: alleganius_clarke_1901
           parents:
           - taxon: lepidodiscus
     - taxon: lepidodiscus
+      type:
+        taxon: squamosus_meek_worthen_1868
+        parents:
+        - taxon: agelacrinites
       children:
       - taxon: squamosus_meek_worthen_1868
-        isType: true
         synonyms:
         - taxon: squamosus_meek_worthen_1868
           parents:
@@ -355,9 +383,12 @@ taxonomies:
       - taxon: milleri_sharman_newton_1892
     - taxon: ulrichidiscus
       new: true
+      type:
+        taxon: pulaskiensis_miller.s.a_gurley_1894
+        parents:
+        - taxon: agelacrinus
       children:
       - taxon: pulaskiensis_miller.s.a_gurley_1894
-        isType: true
         synonyms:
         - taxon: pulaskiensis_miller.s.a_gurley_1894
           parents:
@@ -376,9 +407,12 @@ taxonomies:
       - openTaxon: agelacrinites-sp_forbes_1848
         citedAs: Agelacrinites Forbes, 1848, not Vanuxem
         pars: true
+      type:
+        taxon: bigsbyi_billings_1857
+        parents:
+        - taxon: cyclaster_billings_1857
       children:
       - taxon: bigsbyi_billings_1857
-        isType: true
         synonyms:
         - taxon: bigsbyi_billings_1857
           parents:
@@ -396,19 +430,22 @@ taxonomies:
           parents:
           - taxon: aesiocystites
     - taxon: dinocystis
+      type:
+        taxon: barroisi_bather_1898
       children:
       - taxon: barroisi_bather_1898
-        isType: true
   - taxon: cyathocystidae
     children:
     - taxon: cyathocystis
+      type:
+        taxon: plautini_schmidt.c.f_1879
       children:
       - taxon: plautini_schmidt.c.f_1879
-        isType: true
     - taxon: cyathotheca
+      type:
+        taxon: suecica_jaekel_1927
       children:
       - taxon: suecica_jaekel_1927
-        isType: true
   - taxon: astrocystitidae
     new: true
     citedAs: |
