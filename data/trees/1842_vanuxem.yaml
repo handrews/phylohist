@@ -1,3 +1,35 @@
+horizons:
+  hamilton-group:
+    unit:
+    - Hamilton group
+    - New York System
+  pulaski-shales:
+    unit:
+    - Pulaski shales
+  between-two-pentamerus-galeatus-beds:
+    unit:
+    - between two Pentamerus galeatus beds
+    - Pentamerus Limestone
+localities:
+  upper-quarry:
+    location:
+    - upper quarry
+    - the hill back of the Seminary
+    - West-Hamilton village
+    - Madison County
+    - New York
+    - United States
+  new-york:
+    location:
+    - New York
+  oswego:
+    location:
+    - Oswego
+    - New York
+  near-cherry-valley-sharon-springs-cooperstown-and-warren:
+    location:
+    - near Cherry-Valley, Sharon Springs, Cooperstown, and Warren
+    - New York
 taxonomies:
 - notes: |
     No formal systematics, only echinoderm taxa included as best as could
@@ -31,34 +63,12 @@ taxonomies:
       - page: 306
         figures:
         - 80
-      horizons:
-        hamilton-group:
-          unit:
-          - Hamilton group
-          - New York System
-      localities:
-        upper-quarry:
-          location:
-          - upper quarry
-          - the hill back of the Seminary
-          - West-Hamilton village
-          - Madison County
-          - New York
-          - United States
   - taxon: nucleocrinus
     notes: It's possible that this came out before Conrad's own 1842 paper.
     children:
     - taxon: hallii_conrad.t.a_1842
       new: true # It's a little unclear how to handle this situation
       notes: No description or figures.
-      horizons:
-        hamilton-group:
-          unit:
-          - Hamilton Group
-      localities:
-        new-york:
-          location:
-          - New York
       occurrences:
       - horizon: hamilton-group
         locality: new-york
@@ -70,15 +80,6 @@ taxonomies:
       - page: 65
         textFigures: 9
         figures: 3
-      horizons:
-        pulaski-shales:
-          unit:
-          - Pulaski shales
-      localities:
-        oswego:
-          location:
-          - Oswego
-          - New York
       occurrences:
       - horizon: pulaski-shales
         locality: oswego
@@ -90,16 +91,6 @@ taxonomies:
       - page: 117
         textFigures: 25
         figures: 4
-      horizons:
-        between-two-pentamerus-galeatus-beds:
-          unit:
-          - between two Pentamerus galeatus beds
-          - Pentamerus Limestone
-      localities:
-        near-cherry-valley-sharon-springs-cooperstown-and-warren:
-          location:
-          - near Cherry-Valley, Sharon Springs, Cooperstown, and Warren
-          - New York
       occurrences:
       - horizon: between-two-pentamerus-galeatus-beds
         locality: near-cherry-valley-sharon-springs-cooperstown-and-warren
