@@ -25,7 +25,7 @@ horizons:
     unit:
     - Lower Ktaoua Formation
     - First Bani Group
-    period: Ordovician
+    system: Ordovician
   o-and-s:
     unit:
     - Ociesęki & Słowiec Sandstone Formations
@@ -42,20 +42,20 @@ horizons:
   bard:
     unit:
     - Bardahessiagh Formation
-    period: Ordovician
+    system: Ordovician
   grimes:
     unit:
     - Grimes Siltstone Formation or ?Nunda Sandstone Formation
     - Genesee Group
-    period: Devonian
+    system: Devonian
   dargile:
     unit:
     - Dargile Formation
-    period: Silurian
+    system: Silurian
   troy:
     unit:
     - Troy Frontal Zone
-    period: Ordovician
+    system: Ordovician
 localities:
   bc:
     location:

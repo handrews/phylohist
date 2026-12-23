@@ -18,109 +18,109 @@ localityRegister: sprinkle-l
 horizons:
   wheeler-shale-top-100-ft:
     unit: [Wheeler Shale]
-    period: Cambrian
+    system: Cambrian
     localSeries: Middle Cambrian
     localSeriesModifier: upper
     biozone: Bolaspidella
     notes: Top 100 ft. of the Wheeler Shale.
   wheeler-shale:
     unit: [Wheeler Shale]
-    period: Cambrian
+    system: Cambrian
     localSeries: Middle Cambrian
     localSeriesModifier: upper
     biozone: Bolaspidella
   spence-shale-member:
     unit: [Spence Shale Member, Langston Fm.]
-    period: Cambrian
+    system: Cambrian
     localSeries: Middle Cambrian
     biozoneRange: [Glossopleura, Bathyuriscus-Elrathina]
   cash-creek-quartzite:
     unit: [Cash Creek Quartzite]
-    period: Cambrian
+    system: Cambrian
     localSeries: Middle Cambrian
     biozone: Albertella
     tentative: [biozone]
     notes: Basal 6 ft. of red shaly siltstone above top of Cash Creek Quartzite.
   benbolt-fm:
     unit: [Benbolt Fm.]
-    period: Ordovician
+    system: Ordovician
     series: Middle Ordovician
     localStageRange: [Black River, Porterfield]
   spence-shale-equivalent:
     unit: ['"Spence Shale equivalent"']
-    period: Cambrian
+    system: Cambrian
     localSeries: Middle Cambrian
     biozoneRange: [Glossopleura, Bathyuriscus-Elrathina]
   kinzers-fm:
     unit: [Kinzers Fm.]
-    period: Cambrian
+    system: Cambrian
     localSeries: Lower Cambrian
     localSeriesModifier: upper
     biozone: Olenellus
   carrara-fm:
     unit: [Carrara Fm.]
-    period: Cambrian
+    system: Cambrian
     localSeries: Middle Cambrian
     localSeriesModifier: lower
     biozone: Plagiura-Poliella
     notes: About 100 ft. below base of middle limestone member.
   mt-whyte-fm:
     unit: [Mt. Whyte Fm.]
-    period: Cambrian
+    system: Cambrian
     localSeries: Middle Cambrian
     localSeriesModifier: lower
     biozone: Plagiura-Poliella
   nolichucky-fm:
     unit: [Nolichucky Fm.]
-    period: Cambrian
+    system: Cambrian
     localSeries: Upper Cambrian
     localSeriesModifier: lower
     biozone: Cedaria
   antelope-valley-fm:
     unit: [Antelope Valley Fm.]
-    period: Ordovician
+    system: Ordovician
     series: Middle Ordovician
     localStage: Whiterock
     biozone: Orthidiella
   antelope-valley-fm-zone-queried:
     unit: [Antelope Valley Fm.]
-    period: Ordovician
+    system: Ordovician
     series: Middle Ordovician
     localStage: Whiterock
     biozone: Orthidiella
     tentative: [biozone]
   stephen-formation:
     unit: ['"Stephen Formation"']
-    period: Cambrian
+    system: Cambrian
     localSeries: Middle Cambrian
     biozone: Bathyuriscus-Elrathina
   garden-city-fm:
     unit: [Garden City Fm.]
-    period: Ordovician
+    system: Ordovician
     series: Middle Ordovician
     localStage: Whiterock
     biozone: Orthidiella
   chisholm-shale:
     unit: [Chisholm Shale]
-    period: Cambrian
+    system: Cambrian
     localSeries: Middle Cambrian
     biozone: Glossopleura
   snowy-range-fm:
     unit: [Snowy Range Fm.]
-    period: Cambrian
+    system: Cambrian
     localSeries: Upper Cambrian
     localSeriesModifier: middle
     biozoneRange: [Conaspis, Prosaukia]
   secret-canyon-fm-top:
     unit: [Secret Canyon Fm.]
-    period: Cambrian
+    system: Cambrian
     localSeries: Middle Cambrian
     localSeriesModifier: upper
     biozone: Bolaspidella
     notes: Top of the Secret Canyon Fm.
   secret-canyon-fm:
     unit: [Secret Canyon Fm.]
-    period: Cambrian
+    system: Cambrian
     localSeries: Middle Cambrian
     localSeriesModifier: upper
     biozone: Bolaspidella
@@ -436,7 +436,7 @@ taxonomies:
         - taxon: lepidocystoidea
           notes: re-ranked
         ranges:
-        - period: Cambrian
+        - system: Cambrian
           localSeries: Lower Cambrian
         children:
         - taxon: lepidocystidae
@@ -446,7 +446,7 @@ taxonomies:
             page: 9
             depicts: drawing
           ranges:
-          - period: Cambrian
+          - system: Cambrian
             localSeries: Lower Cambrian
           children:
           - taxon: lepidocystis
@@ -454,7 +454,7 @@ taxonomies:
             horizons:
               kinzers-formation:
                 unit: [Kinzers Formation]
-                period: Cambrian
+                system: Cambrian
                 localSeries: Lower Cambrian
                 biozone: Olenellus
             localities:
@@ -568,7 +568,7 @@ taxonomies:
               horizons:
                 kinzers-formation:
                   unit: [Kinzers Formation]
-                  period: Cambrian
+                  system: Cambrian
                   localSeries: Lower Cambrian
                   localSeriesModifier: upper
                   biozone: Olenellus
@@ -624,7 +624,7 @@ taxonomies:
             horizons:
               kinzers-formation:
                 unit: [Kinzers Formation]
-                period: Cambrian
+                system: Cambrian
                 localSeries: Lower Cambrian
                 localSeriesModifier: upper
                 biozone: Olenellus
@@ -718,7 +718,7 @@ taxonomies:
           moved:
             taxon: eocrinoidea
           ranges:
-          - period: Cambrian
+          - system: Cambrian
             localSeriesRange: [Lower Cambrian, Middle Cambrian]
             tentative: [localSeriesRange]
             asPrinted: Early Cambrian(?)–middle Cambrian.
@@ -730,7 +730,7 @@ taxonomies:
               page: 38
               depicts: drawing
             ranges:
-            - period: Cambrian
+            - system: Cambrian
               localSeries: Middle Cambrian
               regions: [western North America]
               asPrinted: Middle Cambrian (ranges through all zones), western North America.
@@ -819,7 +819,7 @@ taxonomies:
               horizons:
                 mt-whyte-formation:
                   unit: [Mt. Whyte Formation]
-                  period: Cambrian
+                  system: Cambrian
                   localSeries: Middle Cambrian
                   localSeriesModifier: lower
                   biozone: Plagiura-Poliella
@@ -828,7 +828,7 @@ taxonomies:
                   notes: this horizon, if correct, is at least two zones above the Gog Lake horizon
                 chetang-fm:
                   unit: [Chetang Fm.]
-                  period: Cambrian
+                  system: Cambrian
                   localSeries: Middle Cambrian
               localities:
                 walcott-62x:
@@ -1081,7 +1081,7 @@ taxonomies:
               horizons:
                 bright-angel-shale:
                   unit: [Bright Angel Shale]
-                  period: Cambrian
+                  system: Cambrian
                   localSeries: Middle Cambrian
                   biozone: Glossopleura
                   notes: approximately 135 ft. above the base
@@ -1180,7 +1180,7 @@ taxonomies:
               horizons:
                 marjum-formation:
                   unit: [Marjum Formation]
-                  period: Cambrian
+                  system: Cambrian
                   localSeries: Middle Cambrian
                   localSeriesModifier: upper
                   biozone: Bolaspidella
@@ -1340,7 +1340,7 @@ taxonomies:
                   unit: [Spence Shale]
                 spence-shale-member-langston-formation:
                   unit: [Spence Shale Member, Langston Formation]
-                  period: Cambrian
+                  system: Cambrian
                   localSeries: Middle Cambrian
                   biozoneRange: [Glossopleura, Bathyuriscus-Elrathina]
               localities:
@@ -1561,7 +1561,7 @@ taxonomies:
               horizons:
                 spence-shale-member-langston-formation:
                   unit: [Spence Shale Member, Langston Formation]
-                  period: Cambrian
+                  system: Cambrian
                   localSeries: Middle Cambrian
                   biozoneRange: [Glossopleura, Bathyuriscus-Elrathina]
               localities:
@@ -1820,13 +1820,13 @@ taxonomies:
               horizons:
                 burgess-shale-member-1966-zone:
                   unit: [Burgess Shale Member, Stephen Formation]
-                  period: Cambrian
+                  system: Cambrian
                   localSeries: Middle Cambrian
                   biozone: Bathyuriscus-Elrathina
                   notes: 1966 specimen from zone between 6′7½″–7′3″
                 burgess-shale-member:
                   unit: [Burgess Shale Member, Stephen Formation]
-                  period: Cambrian
+                  system: Cambrian
                   localSeries: Middle Cambrian
                   biozone: Bathyuriscus-Elrathina
               localities:
@@ -1896,7 +1896,7 @@ taxonomies:
             horizons:
               jince-beds:
                 unit: [Jince Beds]
-                period: Cambrian
+                system: Cambrian
                 localSeries: Middle Cambrian
             localities:
               jince-beds:
@@ -1921,7 +1921,7 @@ taxonomies:
             horizons:
               jince-beds:
                 unit: [Jince Beds]
-                period: Cambrian
+                system: Cambrian
                 localSeries: Middle Cambrian
                 biozone: Paradoxides gracilis
             localities:
@@ -1977,7 +1977,7 @@ taxonomies:
               horizons:
                 jince-beds:
                   unit: [Jince Beds]
-                  period: Cambrian
+                  system: Cambrian
                   localSeries: Middle Cambrian
               localities:
                 jince-beds:
@@ -1992,7 +1992,7 @@ taxonomies:
           - taxon: lichenoides
             pages: 109
             ranges:
-            - period: Cambrian
+            - system: Cambrian
               localSeries: Middle Cambrian
               regions: [Czechoslovakia]
             children:
@@ -2047,7 +2047,7 @@ taxonomies:
               horizons:
                 jince-beds:
                   unit: [Jince Beds]
-                  period: Cambrian
+                  system: Cambrian
                   localSeries: Middle Cambrian
                   localSeriesModifier: upper
               localities:
@@ -2059,13 +2059,13 @@ taxonomies:
           moved:
             taxon: eocrinoidea
           ranges:
-          - period: Ordovician
+          - system: Ordovician
             series: Lower Ordovician
           children:
           - taxon: rhopalocystis
             pages: 110
             ranges:
-            - period: Ordovician
+            - system: Ordovician
               series: Lower Ordovician
               stage: Tremadocian
               stageModifier: upper
@@ -2097,7 +2097,7 @@ taxonomies:
             moved:
               openTaxon: eocrinoidea-uncertain-family_ubaghs_1967b
             ranges:
-            - period: Cambrian
+            - system: Cambrian
               localSeriesBoundary: [Middle Cambrian, Upper Cambrian]
               regions: [Siberia, U.S.S.R.]
               asPrinted: Late middle Cambrian or early late Cambrian, Siberia, U.S.S.R.
@@ -2119,7 +2119,7 @@ taxonomies:
             horizons:
               secret-canyon-formation:
                 unit: [Secret Canyon Formation]
-                period: Cambrian
+                system: Cambrian
                 localSeries: Middle Cambrian
                 localSeriesModifier: upper
                 biozone: Bolaspidella
@@ -2220,7 +2220,7 @@ taxonomies:
               horizons:
                 secret-canyon-formation:
                   unit: [Secret Canyon Formation]
-                  period: Cambrian
+                  system: Cambrian
                   localSeries: Middle Cambrian
                   localSeriesModifier: upper
                   biozone: Bolaspidella
@@ -2244,7 +2244,7 @@ taxonomies:
             horizons:
               nolichucky-formation:
                 unit: [Nolichucky Formation]
-                period: Cambrian
+                system: Cambrian
                 localSeries: Upper Cambrian
                 localSeriesModifier: lower
                 biozone: Cedaria
@@ -2315,7 +2315,7 @@ taxonomies:
               horizons:
                 nolichucky-formation:
                   unit: [Nolichucky Formation]
-                  period: Cambrian
+                  system: Cambrian
                   localSeries: Upper Cambrian
                   localSeriesModifier: lower
                   biozone: Cedaria
@@ -2328,7 +2328,7 @@ taxonomies:
                   location: [NE Tennessee]
                   localityNumbers: [{prefix: Walcott locality, number: 103a}]
               ranges:
-              - period: Cambrian
+              - system: Cambrian
                 localSeries: Upper Cambrian
                 regions:
                 - value: northwestern Georgia
@@ -2340,13 +2340,13 @@ taxonomies:
           moved:
             taxon: eocrinoidea
           ranges:
-          - period: Ordovician
+          - system: Ordovician
             series: Middle Ordovician
           children:
           - taxon: ascocystites
             pages: 118
             ranges:
-            - period: Ordovician
+            - system: Ordovician
               series: Middle Ordovician
               regions: [Czechoslovakia]
             children:
@@ -2369,7 +2369,7 @@ taxonomies:
           moved:
             taxon: rhombifera-class
           ranges:
-          - period: Ordovician
+          - system: Ordovician
             seriesRange: [Lower Ordovician, Middle Ordovician]
             regions: [England, Czechoslovakia, France]
             asPrinted: Early–middle Ordovician, England, Czechoslovakia, France, and other areas.
@@ -2397,7 +2397,7 @@ taxonomies:
             horizons:
               olenus-beds:
                 unit: [Olenus beds]
-                period: Cambrian
+                system: Cambrian
                 localSeries: Upper Cambrian
             localities:
               holy-cross-mountains:
@@ -2421,7 +2421,7 @@ taxonomies:
               openTaxon: eocrinoidea-uncertain-family_ubaghs_1967b
             horizons:
               middle-cambrian:
-                period: Cambrian
+                system: Cambrian
                 localSeries: Middle Cambrian
             localities:
               saint-john:
@@ -2452,7 +2452,7 @@ taxonomies:
           new: true
           pages: 123
           ranges:
-          - period: Cambrian
+          - system: Cambrian
             localSeriesRange: [Middle Cambrian, Upper Cambrian]
             tentative: [localSeriesRange]
             asPrinted: Middle(?)–late Cambrian.
@@ -2464,7 +2464,7 @@ taxonomies:
             horizons:
               snowy-range-formation:
                 unit: [Snowy Range Formation]
-                period: Cambrian
+                system: Cambrian
                 localSeries: Upper Cambrian
                 localSeriesModifier: middle
             localities:
@@ -2500,7 +2500,7 @@ taxonomies:
           moved:
             taxon: eocrinoidea
           ranges:
-          - period: Ordovician
+          - system: Ordovician
             series: Middle Ordovician
           children:
           - taxon: cryptocrinites
@@ -2523,7 +2523,7 @@ taxonomies:
                 of: [743a, 743b]
               horizons:
                 middle-ordovician:
-                  period: Ordovician
+                  system: Ordovician
                   series: Middle Ordovician
               localities:
                 estonia:
@@ -2538,7 +2538,7 @@ taxonomies:
             moved:
               taxon: springerocystidae
             ranges:
-            - period: Ordovician
+            - system: Ordovician
               seriesRange: [Lower Ordovician, Middle Ordovician]
               regions: [U.S.S.R., Sweden]
             children:
@@ -2559,7 +2559,7 @@ taxonomies:
           moved:
             taxon: eocrinoidea
           ranges:
-          - period: Ordovician
+          - system: Ordovician
             series: Lower Ordovician
             regions: [France]
           children:
@@ -2585,7 +2585,7 @@ taxonomies:
             moved:
               openTaxon: eocrinoidea-uncertain-family_ubaghs_1967b
             ranges:
-            - period: Ordovician
+            - system: Ordovician
               series: Middle Ordovician
               regions: [Czechoslovakia]
             children:
@@ -2611,7 +2611,7 @@ taxonomies:
               horizons:
                 d4:
                   unit: [D₄]
-                  period: Ordovician
+                  system: Ordovician
                   series: Middle Ordovician
               localities:
                 czechoslovakia:
@@ -2626,13 +2626,13 @@ taxonomies:
             figures: [[4, 18]]
             notes: Silicified plates possibly belonging to Petalocystites or some other rhipidocystid genus.
           ranges:
-          - period: Ordovician
+          - system: Ordovician
             seriesRange: [Lower Ordovician, Middle Ordovician]
           children:
           - taxon: rhipidocystis
             pages: 130
             ranges:
-            - period: Ordovician
+            - system: Ordovician
               series: Middle Ordovician
               seriesModifier: lower
               regions: [U.S.S.R.]
@@ -2647,7 +2647,7 @@ taxonomies:
           - taxon: batherocystis
             pages: 130
             ranges:
-            - period: Ordovician
+            - system: Ordovician
               series: Middle Ordovician
               localStage: Black Riveran
               regions: [eastern United States]
@@ -2663,7 +2663,7 @@ taxonomies:
             new: true
             pages: 131
             ranges:
-            - period: Ordovician
+            - system: Ordovician
               series: Middle Ordovician
               seriesModifier: lower
               localStage: Whiterockian
@@ -2719,7 +2719,7 @@ taxonomies:
         horizons:
           jince-beds:
             unit: [Jince Beds]
-            period: Cambrian
+            system: Cambrian
             localSeries: Middle Cambrian
         localities:
           jince-beds:
@@ -2746,7 +2746,7 @@ taxonomies:
           horizons:
             jince-beds:
               unit: [Jince Beds]
-              period: Cambrian
+              system: Cambrian
               localSeries: Middle Cambrian
           localities:
             jince-beds:
@@ -2784,7 +2784,7 @@ taxonomies:
             depicts: cast
           horizons:
             middle-ordovician:
-              period: Ordovician
+              system: Ordovician
               series: Middle Ordovician
           localities:
             czechoslovakia:
@@ -2812,11 +2812,11 @@ taxonomies:
         horizons:
           laurel-limestone:
             unit: [Laurel Limestone]
-            period: Silurian
+            system: Silurian
             localSeries: Middle Silurian
           racine-dolomite:
             unit: [Racine Dolomite]
-            period: Silurian
+            system: Silurian
             localSeries: Middle Silurian
         localities:
           laurel-limestone:
@@ -2851,20 +2851,20 @@ taxonomies:
         page: 43
         depicts: drawing
       ranges:
-      - period: Ordovician
+      - system: Ordovician
         seriesRange: [Lower Ordovician, Middle Ordovician]
         regions: [eastern and western North America, Estonia (U.S.S.R.)]
       children:
       - taxon: blastocystidae
         pages: 144
         ranges:
-        - period: Ordovician
+        - system: Ordovician
           seriesRange: [Lower Ordovician, Middle Ordovician]
         children:
         - taxon: blastoidocrinus
           pages: 144
           ranges:
-          - period: Ordovician
+          - system: Ordovician
             series: Middle Ordovician
             seriesModifier: lower
             regions:
@@ -2928,12 +2928,12 @@ taxonomies:
             horizons:
               chazy-group:
                 unit: [Chazy Group]
-                period: Ordovician
+                system: Ordovician
                 series: Middle Ordovician
                 seriesModifier: lower
               aylmer-formation:
                 unit: [Aylmer Formation]
-                period: Ordovician
+                system: Ordovician
                 series: Middle Ordovician
                 seriesModifier: lower
               chazy-group-unit-only:
@@ -3064,7 +3064,7 @@ taxonomies:
             horizons:
               garden-city-formation:
                 unit: [Garden City Formation]
-                period: Ordovician
+                system: Ordovician
                 series: Middle Ordovician
                 seriesModifier: lower
                 localStage: Whiterockian
@@ -3163,7 +3163,7 @@ taxonomies:
           horizons:
             kunda-formation-b3:
               unit: [Kunda Formation (B₃)]
-              period: Ordovician
+              system: Ordovician
               series: Lower Ordovician
               seriesModifier: upper
           localities:
@@ -3193,7 +3193,7 @@ taxonomies:
         new: true
         pages: 156
         ranges:
-        - period: Ordovician
+        - system: Ordovician
           series: Middle Ordovician
         children:
         - taxon: meristoschisma
@@ -3202,7 +3202,7 @@ taxonomies:
           horizons:
             benbolt-formation:
               unit: [Benbolt Formation]
-              period: Ordovician
+              system: Ordovician
               series: Middle Ordovician
               localStageRange: [Black River, Porterfield]
           localities:
@@ -3381,7 +3381,7 @@ taxonomies:
         page: 43
         depicts: drawing
       ranges:
-      - period: Ordovician
+      - system: Ordovician
         series: Middle Ordovician
         tentative: [series]
       - localSeriesRange: [Middle Silurian, Upper Permian]
@@ -3422,7 +3422,7 @@ taxonomies:
         page: 36
         depicts: drawing
       ranges:
-      - period: Cambrian
+      - system: Cambrian
         localSeries: Middle Cambrian
         tentative: [localSeries]
       - localSeriesRange: [Lower Ordovician, Recent]
@@ -3459,7 +3459,7 @@ taxonomies:
             new: true
             pages: 177
             ranges:
-            - period: Cambrian
+            - system: Cambrian
               localSeries: Middle Cambrian
             children:
             - taxon: echmatocrinus
@@ -3472,7 +3472,7 @@ taxonomies:
               horizons:
                 burgess-shale:
                   unit: [Burgess Shale]
-                  period: Cambrian
+                  system: Cambrian
                   localSeries: Middle Cambrian
                   biozone: Bathyuriscus-Elrathina
               localities:
@@ -3561,7 +3561,7 @@ taxonomies:
                 horizons:
                   burgess-shale-member:
                     unit: [Burgess Shale Member, Stephen Formation]
-                    period: Cambrian
+                    system: Cambrian
                     localSeries: Middle Cambrian
                     biozone: Bathyuriscus-Elrathina
                 localities:
@@ -3582,7 +3582,7 @@ taxonomies:
     - taxon: paracrinoidea
       pages: 184
       ranges:
-      - period: Ordovician
+      - system: Ordovician
         series: Middle Ordovician
         regions: [North America, Europe]
       children:
@@ -3624,7 +3624,7 @@ taxonomies:
         provisional: true
         pages: 186
         ranges:
-        - period: Silurian
+        - system: Silurian
           localSeries: Middle Silurian
     - taxon: diploporita-class
       provisional: true
@@ -3648,14 +3648,14 @@ taxonomies:
       moved:
         taxon: crinozoa
       ranges:
-      - period: Ordovician
+      - system: Ordovician
         series: Middle Ordovician
         regions: [eastern North American, Australia]
       children:
       - taxon: astrocystites
         pages: 187
         ranges:
-        - period: Ordovician
+        - system: Ordovician
           series: Middle Ordovician
           regions: [Ottawa region]
         - regions: [Australia]

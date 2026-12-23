@@ -7,37 +7,37 @@ taxonomies:
   - taxon: sardesoni_bather_1915
     isType: true
     ranges:
-    - period: Ordovician
+    - system: Ordovician
       notes: Period given as "Lower Silurian (Ordovician)"
       regions:
       - North America
   - taxon: grayae_bather_1915
     ranges:
-    - period: Ordovician
+    - system: Ordovician
       notes: Period given as "Lower Silurian (Ordovician)"
       regions:
       - Scotland
   - taxon: volborthi_hecker_1939
     ranges:
-    - period: Ordovician
+    - system: Ordovician
       notes: Period given as "Lower Silurian (Ordovician)"
       regions:
       - Russia
   - taxon: gracilis_hecker_1939
     ranges:
-    - period: Ordovician
+    - system: Ordovician
       notes: Period given as "Lower Silurian (Ordovician)"
       regions:
       - Russia
   - taxon: pulkovi_hecker_1939
     ranges:
-    - period: Ordovician
+    - system: Ordovician
       notes: Period given as "Lower Silurian (Ordovician)"
       regions:
       - Russia
   - taxon: sulcata_aurivillius_1892
     ranges:
-    - localPeriod: Gotlandian
+    - localSystem: Gotlandian
       notes: |
         Period given as "Upper Silurian (Gotlandian)", but unknown if this
         "Upper Silurian" is equivalent to the modern Silurian period, or
@@ -46,7 +46,7 @@ taxonomies:
       - Gotland, Sweden
   - taxon: procera_aurivillius_1892
     ranges:
-    - localPeriod: Gotlandian
+    - localSystem: Gotlandian
       notes: |
         Period given as "Upper Silurian (Gotlandian)", but unknown if this
         "Upper Silurian" is equivalent to the modern Silurian period, or
@@ -55,7 +55,7 @@ taxonomies:
       - Gotland, Sweden
   - taxon: cylindrica_aurivillius_1892
     ranges:
-    - localPeriod: Gotlandian
+    - localSystem: Gotlandian
       notes: |
         Period given as "Upper Silurian (Gotlandian)", but unknown if this
         "Upper Silurian" is equivalent to the modern Silurian period, or

@@ -1470,14 +1470,14 @@ $defs:
           information for a researcher to determine whether the inference
           or error judgement is correct, or to look up relevant sources.
         type: string
-  eon:
+  eonothem:
     type: string
     enum:
     - Hadean
     - Archean
     - Proterozoic
     - Phanerozoic
-  era:
+  erathem:
     type: string
     enum:
     - Eoarchean
@@ -1490,7 +1490,7 @@ $defs:
     - Paleozoic
     - Mesozoic
     - Cenozoic
-  period:
+  system:
     type: string
     enum:
     - Siderian
@@ -2042,12 +2042,12 @@ $defs:
 
   timeFields:
     properties:
-      eon:
-        $ref: "#/$defs/eon"
-      era:
-        $ref: "#/$defs/era"
-      period:
-        $ref: "#/$defs/period"
+      eonothem:
+        $ref: "#/$defs/eonothem"
+      erathem:
+        $ref: "#/$defs/erathem"
+      system:
+        $ref: "#/$defs/system"
       series:
         $ref: "#/$defs/series"
       seriesBoundary:
@@ -2072,7 +2072,7 @@ $defs:
           minLength: 1
   localTimeFields:
     properties:
-      localPeriod:
+      localSystem:
         type: string
       localSeries:
         $ref: "#/$defs/localSeries"
@@ -2279,7 +2279,7 @@ $defs:
       $ref: "#/$defs/locality"
   range:
     description: |
-      One distribution statement about the taxon (a period and the regions
+      One distribution statement about the taxon (a system and the regions
       it is known from), which is not the provenance of any specimen; a
       node's `ranges` holds one or several, since a taxon may have a
       different range in each region. Each region may be marked tentative

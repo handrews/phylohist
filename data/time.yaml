@@ -1,34 +1,34 @@
-eons:
+eonothems:
 - name: Hadean
-  eras: []
+  erathems: []
 - name: Archean
-  eras:
+  erathems:
   - name: Eoarchean
   - name: Paleoarchean
   - name: Mesoarchean
   - name: Neoarchean
 - name: Proterozoic
-  eras:
+  erathems:
   - name: Paleoproterozoic
-    periods:
+    systems:
     - name: Siderian
     - name: Rhyacian
     - name: Orosirian
     - name: Statherian
   - name: Mesoproterozoic
-    periods:
+    systems:
     - name: Calymmian
     - name: Ectasian
     - name: Stenian
   - name: Neoproterozoic
-    periods:
+    systems:
     - name: Tonian
     - name: Cryogenian
     - name: Ediacaran
 - name: Phanerozoic
-  eras:
+  erathems:
   - name: Paleozoic
-    periods:
+    systems:
     - name: Cambrian
       series:
       - name: Terrenuevian
@@ -135,7 +135,7 @@ eons:
         - name: Wuchiapingian
         - name: Changhsingian
   - name: Mesozoic
-    periods:
+    systems:
     - name: Triassic
       series:
       - name: Lower Triassic
@@ -188,7 +188,7 @@ eons:
         - name: Campanian
         - name: Maastrichtian
   - name: Cenozoic
-    periods:
+    systems:
     - name: Paleogene
       series:
       - name: Paleocene

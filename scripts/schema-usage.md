@@ -23,8 +23,8 @@ even when its parent is also unreached, so read parents first.
 | `editorialObject` | `phylogeny#/$defs/editorialObject/properties/corrections/not`<br>`phylogeny#/$defs/editorialObject/properties/corrections/not/anyOf/0`<br>`phylogeny#/$defs/editorialObject/properties/corrections/not/anyOf/1`<br>`phylogeny#/$defs/editorialObject/properties/corrections/not/anyOf/2`<br>`phylogeny#/$defs/editorialObject/properties/corrections/properties/authority/properties/in`<br>`phylogeny#/$defs/editorialObject/properties/corrections/properties/authority/properties/in/items` |
 | `entryRef` | `phylogeny#/$defs/entryRef`<br>`phylogeny#/$defs/entryRef/oneOf/0`<br>`phylogeny#/$defs/entryRef/oneOf/1`<br>`phylogeny#/$defs/entryRef/properties/label`<br>`phylogeny#/$defs/entryRef/properties/number`<br>`phylogeny#/$defs/entryRef/properties/prefix` |
 | `entryRefOrNumber` | `phylogeny#/$defs/entryRefOrNumber/oneOf/1` |
-| `eon` | `phylogeny#/$defs/eon` |
-| `era` | `phylogeny#/$defs/era` |
+| `eonothem` | `phylogeny#/$defs/eonothem` |
+| `erathem` | `phylogeny#/$defs/erathem` |
 | `figureLocatorFields` | `phylogeny#/$defs/figureLocatorFields/properties/non` |
 | `horizon` | `phylogeny#/$defs/horizon/properties/biozones`<br>`phylogeny#/$defs/horizon/properties/biozones/items`<br>`phylogeny#/$defs/horizon/properties/sources`<br>`phylogeny#/$defs/horizon/properties/sources/items`<br>`phylogeny#/$defs/horizon/properties/tentative/oneOf/0` |
 | `illustration` | `phylogeny#/$defs/illustration/properties/editorial` |
@@ -41,7 +41,7 @@ even when its parent is also unreached, so read parents first.
 | `sameAsLink` | `phylogeny#/$defs/sameAsLink/oneOf/0`<br>`phylogeny#/$defs/sameAsLink/properties/numbers`<br>`phylogeny#/$defs/sameAsLink/properties/numbers/items`<br>`phylogeny#/$defs/sameAsLink/properties/of`<br>`phylogeny#/$defs/sameAsLink/properties/prefix` |
 | `sectionRecord` | `phylogeny#/$defs/sectionRecord/properties/authority/not` |
 | `taxonRecord` | `phylogeny#/$defs/taxonRecord/properties/authority/not`<br>`phylogeny#/$defs/taxonRecord/properties/holotype/additionalProperties/items/items` |
-| `timeFields` | `phylogeny#/$defs/timeFields/properties/eon`<br>`phylogeny#/$defs/timeFields/properties/era`<br>`phylogeny#/$defs/timeFields/properties/seriesBoundary`<br>`phylogeny#/$defs/timeFields/properties/stageRange` |
+| `timeFields` | `phylogeny#/$defs/timeFields/properties/eonothem`<br>`phylogeny#/$defs/timeFields/properties/erathem`<br>`phylogeny#/$defs/timeFields/properties/seriesBoundary`<br>`phylogeny#/$defs/timeFields/properties/stageRange` |
 | `typeNode` | `phylogeny#/$defs/typeNode/properties/fixedBy` |
 
 ## 2. Property frequency by `$defs`
@@ -212,7 +212,7 @@ property.
 | `localSeriesModifier` | 19 | 8.0% |
 | `localStage` | 16 | 6.7% |
 | `localSeriesRange` | 9 | 3.8% |
-| `localPeriod` | 4 | 1.7% |
+| `localSystem` | 4 | 1.7% |
 | `localStageModifier` | 3 | 1.3% |
 | `localStageRange` | 2 | 0.8% |
 | `localSeriesBoundary` | 1 | 0.4% |
@@ -499,16 +499,16 @@ property.
 
 | property | data | data % |
 |---|---|---|
-| `period` | 99 | 41.6% |
 | `series` | 99 | 41.6% |
+| `system` | 99 | 41.6% |
 | `stage` | 33 | 13.9% |
 | `seriesRange` | 28 | 11.8% |
 | `seriesModifier` | 7 | 2.9% |
 | `stageModifier` | 6 | 2.5% |
 | `stageBoundary` | 3 | 1.3% |
 | `stageSlices` | 1 | 0.4% |
-| `eon` | 0 | 0.0% |
-| `era` | 0 | 0.0% |
+| `eonothem` | 0 | 0.0% |
+| `erathem` | 0 | 0.0% |
 | `seriesBoundary` | 0 | 0.0% |
 | `stageRange` | 0 | 0.0% |
 
@@ -628,13 +628,13 @@ property.
 
 **Never used (4):** `'complete'`, `'unaudited'`, `'unauditable'`, `'unobtainable'`
 
-### `phylogeny#/$defs/eon`
+### `phylogeny#/$defs/eonothem`
 
 0 of 4 members used, 0 occurrences.
 
 **Never used (4):** `'Hadean'`, `'Archean'`, `'Proterozoic'`, `'Phanerozoic'`
 
-### `phylogeny#/$defs/era`
+### `phylogeny#/$defs/erathem`
 
 0 of 10 members used, 0 occurrences.
 
@@ -686,20 +686,6 @@ property.
 0 of 2 members used, 0 occurrences.
 
 **Never used (2):** `'horizon'`, `'locality'`
-
-### `phylogeny#/$defs/period`
-
-5 of 22 members used, 99 occurrences.
-
-| value | count |
-|---|---|
-| `'Cambrian'` | 50 |
-| `'Ordovician'` | 41 |
-| `'Silurian'` | 5 |
-| `'Devonian'` | 2 |
-| `'Ediacaran'` | 1 |
-
-**Never used (17):** `'Siderian'`, `'Rhyacian'`, `'Orosirian'`, `'Statherian'`, `'Calymmian'`, `'Ectasian'`, `'Stenian'`, `'Tonian'`, `'Cryogenian'`, `'Carboniferous'`, `'Permian'`, `'Triassic'`, `'Jurassic'`, `'Cretaceous'`, `'Paleogene'`, `'Neogene'`, `'Quaternary'`
 
 ### `phylogeny#/$defs/phylogeny/properties/treeType`
 
@@ -875,6 +861,20 @@ property.
 | `'basal'` | 1 |
 
 **Never used (1):** `'lowermost'`
+
+### `phylogeny#/$defs/system`
+
+5 of 22 members used, 99 occurrences.
+
+| value | count |
+|---|---|
+| `'Cambrian'` | 50 |
+| `'Ordovician'` | 41 |
+| `'Silurian'` | 5 |
+| `'Devonian'` | 2 |
+| `'Ediacaran'` | 1 |
+
+**Never used (17):** `'Siderian'`, `'Rhyacian'`, `'Orosirian'`, `'Statherian'`, `'Calymmian'`, `'Ectasian'`, `'Stenian'`, `'Tonian'`, `'Cryogenian'`, `'Carboniferous'`, `'Permian'`, `'Triassic'`, `'Jurassic'`, `'Cretaceous'`, `'Paleogene'`, `'Neogene'`, `'Quaternary'`
 
 ### `phylogeny#/$defs/treeDocument/properties/unused/items`
 
