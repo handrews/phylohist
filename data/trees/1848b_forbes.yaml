@@ -1,12 +1,13 @@
-# taxonomies:
-# - taxon: Radiata
-#   children:
-#   - taxon: echinodermata
-#     children:
-#     - taxon: asteriadae
-#     - taxon: cystideae
-#     - taxon: echinidae
-#     - taxon: crinoideae
+horizons:
+  bala:
+    unit:
+    - a quarry in beds associated with the Bala Limestone
+    system: Silurian
+localities:
+  yspetty:
+    location:
+    - Yspetty-Evan
+    - North Wales
 taxonomies:
 - taxon: echinodermata
   citedAs: >
@@ -141,12 +142,41 @@ taxonomies:
       - openTaxon: asteriadae-gen_sowerby.g.b_1825
       children:
       - taxon: hamiltonensis_vanuxem_1842
+      - openTaxon: asteriadae-gen-sp_sowerby.g.b_1825
       - openTaxon: agelacrinites-sp_forbes_1848
         new: true
-        synonyms:
-        - openTaxon: asteriadae-gen-sp_sowerby.g.b_1825
       - taxon: buchianus_forbes_1848
         new: true
+        material:
+        - labels: [buchianus]
+          horizon: bala
+          locality: yspetty
+          collectedBy: Mr. Gibbs (of the Geological Survey)
+        - labels: [proposed-stem]
+          horizon: bala
+          locality: yspetty
+          collectedBy: Mr. Gibbs (of the Geological Survey)
+        - labels: [proposed-body]
+          horizon: bala
+          locality: yspetty
+          collectedBy: Mr. Gibbs (of the Geological Survey)
+        illustrations:
+        - plate: XXIII
+          figures:
+          - [1, 10]
+          of: buchianus
+          depicts: drawing
+        - plate: XXIII
+          figures:
+          - [11, 13]
+          of: proposed-stem
+          depicts: drawing
+        - plate: XXIII
+          figures:
+          - 14
+          - 14*
+          of: proposed-body
+          depicts: drawing
   - taxon: crinoideae
     citedAs: The value of the true Crinoids, as a great order of Echinoderms,
     rank: Order
