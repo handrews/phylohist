@@ -1,3 +1,10 @@
+localities:
+  falls:
+    location:
+    - the falls of the Chaudière
+    - Ottawa River
+    - Lower Canada
+    - Canada
 taxonomies:
 - taxon: radiaria
   rank: Class
@@ -14,19 +21,14 @@ taxonomies:
         new: true
         pages:
         - [318, 320]
+        material:
+        - labels: [coll-by-bigsby]
+          locality: falls
         illustrations:
         - plate: XI
           figures: 5
-        localities:
-          the-falls-of-the-chaudi-re:
-            location:
-            - the falls of the Chaudière
-            - Ottawa River
-            - Lower Canada
-            - Canada
-            notes: Specimen from the plates.
-        occurrences:
-        - locality: the-falls-of-the-chaudi-re
+          of: coll-by-bigsby
+          depicts: drawing
   - taxon: crinoidea
     rank: Family
   - taxon: blastoidea

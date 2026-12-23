@@ -1,3 +1,11 @@
+horizons:
+  trenton:
+    unit:
+    - Trenton Limestone
+localities:
+  ottawa:
+    location:
+    - City of Ottawa
 notes: |
   Only Radiata (which happends to only include Echinodermata here) are
   recorded so far.  Sub-kingdoms Mollusca and Articulata also represented
@@ -157,6 +165,9 @@ taxonomies:
         - taxon: bigsbyi_billings_1857
           new: true
           pages: 293
+          occurrences:
+          - horizon: trenton
+            locality: ottawa
       - taxon: agelacrinites
         notes: No separate genus description.
         pages: 294
