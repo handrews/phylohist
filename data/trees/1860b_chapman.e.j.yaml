@@ -1,0 +1,132 @@
+horizons:
+  trenton:
+    unit:
+    - Trenton Limestone
+    series: Lower Silurian
+  lsil:
+    series: Lower Silurian
+  usil:
+    series: Upper Silurian
+  dev:
+    system: Devonian
+  carb:
+    system: Carboniferous
+localities:
+  peterboro:
+    location:
+    - Peterboro
+    - Canada West
+taxonomies:
+- taxon: radiata
+  citedAs: Subkingdom RADIATA.
+  rank: Subkingdom
+  authority: null
+  children:
+  - taxon: echinodermata
+    citedAs: Class ECHINODERMATA.
+    rank: Class
+    authority: null
+    children:
+    - taxon: thyroidea
+      citedAs: Order THYROIDEA.
+      rank: Order
+      new: true
+      children:
+      - taxon: agelacrinitidae
+        citedAs: Fam. Agelacrinitide.
+        rank: Family
+        new: true
+        children:
+        - taxon: agelacrinites
+          citedAs: Genus AGELACRINITES.
+          moved:
+            taxon: edrioasteridae_billings_1858b
+          children:
+          - taxon: buchianus_forbes_1848
+            citedAs: 1. A. Buchianus, E. Forbes.
+            occurrences:
+            - horizon: lsil
+          - taxon: cincinnatiensis_roemer.f_1851
+            citedAs: 2. A. Cincinnatiensis, Roemer.
+            occurrences:
+            - horizon: lsil
+          - taxon: dicksoni_billings_1857
+            citedAs: 3. A. Dicksoni, Billings.
+            occurrences:
+            - horizon: lsil
+          - taxon: bigsbyi_billings_1857
+            citedAs: 4, A. (Edrioaster) Bigsbyi, Billings.
+            moved:
+              taxon: edrioaster
+            occurrences:
+            - horizon: lsil
+          - taxon: bohemicus_roemer.f_1851
+            citedAs: 5. A. Bohemicus, Roemer.
+            occurrences:
+            - horizon: lsil
+          - taxon: billingsii_chapman.e.j_1860
+            citedAs: 6. A. Billingsiit, Chapman.
+            material:
+            - labels: [first-billingsii]
+              horizon: trenton
+              locality: peterboro
+              sameAs:
+              - source: 1860a_chapman.e.j
+                labels: [first-billingsii]
+          - taxon: parasiticus_hall_1852
+            citedAs: 7. A. parasiticus, Hall.
+            occurrences:
+            - horizon: usil
+          - taxon: hamiltonensis_vanuxem_1842
+            citedAs: 8. A. Hamiltonensis, Vanuxem.
+            occurrences:
+            - horizon: dev
+          - taxon: rhenanus_roemer.f_1851
+            citedAs: 9. A. Rhenanus, Roemer.
+            occurrences:
+            - horizon: dev
+          - taxon: kaskaskiensis_hall_1858
+            citedAs: 10. A. Kaskaskiensis, Hall.
+            occurrences:
+            - horizon: carb
+phylogenies:
+- treeType: diagram
+  notes: >-
+    Preceded by "The following scheme will then represent the probable
+    relations of the various leading groups belonging to the Echinodermata
+    generally:", with all of the orders mentioned as orders at least once
+    elsewhere in the text.  However, ranks are not labeled on the diagram.
+  tree:
+    taxon: echinodermata
+    rank: Class
+    authority: null
+    children:
+    - taxon: crinoidea
+      rank: Order
+      authority: null
+    - taxon: blastoidea
+      rank: Order
+      authority: null
+    - taxon: cystidea
+      rank: Order
+      authority: null
+      children:
+      - taxon: thyroidea
+        rank: Order
+        children:
+        - taxon: asterida
+          rank: Order
+          authority: null
+        - taxon: ophiurida
+          rank: Order
+          authority: null
+        - taxon: euryalida
+          rank: Order
+          authority: null
+      - taxon: echinida
+        rank: Order
+        authority: null
+        children:
+        - taxon: holothurida
+          rank: Order
+          authority: null

@@ -6967,7 +6967,10 @@
    "tree": false
   },
   "1860a_chapman.e.j": {
-   "acts": {},
+   "acts": {
+    "moved": 1,
+    "new": 1
+   },
    "audit": {
     "state": "unaudited"
    },
@@ -6986,7 +6989,14 @@
     "volume": 5,
     "year": 1860
    },
-   "claims": {},
+   "claims": {
+    "acceptance": 1,
+    "act": 2,
+    "material": 2,
+    "placement": 3,
+    "rejection": 1,
+    "usage": 7
+   },
    "coverage": {
     "illustrations": null,
     "material": null,
@@ -6997,14 +7007,33 @@
     "synonymy": null,
     "types": null
    },
-   "derived": {},
-   "derivedCoverage": {},
+   "derived": {
+    "material": 1,
+    "newTaxa": 1,
+    "occurrences": 1,
+    "skeleton": 11,
+    "synonymy": 1
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
    "inconsistencies": [],
-   "material": {},
-   "tree": false
+   "material": {
+    "occurrence": 1,
+    "specimen": 1
+   },
+   "tree": true
   },
   "1860b_chapman.e.j": {
-   "acts": {},
+   "acts": {
+    "moved": 2,
+    "new": 2
+   },
    "audit": {
     "state": "unaudited"
    },
@@ -7023,7 +7052,13 @@
     "volume": 5,
     "year": 1860
    },
-   "claims": {},
+   "claims": {
+    "act": 4,
+    "material": 11,
+    "placement": 23,
+    "rejection": 2,
+    "usage": 27
+   },
    "coverage": {
     "illustrations": null,
     "material": null,
@@ -7034,11 +7069,27 @@
     "synonymy": null,
     "types": null
    },
-   "derived": {},
-   "derivedCoverage": {},
+   "derived": {
+    "material": 1,
+    "newTaxa": 2,
+    "occurrences": 10,
+    "phylogeny": 9,
+    "skeleton": 43
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
    "inconsistencies": [],
-   "material": {},
-   "tree": false
+   "material": {
+    "occurrence": 10,
+    "specimen": 1
+   },
+   "tree": true
   },
   "1865_norman": {
    "acts": {},
@@ -23119,6 +23170,8 @@
    "1854c_billings",
    "1857_billings",
    "1858b_billings",
+   "1860a_chapman.e.j",
+   "1860b_chapman.e.j",
    "1935_bassler",
    "1936_bassler",
    "1966_regnéll",
@@ -23144,6 +23197,7 @@
    "1935_bassler"
   ],
   "agelacrinitidae": [
+   "1860b_chapman.e.j",
    "1935_bassler",
    "1936_bassler",
    "1966_regnéll",
@@ -23862,7 +23916,8 @@
    "1847_hall"
   ],
   "asterida": [
-   "1842_müller.j.p_troschel"
+   "1842_müller.j.p_troschel",
+   "1860b_chapman.e.j"
   ],
   "asteriden": [
    "1848_leuckart"
@@ -24241,6 +24296,7 @@
   "bigsbyi_billings_1857": [
    "1857_billings",
    "1858b_billings",
+   "1860b_chapman.e.j",
    "1935_bassler",
    "1936_bassler",
    "1966_regnéll",
@@ -24257,6 +24313,10 @@
   ],
   "billingsi_wilson_1946": [
    "1966_kesling"
+  ],
+  "billingsii_chapman.e.j_1860": [
+   "1860a_chapman.e.j",
+   "1860b_chapman.e.j"
   ],
   "biperforatus_leske_1778": [
    "1816b_lamarck"
@@ -24295,6 +24355,7 @@
   "blastoidea": [
    "1825a_say",
    "1825b_sowerby.g.b",
+   "1860b_chapman.e.j",
    "1900_bather",
    "1935_bassler",
    "1936_bassler",
@@ -24400,7 +24461,8 @@
    "1896_pompeckj"
   ],
   "bohemicus_roemer.f_1851": [
-   "1851_roemer.f"
+   "1851_roemer.f",
+   "1860b_chapman.e.j"
   ],
   "bolboporites": [
    "1830_pander"
@@ -24543,6 +24605,7 @@
   "buchianus_forbes_1848": [
    "1848b_forbes",
    "1851_roemer.f",
+   "1860b_chapman.e.j",
    "1935_bassler"
   ],
   "buckleyi_kolata_1975": [
@@ -25184,6 +25247,7 @@
   ],
   "cincinnatiensis_roemer.f_1851": [
    "1851_roemer.f",
+   "1860b_chapman.e.j",
    "1935_bassler",
    "1936_bassler",
    "1966_regnéll",
@@ -25659,6 +25723,7 @@
    "1851_roemer.f",
    "1852_hall",
    "1857_billings",
+   "1860b_chapman.e.j",
    "1900_bather",
    "1965_fell",
    "1968a_ubaghs",
@@ -26081,6 +26146,7 @@
    "1854a_billings",
    "1854b_billings",
    "1854c_billings",
+   "1860b_chapman.e.j",
    "1900_bather"
   ],
   "cystideae": [
@@ -26337,6 +26403,8 @@
   "dicksoni_billings_1857": [
    "1857_billings",
    "1858b_billings",
+   "1860a_chapman.e.j",
+   "1860b_chapman.e.j",
    "1935_bassler",
    "1936_bassler",
    "1966_regnéll",
@@ -26590,7 +26658,8 @@
   "echinida": [
    "1821_macleay",
    "1825b_sowerby.g.b",
-   "1825i_gray.j.e"
+   "1825i_gray.j.e",
+   "1860b_chapman.e.j"
   ],
   "echinidae": [
    "1825i_gray.j.e"
@@ -26672,6 +26741,7 @@
    "1857_billings",
    "1858_salter_billings",
    "1858f_hall",
+   "1860b_chapman.e.j",
    "1881b_metschnikoff",
    "1900_clarke.j.m",
    "1941_whitehouse",
@@ -26948,6 +27018,7 @@
   ],
   "edrioaster": [
    "1858b_billings",
+   "1860b_chapman.e.j",
    "1935_bassler",
    "1936_bassler",
    "1966_regnéll",
@@ -27005,7 +27076,8 @@
    "2015_sprinkle_sumrall"
   ],
   "edrioasteridae_billings_1858b": [
-   "1858b_billings"
+   "1858b_billings",
+   "1860b_chapman.e.j"
   ],
   "edrioasterids": [
    "1990_smith.a.b_jell"
@@ -27666,6 +27738,9 @@
   ],
   "euryale_retzius_1783": [
    "1816a_lamarck"
+  ],
+  "euryalida": [
+   "1860b_chapman.e.j"
   ],
   "euryeschatia": [
    "2011_sumrall_zamora"
@@ -28534,6 +28609,7 @@
    "1842_vanuxem",
    "1848b_forbes",
    "1851_roemer.f",
+   "1860b_chapman.e.j",
    "1935_bassler",
    "1936_bassler",
    "1966_regnéll",
@@ -28690,6 +28766,7 @@
   "hemicystites": [
    "1852_hall",
    "1858b_billings",
+   "1860a_chapman.e.j",
    "1935_bassler",
    "1936_bassler",
    "1966_regnéll",
@@ -28857,6 +28934,9 @@
   ],
   "holothurians": [
    "1973_durham"
+  ],
+  "holothurida": [
+   "1860b_chapman.e.j"
   ],
   "holothuriidae": [
    "1911b_walcott"
@@ -29459,6 +29539,7 @@
   ],
   "kaskaskiensis_hall_1858": [
    "1858f_hall",
+   "1860b_chapman.e.j",
    "1935_bassler",
    "1936_bassler",
    "1966_regnéll",
@@ -31099,6 +31180,9 @@
   "ophiuriae": [
    "1842_müller.j.p_troschel"
   ],
+  "ophiurida": [
+   "1860b_chapman.e.j"
+  ],
   "ophiuroidea": [
    "1900_bather",
    "1965_fell",
@@ -31432,9 +31516,12 @@
   ],
   "parasitica_hall_1852": [
    "1852_hall",
+   "1860a_chapman.e.j",
    "1935_bassler"
   ],
   "parasiticus_hall_1852": [
+   "1860a_chapman.e.j",
+   "1860b_chapman.e.j",
    "1936_bassler",
    "1966_regnéll",
    "1976_bell.b.m"
@@ -32605,6 +32692,7 @@
    "1825i_gray.j.e",
    "1837_hisinger",
    "1857_billings",
+   "1860b_chapman.e.j",
    "1881b_metschnikoff"
   ],
   "radiata_leske_1778": [
@@ -32788,6 +32876,7 @@
   ],
   "rhenanus_roemer.f_1851": [
    "1851_roemer.f",
+   "1860b_chapman.e.j",
    "1935_bassler",
    "1936_bassler",
    "2010_müller.p_hahn"
@@ -34353,6 +34442,7 @@
    "1900_bather"
   ],
   "thyroidea": [
+   "1860b_chapman.e.j",
    "1935_bassler"
   ],
   "thysanocrinus": [

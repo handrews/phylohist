@@ -1,0 +1,30 @@
+horizons:
+  trenton:
+    unit:
+    - Trenton Limestone
+localities:
+  peterboro:
+    location:
+    - Peterboro
+    - Canada West
+taxonomies:
+- taxon: agelacrinites
+  authority: null
+  children:
+  - taxon: dicksoni_billings_1857
+  - taxon: parasiticus_hall_1852
+    moved:
+      taxon: hemicystites
+    synonyms:
+    - taxon: parasitica_hall_1852
+      parents:
+      - taxon: hemicystites
+  - taxon: billingsii_chapman.e.j_1860
+    new: true
+    pages: 204
+    material:
+    - collectedBy: Mr. W. M. Roger
+      horizon: trenton
+      locality: peterboro
+      labels: [first-billingsii]
+    notes: Not figured here, see Chapman, 1860b
