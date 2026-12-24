@@ -6876,7 +6876,9 @@
    "tree": false
   },
   "1858f_hall": {
-   "acts": {},
+   "acts": {
+    "new": 1
+   },
    "audit": {
     "state": "unaudited"
    },
@@ -6894,7 +6896,12 @@
     "volume": 1,
     "year": 1858
    },
-   "claims": {},
+   "claims": {
+    "act": 1,
+    "material": 3,
+    "placement": 4,
+    "usage": 5
+   },
    "coverage": {
     "illustrations": null,
     "material": null,
@@ -6905,11 +6912,28 @@
     "synonymy": null,
     "types": null
    },
-   "derived": {},
-   "derivedCoverage": {},
+   "derived": {
+    "illustrations": 1,
+    "material": 1,
+    "newTaxa": 1,
+    "occurrences": 1,
+    "skeleton": 9
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
    "inconsistencies": [],
-   "material": {},
-   "tree": false
+   "material": {
+    "illustration": 1,
+    "occurrence": 1,
+    "specimen": 1
+   },
+   "tree": true
   },
   "1860_bronn.h.g": {
    "acts": {},
@@ -23160,6 +23184,7 @@
   ],
   "agelacrinus": [
    "1851_roemer.f",
+   "1858f_hall",
    "1935_bassler",
    "1936_bassler",
    "1976_bell.b.m",
@@ -25659,7 +25684,8 @@
   ],
   "crinoideae": [
    "1848b_forbes",
-   "1852_hall"
+   "1852_hall",
+   "1858f_hall"
   ],
   "crinoideen": [
    "1840_eichwald",
@@ -26645,6 +26671,7 @@
    "1854c_billings",
    "1857_billings",
    "1858_salter_billings",
+   "1858f_hall",
    "1881b_metschnikoff",
    "1900_clarke.j.m",
    "1941_whitehouse",
@@ -29431,6 +29458,7 @@
    "1844_buch"
   ],
   "kaskaskiensis_hall_1858": [
+   "1858f_hall",
    "1935_bassler",
    "1936_bassler",
    "1966_regnéll",
@@ -31662,6 +31690,9 @@
   "pentremite": [
    "1820_say",
    "1825a_say"
+  ],
+  "pentremites": [
+   "1858f_hall"
   ],
   "perforata_müller.o.f_1776": [
    "1776_müller.o.f"

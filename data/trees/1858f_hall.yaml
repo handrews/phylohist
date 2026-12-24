@@ -1,0 +1,38 @@
+notes: >-
+  Includes only the edrioasteroid so far.  Numerous crinoids and blastoids
+  are also documented.
+horizons:
+  kask:
+    unit:
+    - Kaskaskia Limestone
+    system: Carboniferous
+localities:
+  kask:
+    location:
+    - Kaskaskia
+    - Illinois
+taxonomies:
+- taxon: echinodermata
+  children:
+  - taxon: crinoideae
+    rank: null
+  - taxon: pentremites
+  - taxon: agelacrinus
+    pages: 696
+    notes: >-
+      Unclear if "Agelacrinus" rather than "Agelacrinites" is intentional
+      or a lapsus calami.  The spelling variations were common as noted
+      in Bassler, 1935, which re-standardized many of them.
+    children:
+    - taxon: kaskaskiensis_hall_1858
+      new: true
+      pages: 696
+      material:
+      - labels: [first-kask]
+        horizon: kask
+        locality: kask
+      illustrations:
+      - plate: XXV
+        figures: 18
+        of: first-kask
+        depicts: drawing
