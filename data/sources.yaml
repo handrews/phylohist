@@ -1424,6 +1424,21 @@
   - siebold
   notes: >
     Siebold & Stannius were the editors, but are sometimes cited as authors.
+1846_beyrich:
+  title: Über Agelacrinitesin Böhmen
+  journal: neues-jahrbuch-mggp
+  volume: 1846
+  pages:
+  - 192
+  - 194
+  pubDate:
+    year: 1846
+  plates:
+  - III
+  authors:
+  - beyrich
+  identifiers:
+    url: http://www.biodiversitylibrary.org/page/37204683
 1846a_buch:
   title: Notice of a New Family of Crinoidal Animals, called Cystidea
   journal: jofgeol-london
@@ -1608,6 +1623,20 @@
   notes: >
     Collected edition of which Siebold & Stannius were the editors,
     but are sometimes cited as authors.
+1851_roemer.f:
+  title: >-
+    Beiträge zur Kenntniss der fossilen Fauna des devonischen Gebirges am Rhein
+  journal: ver-des-nathist
+  volume: 8
+  pages:
+  - 357
+  - 376
+  pubDate:
+    year: 1851
+  authors:
+  - roemer.f
+  identifiers:
+    url: http://www.biodiversitylibrary.org/page/63701604
 1852_hall:
   book: paleo-ny
   volume: 2
@@ -4796,7 +4825,7 @@ inprep_sprinkle_strimple:
   - masiak
   - żylińska
 1995_chen.j.y_zhu.m.y_zhou.g.q:
-  title: The Early Cambrian medusiform metazoan Eldonia from the Chengjiang Lagerstätte 
+  title: The Early Cambrian medusiform metazoan Eldonia from the Chengjiang Lagerstätte
   journal: acta-p-polonica
   volume: 40
   number: 3

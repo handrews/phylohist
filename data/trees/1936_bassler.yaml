@@ -273,11 +273,11 @@ taxonomies:
         taxon: hamiltonensis_vanuxem_1842
         citedAs: A. hamiltonensis
         synonyms:
-        - taxon: rhenanus_roemer_1851
+        - taxon: rhenanus_roemer.f_1851
           citedAs: A. rhenanus Roemer, 1851
           parents:
           - taxon: haplocystites
-        - taxon: rhenanus_roemer_1851
+        - taxon: rhenanus_roemer.f_1851
           citedAs: A. rhenanus Roemer, 1851
           parents:
           - taxon: haplocystis
@@ -292,7 +292,7 @@ taxonomies:
     - taxon: isorophus
       citedAs: ISOROPHUS Foerste, 1916
       type:
-        taxon: cincinnatiensis_roemer_1851
+        taxon: cincinnatiensis_roemer.f_1851
         citedAs: I. (Agelacrinus) cincinnatiensis (Roemer)
         parents:
         - taxon: agelacrinus

@@ -81,7 +81,7 @@ taxonomies:
           isType: true
         - taxon: blairi_miller.s.a_1894
         - taxon: curvatus_grigo_1995
-        - taxon: rhenanus_roemer_1851
+        - taxon: rhenanus_roemer.f_1851
           provisional: true
         - taxon: taunicus_rösler_1953
         - taxon: thor_müller.p_hahn_2010

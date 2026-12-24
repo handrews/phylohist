@@ -365,6 +365,18 @@ agelacrinites-sp_billings_1854:
   rank: species
   authority:
     source: 1854c_billings
+agelacrinites-sp_beyrich_1846:
+  name: null
+  rank: species
+  designation: Bohemian Agelacrinites
+  authority:
+    source: 1846_beyrich
+    pages: 192
+    illustrations:
+    - plate: III
+      figures:
+      - [8, 9]
+      depicts: drawing
 agelacrinoidea:
   name: Agelacrinoidea
   rank: Order
@@ -2100,6 +2112,12 @@ bohemica_fatka_kordule_1985:
   name: bohemica
   authority:
     source: 1985_fatka_kordule
+bohemica_gortani_1920:
+  name: bohemica
+  rank: species
+  authority:
+    auth: [Gortani]
+    year: 1920
 bohemicus_barrande_1887_agelacrinites:
   originalParent: agelacrinites
   name: bohemicus
@@ -2124,12 +2142,13 @@ bohemicus_barrande_1887_trochocystites:
   authority:
     auth: [barrande]
     year: 1887
-bohemica_gortani_1920:
-  name: bohemica
+bohemicus_roemer.f_1851:
+  name: bohemicus
   rank: species
   authority:
-    auth: [Gortani]
-    year: 1920
+    source: 1851_roemer.f
+    pages: 375
+  citedAs: 3. A. Bohemicus n. sp.
 bohemiellidae:
   name: Bohemiellidae
   rank: Family
@@ -3317,17 +3336,25 @@ cincinnatiensis_hall_1866:
     year: 1866
   notes: |
     Probably correct version of cincinnatiensis_bassler_1935,
-    not to be confused with cincinnatiensis_roemer_1851
+    not to be confused with cincinnatiensis_roemer.f_1851
 cincinnatiensis_miller.s.a_faber_1892:
   name: cincinnatiensis
   authority:
     auth: [miller.s.a, Faber]
     year: 1892
-cincinnatiensis_roemer_1851:
+cincinnatiensis_roemer.f_1851:
   name: cincinnatiensis
+  rank: species
   authority:
-    auth: [Roemer]
-    year: 1851
+    source: 1851_roemer.f
+    pages: 375
+    illustrations:
+    - plate: VIII
+      figures:
+      - [3a, 3b]
+      of: almost-complete-cincinnatiensis
+      depicts: drawing
+  citedAs: 2. A. Cincinnatiensis n. sp.
 charcariaedens_billings_1859:
   name: charcariaedens
   authority:
@@ -7090,8 +7117,7 @@ gasterocomacea:
   name: Gasterocomacea
   rank: Superfamily
   authority:
-    auth: [Roemer]
-    year: 1854
+    source: 1851_roemer.f
 gastéropodes:
   name: Gastéropodes
   rank: Order
@@ -7941,14 +7967,14 @@ hanoveri_thomas_1924:
 haplocystis:
   name: Haplocystis
   authority:
-    auth: [Roemer]
-    year: 1855
-  notes: Bather 1900 p. 208 credits C. F. Roemer (1855); Bather 1899 p. 923 lists it unattributed
+    source: 1851_roemer.f
+  notes: >-
+    Bather 1900 p. 208 credits C. F. Roemer (1855);
+    Bather 1899 p. 923 lists it unattributed
 haplocystites:
   name: Haplocystites
   authority:
-    auth: [Roemer]
-    year: 1852
+    source: 1851_roemer.f
 haplosphaeronis:
   name: Haplosphaeronis
   authority:
@@ -14074,11 +14100,22 @@ reversatus_foerste_1914:
   authority:
     auth: [foerste]
     year: 1914
-rhenanus_roemer_1851:
+rhenanus_roemer.f_1851:
   name: rhenanus
+  rank: species
   authority:
-    auth: [Roemer]
-    year: 1851
+    source: 1851_roemer.f
+    pages: 375
+    illustrations:
+    - plate: VIII
+      figures: 4a
+      of: first-rhenanus
+      depicts: drawing
+    - plate: VIII
+      figures: 4b
+      of: first-rhenanus
+      depicts: cast
+  citedAs: 5. A. Rhenanus n. sp.
 rhenocystidae:
   name: Rhenocystidae
   rank: Family

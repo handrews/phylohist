@@ -1,0 +1,25 @@
+horizons:
+  cheirurus:
+    biozone: Chierurus claviger
+localities:
+  wesela:
+    location:
+    - Wesela
+    - Bohemia
+taxonomies:
+- taxon: agelacrinites
+  children:
+  - openTaxon: agelacrinites-sp_beyrich_1846
+    designation: Bohemian Agelacrinites
+    pages: 192
+    new: true
+    notes: >-
+      Multiple specimens, but no indication of how many or where deposited.
+    occurrences:
+    - horizon: cheirurus
+      locality: wesela
+    illustrations:
+    - plate: III
+      figures:
+      - [8, 9]
+      depicts: drawing

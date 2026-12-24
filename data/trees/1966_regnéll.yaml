@@ -134,7 +134,7 @@ taxonomies:
             isType: true
         - taxon: isorophus
           children:
-          - taxon: cincinnatiensis_roemer_1851
+          - taxon: cincinnatiensis_roemer.f_1851
             isType: true
         - taxon: isorophusella
           children:

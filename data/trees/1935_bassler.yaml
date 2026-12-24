@@ -128,11 +128,14 @@ taxonomies:
             rank: subgenus
           - taxon: agelacrinus
     - taxon: isorophus
+      type:
+        taxon: cincinnatiensis_roemer.f_1851
+        parents:
+        - taxon: agelacrinus
       children:
-      - taxon: cincinnatiensis_roemer_1851
-        isType: true
+      - taxon: cincinnatiensis_roemer.f_1851
         synonyms:
-        - taxon: cincinnatiensis_roemer_1851
+        - taxon: cincinnatiensis_roemer.f_1851
           parents:
           - taxon: agelacrinus
       - taxon: austini_foerste_1914
@@ -294,7 +297,7 @@ taxonomies:
         isType: true
       - taxon: ephraemovianus_bogolubov_1926
       - taxon: hanoveri_thomas_1924
-      - taxon: rhenanus_roemer_1851
+      - taxon: rhenanus_roemer.f_1851
     - taxon: discocystis
       synonyms:
       - taxon: echinodiscus_worthen_miller.s.a_1883
