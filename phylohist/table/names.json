@@ -3914,8 +3914,9 @@
    "authors": [
     "Grant"
    ],
-   "display": "Grant 1835",
-   "year": 1835
+   "display": "Grant 1833",
+   "source": "1833_grant.r.e",
+   "year": 1833
   },
   "folded": [
    "asterida"
@@ -3929,8 +3930,9 @@
    "authors": [
     "Grant"
    ],
-   "display": "Grant 1835",
-   "year": 1835
+   "display": "Grant 1833",
+   "source": "1833_grant.r.e",
+   "year": 1833
   },
   "folded": [
    "asteriden"
@@ -19104,6 +19106,24 @@
   "name": "euryale",
   "rank": "species"
  },
+ "euryalida": {
+  "authority": {
+   "authors": [
+    "Müller",
+    "Troschel"
+   ],
+   "display": "Müller, Troschel 1842",
+   "source": "1842_müller.j.p_troschel",
+   "year": 1842
+  },
+  "folded": [
+   "euryalida"
+  ],
+  "kind": "altSpellingOf",
+  "name": "Euryalida",
+  "of": "euryalae",
+  "rank": "Division"
+ },
  "euryeschatia": {
   "authority": {
    "authors": [
@@ -24249,6 +24269,22 @@
   "name": "Holothurians",
   "of": "holothuroidea",
   "rank": "Class"
+ },
+ "holothurida": {
+  "authority": {
+   "authors": [
+    "Grant"
+   ],
+   "display": "Grant 1833",
+   "source": "1833_grant.r.e",
+   "year": 1833
+  },
+  "folded": [
+   "holothurida"
+  ],
+  "kind": "primary",
+  "name": "Holothurida",
+  "rank": "Order"
  },
  "holothuridae": {
   "authority": {
@@ -33841,6 +33877,21 @@
   "name": "Ophiuriae",
   "rank": null
  },
+ "ophiurida": {
+  "authority": {
+   "authors": [
+    "Gray"
+   ],
+   "display": "Gray 1840",
+   "year": 1840
+  },
+  "folded": [
+   "ophiurida"
+  ],
+  "kind": "primary",
+  "name": "Ophiurida",
+  "rank": "Order"
+ },
  "ophiuroidea": {
   "authority": {
    "authors": [
@@ -33882,9 +33933,11 @@
   "folded": [
    "ophiuroids"
   ],
-  "kind": "primary",
+  "kind": "vulgarSpellingOf",
+  "lang": "EN",
   "name": "Ophiuroids",
-  "rank": "Group"
+  "of": "ophiurida",
+  "rank": "Order"
  },
  "optatus_worthen_miller.s.a_1883": {
   "authority": {

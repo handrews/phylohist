@@ -1405,11 +1405,7 @@ asterida:
   name: Asterida
   rank: Order
   authority:
-    auth: [grant.r.e]
-    year: 1835
-  notes: >
-    1835 Tabular view of the primary divisions of the animal kingdom
-    but this might not be the earliest usage by Grant?
+    source: 1833_grant.r.e
 asteriae:
   name: Asteriae
   rank: null
@@ -6661,6 +6657,9 @@ euryale_retzius_1783:
   authority:
     auth: [Retzius]
     year: 1783
+euryalida:
+  name: Euryalida
+  altSpellingOf: euryalae
 euryeschatia:
   name: Euryeschatia
   authority:
@@ -8388,6 +8387,11 @@ holothurians:
     As in Durham, 1973.  Despite the mismatched spelling, Holothuroidea
     is the only feasible meaning. as this was well-settled by the time
     of the Treatise, which Durham cites (and was involved in).
+holothurida:
+  name: Holothurida
+  rank: Order
+  authority:
+    source: 1833_grant.r.e
 holothuridae:
   name: Holothuridae
   rank: Family
@@ -11653,6 +11657,12 @@ ophiuriae:
   authority:
     source: 1842_müller.j.p_troschel
     pages: 79
+ophiurida:
+  name: Ophiurida
+  rank: Order
+  authority:
+    auth: [Gray]
+    year: 1840
 ophiuroidea:
   name: Ophiuroidea
   rank: Class
@@ -11666,10 +11676,8 @@ ophiuroidea-fam-uncertaion_jell_2014:
     source: 2014_jell
 ophiuroids:
   name: Ophiuroids
-  rank: Group
-  authority:
-    auth: [Gray]
-    year: 1840
+  vulgarSpellingOf: ophiurida
+  lang: EN
 optatus_worthen_miller.s.a_1883:
   name: optatus
   authority:
