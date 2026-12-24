@@ -24,6 +24,7 @@ taxonomies:
         material:
         - labels: [coll-by-bigsby]
           locality: falls
+          collectedBy: Mr. Bigsby
         illustrations:
         - plate: XI
           figures: 5
