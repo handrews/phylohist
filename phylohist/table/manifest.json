@@ -4512,6 +4512,36 @@
    "material": {},
    "tree": false
   },
+  "1833_grant.r.e": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Grant"
+    ],
+    "in": "Outline of a course of lectures on the structure and classification of animals",
+    "title": null,
+    "year": 1833
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
+  },
   "1836_burmeister": {
    "acts": {},
    "audit": {
