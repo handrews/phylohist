@@ -5622,14 +5622,15 @@
     "Chapman"
    ],
    "display": "Chapman 1860",
-   "source": "1860b_chapman.e.j",
+   "source": "1860a_chapman.e.j",
    "year": 1860
   },
   "folded": [
    "billingsi"
   ],
-  "kind": "primary",
+  "kind": "altSpellingOf",
   "name": "billingsi",
+  "of": "billingsii_chapman.e.j_1860",
   "rank": "species"
  },
  "billingsi_wilson_1946": {
@@ -5645,6 +5646,22 @@
   ],
   "kind": "primary",
   "name": "billingsi",
+  "rank": "species"
+ },
+ "billingsii_chapman.e.j_1860": {
+  "authority": {
+   "authors": [
+    "Chapman"
+   ],
+   "display": "Chapman 1860",
+   "source": "1860a_chapman.e.j",
+   "year": 1860
+  },
+  "folded": [
+   "billingsii"
+  ],
+  "kind": "primary",
+  "name": "billingsii",
   "rank": "species"
  },
  "biperforatus_leske_1778": {

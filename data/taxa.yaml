@@ -1974,10 +1974,15 @@ bilateralia:
     source: 1881b_metschnikoff
     pages: 156
   citedAs: 2. - Subtypus Bilateralia s. Enteropneusta
+billingsii_chapman.e.j_1860:
+  name: billingsii
+  rank: species
+  authority:
+    source: 1860a_chapman.e.j
+    pages: 204
 billingsi_chapman.e.j_1860:
   name: billingsi
-  authority:
-    source: 1860b_chapman.e.j
+  altSpellingOf: billingsii_chapman.e.j_1860
 billingsi_wilson_1946:
   name: billingsi
   authority:
