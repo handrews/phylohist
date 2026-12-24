@@ -110,6 +110,11 @@ bernard.f:
   given: Félix
   birth: 1863
   death: 1898
+beyrich:
+  surname: Beyrich
+  given: Heinrich Ernst
+  birth: 1815
+  death: 1896
 billings:
   surname: Billings
   given: Elkahna
@@ -1159,6 +1164,14 @@ robison:
 rodríguez.c.m:
   surname: Rodríguez
   given: Cecilia M.
+roemer.f:
+  surname: Roemer
+  given: Ferdinand
+  birth: 1818
+  death: 1891
+  notes: >-
+    Not to be confused with his older brother, geologist Friedrich
+    Adolph Roemer, nor  Swiss botanist Johann Jacob Roemer (died 1819).
 romero.s:
   surname: Romero
   given: Sara

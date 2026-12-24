@@ -50,10 +50,10 @@ taxonomies:
       children:
       - taxon: isorophus
         children:
-        - taxon: cincinnatiensis_roemer_1851
+        - taxon: cincinnatiensis_roemer.f_1851
           isType: true
           synonyms:
-          - taxon: cincinnatiensis_roemer_1851
+          - taxon: cincinnatiensis_roemer.f_1851
             parents:
             - taxon: agelacrinus
         - taxon: pannosus_holloway_jell_1983

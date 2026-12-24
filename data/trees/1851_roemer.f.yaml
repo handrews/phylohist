@@ -1,0 +1,96 @@
+horizons:
+  cin:
+    unit:
+    - >-
+      limestone beds equivalent to Trenton Limestone and
+      Hudson River Group together
+    series: Lower Silurian
+    biozone: Leptaena alternata
+  spir-pleur:
+    unit:
+    - Grauwacke
+    biozone: Spirifer macropterus, Pleurodictyum problematicum
+localities:
+  cin:
+    location:
+    - Cincinnati
+    - Ohio
+  unkel:
+    location:
+    - near Unkel
+    - Rhineland
+notes: >-
+  Only edrioasteroids entered so far.
+taxonomies:
+- taxon: crinoidea
+  rank: Order
+  children:
+  - taxon: cystideae
+    rank: Family
+    children:
+    - taxon: agelacrinus
+      substituted:
+        taxon: agelacrinites
+      children:
+      - taxon: hamiltonensis_vanuxem_1842
+        citedAs: 1. A. Hamiltonensis Vanuxem.
+        pages: 375
+      - taxon: cincinnatiensis_roemer.f_1851
+        citedAs: 2. A. Cincinnatiensis n. sp.
+        new: true
+        pages: 375
+        material:
+        - labels: [almost-complete-cincinnatiensis]
+          collectedBy: F. Roemer
+          horizon: cin
+          locality: cin
+        illustrations:
+        - plate: VIII
+          figures:
+          - [3a, 3b]
+          of: almost-complete-cincinnatiensis
+          depicts: drawing
+      - taxon: bohemicus_roemer.f_1851
+        citedAs: 3. A. Bohemicus n. sp.
+        new: true
+        pages: 375
+        notes: Not figured, presumably due to Beyrich having figured it.
+        synonyms:
+        - openTaxon: agelacrinites-sp_beyrich_1846
+          citedAs: >-
+            Agelacrinus sp. indet., Beyrich
+            i. Jahrb. 1846, p. 192, t. III, f. 8, 9.
+          authority:
+            source: 1846_beyrich
+            pages: 192
+            illustrations:
+            - plate: III
+              figures:
+              - [8, 9]
+          editorial:
+            corrections:
+              citedAs: >-
+                Agelacrinites sp. indet., Beyrich
+                i. Jahrb. 1846, p. 192, t. III, f. 8, 9.
+            basis: Beyrich used Agelacrinites, not Agelacrinus.
+      - taxon: buchianus_forbes_1848
+        citedAs: 4. A. Buchianus Forbes.
+        pages: 375
+      - taxon: rhenanus_roemer.f_1851
+        citedAs: 5. A. Rhenanus n. sp.
+        new: true
+        pages: 375
+        material:
+        - labels: [first-rhenanus]
+          collectedBy: Mr. F. Rolle
+          horizon: spir-pleur
+          locality: unkel
+        illustrations:
+        - plate: VIII
+          figures: 4a
+          of: first-rhenanus
+          depicts: drawing
+        - plate: VIII
+          figures: 4b
+          of: first-rhenanus
+          depicts: cast

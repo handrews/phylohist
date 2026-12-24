@@ -860,6 +860,22 @@
   "name": "Agelacrinites",
   "rank": "genus"
  },
+ "agelacrinites-sp_beyrich_1846": {
+  "authority": {
+   "authors": [
+    "Beyrich"
+   ],
+   "display": "Beyrich 1846",
+   "source": "1846_beyrich",
+   "year": 1846
+  },
+  "designation": "Bohemian Agelacrinites",
+  "folded": [],
+  "kind": "placeholder",
+  "name": null,
+  "placeholder": "open",
+  "rank": "species"
+ },
  "agelacrinites-sp_billings_1854": {
   "authority": {
    "authors": [
@@ -6062,6 +6078,22 @@
   "originalParent": "trochocystites",
   "rank": "species"
  },
+ "bohemicus_roemer.f_1851": {
+  "authority": {
+   "authors": [
+    "Roemer"
+   ],
+   "display": "Roemer 1851",
+   "source": "1851_roemer.f",
+   "year": 1851
+  },
+  "folded": [
+   "bohemicus"
+  ],
+  "kind": "primary",
+  "name": "bohemicus",
+  "rank": "species"
+ },
  "bohemiellidae": {
   "authority": {
    "authors": [
@@ -9657,12 +9689,13 @@
   "name": "cincinnatiensis",
   "rank": "species"
  },
- "cincinnatiensis_roemer_1851": {
+ "cincinnatiensis_roemer.f_1851": {
   "authority": {
    "authors": [
     "Roemer"
    ],
    "display": "Roemer 1851",
+   "source": "1851_roemer.f",
    "year": 1851
   },
   "folded": [
@@ -20512,8 +20545,9 @@
    "authors": [
     "Roemer"
    ],
-   "display": "Roemer 1854",
-   "year": 1854
+   "display": "Roemer 1851",
+   "source": "1851_roemer.f",
+   "year": 1851
   },
   "folded": [
    "gasterocomacea"
@@ -22938,8 +22972,9 @@
    "authors": [
     "Roemer"
    ],
-   "display": "Roemer 1855",
-   "year": 1855
+   "display": "Roemer 1851",
+   "source": "1851_roemer.f",
+   "year": 1851
   },
   "folded": [
    "haplocystis"
@@ -22953,8 +22988,9 @@
    "authors": [
     "Roemer"
    ],
-   "display": "Roemer 1852",
-   "year": 1852
+   "display": "Roemer 1851",
+   "source": "1851_roemer.f",
+   "year": 1851
   },
   "folded": [
    "haplocystites"
@@ -41241,12 +41277,13 @@
   "name": "reversatus",
   "rank": "species"
  },
- "rhenanus_roemer_1851": {
+ "rhenanus_roemer.f_1851": {
   "authority": {
    "authors": [
     "Roemer"
    ],
    "display": "Roemer 1851",
+   "source": "1851_roemer.f",
    "year": 1851
   },
   "folded": [

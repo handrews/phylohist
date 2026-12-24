@@ -27,6 +27,7 @@
   "bell.f.j": "Bell",
   "bergstrom.j": "Bergstrom",
   "bernard.f": "Bernard",
+  "beyrich": "Beyrich",
   "billings": "Billings",
   "billings.w.r": "Billings",
   "blainville": "Blainville",
@@ -311,6 +312,7 @@
   "rievers": "Rievers",
   "robison": "Robison",
   "rodríguez.c.m": "Rodríguez",
+  "roemer.f": "Roemer",
   "romero.s": "Romero",
   "roux": "Roux",
   "rozhnov": "Rozhnov",
@@ -5347,7 +5349,7 @@
     "authors": [
      "Buch"
     ],
-    "in": "Über Cystideen, eingeleitet durch die Entwicklung der Eigenthümlichkeiten von Caryocrinus ornatus Say\n",
+    "in": "Über Cystideen, eingeleitet durch die Entwicklung der Eigenthümlichkeiten von Caryocrinus ornatus Say",
     "pages": [
      1,
      28
@@ -5423,6 +5425,66 @@
    "inconsistencies": [],
    "material": {},
    "tree": false
+  },
+  "1846_beyrich": {
+   "acts": {
+    "placeholder": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Beyrich"
+    ],
+    "in": "Neues Jahrbuch für Mineralogie, Geognosie, Geologie und Petrefaktenkunde",
+    "pages": [
+     192,
+     194
+    ],
+    "plates": [
+     "III"
+    ],
+    "title": "Über Agelacrinitesin Böhmen",
+    "volume": 1846,
+    "year": 1846
+   },
+   "claims": {
+    "act": 1,
+    "material": 2,
+    "placement": 1,
+    "usage": 2
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 1,
+    "newTaxa": 1,
+    "occurrences": 1,
+    "skeleton": 3
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 1,
+    "occurrence": 1
+   },
+   "tree": true
   },
   "1846_stannius": {
    "acts": {},
@@ -5986,6 +6048,69 @@
    "inconsistencies": [],
    "material": {},
    "tree": false
+  },
+  "1851_roemer.f": {
+   "acts": {
+    "new": 3,
+    "substituted": 1
+   },
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Roemer"
+    ],
+    "in": "Verhandlungen des Naturhistorischen Vereines der Preussischen Rheinlande und Westphalens",
+    "pages": [
+     357,
+     376
+    ],
+    "title": "Beiträge zur Kenntniss der fossilen Fauna des devonischen Gebirges am Rhein",
+    "volume": 8,
+    "year": 1851
+   },
+   "claims": {
+    "acceptance": 1,
+    "act": 4,
+    "editorial": 1,
+    "material": 7,
+    "placement": 7,
+    "usage": 10
+   },
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {
+    "illustrations": 3,
+    "material": 2,
+    "newTaxa": 3,
+    "occurrences": 2,
+    "skeleton": 17,
+    "synonymy": 1
+   },
+   "derivedCoverage": {
+    "illustrations": null,
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "inconsistencies": [],
+   "material": {
+    "illustration": 3,
+    "occurrence": 2,
+    "specimen": 2
+   },
+   "tree": true
   },
   "1852_hall": {
    "acts": {
@@ -9828,7 +9953,7 @@
     "editorial": 1,
     "placement": 98,
     "rejection": 1,
-    "usage": 204
+    "usage": 206
    },
    "coverage": {
     "illustrations": "none",
@@ -9842,7 +9967,7 @@
    },
    "derived": {
     "newTaxa": 10,
-    "skeleton": 303,
+    "skeleton": 305,
     "synonymy": 59,
     "types": 22
    },
@@ -22913,7 +23038,9 @@
   ],
   "agelacrinites": [
    "1842_vanuxem",
+   "1846_beyrich",
    "1848b_forbes",
+   "1851_roemer.f",
    "1852_hall",
    "1854c_billings",
    "1857_billings",
@@ -22930,6 +23057,10 @@
    "2006_sumrall_gahn",
    "2010_müller.p_hahn",
    "2011_sumrall_zamora"
+  ],
+  "agelacrinites-sp_beyrich_1846": [
+   "1846_beyrich",
+   "1851_roemer.f"
   ],
   "agelacrinites-sp_billings_1854": [
    "1854c_billings"
@@ -22978,6 +23109,7 @@
    "1935_bassler"
   ],
   "agelacrinus": [
+   "1851_roemer.f",
    "1935_bassler",
    "1936_bassler",
    "1976_bell.b.m",
@@ -24192,6 +24324,9 @@
   "bohemicus_barrande_1887_trochocystites": [
    "1896_pompeckj"
   ],
+  "bohemicus_roemer.f_1851": [
+   "1851_roemer.f"
+  ],
   "bolboporites": [
    "1830_pander"
   ],
@@ -24332,6 +24467,7 @@
   ],
   "buchianus_forbes_1848": [
    "1848b_forbes",
+   "1851_roemer.f",
    "1935_bassler"
   ],
   "buckleyi_kolata_1975": [
@@ -24971,7 +25107,8 @@
   "cincinnatiensis_miller.s.a_faber_1892": [
    "1966_kesling"
   ],
-  "cincinnatiensis_roemer_1851": [
+  "cincinnatiensis_roemer.f_1851": [
+   "1851_roemer.f",
    "1935_bassler",
    "1936_bassler",
    "1966_regnéll",
@@ -25444,6 +25581,7 @@
    "1842_volborth",
    "1843_hall",
    "1847_hall",
+   "1851_roemer.f",
    "1852_hall",
    "1857_billings",
    "1900_bather",
@@ -25871,6 +26009,7 @@
   ],
   "cystideae": [
    "1848b_forbes",
+   "1851_roemer.f",
    "1852_hall",
    "1857_billings",
    "1858_salter_billings",
@@ -28317,6 +28456,7 @@
   "hamiltonensis_vanuxem_1842": [
    "1842_vanuxem",
    "1848b_forbes",
+   "1851_roemer.f",
    "1935_bassler",
    "1936_bassler",
    "1966_regnéll",
@@ -32565,7 +32705,8 @@
   "reversatus_foerste_1914": [
    "1935_bassler"
   ],
-  "rhenanus_roemer_1851": [
+  "rhenanus_roemer.f_1851": [
+   "1851_roemer.f",
    "1935_bassler",
    "1936_bassler",
    "2010_müller.p_hahn"
