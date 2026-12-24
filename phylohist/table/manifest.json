@@ -3875,7 +3875,7 @@
    },
    "claims": {
     "act": 2,
-    "material": 2,
+    "material": 3,
     "placement": 6,
     "usage": 7
    },
@@ -3891,6 +3891,7 @@
    },
    "derived": {
     "illustrations": 1,
+    "material": 1,
     "newTaxa": 2,
     "occurrences": 1,
     "skeleton": 13
@@ -3906,7 +3907,8 @@
    "inconsistencies": [],
    "material": {
     "illustration": 1,
-    "occurrence": 1
+    "occurrence": 1,
+    "specimen": 1
    },
    "tree": true
   },
@@ -6015,10 +6017,11 @@
     "year": 1848
    },
    "claims": {
-    "acceptance": 16,
+    "acceptance": 15,
     "act": 17,
     "editorial": 1,
-    "placement": 34,
+    "material": 7,
+    "placement": 35,
     "usage": 61
    },
    "coverage": {
@@ -6032,9 +6035,12 @@
     "types": "none"
    },
    "derived": {
+    "illustrations": 3,
+    "material": 3,
     "newTaxa": 16,
-    "skeleton": 95,
-    "synonymy": 16
+    "occurrences": 1,
+    "skeleton": 96,
+    "synonymy": 15
    },
    "derivedCoverage": {
     "illustrations": null,
@@ -6045,7 +6051,11 @@
     "types": null
    },
    "inconsistencies": [],
-   "material": {},
+   "material": {
+    "illustration": 3,
+    "occurrence": 1,
+    "specimen": 3
+   },
    "tree": true
   },
   "1848b_siebold": {
@@ -6172,8 +6182,8 @@
    "claims": {
     "acceptance": 10,
     "act": 41,
-    "editorial": 6,
-    "material": 4,
+    "editorial": 7,
+    "material": 42,
     "placement": 67,
     "usage": 83
    },
@@ -6190,6 +6200,7 @@
    "derived": {
     "illustrations": 4,
     "newTaxa": 41,
+    "occurrences": 38,
     "skeleton": 150,
     "synonymy": 10
    },
@@ -6203,7 +6214,8 @@
    },
    "inconsistencies": [],
    "material": {
-    "illustration": 4
+    "illustration": 4,
+    "occurrence": 38
    },
    "tree": true
   },
@@ -6468,6 +6480,7 @@
    },
    "claims": {
     "act": 42,
+    "material": 1,
     "placement": 69,
     "usage": 70
    },
@@ -6483,6 +6496,7 @@
    },
    "derived": {
     "newTaxa": 42,
+    "occurrences": 1,
     "skeleton": 139
    },
    "derivedCoverage": {
@@ -6494,7 +6508,9 @@
     "types": null
    },
    "inconsistencies": [],
-   "material": {},
+   "material": {
+    "occurrence": 1
+   },
    "tree": true
   },
   "1858_salter_billings": {
@@ -6677,7 +6693,7 @@
     "acceptance": 3,
     "act": 6,
     "editorial": 1,
-    "material": 2,
+    "material": 9,
     "placement": 12,
     "usage": 18
    },
@@ -6692,8 +6708,10 @@
     "types": "na"
    },
    "derived": {
-    "illustrations": 2,
+    "illustrations": 3,
+    "material": 3,
     "newTaxa": 6,
+    "occurrences": 3,
     "skeleton": 30,
     "synonymy": 3
    },
@@ -6707,7 +6725,9 @@
    },
    "inconsistencies": [],
    "material": {
-    "illustration": 2
+    "illustration": 3,
+    "occurrence": 3,
+    "specimen": 3
    },
    "tree": true
   },
@@ -9978,12 +9998,12 @@
    },
    "claims": {
     "absence": 5,
-    "acceptance": 59,
+    "acceptance": 58,
     "act": 36,
     "editorial": 1,
-    "placement": 98,
+    "placement": 100,
     "rejection": 1,
-    "usage": 206
+    "usage": 230
    },
    "coverage": {
     "illustrations": "none",
@@ -9997,8 +10017,8 @@
    },
    "derived": {
     "newTaxa": 10,
-    "skeleton": 305,
-    "synonymy": 59,
+    "skeleton": 331,
+    "synonymy": 58,
     "types": 22
    },
    "derivedCoverage": {
@@ -34970,7 +34990,6 @@
    "1801_lamarck"
   ],
   "vorticellata_hall_1866": [
-   "1935_bassler",
    "1976_bell.b.m"
   ],
   "vorticellatus_hall_1866": [
