@@ -1,3 +1,10 @@
+horizons:
+  niagara:
+    unit:
+    - Niagara Group
+  clinton:
+    unit:
+    - Clinton group
 notes: >
   Hall calls nearly everything a "family", and only mentions orders in
   the context of von Buch's definition of Cystidea as "forming a distinct
@@ -48,24 +55,28 @@ taxonomies:
         children:
         - taxon: elongatus_hall_1852
           new: true
-          notes: Clinton Group
+          occurrences:
+          - horizon: clinton
       - taxon: glyptocrinus
         children:
         - taxon: plumosus_hall_1843
-          notes: Clinton Group
           synonyms:
           - taxon: plumosus_hall_1843
             provisional: true
             parents:
             - taxon: actinocrinus
+          occurrences:
+          - horizon: clinton
         - openTaxon: glyptocrinus-sp_hall_1852
-          notes: Clinton Group
+          occurrences:
+          - horizon: clinton
       - taxon: ichthyocrinus
         children:
         - taxon: clintonensis_hall_1852
           provisional: true
           new: true
-          notes: Clinton Group
+          occurrences:
+          - horizon: clinton
 - taxon: echinodermata
   rank: null
   children:
@@ -96,9 +107,10 @@ taxonomies:
         in this family. (p. 225)
       children:
       - taxon: ornatus_say_1825
-        notes: Niagara Group
         synonyms:
         - taxon: loricatus_say_1825
+        occurrences:
+        - horizon: niagara
     - taxon: crinoidea
       rank: Family
       sensu: stricto
@@ -113,89 +125,110 @@ taxonomies:
         children:
         - taxon: parvus_hall_1852
           new: true
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
         - taxon: cylindricus_hall_1852
           new: true
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
       - taxon: glyptaster
         new: true
         children:
         - taxon: brachiatus_hall_1852_glyptaster
           new: true
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
       - taxon: thysanocrinus
         new: true
         children:
         - taxon: liliiformis_hall_1852
           new: true
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
         - taxon: canaliculatus_hall_1852
           new: true
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
         - taxon: aculeatus_hall_1852
           new: true
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
         - taxon: immaturis_hall_1852
           new: true
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
       - taxon: myelodactylus
         new: true
         children:
         - taxon: convolutus_hall_1852
           new: true
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
         - taxon: brachiatus_hall_1852_myelodactylus
-          notes: Described in section on fragments. Niagara Group.
+          notes: Described in section on fragments.
           new: true
+          occurrences:
+          - horizon: niagara
         - openTaxon: myelodactylus-sp_hall_1852
-          notes: Described in section on fragments. Niagara Group.
+          notes: Described in section on fragments.
+          occurrences:
+          - horizon: niagara
       - taxon: dendrocrinus
         new: true
         children:
         - taxon: longidactylus_hall_1852
           new: true
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
       - taxon: ichthyocrinus
         children:
         - taxon: laevis_conrad.t.a_1842
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
       - taxon: lyriocrinus
         new: true
         children:
         - taxon: dactylus_hall_1843
-          notes: Niagara Group
           synonyms:
           - taxon: dactylus_hall_1843
             provisional: true
             parents:
             - taxon: marsupiocrinites
+          occurrences:
+          - horizon: niagara
       - taxon: lecanocrinus
         new: true
         children:
         - taxon: macropetalus_hall_1852
           new: true
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
         - taxon: ornatus_hall_1852_lecanocrinus
           new: true
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
         - taxon: simplex_hall_1852
           new: true
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
         - taxon: caliculus_hall_1852
           new: true
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
       - taxon: macrostylocrinus
         new: true
         children:
         - taxon: ornatus_hall_1852_macrostylocrinus
           new: true
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
       - taxon: saccocrinus
         new: true
         children:
         - taxon: speciosus_hall_1852
           new: true
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
       - taxon: eucalyptocrinus
         notes: 'printed "Genus EUCALYPTOCRINUS." with the synonyms Eucalyptocrinites Goldfuss 1826 and Hypanthocrinites Phillips 1839'
         children:
@@ -203,27 +236,33 @@ taxonomies:
           notes: |
             Compare H. cœlatus. Id. pag. 113, fig. 1;
             and pl. 47 ut sup. fig. 4 a.
-            Niagara Group.
           synonyms:
           - taxon: decorus_phillips.j_1839
             parents:
             - taxon: hypanthocrinites
+          occurrences:
+          - horizon: niagara
         - taxon: caelatus_hall_1843
-          notes: Niagara Group
           synonyms:
           - taxon: caelatus_hall_1843
             parents:
             - taxon: hypanthocrinites
+          occurrences:
+          - horizon: niagara
         - taxon: papulosus_hall_1852
-          notes: Compare E. decorus, ut supra. Niagara Group.
+          notes: Compare E. decorus, ut supra.
           new: true
+          occurrences:
+          - horizon: niagara
       - taxon: stephanocrinus
         children:
         - taxon: angulatus_conrad.t.a_1842
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
         - taxon: gemmiformis_hall_1852
           new: true
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
       - taxon: melocrinites
         notes: |
           Melocrinites hieroglyphicus, and M. lævis, Goldfuss,
@@ -234,16 +273,20 @@ taxonomies:
           notes: |
             Compare Melocrinites lævis Golfuss.  Not stated as new but
             other sources credit this one.  Possibly because fragmentary?
-            Niagara Group.
+          occurrences:
+          - horizon: niagara
       - taxon: heterocystites
         new: true
         children:
         - taxon: armatus_hall_1852
           new: true
-          notes: Niagara Group
+          occurrences:
+          - horizon: niagara
       - taxon: calceocrinus
         new: true
-        notes: Niagara Group. Errata and additions; no species defined.
+        notes: Errata and additions; no species defined.
+        occurrences:
+        - horizon: niagara
     - taxon: cystideae
       rank: Family
       editorial:
@@ -271,7 +314,8 @@ taxonomies:
             figures:
             - [1, 11]
           new: true
-          notes: Niagara Group.
+          occurrences:
+          - horizon: niagara
           children:
           - openTaxon: jewettii-var_hall_1852
             questionable: true
@@ -280,6 +324,8 @@ taxonomies:
             - plate: L
               figures:
               - [12, 16]
+            occurrences:
+            - horizon: niagara
       - taxon: apiocystites
         children:
         - taxon: elegans_hall_1852
@@ -292,11 +338,22 @@ taxonomies:
           notes: |
             Compare Apiocystites pentremitoides, ForBrs, Mem. Geol. Survey
             of Great Britain, 1848, Vol.  li, part ii, pag. 502, pl. xv.
-            Niagara Group.
+          occurrences:
+          - horizon: niagara
       - taxon: hemicystites
         pages: 245
         new: true
-        notes: Niagara Group.
+        occurrences:
+        - horizon: niagara
+        editorial:
+          inferred: [synonyms, non]
+          basis: >-
+            On page 355 in Note C, Hall states that Hemicystites is
+            "apparently identical with Agelacrinites of Vanuxem, the
+            description and figure of which [he] had overlooked" at
+            the time of writing.
+            In the footnote on page 236, Hall considers Forbes's fossil
+            to be very different from that of Vanuxem.
         synonyms:
         - tentative: true
           taxon: agelacrinites
@@ -315,7 +372,8 @@ taxonomies:
             - [18, 20]
             - 20†
           new: true
-          notes: Niagara Group.
+          occurrences:
+          - horizon: niagara
   - taxon: asteriadae
     rank: Family
     editorial:
@@ -327,4 +385,5 @@ taxonomies:
       children:
       - taxon: niagarensis_hall_1852_palaeaster
         new: true
-        notes: Niagara Group.
+        occurrences:
+        - horizon: niagara

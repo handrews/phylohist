@@ -1,3 +1,17 @@
+horizons:
+  trenton:
+    unit:
+    - Trenton Limesone
+localities:
+  ottawa:
+    location:
+    - City of Ottawa
+  falls:
+    location:
+    - the falls of the Chaudière
+    - Ottawa River
+    - Lower Canada
+    - Canada
 taxonomies:
 - taxon: asteriadae
   rank: Order
@@ -24,13 +38,20 @@ taxonomies:
     children:
     - taxon: bigsbyi_billings_1857
       pages: 82
+      material:
+      - labels: [first-edrioaster]
+        collectedBy: E. Billings
+        horizon: trenton
+        locality: ottawa
       illustrations:
-      - plate: 8
+      - plate: VIII
         figures:
         - 1
         - 1a
         - 2
         - 2a
+        of: first-edrioaster
+        depicts: drawing
       synonyms:
       - taxon: bigsbyi_billings_1857
         authority:
@@ -43,21 +64,40 @@ taxonomies:
             pages: 292
   - taxon: agelacrinites
     pages: 84
-    notes: No separate genus description.
     children:
     - taxon: dicksoni_billings_1857
       pages: 84
-      illustrations:
-      - plate: 8
-        figures:
-        - 3
-        - 3a
-        - 4
-        - 4a
       synonyms:
       - authority:
           source: 1857_billings
           pages: 294
+      material:
+      - repository: mpg
+        labels: [coll-by-bigsby]
+        collectedBy: Dr. Bigsby
+        horizon: trenton
+        locality: falls
+        sameAs:
+        - source: 1825b_sowerby.g.b
+          labels: [coll-by-bigsby]
+      - repository: gsc
+        labels: [coll-by-billings]
+        collectedBy: E. Billings
+        horizon: trenton
+        locality: ottawa
+      illustrations:
+      - plate: VIII
+        figures:
+        - 3
+        - 3a
+        of: coll-by-billings
+        depicts: drawing
+      - plate: VIII
+        figures:
+        - 4
+        - 4a
+        of: coll-by-bigsby
+        depicts: drawing
 - notes: Speculative tree establishing Edrioasteridæ (Edrioasteroidea)
   taxon: asteriadae
   rank: Order

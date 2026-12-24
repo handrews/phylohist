@@ -126,6 +126,10 @@ mpep:
   type: institution
   place: Québec
   prefixes: [MPEP]
+mpg:
+  name: Museum of Practical Geology
+  type: institution
+  place: Jermyn Street, London
 mpz:
   name: Museo de Paleontología de la Universidad de Zaragoza
   type: institution

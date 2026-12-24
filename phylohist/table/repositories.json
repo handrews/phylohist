@@ -196,6 +196,11 @@
   ],
   "type": "institution"
  },
+ "mpg": {
+  "name": "Museum of Practical Geology",
+  "place": "Jermyn Street, London",
+  "type": "institution"
+ },
  "mpz": {
   "name": "Museo de Paleontología de la Universidad de Zaragoza",
   "place": "Zaragoza",
