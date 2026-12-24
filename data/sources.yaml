@@ -1144,6 +1144,14 @@
   - münster
   identifiers:
     url: https://www.biodiversitylibrary.org/bibliography/115962
+1833_grant.r.e:
+  book: outline-grant
+  pubDate:
+    year: 1833
+  authors:
+  - grant.r.e
+  identifiers:
+    url: https://wellcomecollection.org/works/en75wcvn
 1835_grant.r.e:
 1836_burmeister:
   book: handbuch-nat
