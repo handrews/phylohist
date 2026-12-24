@@ -213,7 +213,7 @@ def test_occurrence_refs_reads_a_null_horizon_or_locality_as_no_reference():
 
 
 def test_tentative_names_a_field_the_range_does_not_carry():
-  rng = {'period': 'Ordovician', 'tentative': ['series']}
+  rng = {'system': 'Ordovician', 'tentative': ['series']}
   assert material.tentative_fields(rng, 'range') == [
     ('error', '`tentative` names `series`, which the range does not carry'),
   ]
@@ -265,7 +265,7 @@ def test_tentative_clean_cases():
   assert material.tentative_fields({'unit': ['A']}, 'horizon', True) == []
   assert material.tentative_fields(None, 'horizon') == []
   node = {
-    'ranges': [{'series': 'X', 'tentative': ['series']}, {'period': 'Y', 'tentative': True}, None],
+    'ranges': [{'series': 'X', 'tentative': ['series']}, {'system': 'Y', 'tentative': True}, None],
     'horizons': {'a': {'biozone': 'X', 'tentative': ['biozone']}, 'b': {'tentative': True}},
     'localities': {'c': {'location': ['Q'], 'tentative': ['location']}, 'd': {'tentative': True}},
   }
@@ -275,7 +275,7 @@ def test_tentative_clean_cases():
 
 
 def test_tentative_checks_name_the_record_and_run_over_the_lists():
-  node = {'ranges': [{'period': 'Y', 'tentative': ['series']}]}
+  node = {'ranges': [{'system': 'Y', 'tentative': ['series']}]}
   assert material.range_tentatives(node) == [
     ('error', '`tentative` names `series`, which the range does not carry'),
   ]
@@ -304,16 +304,16 @@ def test_inferred_names_a_field_the_record_does_not_carry():
   assert material.inferred_fields({'unit': ['A']}, 'horizon') == []
   assert material.inferred_fields({'editorial': {'basis': 'x'}}, 'locality') == []
   assert material.inferred_fields(None, 'locality') == []
-  rng = {'series': 'X', 'editorial': {'inferred': ['period']}}
+  rng = {'series': 'X', 'editorial': {'inferred': ['system']}}
   assert material.inferred_fields(rng, 'range') == [
-    ('error', '`editorial.inferred` names `period`, which the range does not carry'),
+    ('error', '`editorial.inferred` names `system`, which the range does not carry'),
   ]
 
 
 def test_inferred_is_checked_on_ranges_horizons_and_localities():
-  node = {'ranges': [{'series': 'X', 'editorial': {'inferred': ['period']}}]}
+  node = {'ranges': [{'series': 'X', 'editorial': {'inferred': ['system']}}]}
   assert material.range_tentatives(node) == [
-    ('error', '`editorial.inferred` names `period`, which the range does not carry'),
+    ('error', '`editorial.inferred` names `system`, which the range does not carry'),
   ]
   records = _records(
     {'h': {'unit': ['A'], 'editorial': {'inferred': ['stage']}}},
@@ -907,7 +907,7 @@ def test_unused_fields_flags_the_node_that_still_carries_it():
 def test_unused_ranges_with_a_node_carrying_ranges_is_error():
   document = {
     'unused': ['ranges'],
-    'taxonomies': [{'taxon': 'a', 'ranges': [{'period': 'Ordovician'}]}],
+    'taxonomies': [{'taxon': 'a', 'ranges': [{'system': 'Ordovician'}]}],
   }
   assert material.unused_fields(document) == [
     ('error', '`ranges` is listed as `unused` but appears at 0'),
@@ -1105,7 +1105,7 @@ def test_load_reports_tentative_on_ranges_horizons_and_localities(records, caplo
             'horizons': {'n': {'tentative': ['biozone']}},
             'localities': {'m': {'tentative': ['location']}},
             'occurrences': [{'horizon': 'n', 'locality': 'm'}, {'horizon': 'f', 'locality': 'g'}],
-            'ranges': [{'period': 'Y', 'tentative': ['series']}],
+            'ranges': [{'system': 'Y', 'tentative': ['series']}],
           },
         ],
       },
@@ -1199,7 +1199,7 @@ def test_load_reports_editorial_inferred_naming_an_absent_field(records, caplog)
             'taxon': 'a',
             'localities': {'n': {'location': ['B'], 'editorial': {'inferred': ['mapSheet']}}},
             'occurrences': [{'horizon': 'f', 'locality': 'n'}],
-            'ranges': [{'period': 'Cambrian', 'editorial': {'inferred': ['series']}}],
+            'ranges': [{'system': 'Cambrian', 'editorial': {'inferred': ['series']}}],
           },
         ],
       },
@@ -1271,7 +1271,7 @@ def test_check_draft_exits_one_on_a_tentative_naming_an_absent_field(tmp_path):
     'localities:\n  g:\n    tentative: true\n'
     'taxonomies:\n- taxon: cyathocystis\n'
     '  occurrences:\n  - {horizon: f, locality: g}\n'
-    '  ranges:\n  - period: Cambrian\n    tentative: [series]\n',
+    '  ranges:\n  - system: Cambrian\n    tentative: [series]\n',
   )
   result = _run_check_draft(draft)
   assert result.returncode == 1, result.stdout + result.stderr

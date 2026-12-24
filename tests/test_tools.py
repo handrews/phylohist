@@ -1339,7 +1339,7 @@ def test_material_words(store):
       horizonKey='sh-1',
       occurrence={
         'horizon': {
-          'period': 'Cambrian',
+          'system': 'Cambrian',
           'localSeries': 'Lower Cambrian',
           'localSeriesModifier': 'upper',
           'stage': 'Wuliuan',
@@ -1393,7 +1393,7 @@ def test_material_words(store):
         'horizon': {
           'localSeries': 'Lower Cambrian',
           'localSeriesModifier': 'upper',
-          'period': 'Cambrian',
+          'system': 'Cambrian',
           'tentative': ['localSeries'],
         }
       },
@@ -1415,7 +1415,7 @@ def test_material_words(store):
     material(
       'range',
       range={
-        'period': 'Cambrian',
+        'system': 'Cambrian',
         'localSeriesRange': ['Lower Cambrian', 'Lower Ordovician'],
         'tentative': ['localSeriesRange'],
         'regions': ['world-wide'],
@@ -1446,12 +1446,12 @@ def test_material_words(store):
     material(
       'occurrence',
       horizonKey='x',
-      occurrence={'horizon': {'period': 'Silurian', 'tentative': True}},
+      occurrence={'horizon': {'system': 'Silurian', 'tentative': True}},
     )
     == 'occurrence x?: Silurian'
   )
   assert material(
-    'occurrence', occurrence={'horizon': {'period': 'Silurian', 'tentative': True}}
+    'occurrence', occurrence={'horizon': {'system': 'Silurian', 'tentative': True}}
   ) == ('occurrence: Silurian')
   # A side queried as a whole, on the occurrence, marks its own key only.
   assert (
@@ -1460,7 +1460,7 @@ def test_material_words(store):
       horizonKey='x',
       localityKey='y',
       tentativeFields=['locality'],
-      occurrence={'horizon': {'period': 'Silurian'}, 'locality': {'location': ['Gotland']}},
+      occurrence={'horizon': {'system': 'Silurian'}, 'locality': {'location': ['Gotland']}},
     )
     == 'occurrence x, y?: Silurian; Gotland'
   )
@@ -1470,7 +1470,7 @@ def test_material_words(store):
       horizonKey='x',
       localityKey='y',
       tentativeFields=['horizon', 'locality'],
-      occurrence={'horizon': {'period': 'Silurian'}, 'locality': {'location': ['Gotland']}},
+      occurrence={'horizon': {'system': 'Silurian'}, 'locality': {'location': ['Gotland']}},
     )
     == 'occurrence x?, y?: Silurian; Gotland'
   )

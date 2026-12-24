@@ -4,8 +4,8 @@ horizons:
     - base of the clay pit, at a depth of about 100 feet
     - blue mudstone
     series: Lower Silurian
-    period: Silurian
-    localPeriod: Melbournian
+    system: Silurian
+    localSystem: Melbournian
     biozone: Bythotrephis gracilis
     editorial:
       inferred: [series]

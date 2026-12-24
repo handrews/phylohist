@@ -473,7 +473,7 @@ def test_material_adapter(records, caplog):
         'series': 'Middle Ordovician',
         'regions': ['Ottawa', {'value': 'Quebec', 'tentative': True}],
       },
-      {'period': 'Devonian', 'regions': ['Germany']},
+      {'system': 'Devonian', 'regions': ['Germany']},
     ],
   }
   root = Tree(

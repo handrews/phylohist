@@ -2,7 +2,7 @@ horizons:
   portage:
     unit:
     - Portage beds
-    period: Devonian
+    system: Devonian
 localities:
   west-hill:
     location:
