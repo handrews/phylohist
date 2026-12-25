@@ -1,0 +1,74 @@
+taxonomies:
+- taxon: échinodermes
+  children:
+  - taxon: crinoïdes
+    rank: Order
+    children:
+    - taxon: cystidés
+      rank: Family
+    - taxon: blastoïdes
+      rank: Family
+    - taxon: haplocrinides
+      rank: Family
+    - taxon: cupressocrinides
+      rank: Family
+    - taxon: polycrinides
+      rank: Family
+    - taxon: anthocrinides
+      rank: Family
+    - taxon: cyathocrinides
+      rank: Family
+      children:
+      - taxon: cyathocriniens
+        rank: Tribe
+      - taxon: actinocriens
+        rank: Tribe
+      - taxon: caprocriniens
+        rank: Tribe
+      - taxon: platycrinies
+        rank: Tribe
+      - taxon: marsupitiens
+        rank: Tribe
+    - taxon: picnocrinides
+      rank: Family
+      children:
+      - taxon: encriniens
+        rank: Tribe
+      - taxon: apiocriniens
+        rank: Tribe
+      - taxon: pentacriniens
+        rank: Tribe
+    - taxon: comatulides
+      rank: Family
+      children:
+      - taxon: eugéniacriniens
+        rank: Tribe
+      - taxon: comatuliens
+        rank: Tribe
+      - taxon: saccosomiens
+        rank: Tribe
+  - taxon: ophiurides
+    rank: null
+    children:
+    - taxon: ophiuridées
+      rank: Family
+    - taxon: astérophydées
+      rank: Family
+  - taxon: astérides
+    rank: null
+    children:
+    - openTaxon: astérides-tribe-1_dujardin_hupé_1962
+      rank: Tribe
+    - openTaxon: astérides-tribe-2_dujardin_hupé_1962
+      rank: Tribe
+    - openTaxon: astérides-tribe-3_dujardin_hupé_1962
+      rank: Tribe
+  - taxon: échinides
+    rank: null
+    children:
+    - taxon: tessellées
+      rank: Family
+    - taxon: cidarées
+      rank: Family
+      children:
+      - taxon: 
