@@ -3,17 +3,87 @@ taxonomies:
 - taxon: animalia
   rank: Kingdom
   pages: 15
-  notes: The classes Insecta an Vermes are in Volume 2 (1967).
+  notes: The classes Insecta an Vermes are in Volume 2 (1767).
   children:
   - taxon: mammalia
     rank: Class
     pages: 21
+    children:
+    - taxon: primates
+      rank: Order
+      pages: 28
+    - taxon: bruta
+      rank: Order
+      pages: 48
+    - taxon: ferae
+      rank: Order
+      pages: 55
+    - taxon: glires
+      rank: Order
+      pages: 76
+    - taxon: pecora
+      rank: Order
+      pages: 90
+    - taxon: belluae
+      rank: Order
+      pages: 100
+    - taxon: cete
+      rank: Order
+      pages: 105
   - taxon: aves
     rank: Class
     pages: 109
+    children:
+    - taxon: accipitres
+      rank: Order
+      pages: 121
+    - taxon: picae
+      rank: Order
+      pages: 139
+    - taxon: anseres
+      rank: Order
+      pages: 194
+    - taxon: grallae
+      rank: Order
+      pages: 230
+    - taxon: gallinae
+      rank: Order
+      pages: 267
+    - taxon: passeres
+      rank: Order
+      pages: 279
   - taxon: amphibia
     rank: Class
     pages: 347
+    children:
+    - taxon: reptilia
+      rank: Order
+      pages: 350
+    - taxon: serpentes
+      rank: Order
+      pages: 372
+    - taxon: nantes
+      rank: Order
+      pages: 394
+    - taxon: meantes
+      citedAs: IV. MEANTES
+      rank: Order
+      new: true
+      pages: 418
+      notes: A handwritten addition to the text.
   - taxon: pisces
     rank: Class
     pages: 419
+    children:
+    - taxon: apodes
+      rank: Order
+      pages: 425
+    - taxon: jugulares
+      rank: Order
+      pages: 433
+    - taxon: thoracici
+      rank: Order
+      pages: 445
+    - taxon: abdominales
+      rank: Order
+      pages: 499

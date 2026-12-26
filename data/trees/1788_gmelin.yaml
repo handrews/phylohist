@@ -1,0 +1,53 @@
+unused: [illustrations, type]
+taxonomies:
+- taxon: animalia
+  citedAs: REGNUM ANIMALE.
+  rank: Kingdom
+  pages: 8
+  notes: The form "Animalia" is used in the text.
+  children:
+  - taxon: mammalia
+    citedAs: CLASSIS I. MAMMALIA.
+    rank: Class
+    pages: 14
+    children:
+    - taxon: primates
+      citedAs: I. PRIMATES.
+      rank: Order
+      pages: 21
+    - taxon: bruta
+      citedAs: II. BRUTA.
+      rank: Order
+      pages: 51
+    - taxon: ferae
+      citedAs: III. FERAE.
+      rank: Order
+      pages: 62
+    - taxon: glires
+      citedAs: IV. GLIRES.
+      rank: Order
+      pages: 118
+    - taxon: pecora
+      citedAs: V. PECORA.
+      rank: Order
+      pages: 168
+    - taxon: belluae
+      citedAs: VI. BELLUAE.
+      rank: Order
+      pages: 209
+    - taxon: cete
+      citedAs: VII. CETE.
+      rank: Order
+      pages: 222
+  - taxon: aves
+    citedAs: CLASSIS II. AVES.
+    pages: 233
+    children:
+    - taxon: accipitres
+      citedAs: I. ACCIPITRES.
+      rank: Order
+      pages: 245
+    - taxon: picae
+      citedAs: II. PICAE
+      rank: Order
+      pages: 312

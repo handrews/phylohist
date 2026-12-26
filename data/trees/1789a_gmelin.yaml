@@ -1,0 +1,25 @@
+unused: [illustrations, type]
+taxonomies:
+- mergeInto: [1788_gmelin, 0]
+  taxon: animalia
+  rank: Kingdom
+  children:
+  - taxon: aves
+    rank: Class
+    children:
+    - taxon: anseres
+      citedAs: III. ANSERES.
+      rank: Order
+      pages: 501
+    - taxon: grallae
+      citedAs: IV. GRALLAE.
+      rank: Order
+      pages: 612
+    - taxon: gallinae
+      citedAs: V. GALLINAE.
+      rank: Order
+      pages: 722
+    - taxon: passeres
+      citedAs: VI. PASSERES
+      rank: Order
+      pages: 769

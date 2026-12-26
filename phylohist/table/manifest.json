@@ -917,7 +917,9 @@
    "tree": true
   },
   "1766_linnaeus": {
-   "acts": {},
+   "acts": {
+    "new": 1
+   },
    "audit": {
     "state": "unaudited"
    },
@@ -932,8 +934,9 @@
     "year": 1766
    },
    "claims": {
-    "placement": 4,
-    "usage": 5
+    "act": 1,
+    "placement": 25,
+    "usage": 26
    },
    "coverage": {
     "illustrations": "na",
@@ -946,7 +949,8 @@
     "types": "na"
    },
    "derived": {
-    "skeleton": 9
+    "newTaxa": 1,
+    "skeleton": 51
    },
    "derivedCoverage": {
     "illustrations": "na",
@@ -1128,9 +1132,9 @@
    "claims": {
     "act": 26,
     "editorial": 1,
-    "placement": 147,
+    "placement": 154,
     "section": 11,
-    "usage": 148
+    "usage": 155
    },
    "coverage": {
     "illustrations": "na",
@@ -1144,7 +1148,7 @@
    },
    "derived": {
     "newTaxa": 26,
-    "skeleton": 294
+    "skeleton": 308
    },
    "derivedCoverage": {
     "illustrations": "na",
@@ -2049,7 +2053,7 @@
    "material": {},
    "tree": false
   },
-  "1788a_gmelin": {
+  "1788_gmelin": {
    "acts": {},
    "audit": {
     "state": "unaudited"
@@ -2070,94 +2074,34 @@
     "volume": 1,
     "year": 1788
    },
-   "claims": {},
+   "claims": {
+    "placement": 11,
+    "usage": 12
+   },
    "coverage": {
-    "illustrations": null,
+    "illustrations": "na",
     "material": null,
     "newTaxa": null,
     "occurrences": null,
     "phylogeny": null,
     "skeleton": null,
     "synonymy": null,
-    "types": null
+    "types": "na"
    },
-   "derived": {},
-   "derivedCoverage": {},
-   "inconsistencies": [],
-   "material": {},
-   "tree": false
-  },
-  "1788b_gmelin": {
-   "acts": {},
-   "audit": {
-    "state": "unaudited"
+   "derived": {
+    "skeleton": 23
    },
-   "citation": {
-    "authors": [
-     "Gmelin"
-    ],
-    "in": "Systema Naturae, Ed. 13., aucta, reformata. Cura Jo. Frid. Gmelin.",
-    "number": 2,
-    "pages": [
-     501,
-     1032
-    ],
-    "title": null,
-    "volume": 1,
-    "year": 1788
-   },
-   "claims": {},
-   "coverage": {
-    "illustrations": null,
+   "derivedCoverage": {
+    "illustrations": "na",
     "material": null,
-    "newTaxa": null,
     "occurrences": null,
-    "phylogeny": null,
     "skeleton": null,
     "synonymy": null,
-    "types": null
+    "types": "na"
    },
-   "derived": {},
-   "derivedCoverage": {},
    "inconsistencies": [],
    "material": {},
-   "tree": false
-  },
-  "1789_gmelin": {
-   "acts": {},
-   "audit": {
-    "state": "unaudited"
-   },
-   "citation": {
-    "authors": [
-     "Gmelin"
-    ],
-    "in": "Systema Naturae, Ed. 13., aucta, reformata. Cura Jo. Frid. Gmelin.",
-    "number": 3,
-    "pages": [
-     1033,
-     1516
-    ],
-    "title": null,
-    "volume": 1,
-    "year": 1789
-   },
-   "claims": {},
-   "coverage": {
-    "illustrations": null,
-    "material": null,
-    "newTaxa": null,
-    "occurrences": null,
-    "phylogeny": null,
-    "skeleton": null,
-    "synonymy": null,
-    "types": null
-   },
-   "derived": {},
-   "derivedCoverage": {},
-   "inconsistencies": [],
-   "material": {},
-   "tree": false
+   "tree": true
   },
   "1789a_bruguière": {
    "acts": {
@@ -2209,6 +2153,54 @@
    "material": {},
    "tree": true
   },
+  "1789a_gmelin": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Gmelin"
+    ],
+    "in": "Systema Naturae, Ed. 13., aucta, reformata. Cura Jo. Frid. Gmelin.",
+    "number": 2,
+    "pages": [
+     501,
+     1032
+    ],
+    "title": null,
+    "volume": 1,
+    "year": 1789
+   },
+   "claims": {
+    "placement": 5,
+    "usage": 6
+   },
+   "coverage": {
+    "illustrations": "na",
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": "na"
+   },
+   "derived": {
+    "skeleton": 11
+   },
+   "derivedCoverage": {
+    "illustrations": "na",
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": "na"
+   },
+   "inconsistencies": [],
+   "material": {},
+   "tree": true
+  },
   "1789b_bruguière": {
    "acts": {},
    "audit": {
@@ -2240,6 +2232,54 @@
    "inconsistencies": [],
    "material": {},
    "tree": false
+  },
+  "1789b_gmelin": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Gmelin"
+    ],
+    "in": "Systema Naturae, Ed. 13., aucta, reformata. Cura Jo. Frid. Gmelin.",
+    "number": 3,
+    "pages": [
+     1033,
+     1516
+    ],
+    "title": null,
+    "volume": 1,
+    "year": 1789
+   },
+   "claims": {
+    "placement": 10,
+    "usage": 11
+   },
+   "coverage": {
+    "illustrations": "na",
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": "na"
+   },
+   "derived": {
+    "skeleton": 21
+   },
+   "derivedCoverage": {
+    "illustrations": "na",
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": "na"
+   },
+   "inconsistencies": [],
+   "material": {},
+   "tree": true
   },
   "1789c_bruguière": {
    "acts": {},
@@ -2292,22 +2332,34 @@
     "volume": 1,
     "year": 1790
    },
-   "claims": {},
+   "claims": {
+    "placement": 3,
+    "usage": 4
+   },
    "coverage": {
-    "illustrations": null,
+    "illustrations": "na",
     "material": null,
     "newTaxa": null,
     "occurrences": null,
     "phylogeny": null,
     "skeleton": null,
     "synonymy": null,
-    "types": null
+    "types": "na"
    },
-   "derived": {},
-   "derivedCoverage": {},
+   "derived": {
+    "skeleton": 7
+   },
+   "derivedCoverage": {
+    "illustrations": "na",
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": "na"
+   },
    "inconsistencies": [],
    "material": {},
-   "tree": false
+   "tree": true
   },
   "1790b_gmelin": {
    "acts": {},
@@ -2328,22 +2380,34 @@
     "volume": 1,
     "year": 1790
    },
-   "claims": {},
+   "claims": {
+    "placement": 6,
+    "usage": 7
+   },
    "coverage": {
-    "illustrations": null,
+    "illustrations": "na",
     "material": null,
     "newTaxa": null,
     "occurrences": null,
     "phylogeny": null,
     "skeleton": null,
     "synonymy": null,
-    "types": null
+    "types": "na"
    },
-   "derived": {},
-   "derivedCoverage": {},
+   "derived": {
+    "skeleton": 13
+   },
+   "derivedCoverage": {
+    "illustrations": "na",
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": "na"
+   },
    "inconsistencies": [],
    "material": {},
-   "tree": false
+   "tree": true
   },
   "1791_bruguière": {
    "acts": {},
@@ -2406,22 +2470,34 @@
     "volume": 1,
     "year": 1791
    },
-   "claims": {},
+   "claims": {
+    "placement": 6,
+    "usage": 7
+   },
    "coverage": {
-    "illustrations": null,
+    "illustrations": "na",
     "material": null,
     "newTaxa": null,
     "occurrences": null,
     "phylogeny": null,
     "skeleton": null,
     "synonymy": null,
-    "types": null
+    "types": "na"
    },
-   "derived": {},
-   "derivedCoverage": {},
+   "derived": {
+    "skeleton": 13
+   },
+   "derivedCoverage": {
+    "illustrations": "na",
+    "material": null,
+    "occurrences": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": "na"
+   },
    "inconsistencies": [],
    "material": {},
-   "tree": false
+   "tree": true
   },
   "1791b_gmelin": {
    "acts": {},
@@ -22987,7 +23063,9 @@
    "1816b_lamarck"
   ],
   "abdominales": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1766_linnaeus",
+   "1789b_gmelin"
   ],
   "acalephida": [
    "1821_macleay",
@@ -23009,7 +23087,9 @@
    "2006_parsley_zhao.y.l"
   ],
   "accipitres": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1766_linnaeus",
+   "1788_gmelin"
   ],
   "acephala": [
    "1821_macleay"
@@ -23393,6 +23473,7 @@
    "1761_linnaeus",
    "1766_linnaeus",
    "1776_müller.o.f",
+   "1789b_gmelin",
    "1798_cuvier",
    "1821_macleay"
   ],
@@ -23513,6 +23594,12 @@
    "1766_linnaeus",
    "1767_linnaeus",
    "1776_müller.o.f",
+   "1788_gmelin",
+   "1789a_gmelin",
+   "1789b_gmelin",
+   "1790a_gmelin",
+   "1790b_gmelin",
+   "1791a_gmelin",
    "1798_cuvier",
    "1821_macleay",
    "1848_leuckart",
@@ -23568,7 +23655,9 @@
    "1776_müller.o.f"
   ],
   "anseres": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1766_linnaeus",
+   "1789a_gmelin"
   ],
   "ansticei_bather_1915": [
    "1935_bassler"
@@ -23643,7 +23732,9 @@
    "1967_paul.c.r.c"
   ],
   "apodes": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1766_linnaeus",
+   "1789b_gmelin"
   ],
   "aporita": [
    "1900_bather"
@@ -23655,7 +23746,9 @@
    "1973_sprinkle"
   ],
   "aptera": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1767_linnaeus",
+   "1790b_gmelin"
   ],
   "arachnida": [
    "1821_macleay"
@@ -24087,6 +24180,8 @@
    "1761_linnaeus",
    "1766_linnaeus",
    "1776_müller.o.f",
+   "1788_gmelin",
+   "1789a_gmelin",
    "1798_cuvier",
    "1821_macleay"
   ],
@@ -24217,7 +24312,9 @@
   ],
   "belluae": [
    "1758_linnaeus",
-   "1761_linnaeus"
+   "1761_linnaeus",
+   "1766_linnaeus",
+   "1788_gmelin"
   ],
   "bellulus_barrande_1887": [
    "1935_bassler"
@@ -24535,7 +24632,8 @@
    "1963_brown.i.a"
   ],
   "branchiostegi": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1789b_gmelin"
   ],
   "brevis_luo.h.l_hu.s.x_1999": [
    "2006_hou.x.g_bergstrom.j_ma.x.y_zhao.jie"
@@ -24581,7 +24679,9 @@
    "2020_guensburg_sprinkle_mooi_lefebvre_david_roux_derstler"
   ],
   "bruta": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1766_linnaeus",
+   "1788_gmelin"
   ],
   "brzechowia": [
    "1960_stasińska",
@@ -25089,7 +25189,9 @@
   ],
   "cete": [
    "1758_linnaeus",
-   "1761_linnaeus"
+   "1761_linnaeus",
+   "1766_linnaeus",
+   "1788_gmelin"
   ],
   "cf-discophyllum-sp_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann_2017": [
    "2017_lieberman.b.s_kurkewicz_shinogle_kimmig.j_macgabhann"
@@ -25183,6 +25285,9 @@
   ],
   "chondrophorina": [
    "1956f_harrington_moore"
+  ],
+  "chondropterygii": [
+   "1789b_gmelin"
   ],
   "chordata": [
    "2001_shu.d_chen.l_han.j_zhang.x.l"
@@ -25377,7 +25482,9 @@
    "1900_bather"
   ],
   "coleoptera": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1767_linnaeus",
+   "1790a_gmelin"
   ],
   "collaspidae": [
    "1956c_harrington_moore"
@@ -26491,7 +26598,9 @@
    "1997_paul.c.r.c"
   ],
   "diptera": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1767_linnaeus",
+   "1790b_gmelin"
   ],
   "disciflora-green-stalk-var_gaertner_1762": [
    "1762_gaertner"
@@ -27842,7 +27951,9 @@
   ],
   "ferae": [
    "1758_linnaeus",
-   "1761_linnaeus"
+   "1761_linnaeus",
+   "1766_linnaeus",
+   "1788_gmelin"
   ],
   "ferus_linnaeus_1758": [
    "1758_linnaeus"
@@ -28041,7 +28152,9 @@
    "1999_domínguez alonso"
   ],
   "gallinae": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1766_linnaeus",
+   "1789a_gmelin"
   ],
   "gasterocomacea": [
    "1975_kolata"
@@ -28150,7 +28263,9 @@
   ],
   "glires": [
    "1758_linnaeus",
-   "1761_linnaeus"
+   "1761_linnaeus",
+   "1766_linnaeus",
+   "1788_gmelin"
   ],
   "globiformis_lamarck_1816": [
    "1816b_lamarck"
@@ -28412,7 +28527,9 @@
    "1982g_sprinkle"
   ],
   "grallae": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1766_linnaeus",
+   "1789a_gmelin"
   ],
   "granatum_volborth_1842": [
    "1854_müller.j.p"
@@ -28787,7 +28904,9 @@
    "2010_müller.p_hahn"
   ],
   "hemiptera": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1767_linnaeus",
+   "1790a_gmelin"
   ],
   "hemisphaerica_leske_1778": [
    "1778_leske",
@@ -29117,7 +29236,9 @@
    "1956_moore"
   ],
   "hymenoptera": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1767_linnaeus",
+   "1790b_gmelin"
   ],
   "hypanthocrinites": [
    "1839_murchison",
@@ -29252,6 +29373,7 @@
    "1774b_müller.o.f",
    "1776_müller.o.f",
    "1791_bruguière",
+   "1791a_gmelin",
    "1821_macleay"
   ],
   "infusorien": [
@@ -29266,6 +29388,8 @@
    "1761_linnaeus",
    "1767_linnaeus",
    "1776_müller.o.f",
+   "1790a_gmelin",
+   "1790b_gmelin",
    "1798_cuvier"
   ],
   "insectes": [
@@ -29283,6 +29407,7 @@
    "1761_linnaeus",
    "1767_linnaeus",
    "1791_bruguière",
+   "1791a_gmelin",
    "1821_macleay"
   ],
   "intestinalis_linnaeus_1767": [
@@ -29515,7 +29640,9 @@
    "1999_domínguez alonso"
   ],
   "jugulares": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1766_linnaeus",
+   "1789b_gmelin"
   ],
   "junori_withers_1933": [
    "1960_gill_caster"
@@ -29859,7 +29986,9 @@
    "1996_sumrall"
   ],
   "lepidoptera": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1767_linnaeus",
+   "1790b_gmelin"
   ],
   "lepidota_pallas_1766": [
    "1766b_pallas"
@@ -30291,6 +30420,7 @@
    "1761_linnaeus",
    "1766_linnaeus",
    "1776_müller.o.f",
+   "1788_gmelin",
    "1798_cuvier",
    "1821_macleay"
   ],
@@ -30420,6 +30550,9 @@
   ],
   "meandrina": [
    "1801_lamarck"
+  ],
+  "meantes": [
+   "1766_linnaeus"
   ],
   "mediterranea_lamarck_1816": [
    "1816a_lamarck"
@@ -30684,6 +30817,7 @@
    "1772_gyllenhaal",
    "1776_müller.o.f",
    "1791_bruguière",
+   "1791a_gmelin",
    "1798_cuvier",
    "1821_macleay",
    "1848_leuckart"
@@ -30893,7 +31027,8 @@
    "1798_cuvier"
   ],
   "nantes": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1766_linnaeus"
   ],
   "narrawayella": [
    "1935_bassler",
@@ -30976,7 +31111,9 @@
    "1776_müller.o.f"
   ],
   "neuroptera": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1767_linnaeus",
+   "1790b_gmelin"
   ],
   "nevadensis_sprinkle_1973": [
    "1973_sprinkle"
@@ -31597,7 +31734,9 @@
    "1852_hall"
   ],
   "passeres": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1766_linnaeus",
+   "1789a_gmelin"
   ],
   "patella": [
    "1758_linnaeus",
@@ -31625,7 +31764,9 @@
   ],
   "pecora": [
    "1758_linnaeus",
-   "1761_linnaeus"
+   "1761_linnaeus",
+   "1766_linnaeus",
+   "1788_gmelin"
   ],
   "pecten": [
    "1776_müller.o.f"
@@ -31907,7 +32048,9 @@
    "1816a_lamarck"
   ],
   "picae": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1766_linnaeus",
+   "1788_gmelin"
   ],
   "pikaia": [
    "1911d_walcott"
@@ -31961,6 +32104,7 @@
    "1761_linnaeus",
    "1766_linnaeus",
    "1776_müller.o.f",
+   "1789b_gmelin",
    "1798_cuvier",
    "1821_macleay"
   ],
@@ -32322,7 +32466,9 @@
   ],
   "primates": [
    "1758_linnaeus",
-   "1761_linnaeus"
+   "1761_linnaeus",
+   "1766_linnaeus",
+   "1788_gmelin"
   ],
   "primotica_henderson_shergold_1971": [
    "1985_jell_burrett_banks",
@@ -32821,6 +32967,8 @@
   ],
   "reptilia": [
    "1758_linnaeus",
+   "1766_linnaeus",
+   "1789b_gmelin",
    "1821_macleay"
   ],
   "republicensis_sumrall_sprinkle_guensburg_1997": [
@@ -33494,7 +33642,9 @@
    "2026_garcía-bellido_romero.s_gutiérrez-marco"
   ],
   "serpentes": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1766_linnaeus",
+   "1789b_gmelin"
   ],
   "serpula": [
    "1758_linnaeus",
@@ -34348,7 +34498,8 @@
    "1767_linnaeus",
    "1774b_müller.o.f",
    "1776_müller.o.f",
-   "1791_bruguière"
+   "1791_bruguière",
+   "1791a_gmelin"
   ],
   "testacés": [
    "1789a_bruguière"
@@ -34416,7 +34567,9 @@
    "2010_müller.p_hahn"
   ],
   "thoracici": [
-   "1758_linnaeus"
+   "1758_linnaeus",
+   "1766_linnaeus",
+   "1789b_gmelin"
   ],
   "thorntonites": [
    "2021_jell_sprinkle"
@@ -34929,6 +35082,7 @@
    "1774b_müller.o.f",
    "1776_müller.o.f",
    "1791_bruguière",
+   "1791a_gmelin",
    "1821_wahlenberg",
    "1848_leuckart"
   ],
@@ -35301,6 +35455,7 @@
    "1761_linnaeus",
    "1767_linnaeus",
    "1791_bruguière",
+   "1791a_gmelin",
    "1837_hisinger",
    "1847_hall"
   ],

@@ -3237,6 +3237,12 @@ chondrophorina:
   name: Chondrophorina
   altSpellingOf: chondrophorae
   notes: nom. correct. Harrington and Moore, 1956.
+chondropterygii:
+  name: Chondropterygii
+  rank: Order
+  authority:
+    auth: [Pennant]
+    year: 1769
 chordata:
   name: Chordata
   latinSpellingOf: chordathiere
@@ -10518,6 +10524,14 @@ meandrina:
   name: Meandrina
   authority:
     source: 1801_lamarck
+meantes:
+  name: Meantes
+  rank: Order
+  authority:
+    source: 1766_linnaeus
+    pages: 418
+  citedAs: IV. MEANTES
+  notes: A handwritten addeition to the text.
 mediterranea_lamarck_1816:
   name: mediterranea
   authority:

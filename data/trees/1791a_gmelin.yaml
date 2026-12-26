@@ -1,0 +1,31 @@
+unused: [illustrations, type]
+taxonomies:
+- mergeInto: [1788_gmelin, 0]
+  taxon: animalia
+  rank: Kingdom
+  children:
+  - taxon: vermes
+    citedAs: CLASSIS VI. VERMES.
+    rank: Class
+    pages: 3021
+    children:
+    - taxon: intestina
+      citedAs: I. INTESTINA.
+      rank: Order
+      pages: 3029
+    - taxon: mollusca
+      citedAs: II. MOLLUSCA.
+      rank: Order
+      pages: 3099
+    - taxon: testacea
+      citedAs: III. TESTACEA.
+      rank: Order
+      pages: 3202
+    - taxon: zoophyta
+      citedAs: IV. ZOOPHYTA.
+      rank: Order
+      pages: 3753
+    - taxon: infusoria
+      citedAs: V. INFUSORIA.
+      rank: Order
+      pages: 3872

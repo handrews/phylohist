@@ -11,6 +11,28 @@ taxonomies:
   - taxon: insecta
     rank: Class
     pages: 533
+    children:
+    - taxon: coleoptera
+      rank: Order
+      pages: 541
+    - taxon: hemiptera
+      rank: Order
+      pages: 687
+    - taxon: lepidoptera
+      rank: Order
+      pages: 744
+    - taxon: neuroptera
+      rank: Order
+      pages: 901
+    - taxon: hymenoptera
+      rank: Order
+      pages: 917
+    - taxon: diptera
+      rank: Order
+      pages: 969
+    - taxon: aptera
+      rank: Order
+      pages: 1012
   - taxon: vermes
     rank: Class
     pages: 1069
