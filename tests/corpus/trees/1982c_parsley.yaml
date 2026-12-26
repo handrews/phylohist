@@ -7,7 +7,7 @@ taxonomies:
   - taxon: blastozoa
     children:
     - taxon: diploporita-class
-      translated:
+      transferred:
         by:
           source: 1968b_paul.c.r.c
       notes:
@@ -16,7 +16,7 @@ taxonomies:
         in Palaeontology v. 9 pt. 5 p. 697–730.
       children:
       - taxon: eumorphocystoidea
-        translated: true
+        transferred: true
         children:
         - taxon: eumorphocystidae
           emended: true

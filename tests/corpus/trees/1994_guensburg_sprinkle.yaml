@@ -68,12 +68,12 @@ taxonomies:
         - taxon: timeischytes
         - taxon: ulrichidiscus
       - taxon: lebetodiscidae
-        translated:
+        transferred:
           taxon: lebetodiscina
         emended: true
         children:
         - taxon: lebetodiscinae
-          translated:
+          transferred:
             taxon: lebetodiscidae
           emended: true
           notes: |
@@ -90,14 +90,14 @@ taxonomies:
           - taxon: lebetodiscus
           - taxon: streptaster
         - taxon: carneyellinae
-          translated:
+          transferred:
             taxon: carneyellidae
           children:
           - taxon: carneyella
             citedAs: Carneyella Foerste, 1917
           - taxon: cryptogoleus
         - taxon: pyrgocystinae
-          translated:
+          transferred:
             taxon: pyrgocystidae
           emended: true
           children:
@@ -119,7 +119,7 @@ taxonomies:
       emended: true
       children:
       - taxon: edrioasterina
-        translated:
+        transferred:
           taxon: edrioasteridae
         emended: true
         children:
@@ -143,7 +143,7 @@ taxonomies:
               isType: true
               new: true
       - taxon: edrioblastoidina
-        translated:
+        transferred:
           taxon: edrioblastoidea
         emended: true
         children:
@@ -162,7 +162,7 @@ taxonomies:
           emended: true
           children:
           - taxon: cyathocystinae
-            translated:
+            transferred:
               taxon: cyathocystidae
             emended: true
             children:
@@ -174,7 +174,7 @@ taxonomies:
                   synonym as its difference from Cyathocystis is likely
                   to be preservational in nature.
           - taxon: rhenopyrginae
-            translated:
+            transferred:
               taxon: rhenopyrgidae
             emended: true
             children:

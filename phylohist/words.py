@@ -672,7 +672,7 @@ class Words:
 
   def act_words(self, claim):
     kind = claim.get('actKind')
-    origin = claim.get('translatedFrom')
+    origin = claim.get('transferredFrom')
     if kind in RELATED_ACTS:
       field, phrase = RELATED_ACTS[kind]
       words = f'{phrase} {self.store.name(claim.get(field, ""))}'

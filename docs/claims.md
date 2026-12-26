@@ -25,7 +25,7 @@ Every claim carries:
 | `source` | the tree file's source key |
 | `path` | the node's position and pointer, `0/children/0/children/0`, the same string the id carries |
 | `tree` | `taxonomy`, or a phylogeny's `treeType`; a phylogeny's `notes` ride along as `treeNotes` |
-| `pages` | the node's `pages` as written; a node without `pages` has none, since a parent's page says where the parent is printed, not its children. An inferred node written `pages: null` (it has no page in this source) carries none. On a cited entry (a `synonyms` or `non` entry, a `type` node, or the earlier state of a name under `translated`, `corrected`, `substituted`, `moved` or `removed`) the `pages` and `illustrations` inside its `authority` block locate the cited usage in the cited work, so they appear as `citedPages` and `citedIllustrations` and the claim has no `pages` of its own; a block of locators alone means the record's authority at those locators. |
+| `pages` | the node's `pages` as written; a node without `pages` has none, since a parent's page says where the parent is printed, not its children. An inferred node written `pages: null` (it has no page in this source) carries none. On a cited entry (a `synonyms` or `non` entry, a `type` node, or the earlier state of a name under `transferred`, `corrected`, `substituted`, `moved` or `removed`) the `pages` and `illustrations` inside its `authority` block locate the cited usage in the cited work, so they appear as `citedPages` and `citedIllustrations` and the claim has no `pages` of its own; a block of locators alone means the record's authority at those locators. |
 | `subject` | the resolved taxon key the claim is about; a `section` claim's is the section's key (a record of `data/sections.yaml`, no taxon) |
 | `printed` | the printed form on that line: `citedAs` verbatim, and the `auth`, `year`, `in` of the node's `authority` block as written (A1, A12). No block, or a block of locators alone, means "as the record"; the claim says so with `printedAttribution: as-record`. A node written `authority: null` (the source cites the name with no authority; on a cited entry, with no reference) says so with `printedAttribution: none`, whether or not it has a `citedAs`. |
 | `audit` | the source's `audit.state`; `coverageKind`, the coverage kind the claim counts under (`skeleton` for usage, rejection and a taxonomy placement, `phylogeny` for a placement in a phylogeny, `synonymy` for acceptance, `newTaxa`/`types` for the matching acts, `material`/`occurrences`/`illustrations` by material kind); and `coverage`, the effective value for that kind (declared, or derived where "Derived coverage" says so) |
@@ -274,7 +274,7 @@ Something this source does to a name. One claim per flag, `actKind` being:
 | `restrictedBy: [authority, …]` | `restricted`, one per entry in printed order, each with `by` and `byPages`: a restriction the source follows from that work |
 | `restricted: true` | `restricted`, this source's own restriction (a tightening of the definition, which some authors keep apart from an emendation); after any `restrictedBy` acts on the node |
 | `recombined: true` or `recombined: {by}` on a species-group node | `combNov` (comb. nov.); `by` and `byPages` when the source follows another work's recombination |
-| `translated: true` or `translated: {taxon: y, by?}` | `nomTransl`; `translatedFrom: y` when the earlier rank is named, `by`/`byPages` when another work made the act, `rankVariants` from the records' `altRankOf` links |
+| `transferred: true` or `transferred: {taxon: y, by?}` | `nomTransl`; `transferredFrom: y` when the earlier rank is named, `by`/`byPages` when another work made the act, `rankVariants` from the records' `altRankOf` links |
 | `nudum: true` | `nomNudum` |
 | `corrected: {taxon: y}` | `corrected`, `correctedFrom: y`; the node's own name is the corrected form |
 | `substituted: {taxon: y}` | `substituted`, `substitutedFor: y`; the node's own name is the replacement name (nom. subst.), `y` the preoccupied or otherwise unavailable name it replaces |
@@ -283,15 +283,15 @@ Something this source does to a name. One claim per flag, `actKind` being:
 | `removed` entry | `removed`, `removedFrom` the group (the source takes the name out of it; B5), beside the `rejection` |
 | `homonym: true` on the record | not a claim: key housekeeping |
 
-A node under `translated`, `corrected`, `substituted`, `moved` or `removed` is the
+A node under `transferred`, `corrected`, `substituted`, `moved` or `removed` is the
 earlier state of the name as this source cites it: its own `authority`,
 with the `pages` and `illustrations` inside it, locates that earlier use,
 and it emits a `usage` claim on its axis like any cited entry. The change is
-this source's act. `emended`, `restricted`, `recombined` and `translated`
+this source's act. `emended`, `restricted`, `recombined` and `transferred`
 are the acts a source may follow rather than perform: `emendedBy` and
 `restrictedBy` list the works whose emendations and restrictions it
 follows, and `by` (a cited work: `source`, `auctt` or the printed credit) on `recombined` and
-`translated` names the work that performed the act. A classification line names that work
+`transferred` names the work that performed the act. A classification line names that work
 after the act's mark. Any of these authorities, and `fixedBy`, may be
 `auctt` in place of a work: the act then carries `byAuctt` (or
 `fixedByAuctt`) in place of `by` and `byPages`, and the mark reads

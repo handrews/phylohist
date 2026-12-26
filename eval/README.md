@@ -82,7 +82,7 @@ Answers are written for researchers who read the literature, in the
 words of the scientific community. They never mention files, YAML,
 records as storage, internal field names or mechanisms, or how a fact is
 held; they say what the corpus credits, where a source places a name, and
-whether a statement is the source's or the editor's. A translated name is
+whether a statement is the source's or the editor's. A transferred name is
 a nomen translatum, not an "alternate-rank form".
 
 They never leak scope, schedule or planning: no gold slice, milestone or

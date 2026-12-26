@@ -134,7 +134,7 @@ class Census:
     application; the relevant-level formats omit any that produce no
     annotation or error, which is most of them.  But ``verbose`` keeps the
     irrelevant ones too, and a node's own ``valid`` cannot say which those
-    are: ``translated: true`` fails the ``oneOf`` branch that refers to
+    are: ``transferred: true`` fails the ``oneOf`` branch that refers to
     ``citationFields``, yet ``citationFields`` itself accepts it, since
     ``properties`` ignores non-objects.  So a rejecting subschema under an
     accepting keyword is skipped along with everything beneath it -- a

@@ -1,7 +1,7 @@
 taxonomies:
 - taxon: diploporita
   rank: Class
-  translated:
+  transferred:
     rank: Order
     editorial:
       inferred: true
