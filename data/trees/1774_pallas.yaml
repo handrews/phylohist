@@ -1,49 +1,56 @@
+notes: >-
+  Only select sections relevant to deuterostomes of interest are entered
+  so far.
 taxonomies:
-- taxon: lumbricus
-  pages: 3
-  children:
-  - taxon: echiurus_pallas_1766
-    pages: 3
-  - taxon: edulis_pallas_1774
-    new: true
-    pages: 10
-  - taxon: phalloides_pallas_1774
-    new: true
-    pages: 12
-  - taxon: oxyurus_pallas_1774
-    new: true
-    pages: 15
-- taxon: fasciola
-  pages: 17
-  children:
-  - taxon: ventricosa_pallas_1774
-    new: true
-    pages: 17
-  - taxon: quadrangularis_pallas_1774
-    new: true
-    pages: 20
-  - taxon: fusca_pallas_1774
-    new: true
-    pages: 21
-  - taxon: punctatus_pallas_1774
-    new: true
-    pages: 23
 - taxon: limax
   pages: 19
+  synonyms:
+  - taxon: doris
+  - taxon: laplysia
+  - taxon: argus_bohadsch_1761
+  - taxon: scyllaea
   children:
   - taxon: lanceolatus_pallas_1774
     new: true
     pages: 19
     notes: First described lancelet
+    illustrations:
+    - plate: I
+      figures: 11
+- taxon: distomus
+  citedAs: Diſtomum
+  new: true
+  pages: 24
 - taxon: ascidia
   pages: 24
+  synonyms:
+  - taxon: distomus
+  - taxon: tethyum
+    authority:
+      auth: [bohadsch, Plancus]
   children:
   - taxon: mamillaris_pallas_1774
+    citedAs: ASCIDIA MAMILLARIS.
     new: true
     pages: 24
-  - taxon: clauata_pallas_1774
+    illustrations:
+    - plate: I
+      figures: 15
+  - taxon: clavata_pallas_1774
+    citedAs: ASCIDIA CLAUATA.
     new: true
     pages: 25
+    notes: >-
+      Priapus pedunculatus Russell, described in an issue of the English
+      "Philosophical Transactions" (Actis anglicis) may be a synonym,
+      but I cannot find enough information on this species to create
+      a record for the species.  Linnaeus apparently classified it in the
+      genus Vorticella, but I am unable to find an indication of what name
+      he used, as there is no "Russell" in the 12th Edition's synonuym
+      lists for Vorticella species.
+    illustrations:
+    - plate: I
+      figures: 16
 - taxon: holothurium
   pages: 26
   children:
@@ -51,18 +58,6 @@ taxonomies:
     new: true
     pages: 26
     notes: A salp
-- taxon: clione
-  pages: 28
-  children:
-  - taxon: borealis_pallas_1774
-    new: true
-    pages: 28
-- taxon: medusa
-  pages: 29
-  children:
-  - taxon: frondosa_pallas_1774
-    new: true
-    pages: 29
 - taxon: echinus
   pages: 31
   children:

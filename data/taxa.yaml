@@ -3440,6 +3440,15 @@ clavata_müller.o.f_1776:
   name: clavata
   authority:
     source: 1776_müller.o.f
+clavata_pallas_1774:
+  name: clavata
+  authority:
+    source: 1774_pallas
+    pages: 25
+    illustrations:
+    - plate: I
+      figures: 16
+  citedAs: ASCIDIA CLAUATA.
 clavidiscus:
   name: Clavidiscus
   authority:
@@ -5246,6 +5255,14 @@ disterminus_briggs.d.e.g_siveter.de.j_siveter.da.j_sutton.m.d_rahman_2017:
   name: disterminus
   authority:
     source: 2017_briggs.d.e.g_siveter.de.j_siveter.da.j_sutton.m.d_rahman
+distomus:
+  name: Distomus
+  rank: genus
+  authority:
+    attributedTo: [gaertner]
+    source: 1774_pallas
+    pages: 24
+  citedAs: Diſtomum
 divergentes_andreae_1763:
   name: divergentes
   rank: variety
@@ -10256,6 +10273,10 @@ mamillaris_pallas_1774:
   rank: species
   authority:
     source: 1774_pallas
+    illustrations:
+    - plate: I
+      figures: 15
+  citedAs: ASCIDIA MAMILLARIS.
 mammillaris_pallas_1774:
   name: mammillaris
   altSpellingOf: mamillaris_pallas_1774

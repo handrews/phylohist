@@ -423,6 +423,10 @@ taxonomies:
       - taxon: vorticella
         new: true
         pages: 1317
+        children:
+        - taxon: encrinus_linnaeus_1758
+          moved:
+            taxon: isis
         sectionEnd: fixata
       - taxon: hydra
         pages: 1320
