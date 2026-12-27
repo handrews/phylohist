@@ -427,6 +427,12 @@ taxonomies:
         - taxon: encrinus_linnaeus_1758
           moved:
             taxon: isis
+        - taxon: polypina_
+          moved:
+            taxon: sertularia
+        - taxon: anastatica_
+          moved:
+            taxon: isis
         sectionEnd: fixata
       - taxon: hydra
         pages: 1320
