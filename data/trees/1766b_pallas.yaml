@@ -13,7 +13,7 @@ taxonomies:
     Pallas's Class Mollusca encompasses Linnaeus's Orders Mollusca and Testacea.
   taxon: mollusca
   rank: Class
-  translated:
+  transferred:
     taxon: mollusca
     rank: Order
   emended: true

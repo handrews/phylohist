@@ -7,7 +7,7 @@ taxonomies:
   - taxon: cyathocystida
     emended: true
     rank: Order
-    translated:
+    transferred:
       taxon: cyathocystina
       rank: Suborder
     citedAs: Order Cyathocystida (Bell 1975)

@@ -4,7 +4,7 @@ taxonomies:
   children:
   - taxon: aristocystitidae
     rank: Superfamily
-    translated:
+    transferred:
       taxon: aristocystitidae
       rank: Family
     notes: Should have been modified to Aristocystitida (not -dae)

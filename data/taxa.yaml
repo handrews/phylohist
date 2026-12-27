@@ -5676,7 +5676,7 @@ echinus_leske_1778:
   rank: Order
   authority:
     source: 1778_leske
-  notes: Eventually translated to Class Echinoidea
+  notes: Eventually transferred to Class Echinoidea
 echinus-sp_hisinger_1802:
   name: null
   rank: species
@@ -5802,7 +5802,7 @@ edrioasterina:
   rank: Suborder
   altRankOf: edrioasteridae
   notes: >-
-    Guensburg and Sprinkle 1994 translated and emended/expanded this,
+    Guensburg and Sprinkle 1994 transferred and emended/expanded this,
     and also continued the family Edrioasteridae within it.
 edrioasteroidea:
   name: Edrioasteroidea

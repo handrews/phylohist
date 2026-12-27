@@ -716,16 +716,16 @@ class _NodeClaims:
       self._act('restricted', 'restricted')
     if recombined := data.get('recombined'):
       self._act('combNov', 'recombined', **_by(recombined))
-    if translated := data.get('translated'):
-      fields = _by(translated)
-      if (earlier := _related_key(node, 'translated')) is not None:
-        fields['translatedFrom'] = earlier
+    if transferred := data.get('transferred'):
+      fields = _by(transferred)
+      if (earlier := _related_key(node, 'transferred')) is not None:
+        fields['transferredFrom'] = earlier
       # The identity link between coordinate names is undirected: the
       # variants are listed whichever record carries the link.
       variants = rank_variants(self.corpus, node.taxon.key, self.hubs)
       if variants:
         fields['rankVariants'] = variants
-      self._act('nomTransl', 'translated', **fields)
+      self._act('nomTransl', 'transferred', **fields)
     if data.get('nudum'):
       self._act('nomNudum', 'nudum')
     for kind, (field, _) in RELATED_ACTS.items():

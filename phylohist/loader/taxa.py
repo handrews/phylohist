@@ -592,7 +592,7 @@ class Tree:
     RelatedAxis('substituted', many=False, cited=True),
     RelatedAxis('lapsus', many=False, cited=False),
     RelatedAxis('lapsusFor', many=False, cited=False),
-    RelatedAxis('translated', many=False, cited=True),
+    RelatedAxis('transferred', many=False, cited=True),
     RelatedAxis('or', many=True, cited=False),
     RelatedAxis('synonyms', many=True, cited=True),
     RelatedAxis('non', many=True, cited=True),
@@ -658,7 +658,7 @@ class Tree:
           Tree(item, parent=self, relpath=(axis.name, index))
           for index, item in enumerate(value or ())
         ]
-      # `translated: true` states the act without the earlier rank.
+      # `transferred: true` states the act without the earlier rank.
       elif isinstance(value, dict):
         self._related[axis.name] = [Tree(value, parent=self, relpath=(axis.name,))]
       else:
@@ -699,10 +699,10 @@ class Tree:
   def _cited_works(self):
     """The works this node cites for an act (`$defs/citedWork`): its
     `emendedBy` and `restrictedBy` entries, the `by` of `recombined` and
-    `translated`, and a type's `fixedBy`."""
+    `transferred`, and a type's `fixedBy`."""
     data = self._data
     works = [*(data.get('emendedBy') or ()), *(data.get('restrictedBy') or ())]
-    for field in ('recombined', 'translated'):
+    for field in ('recombined', 'transferred'):
       if isinstance(data.get(field), dict):
         works.append(data[field].get('by'))
     works.append(data.get('fixedBy'))

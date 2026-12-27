@@ -47,7 +47,7 @@ taxonomies:
   - taxon: cyathocystida
     notes: |
       Credits Bockelie and Paul (1983), but they credit Bell based on
-      establishment of suborder Cyathocystina, which they translated
+      establishment of suborder Cyathocystina, which they transferred
       to an order.
     children:
     - taxon: cyathocystidae
@@ -82,10 +82,10 @@ taxonomies:
       - taxon: agelacrinitidae
         children:
         - taxon: isorophinae
-          translated:
+          transferred:
             taxon: isorophina
         - taxon: lebetodiscinae
-          translated:
+          transferred:
             taxon: lebetodiscina
     - taxon: cyathocystida
       emended: true

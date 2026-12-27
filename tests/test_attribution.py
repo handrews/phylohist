@@ -128,14 +128,14 @@ def test_schema_cited_works_name_a_work(work):
   assert not _tree_valid({'taxon': 'vermes', 'emendedBy': [work]})
   assert not _tree_valid({'taxon': 'vermes', 'restrictedBy': [work]})
   assert not _tree_valid({'taxon': 'vermes', 'recombined': {'by': work}})
-  assert not _tree_valid({'taxon': 'vermes', 'translated': {'taxon': 'vermes', 'by': work}})
+  assert not _tree_valid({'taxon': 'vermes', 'transferred': {'taxon': 'vermes', 'by': work}})
   type_node = {'taxon': 'testa', 'fixation': 'subsequentDesignation', 'fixedBy': work}
   assert not _tree_valid({'taxon': 'vermes', 'type': type_node})
   for cited in ({'source': SOURCE}, {'auctt': True}, PRINTED, CREDIT, PRINTED | {'pages': 12}):
     assert _tree_valid({'taxon': 'vermes', 'emendedBy': [cited]})
     assert _tree_valid({'taxon': 'vermes', 'restrictedBy': [cited]})
     assert _tree_valid({'taxon': 'vermes', 'recombined': {'by': cited}})
-    assert _tree_valid({'taxon': 'vermes', 'translated': {'taxon': 'vermes', 'by': cited}})
+    assert _tree_valid({'taxon': 'vermes', 'transferred': {'taxon': 'vermes', 'by': cited}})
     assert _tree_valid({'taxon': 'vermes', 'type': {**type_node, 'fixedBy': cited}})
   assert _taxon_valid({'name': 'Testum', 'authority': {'source': SOURCE, 'ex': {'source': LATER}}})
   assert _taxon_valid({'name': 'Testum', 'authority': {'source': SOURCE, 'ex': PRINTED}})

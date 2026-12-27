@@ -32,7 +32,7 @@ taxonomies:
         - taxon: glyptocystitida
           citedAs: Superfamily GLYPTOCYSTITIDA Bather, 1899, nom. transl.
           rank: Superfamily
-          translated: true
+          transferred: true
           pages: 275
           notes: >
             The reason for "nom. transl." is unclear as Glyptocystitida

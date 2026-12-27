@@ -17,7 +17,7 @@ taxonomies:
     - taxon: diploporita
       citedAs: Class DIPLOPORITA Muller, 1854, nom. transl. Paul, 1968
       rank: Class
-      translated:
+      transferred:
         rank: Order
         by:
           source: 1968b_paul.c.r.c
@@ -28,7 +28,7 @@ taxonomies:
         citedAs: >
           Superfamily EUMORPHOCYSTOIDEA Branson and Peck, 1940, nom. transl.
         rank: Superfamily
-        translated: true
+        transferred: true
         pages: 280
         children:
         - taxon: eumorphocystidae

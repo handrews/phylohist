@@ -15,7 +15,7 @@ taxonomies:
           children:
           - taxon: henicocystinae
             emended: true
-            translated:
+            transferred:
               taxon: henicocystidae
             children:
             - taxon: henicocystis

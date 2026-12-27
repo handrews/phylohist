@@ -1108,7 +1108,7 @@ $defs:
         oneOf:
         - type: boolean
         - $ref: "#/$defs/citedAct"
-      translated:
+      transferred:
         description: |
           Nomen translatum: the name is used at another rank than the one
           it was proposed at.  `true` when the earlier rank is not stated;
@@ -1118,7 +1118,7 @@ $defs:
           that made it.
         oneOf:
         - type: boolean
-        - $ref: "#/$defs/translatedNode"
+        - $ref: "#/$defs/transferredNode"
 
   relationalFields:
     properties:
@@ -1234,7 +1234,7 @@ $defs:
       by:
         $ref: "#/$defs/citedWork"
 
-  translatedNode:
+  transferredNode:
     $ref: "#/$defs/baseTaxonomyTree"
     unevaluatedProperties: false
     properties:

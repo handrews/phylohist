@@ -172,24 +172,24 @@ def test_manifest_carries_author_surnames(records, claims, roots):
 
 
 def test_change_node_acts(claims):
-  # A `translated` node names the taxon at the earlier rank; the node itself
+  # A `transferred` node names the taxon at the earlier rank; the node itself
   # is the earlier state as cited, so it emits its usage on its own axis.
   transl = next(
     c
     for c in claims['1994_guensburg_sprinkle']
     if c.get('actKind') == 'nomTransl' and c['subject'] == 'rhenopyrginae'
   )
-  assert transl['translatedFrom'] == 'rhenopyrgidae'
+  assert transl['transferredFrom'] == 'rhenopyrgidae'
   assert 'modifier' not in transl and 'altRankOf' not in transl
   earlier = next(
     c
     for c in claims['1994_guensburg_sprinkle']
-    if c['kind'] == 'usage' and c['path'] == transl['path'] + '/translated'
+    if c['kind'] == 'usage' and c['path'] == transl['path'] + '/transferred'
   )
-  assert earlier['axis'] == 'translated' and earlier['subject'] == 'rhenopyrgidae'
+  assert earlier['axis'] == 'transferred' and earlier['subject'] == 'rhenopyrgidae'
   # An act the source follows rather than performs names the work.
   parsley = next(c for c in claims['1982c_parsley'] if c.get('actKind') == 'nomTransl')
-  assert parsley['by'] == '1968b_paul.c.r.c' and 'translatedFrom' not in parsley
+  assert parsley['by'] == '1968b_paul.c.r.c' and 'transferredFrom' not in parsley
   # A nomen nudum is an act on the synonymy entry that cites the nude usage.
   nudum = [c for c in claims['2005_frest'] if c.get('actKind') == 'nomNudum']
   assert len(nudum) == 3 and all('/synonyms/' in c['path'] for c in nudum)
@@ -203,7 +203,7 @@ def test_rank_variants_of_a_hub_are_the_records_linked_to_it(corpus):
   ]
 
 
-@pytest.mark.parametrize('axis', ['translated', 'corrected', 'substituted', 'moved', 'removed'])
+@pytest.mark.parametrize('axis', ['transferred', 'corrected', 'substituted', 'moved', 'removed'])
 def test_earlier_state_entries_are_cited(records, caplog, axis):
   # The node under a change is the earlier state of the name as this
   # source cites it: as on a synonymy entry, the pages and illustrations in

@@ -1183,7 +1183,7 @@ def test_followed_acts_and_sensu_words(store):
   words = store.words
   assert words.act_words({'actKind': 'emended', 'by': '1968b_paul.c.r.c'}) == 'emended by Paul 1968'
   assert (
-    words.act_words({'actKind': 'nomTransl', 'translatedFrom': 'rhenopyrgidae', 'byPages': 5})
+    words.act_words({'actKind': 'nomTransl', 'transferredFrom': 'rhenopyrgidae', 'byPages': 5})
     == 'nomen translatum from Rhenopyrgidae'
   )
   assert (

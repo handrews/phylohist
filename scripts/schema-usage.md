@@ -58,7 +58,7 @@ property.
 | `emended` | 62 | 0.9% |
 | `pars` | 31 | 0.5% |
 | `nudum` | 21 | 0.3% |
-| `translated` | 20 | 0.3% |
+| `transferred` | 20 | 0.3% |
 | `emendedBy` | 19 | 0.3% |
 | `group` | 14 | 0.2% |
 | `term` | 13 | 0.2% |
@@ -512,7 +512,7 @@ property.
 | `seriesBoundary` | 0 | 0.0% |
 | `stageRange` | 0 | 0.0% |
 
-### `translatedNode` -- 17 instances in `data/`
+### `transferredNode` -- 17 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
