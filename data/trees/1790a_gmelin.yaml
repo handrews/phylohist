@@ -1,0 +1,19 @@
+unused: [illustrations, type]
+taxonomies:
+- mergeInto: [1788_gmelin, 0]
+  taxon: animalia
+  rank: Kingdom
+  children:
+  - taxon: insecta
+    citedAs: CLASSIS V. INSECTA.
+    rank: Class
+    pages: 1517
+    children:
+    - taxon: coleoptera
+      citedAs: I. COLEOPTERA.
+      rank: Order
+      pages: 1525
+    - taxon: hemiptera
+      citedAs: II. HEMIPTERA
+      rank: Order
+      pages: 2041

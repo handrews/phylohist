@@ -416,7 +416,7 @@
   - pallas
   identifiers:
     url: http://www.biodiversitylibrary.org/page/27823475
-1788a_gmelin:
+1788_gmelin:
   book: systema-naturae-13th-ed
   volume: 1
   number: 1
@@ -429,21 +429,6 @@
     year: 1788
     month: 7
     day: 25
-  authors:
-  - gmelin
-  identifiers:
-    url: https://www.biodiversitylibrary.org/bibliography/36932
-1788b_gmelin:
-  book: systema-naturae-13th-ed
-  volume: 1
-  number: 2
-  pages:
-  - 501
-  - 1032
-  pubDate:
-    year: 1788
-    month: 4
-    day: 20
   authors:
   - gmelin
   identifiers:
@@ -484,7 +469,22 @@
     No scan of volume 3 of the 1789 edition available online.
   identifiers:
     url: https://www.google.com/books/edition/Encyclop%C3%A9die_m%C3%A9thodique/Qm_zzAEACAAJ
-1789_gmelin:
+1789a_gmelin:
+  book: systema-naturae-13th-ed
+  volume: 1
+  number: 2
+  pages:
+  - 501
+  - 1032
+  pubDate:
+    year: 1789
+    month: 4
+    day: 20
+  authors:
+  - gmelin
+  identifiers:
+    url: https://www.biodiversitylibrary.org/bibliography/36932
+1789b_gmelin:
   book: systema-naturae-13th-ed
   volume: 1
   number: 3

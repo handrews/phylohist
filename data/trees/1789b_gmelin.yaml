@@ -1,0 +1,46 @@
+unused: [illustrations, type]
+taxonomies:
+- mergeInto: [1788_gmelin, 0]
+  taxon: animalia
+  rank: Kingdom
+  children:
+  - taxon: amphibia
+    citedAs: CLASSIS III. AMPHIBIA.
+    rank: Class
+    pages: 1033
+    children:
+    - taxon: reptilia
+      citedAs: I. REPTILIA.
+      rank: Order
+      pages: 1036
+    - taxon: serpentes
+      citedAs: II. SERPENTES.
+      rank: Order
+      pages: 1080
+  - taxon: pisces
+    citedAs: CLASSIS IV. PISCES.
+    children:
+    - taxon: apodes
+      citedAs: I. APODES.
+      rank: Order
+      pages: 1132
+    - taxon: jugulares
+      citedAs: II. JUGULARES.
+      rank: Order
+      pages: 1151
+    - taxon: thoracici
+      citedAs: III. THORACICI.
+      rank: Order
+      pages: 1186
+    - taxon: abdominales
+      citedAs: IV. ABDOMINALES.
+      rank: Order
+      pages: 1348
+    - taxon: branchiostegi
+      citedAs: V. BRANCHIOSTEGI
+      rank: Order
+      pages: 1440
+    - taxon: chondropterygii
+      citedAs: VI. CHONDROPTERYGII
+      rank: Order
+      pages: 1483

@@ -9375,6 +9375,21 @@
   "of": "chondrophorae",
   "rank": null
  },
+ "chondropterygii": {
+  "authority": {
+   "authors": [
+    "Pennant"
+   ],
+   "display": "Pennant 1769",
+   "year": 1769
+  },
+  "folded": [
+   "chondropterygii"
+  ],
+  "kind": "primary",
+  "name": "Chondropterygii",
+  "rank": "Order"
+ },
  "chordata": {
   "authority": {
    "authors": [
@@ -30354,6 +30369,22 @@
   "kind": "primary",
   "name": "Meandrina",
   "rank": "genus"
+ },
+ "meantes": {
+  "authority": {
+   "authors": [
+    "Linnaeus"
+   ],
+   "display": "Linnaeus 1766",
+   "source": "1766_linnaeus",
+   "year": 1766
+  },
+  "folded": [
+   "meantes"
+  ],
+  "kind": "primary",
+  "name": "Meantes",
+  "rank": "Order"
  },
  "mediterranea_lamarck_1816": {
   "authority": {

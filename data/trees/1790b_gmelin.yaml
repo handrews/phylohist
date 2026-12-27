@@ -1,0 +1,29 @@
+unused: [illustrations, type]
+taxonomies:
+- mergeInto: [1788_gmelin, 0]
+  taxon: animalia
+  rank: Kingdom
+  children:
+  - taxon: insecta
+    rank: Class
+    children:
+    - taxon: lepidoptera
+      citedAs: III. LEPIDOPTERA
+      rank: Order
+      pages: 2225
+    - taxon: neuroptera
+      citedAs: VI. NEUROPTERA
+      rank: Order
+      pages: 2619
+    - taxon: hymenoptera
+      citedAs: V. HYMENOPTERA
+      rank: Order
+      pages: 2649
+    - taxon: diptera
+      citedAs: VI. DIPTERA
+      rank: Order
+      pages: 2809
+    - taxon: aptera
+      citedAs: VII. APTERA
+      rank: Order
+      pages: 2906
