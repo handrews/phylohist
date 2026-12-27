@@ -13,10 +13,318 @@ taxonomies:
       citedAs: I. INTESTINA.
       rank: Order
       pages: 3029
+      children:
+      - taxon: ascaris
+        citedAs: 276. ASCARIS.
+        pages: 3029
+      - taxon: trichocephalus
+        citedAs: TRICHOCEPHALUS.
+        pages: 3038
+      - taxon: filaria
+        citedAs: FILARIA.
+        pages: 3039
+      - taxon: uncinaria
+        citedAs: UNCINARIA.
+        pages: 3041
+      - taxon: scolex
+        citedAs: SCOLEX.
+        pages: 3042
+      - taxon: ligula
+        citedAs: LIGULA.
+        pages: 3042
+      - taxon: strongylus
+        citedAs: STRONGYLUS.
+        pages: 3043
+      - taxon: echinorhynchus
+        citedAs: ECHINORHYNCHUS.
+        pages: 3044
+      - taxon: haeruca
+        citedAs: HAERUCA.
+        pages: 3050
+      - taxon: cucullanus
+        citedAs: CUCULLANUS.
+        pages: 3051
+      - taxon: caryophyllaeus
+        citedAs: CARYOPHYLLAEUS.
+        pages: 3052
+      - taxon: linguatula
+        citedAs: LINGUATULA.
+        pages: 3052
+      - taxon: fasciola
+        citedAs: 278. FASCIOLA.
+        citedAs: 3053
+      - taxon: taenia
+        citedAs: 351. TAENIA.
+        pages: 3059
+      - taxon: furia
+        citedAs: 353. FURIA.
+        pages: 3081
+      - taxon: myxine
+        citedAs: 281. MYXINE
+        pages: 3082
+        children:
+        - taxon: glutinosa_linnaeus_1758
+          citedAs: glutinoſa. 1.
+          pages: 3082
+      - taxon: gordius
+        citedAs: 275. GORDIUS.
+        pages: 3082
+      - taxon: lumbricus
+        citedAs: 277. LUMBRICUS.
+        pages: 3083
+      - taxon: planaria
+        citedAs: 278. PLANARIA.
+        pages: 3087
+      - taxon: sipunculus
+        citedAs: 279. SIPUNCULUS.
+        pages: 3094
+      - taxon: hirudo
+        citedAs: 280. HIRUDO.
+        pages: 3095
     - taxon: mollusca
       citedAs: II. MOLLUSCA.
       rank: Order
       pages: 3099
+      children:
+      - taxon: limax
+        citedAs: 282. LIMAX.
+        pages: 3099
+      - taxon: aplysia
+        citedAs: 283. APLYSIA.
+        pages: 3103
+      - taxon: doris
+        citedAs: 284. DORIS.
+        pages: 3103
+      - taxon: aphrodita
+        citedAs: 285. APHRODITA.
+        pages: 3107
+      - taxon: spio
+        citedAs: SPIO.
+        pages: 3109
+      - taxon: amphitrite
+        citedAs: AMPHITRITE.
+        pages: 3110
+      - taxon: terebella
+        citedAs: 291. TEREBELLA.
+        pages: 3112
+      - taxon: nereis
+        citedAs: 286. NEREIS.
+        pages: 3115
+      - taxon: nais
+        citedAs: NAIS.
+        pages: 3120
+      - taxon: ascidia
+        citedAs: 287. ASCIDIA.
+        pages: 3123
+        children:
+        - taxon: papillosa_linnaeus_1767
+        - taxon: gelatinosa_linnaeus_1767
+        - taxon: intestinalis_linnaeus_1767
+        - taxon: quadridentata_linnaeus_1767
+        - taxon: rustica_linnaeus_1767
+        - taxon: echinata_linnaeus_1767
+        - taxon: mentula_
+        - taxon: venosa_
+        - taxon: prunum_
+        - taxon: conchilega_
+        - taxon: parallelogramma_
+        - taxon: virginea_
+        - taxon: canina_ # eanina_?
+        - taxon: patula_
+        - taxon: aspersa_
+        - taxon: seabra_
+        - taxon: orbicularis_
+        - taxon: corrugata_
+        - taxon: lepadiformis_
+        - taxon: complanata_
+        - taxon: tuberculum_
+        - taxon: villosa_
+        - taxon: clavata_
+        - taxon: pedunculata_
+        - taxon: mammillaris_
+        - taxon: globularis_  # Also last species?
+        - taxon: phusca_
+        - taxon: gelatina_
+        - taxon: crystallina_
+        - taxon: octodentata_
+        - taxon: patelliformis_
+        - taxon: pyura_
+        - taxon: aurantium_
+        - taxon: globularis_  # Also between mammillaris an phusca?
+      - taxon: salpa
+        citedAs: SALPA.
+        pages: 3129
+        children:
+        - taxon: maxima_
+        - taxon: pinnata_
+        - taxon: democratica_
+        - taxon: mucranata_
+        - taxon: punctata_
+        - taxon: consoederata_
+        - taxon: fasciata_
+        - taxon: sipho_
+        - taxon: solitaria_
+        - taxon: polycratica_
+      - taxon: dagysa
+        citedAs: DAGYSA.
+        pages: 3131
+      - taxon: clava
+        citedAs: CLAVA.
+      - taxon: actinia
+        pages: 3131
+        citedAs: 288. ACTINIA.
+        pages: 3131
+      - taxon: mammaria
+        citedAs: MAMMARIA.
+        pages: 3135
+      - taxon: pedicellaria
+        citedAs: PEDICELLARIA.
+        pages: 3136
+        children:
+        - taxon: globifera_
+        - taxon: triphylla_
+        - taxon: tridens_
+      - taxon: tethys
+        citedAs: 289. TETHYS.
+        pages: 3136
+      - taxon: pterotrachea
+        citedAs: PTEROTRACHEA.
+        pages: 3137
+      - taxon: holothuria
+        citedAs: 290. HOLOTHURIA.
+        pages: 3138
+        children:
+        - taxon: elegans_
+          citedAs: elegans. 10.
+          pages: 3138
+        - taxon: frondosa_gunnerus_1767
+          citedAs: frondoſa. 1.
+          pages: 3138
+        - taxon: phantapus_strussenfelt_1765
+          citedAs: Phantapus. 2.
+          pages: 3138
+        - taxon: tubulosa_
+          citedAs: tubulosſa. 3.
+          pages: 3138
+        - taxon: physalis_linnaeus_1758
+          citedAs: Phyſalis. 4.
+          pages: 3139
+        - taxon: thalia_linnaeus_1758
+          citedAs: Thalia. 5.
+          pages: 3139
+        - taxon: caudata_linnaeus_1758
+          citedAs: caudata. 6.
+          pages: 3139
+        - taxon: denudata_linnaeus_1758
+          citedAs: denudata. 7.
+          pages: 3139
+        - taxon: pentacta_linnaeus_1767
+          citedAs: pentacta, 8.
+          pages: 3139
+          notes: There is a non-Unicode "ct" ligature in the text.
+        - taxon: papillosa_
+          citedAs: papilloſa. 24.
+          pages: 3140
+        - taxon: spallanzani_
+          citedAs: Spallanzani. 25.
+          pages: 3140
+        - taxon: priapus_linnaeus_1767
+          citedAs: Priapus. 9.
+          pages: 3140
+        - taxon: squamata_
+          citedAs: ſquamata. 11.
+          pages: 3141
+        - taxon: penicillus_
+          citedAs: Penicillus. 12.
+          pages: 3141
+        - taxon: fusus_
+          citedAs: Fuſus. 13.
+          pages: 3141
+        - taxon: inhaerens_
+          citedAs: inhaerens. 14.
+          pages: 3141
+        - taxon: laevis_
+          citedAs: laevis. 15.
+          pages: 3141
+        - taxon: minuta_
+          citedAs: minuta. 16.
+          pages: 3142
+        - taxon: forcipata_
+          citedAs: forcipata. 17.
+          pages: 3142
+        - taxon: zonaria_
+          citedAs: zonaria. 18.
+          pages: 3142
+        - taxon: vittata_
+          citedAs: vittata. 19.
+          pages: 3142
+        - taxon: maxima_
+          citedAs: maxima. 20.
+          pages: 3142
+        - taxon: impatiens_
+          citedAs: impatiens. 21.
+          pages: 3142
+        - taxon: nuda_
+          citedAs: nuda. 22.
+          pages: 3143
+        - taxon: sprans_
+          citedAs: ſpirans. 23.
+          pages: 3143
+      - taxon: lobaria
+        citeeAs: LOBARIA.
+        pages: 3143
+      - taxon: triton
+        citedAs: 292. TRITON.
+        pages: 3143
+      - taxon: lernaea
+        citedAs: 293. LERNEA.
+        pages: 3144
+      - taxon: scyllaea
+        citedAs: 294. SCYLLAEA.
+        pages: 3147
+      - taxon: clio
+        citedAs: 295. CLIO.
+        pages: 3148
+      - taxon: sepia
+        citedas: 296. SEPIA.
+        pages: 3149
+      - taxon: lucernaria
+        citedAs: LUCERNARIA.
+        pages: 3151
+      - taxon: medusa
+        citedAs: 297. MEDUSA.
+        pages: 3152
+      - taxon: physsophora
+        citedAs: PHYSSOPHORA.
+        pages: 3159
+      - taxon: asterias
+        citedAs: 298. ASTERIAS.
+        pages: 3160
+        children:
+        - sectionStart:
+            secton: lunatae
+          taxon: nobilis_
+          citedAs: nobilis. 17.
+          pages: 3160
+        - taxon: pulvillus_
+          citedAs: Pulvillus. 18.
+          pages: 3160
+        - taxon: militaris_
+          citedAs: militaris. 19.
+          pages: 3160
+        - taxon: luna_linnaeus_1758
+          citedAs: Luna. 1.
+          pages: 3160
+          sectionEnd: lunatae
+        - sectionStart:
+            section: stellatae
+          taxon: papposa_linnaeus_1767
+          citedAs: pappoſa. 2.
+          pages: 3160
+        - taxon: spongiosa_
+          citedAs: ſpongioſa. 20.
+          pages: 3161
+        - taxon: 
     - taxon: testacea
       citedAs: III. TESTACEA.
       rank: Order
