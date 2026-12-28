@@ -1898,6 +1898,11 @@ berbera_alessandrello.a_bracchi.g_2003:
     - page: 349
       figures: 8
       of: i25330#1
+berberina_linnaeus_1758:
+  name: berberina
+  rank: species
+  authority:
+    source: 1758_linnaeus
 berberum_alessandrello.a_bracchi.g_2003:
   name: berberum
   altGenderOf: berbera_alessandrello.a_bracchi.g_2003
@@ -3736,6 +3741,11 @@ confertus_barrande_1887:
   authority:
     auth: [barrande]
     year: 1887
+conglomerata_linnaeus_1758:
+  name: conglomerata
+  rank: species
+  authority:
+    source: 1758_linnaeus
 conglomeratus_gaertner_1774:
   name: conglomeratus
   authority:
@@ -3820,6 +3830,11 @@ constricta_walcott_1911:
       of: 57638
       depicts: specimen
   citedAs: BANFFIA CONSTRICTA, new species
+convallaria_linnaeus_1758:
+  name: convallaria
+  rank: species
+  authority:
+    source: 1758_linnaeus
 convergentes_andreae_1763:
   name: convergentes
   rank: variety
@@ -4094,6 +4109,11 @@ crassus_miller.j.s_1821:
   name: crassus
   authority:
     source: 1821_miller.j.s
+crataegaria_linnaeus_1758:
+  name: crataegaria
+  rank: species
+  authority:
+    source: 1758_linnaeus
 craterina:
   name: Craterina
   authority:
@@ -4984,6 +5004,11 @@ didelphis:
     source: 1758_linnaeus
     pages: 54
   citedAs: 21. DIDELPHIS.
+digitalis_linnaeus_1758:
+  name: digitalis
+  rank: species
+  authority:
+    source: 1758_linnaeus
 digitata:
   name: Digitata
   rank: Order
@@ -11654,6 +11679,11 @@ oogyi_kolata_1975:
   name: oogyi
   authority:
     source: 1975_kolata
+opercularia_linnaeus_1758:
+  name: opercularia
+  rank: species
+  authority:
+    source: 1758_linnaeus
 ophidiana_lamarck_1816:
   name: ophidiana
   authority:
@@ -11916,6 +11946,11 @@ ovatus_leske_1778_spatangus_leske_1778:
   originalParent: spatangus_leske_1778
   authority:
     source: 1778_leske
+ovifera_linnaeus_1767:
+  name: ovifera
+  rank: species
+  authority:
+    source: 1767_linnaeus
 oviformis_eichwald_1840:
   name: oviformis
   authority:
@@ -13116,6 +13151,11 @@ polypi:
   rank: Class
   latinSpellingOf: polypes
   notes: First Latin use in 1815_lamarck?
+polypina_linnaeus_1758:
+  name: polypina
+  rank: species
+  authority:
+    source: 1758_linnaeus
 polyplacida:
   name: Polyplacida
   rank: Subclass
@@ -13713,6 +13753,11 @@ pygecystis:
   authority:
     auth: [paul.c.r.c]
     year: 1984
+pyraria_linnaeus_1758:
+  name: pyraria
+  rank: species
+  authority:
+    source: 1758_linnaeus
 pyrgocystidae:
   name: Pyrgocystidae
   rank: Family
@@ -15696,6 +15741,11 @@ stellata_leske_1778:
   name: stellata
   authority:
     source: 1778_leske
+stellata_linnaeus_1767:
+  name: stellata
+  rank: species
+  authority:
+    source: 1767_linnaeus
 stellatus_gaertner_1774:
   name: stellatus
   authority:
@@ -16830,6 +16880,11 @@ ulrichocystis:
   authority:
     auth: [bassler]
     year: 1950
+umbellaria_linnaeus_1758:
+  name: umbellaria
+  rank: species
+  authority:
+    source: 1758_linnaeus
 umbellularia_lamarck_1801:
   name: Umbellularia
   homonym: true
@@ -16933,6 +16988,11 @@ urceolaria_lamarck_1801:
   homonym: true
   authority:
     source: 1801_lamarck
+urceolaris_linnaeus_1767:
+  name: urceolaris
+  rank: species
+  authority:
+    source: 1767_linnaeus
 urochordata:
   name: Urochordata
   authority:

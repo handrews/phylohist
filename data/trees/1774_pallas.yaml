@@ -51,52 +51,54 @@ taxonomies:
     illustrations:
     - plate: I
       figures: 16
-- taxon: holothurium
+- taxon: holothuria_linnaeus_1758
   pages: 26
+  notes: >-
+    Pallas rejects Linnaeus's 1767 modifications to Holothuria, which are
+    the basis of the modern Holothurian taxa.  He assigns sea cucumbers to
+    Actinia instead.  Linnaeus's 1758 Holothuria was a grab-bag of animals,
+    with no sea cucumbers included at all.
   children:
   - taxon: zonarium_pallas_1774
     new: true
     pages: 26
+    illustrations:
+    - plate: I
+      figures:
+      - [17a, 17c]
     notes: A salp
+- taxon: actinia_pallas_1766
+  notes: >-
+    From the paragraph reassigning various holothurians.  Pallas claims
+    that he made these reassignments in his Miscellanea Zoologica, but
+    the page given does not include these exact names.  It does include
+    some rather vague general form-based names, which may have been what
+    was intended?
+  children:
+  - taxon: frondosa_gunnerus_1767
+    moved:
+      taxon: holothuria
+      notes: Moved from Linnaeus's expanded 1767 version of Holothuria.
+  - taxon: phantapus_strussenfelt_1765
+    moved:
+      taxon: holothuria
+      notes: Moved from Linnaeus's expanded 1767 version of Holothuria.
+  - taxon: pentactes_linnaeus_1767
+    moved:
+      taxon: holothuria
+      notes: Moved from Linnaeus's expanded 1767 version of Holothuria.
+  - taxon: hydra-sp_bohadsch_1761
+    notes: Moved from Hydra in Pallas, 1766.
 - taxon: echinus
   pages: 31
   children:
   - taxon: calamaris_pallas_1774
     new: true
     pages: 31
-- taxon: buccinum
-  pages: 33
-  children:
-  - taxon: geuersianum_pallas_1774
-    new: true
-    pages: 33
     illustrations:
-    - plate: III
-      figures: [1, 2]
-  - taxon: monodon_pallas_1774
-    new: true
-    pages: 33
-    illustrations:
-    - plate: III
-      figures: [3, 4]
-- taxon: turbo
-  pages: 33
-  children:
-  - taxon: principalis_pallas_1774
-    new: true
-    pages: 33
-    illustrations:
-    - plate: III
-      figures: [5, 6]
-- openTaxon: testacea-indeterminate-genus_pallas_1774
-  new: true
-  pages: 34
-  children:
-  - openTaxon: testacea-indeterminate-sp_pallas_1774
-    new: true
-    pages: 34
-    illustrations:
-    - plate: I
+    - plate: II
+      figures:
+      - [4, 8]
       figures: [24, 25]
 - taxon: botryllus
   citedAs: Botryllus

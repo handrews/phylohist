@@ -427,12 +427,56 @@ taxonomies:
         - taxon: encrinus_linnaeus_1758
           moved:
             taxon: isis
-        - taxon: polypina_
+          pages: 1317
+        - taxon: polypina_linnaeus_1758
           moved:
             taxon: sertularia
-        - taxon: anastatica_
+          pages: 1317
+        - taxon: anastatica_linnaeus_1758
           moved:
             taxon: isis
+          pages: 1317
+        - taxon: conglomerata_linnaeus_1758
+          moved:
+            taxon: hydra
+          pages: 1318
+        - taxon: pyraria_linnaeus_1758
+          moved:
+            taxon: hydra
+          pages: 1318
+        - taxon: crataegaria_linnaeus_1758
+          moved:
+            taxon: hydra
+          pages: 1318
+        - taxon: opercularia_linnaeus_1758
+          moved:
+            taxon: hydra
+          pages: 1318
+        - taxon: umbellaria_linnaeus_1758
+          moved:
+            taxon: hydra
+          pages: 1318
+        - taxon: berberina_linnaeus_1758
+          moved:
+            taxon: hydra
+          pages: 1319
+        - taxon: digitalis_linnaeus_1758
+          moved:
+            taxon: hydra
+          pages: 1319
+        - taxon: convallaria_linnaeus_1758
+          moved:
+            taxon: hydra
+          pages: 1319
+        - taxon: urceolaris_linnaeus_1767
+          new: true
+          pages: 1319
+        - taxon: stellata_linnaeus_1767
+          new: true
+          pages: 1319
+        - taxon: ovifera_linnaeus_1767
+          new: true
+          pages: 1319
         sectionEnd: fixata
       - taxon: hydra
         pages: 1320
