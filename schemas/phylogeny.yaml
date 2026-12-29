@@ -430,7 +430,7 @@ $defs:
     anyOf:
     - required: [source]
     - required: [auctt]
-    - required: [auth, year]
+    - required: [auth]
   rank:
     description: |
       The rank words of `phylohist/ranks.yaml`, in its order and casing (a test
