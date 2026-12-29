@@ -1776,13 +1776,15 @@ def test_holotypes_tied_only_by_a_per_number_link_are_no_conflict(records):
 def test_a_cited_work_with_no_record_gives_its_printed_credit(records, caplog):
   # "emended, Ubaghs (1978) and herein": the work followed has no source
   # record, and the act carries its credit as printed, with its pages.
+  # A credit printed without its year is carried without one.
   credit = {'auth': ['paul.c.r.c'], 'year': 1972}
+  undated = {'auth': ['paul.c.r.c']}
   root = Tree(
     {
       'taxon': 'rhenopyrgus',
       'emended': True,
       'emendedBy': [credit | {'pages': 12}, {'source': '1968b_paul.c.r.c'}],
-      'restrictedBy': [credit | {'in': ['Smith']}],
+      'restrictedBy': [credit | {'in': ['Smith']}, undated],
       'type': {
         'taxon': 'grayae_bather_1915',
         'fixation': 'subsequentDesignation',
@@ -1804,6 +1806,7 @@ def test_a_cited_work_with_no_record_gives_its_printed_credit(records, caplog):
     ('emended', '1968b_paul.c.r.c', None, None),
     ('emended', None, None, None),
     ('restricted', None, credit | {'in': ['Smith']}, None),
+    ('restricted', None, undated, None),
   ]
   [fixed] = [c for c in claims if c.get('actKind') == 'type']
   assert (fixed.get('fixedBy'), fixed['fixedByPrinted'], fixed['fixedByPages']) == (None, credit, 3)

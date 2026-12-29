@@ -122,8 +122,8 @@ def test_schema_puts_a_records_locators_inside_the_block():
 @pytest.mark.parametrize('work', [{'year': 1900}, {'pages': 12}, {'auth': []}])
 def test_schema_cited_works_name_a_work(work):
   # `ex`, `emendedBy`, `restrictedBy`, `by` and `fixedBy` cite a work: a
-  # source record, auctt or a printed credit of authors and year, never
-  # half a credit or locators alone.
+  # source record, auctt or a printed credit of authors, with the year when
+  # the source prints one, never a credit without authors or locators alone.
   assert not _taxon_valid({'name': 'Testum', 'authority': {'source': SOURCE, 'ex': work}})
   assert not _tree_valid({'taxon': 'vermes', 'emendedBy': [work]})
   assert not _tree_valid({'taxon': 'vermes', 'restrictedBy': [work]})
@@ -131,7 +131,17 @@ def test_schema_cited_works_name_a_work(work):
   assert not _tree_valid({'taxon': 'vermes', 'transferred': {'taxon': 'vermes', 'by': work}})
   type_node = {'taxon': 'testa', 'fixation': 'subsequentDesignation', 'fixedBy': work}
   assert not _tree_valid({'taxon': 'vermes', 'type': type_node})
-  for cited in ({'source': SOURCE}, {'auctt': True}, PRINTED, CREDIT, PRINTED | {'pages': 12}):
+  undated = {'auth': ['linnaeus']}
+  for cited in (
+    {'source': SOURCE},
+    {'auctt': True},
+    PRINTED,
+    CREDIT,
+    PRINTED | {'pages': 12},
+    undated,
+    undated | {'in': ['gmelin']},
+    undated | {'pages': 12},
+  ):
     assert _tree_valid({'taxon': 'vermes', 'emendedBy': [cited]})
     assert _tree_valid({'taxon': 'vermes', 'restrictedBy': [cited]})
     assert _tree_valid({'taxon': 'vermes', 'recombined': {'by': cited}})
@@ -139,6 +149,7 @@ def test_schema_cited_works_name_a_work(work):
     assert _tree_valid({'taxon': 'vermes', 'type': {**type_node, 'fixedBy': cited}})
   assert _taxon_valid({'name': 'Testum', 'authority': {'source': SOURCE, 'ex': {'source': LATER}}})
   assert _taxon_valid({'name': 'Testum', 'authority': {'source': SOURCE, 'ex': PRINTED}})
+  assert _taxon_valid({'name': 'Testum', 'authority': {'source': SOURCE, 'ex': undated}})
 
 
 def test_schema_corrections_follow_the_blocks_shape():
