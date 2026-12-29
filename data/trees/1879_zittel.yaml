@@ -1,0 +1,595 @@
+taxonomies:
+- taxon: animalia
+  rank: Kingdom
+  pages: 44
+  notes: >-
+    In prose text.  The footnote explicitly assignes Protozoa to the animals.
+  children:
+  - taxon: protozoa
+    citedAs: 1. Stamm. Protozoa. Urtiere.
+    rank: Phylum
+    authority: null
+    pages: 55, 57
+    children:
+    - taxon: monera
+      rank: Class
+      authority: null
+    - taxon: rhizopoda
+      rank: Class
+      authority: null
+    - taxon: infusoria
+      rank: Class
+      authority: null
+  - taxon: coelenterata
+    citedAs: 2. Stamm. Coelenterata. Pflanzenthiere.
+    rank: Phylum
+    authority: null
+    children:
+    - taxon: spongia
+      rank: Class
+      authority: null
+      pages: 128
+      synonyms:
+      - taxon: porifera
+        authority: null
+        notes: From class list on page 128
+    - taxon: anthozoa
+      rank: Class
+      authority: null
+      synonyms:
+      - taxon: polypi
+        authority: null
+        notes: From class list on page 128
+    - taxon: hydromedusa
+      rank: Class
+      authority: null
+      synonyms:
+      - taxon: hydrozoa
+        authority: null
+        notes: From class list on page 128
+    - taxon: ctenophora
+      rank: Class
+      authority: null
+  - taxon: echinodermata
+    citedAs: 3. Stamm. Echinodermata. Stachelhäuter.
+    rank: Phylum
+    authority: null
+    children:
+    - taxon: crinoidea
+      citedAs: l. Classe. Crinoidea. Seelilien, Haarsterne.
+      rank: Class
+      authority:
+        auth: [miller.j.s]
+      pages: 310
+      editorial:
+        inferred: [authority]
+        basis: Narrative in text listing Miller as first key work for the group.
+      children:
+      - taxon: eucrinoidea
+        citedAs: 1. Ordnung. Eucrionidea. Armlilien.
+        rank: Order
+        new: true
+        pages: 325
+        synonyms:
+        - taxon: crinoidea
+          authority:
+            auctt: true
+          sensu: stricto
+        - taxon: brachiata
+          authority:
+            auth: [müller.j.p]
+        - taxon: actinoidea
+          authority:
+            auth: [roemer.f]
+        - taxon: encrinidae
+          authority:
+            auth: [quendstedt]
+        children:
+        - taxon: tesselata
+          citedAs: 1. Unterordnung. Tesselata. Joh. Müller.
+          rank: Suborder
+          authority:
+            auth: [müller.j.p]
+          pages: 342, 346
+          synonyms:
+          - taxon: palaeocrinoidea
+            citedAs: Palaeocrinoidea Wachsmuth.
+            authority:
+              auth: [wachsmuth]
+          children:
+          - taxon: haplocrinidae
+            citedAs: 1. Familie. Haplocrinidae. F. Roem.
+            rank: Family
+            authority:
+              auth: [roemer.f]
+            pages: 342
+          - taxon: pisocrinidae
+            citedAs: 2. Familie. Pisocrinidae. Ang.
+            rank: Family
+            authority:
+              auth: [angelin]
+            pages: 342
+          - taxon: cupressocrinidae
+            citedAs: 3. Familie. Cupressocrinidae. F. Roem.
+            rank: Family
+            authority:
+              auth: [roemer.f]
+            pages: 342
+          - taxon: hybocrinidae
+            citedAs: 4. Familie. Hybocrinidae. Zitt.
+            rank: Family
+            new: true
+            pages: 343
+          - taxon: cyathocrinidae
+            citedAs: 5. Familie. Cyathocrinidae. Ang.
+            rank: Family
+            authority:
+              auth: [angelin]
+            pages: 343
+          - taxon: taxocrinidae
+            citedAs: 6. Familie. Taxocrinidae. Ang.
+            rank: Family
+            authority:
+              auth: [taxocrinidae]
+            pages: 343
+          - taxon: ichthyocrinidae
+            citedAs: 7. Familie. Ichthyocrinidae. Wachsmuth.
+            rank: Family
+            authority:
+              auth: [wachsmuth]
+            pages: 343
+          - taxon: crotalocrinidae
+            citedAs: 8. Familie. Crotalocrinidae. Zitt.
+            rank: Family
+            new: true
+            pages: 343
+          - taxon: cheirocrinidae
+            citedAs: 9. Familie. Cheirocrinidae. Ang.
+            rank: Family
+            authority:
+              auth: [angelin]
+            pages: 343
+          - taxon: heterocrinidae
+            citedAs: 10. Familie. Heterocrinidae. Zitt.
+            rank: Family
+            new: true
+            pages: 343
+          - taxon: poteriocrinidae
+            citedAs: 11. Familie. Poteriocrinidae. F. Roem. (einend. Zitt.).
+            emended: true
+            rank: Family
+            authority:
+              auth: [roemer.f]
+            pages: 343
+          - taxon: marsupitidae
+            citedAs: 12. Familie. Marsupitidae. F. Roem.
+            rank: Family
+            authority:
+              auth: [roemer.f]
+            pages: 344
+          - taxon: gasterocomidae
+            citedAs: 13. Familie. Gasterocomidae. F. Roem.
+            rank: Family
+            authority:
+              auth: [roemer.f]
+            pages: 344
+          - taxon: platycrinidae
+            citedAs: 14. Familie. Platycrinidae. F. Roem. (emend. Zitt).
+            emended: true
+            rank: Family
+            authority:
+              auth: [roemer.f]
+            pages: 344
+          - taxon: carpocrinidae
+            citedAs: 15. Familie. Carpocrinidae. Ang.
+            rank: Family
+            authority:
+              auth: [angelin]
+            pages: 344
+          - taxon: briarocrinidae
+            citedAs: 16. Familie. Briarocrinidae. Ang.
+            rank: Family
+            authority:
+              auth: [angelin]
+            pages: 344
+          - taxon: dimerocrinidae
+            citedAs: 17. Familie. Dimerocrinidae. Zitt.
+            rank: Family
+            new: true
+            pages: 344
+          - taxon: barrandeocrinidae
+            citedAs: 18. Familie. Barrandeocrinidae. Ang.
+            rank: Family
+            authority:
+              auth: [angelin]
+            pages: 344
+          - taxon: actinocrinidae
+            citedAs: 19. Familie. Actinocrinidae. F. Roem.
+            rank: Family
+            authority:
+              auth: [roemer.f]
+            pages: 344
+          - taxon: stelidocrinidae
+            citedAs: 20. Familie. Stelidiocrinidae. Ang.
+            rank: Family
+            authority:
+              auth: [angelin]
+            pages: 345
+          - taxon: melocrinidae
+            citedAs: 21. Familie. Melocrinidae. Zitt.
+            rank: Family
+            new: true
+            pages: 345
+          - taxon: polypeltidae
+            citedAs: 22. Familie. Polypeltidae. Ang.
+            rank: Family
+            authority:
+              auth: [angelin]
+            pages: 345
+          - taxon: uintacrinidae
+            citedAs: 23. Familie. Uintacrinidae. Zitt.
+            rank: Family
+            new: true
+            pages: 345
+          - taxon: glyptocrinidae
+            citedAs: 24. Familie. Glyptocrinidae. Zitt.
+            rank: Family
+            new: true
+            pages: 345
+          - taxon: rhodocrinidae
+            citedAs: 25. Familie. Rhodocrinidae. F. Roem. (emend. Beyrich).
+            rank: Family
+            authority:
+              auth: [roemer.f]
+            emendedBy:
+            - auth: [beyrich]
+            pages: 345
+          - taxon: calyptocrinidae
+            citedAs: 26. Familie. Calyptocrinidae. Ang.
+            rank: Family
+            authority:
+              auth: [angelin]
+            pages: 345
+        - taxon: articulata
+          citedAs: '2. Unterordnung: Articulata. Joh. Müll.'
+          rank: Suborder
+          authority:
+            auth: [müller.j.p]
+          pages: 345, 380
+          children:
+          - taxon: encrinidae
+            citedAs: 1. Familie. Encrinidae. F. Roem.
+            rank: Family
+            authority:
+              auth: [roemer.f]
+            pages: 345
+          - taxon: eugeniacrinidae
+            citedAs: 2. Familie. Eugeniacrinidae. Zitt.
+            rank: Family
+            new: true
+            pages: 346
+          - taxon: holopidae
+            citedAs: 3. Familie. Holopidae. F. Roem. (emend. Zitt.).
+            rank: Family
+            authority:
+              auth: [roemer.f]
+            emended: true
+            pages: 346
+          - taxon: plicatocrinidae
+            citedAs: 4. Familie. Plicatocrinidae. Zitt.
+            rank: Family
+            new: true
+            pages: 346
+          - taxon: apiocrinidae
+            citedAs: 5. Familie. Apiocrinidae. d’Orb.
+            rank: Family
+            authority:
+              auth: [d'orbigny]
+            pages: 346
+          - taxon: pentacrinidae
+            citedAs: 6. Familie. Pentacrinidae. Roem.
+            rank: Family
+            authority:
+              auth: [roemer.f]
+            pages: 346
+          - taxon: comatulidae
+            citedAs: 7. Familie. Comatulidae. d’Orb.
+            rank: Family
+            authority:
+              auth: [d'orbigny]
+            pages: 346
+        - taxon: costata
+          citedAs: '3. Unterordnung: Costata. Joh. Müll.'
+          rank: Suborder
+          authority:
+            auth: [müller.j.p]
+          pages: 346, 397
+          notes: No families, just one genus (Saccoma Ang.).
+      - taxon: cystoidea
+        citedAs: 2. Ordnung. Cystoidea. Beutelstrahler.
+        rank: Order
+        pages: 405
+        children:
+        - taxon: aporitidae
+          citedAs: 1. Gruppe. Aporitidae. J. Müll.
+          rank: null
+          new: true
+          authority:
+            auth: [müller.j.p]
+          notes: >-
+            Müller did not name this group, but discussed it in concept.
+            So even though it is attributed to Müller, it is a new taxon.
+          pages: 413
+        - taxon: diploporitidae
+          citedAs: 2. Gruppe, Diploporitidae. Job. Müll.
+          rank: null
+          authority:
+            auth: [müller.j.p]
+          pages: 414
+        - taxon: rhombiferi
+          citedAs: 3. Gruppe. Rhombiferi. Job. Müll.
+          rank: null
+          new: true
+          authority:
+            auth: [müller.j.p]
+          notes: >-
+            Müller did not name this group, but discussed it in concept.
+            So even though it is attributed to Müller, it is a new taxon.
+          pages: 417
+      - taxon: blastoidea
+        citedAs: 3. Ordnung. Blastoidea. Fleming. Knospenstrahler.
+        rank: Order
+        authority:
+          auth: [fleming.j]
+        pages: 427
+        notes: No suborders or families.
+    - taxon: asteroidea
+      citedAs: II. Classe. Asteroidea. Seesterne.
+      rank: Class
+      authority: null
+      pages: 311, 437
+      children:
+      - taxon: ophiuridae
+        citedAs: 1. Ordnung. Ophiuridae. Schlangensterne.
+        rank: Order
+        authority: null
+        pages: 439
+        children:
+        - taxon: euryaleae
+          citedAs: 1. Unterordnung. Euryaleae.
+          rank: Suborder
+          authority: null
+          pages: 443
+        - taxon: ophiureae
+          citedAs: 2. Unterordnung. Ophiureae.
+          rank: Suborder
+          authority: null
+          pages: 444
+      - taxon: stelleridae
+        citedAs: 2. Ordnung. Stelleridae. Seesterne.
+        rank: Order
+        authority: null
+        pages: 447
+        children:
+        - taxon: encrinasteriae
+          citedAs: 1. Unterordnung. Encrinasteriae. Bronn.
+          rank: Suborder
+          authority:
+            auth: [bronn.h.g]
+          pages: 451
+        - taxon: asteriae verae
+          citedAs: 2. Unterordnung. Asteriae verae. Bronn,
+          rank: Suborder
+          authority:
+            auth: [bronn.h.g]
+          pages: 454
+    - taxon: echinoidea
+      citedAs: 3. Classe. Echinoidea. Seeigel, Igelstrahler.
+      rank: Class
+      authority: null
+      pages: 311, 463
+      children:
+      - taxon: palechinoidea
+        citedAs: I. Unterclasse. Palechinoidea. Zitt.
+        rank: Subclass
+        new: true
+        pages: 476
+        children:
+        - taxon: cystocidaridae
+          citedAs: 1. Ordnung. Cystocidaridae. Zitt.
+          rank: Order
+          new: true
+          pages: 476
+        - taxon: bothriocidaridae
+          citedAs: 2. Ordnung. Bothriocidaridae. Schmidt.
+          rank: Order
+          authority:
+            auth: [schmidt.c.f]
+          pages: 477
+        - taxon: perischoechinidae
+          citedAs: 3. Ordnung. Perischoëchinidae. M’Coy.
+          rank: Order
+          authority:
+            auth: [mccoy]
+          pages: 477
+      - taxon: euechinoidea
+        citedAs: II. Unterclasse. Euechinoidea. Bronn.
+        rank: Subclass
+        authority:
+          auth: [bronn.h.g]
+        pages: 477
+        children:
+        - taxon: regulares
+          citedAs: 1. Ordnung. Reguläres. Alb. Gras.
+          rank: Order
+          authority:
+            auth: [gras.a]
+          pages: 477
+          synonyms:
+          - taxon: endocyclica
+            citedAs: Endocyclica Wright.
+            authority:
+              auth: [Wright]
+          children:
+          - taxon: cidaridae
+            citedAs: 1. Familie. Cidaridae.
+            rank: Family
+            authority: null
+            pages: 477
+            synonyms:
+            - taxon: holostomata
+              citedAs: Holostomata
+              authority: null
+          - taxon: salenidae
+            citedAs: 2. Familie. Salenidae.
+            rank: Family
+            authority: null
+            pages: 477
+          - taxon: echinothuridae
+            citedAs: 3. Familie. Echinothuridae.
+            rank: Family
+            authority: null
+            pages: 477
+          - taxon: glyphostomata
+            citedAs: 4. Familie. Glyphostomata.
+            rank: Family
+            authority: null
+            pages: 477
+        - taxon: irregulares
+          citedAs: 2. Ordnung. Irreguläres. Alb. Gras.
+          rank: Order
+          authority:
+            auth: [gras.a]
+          pages: 477
+          synonyms:
+          - taxon: exocyclica
+            citedAs: Exocyclica Wright.
+          children:
+          - taxon: gnathostomata_
+            citedAs: 1. Unterordnung. Gnathostomata.
+            rank: Suborder
+            authority: null
+            pages: 477
+            children:
+            - taxon: echinoconidae
+              citedAs: 1. Familie. Echinoconidae.
+              rank: Family
+              authority: null
+              pages: 477
+            - taxon: conoclypeidae
+              citedAs: 2. Familie. Conoclypeidae.
+              rank: Family
+              authority: null
+              pages: 477
+            - taxon: clypeastridae
+              citedAs: 3. Familie. Clypeastridae.
+              rank: Family
+              authority: null
+              pages: 477
+          - taxon: atelostomata
+            citedAs: 2. Unterordnung. Atelostomata.
+            rank: Suborder
+            authority: null
+            pages: 477
+            children:
+            - taxon: cassidulidae
+              citedAs: 1. Familie. Cassidulidae.
+              rank: Family
+              authority: null
+              pages: 477
+            - taxon: holasteridae
+              citedAs: 2. Familie. Holasteridae.
+              rank: Family
+              authority: null
+              pages: 477
+            - taxon: spatangidae
+              citedAs: 3. Familie. Spatangidae.
+              rank: Family
+              authority: null
+              pages: 478
+    - taxon: holothurioidea
+      citedAs: 4 Holothurioidea
+      rank: Class
+      pages: 311
+      notes: >-
+        No sub-taxa listed due to lack of convincing fossils.
+  - taxon: vermes
+    citedAs: 4. Stamm. Vermes. Würmer.
+    rank: Phylum
+    authority: null
+    children:
+    - taxon: platyhelminthes
+      rank: Class
+      authority: null
+    - taxon: nemathelminthes
+      rank: Class
+      authority: null
+    - taxon: gephyrea
+      rank: Class
+      authority: null
+    - taxon: rotifera
+      rank: Class
+      authority: null
+    - taxon: annelida
+      rank: Class
+      authority: null
+  - taxon: mollusca
+    citedAs: 5. Stamm. Mollusca. Weichthiere.
+    rank: Phylum
+    authority: null
+    children:
+    - taxon: bryozoa
+      rank: Class
+      authority: null
+    - taxon: tunicata
+      rank: Class
+      authority: null
+    - taxon: brachiopoda
+      rank: Class
+      authority: null
+    - taxon: lamellibranchiata
+      rank: Class
+      authority: null
+    - taxon: gastropoda
+      rank: Class
+      authority: null
+    - taxon: cephalopoda
+      rank: Class
+      authority: null
+  - taxon: arthropoda
+    citedAs: 6. Stamm. Arthropoda. Gliederthiere.
+    rank: Phylum
+    authority: null
+    children:
+    - taxon: crustacea
+      rank: Class
+      authority: null
+    - taxon: arachnoidea
+      rank: Class
+      authority: null
+    - taxon: myriapoda
+      rank: Class
+      authority: null
+    - taxon: insecta
+      rank: Class
+      authority: null
+  - taxon: vertebrata
+    citedAs: 7. Stamm. Vertebrata. Wirbelthiere.
+    rank: Phylum
+    authority: null
+    children:
+    - taxon: pisces
+      rank: Class
+      authority: null
+    - taxon: amphibia
+      rank: Class
+      authority: null
+    - taxon: reptilia
+      rank: Class
+      authority: null
+    - taxon: aves
+      rank: Class
+      authority: null
+    - taxon: mammalia
+      rank: Class
+      authority: null

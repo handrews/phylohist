@@ -318,6 +318,11 @@ cuvier:
   given: Georges
   birth: 1769
   death: 1832
+d'orbigny:
+  surname: d'Orbigny
+  given: Alcide
+  birth: 1802
+  death: 1857
 dames:
   surname: Dames
   given: Wilhelm
@@ -530,6 +535,12 @@ grant.r.e:
   given: Robert Edmond
   birth: 1793
   death: 1874
+gras.a:
+  surname: Gras
+  given: Albin
+  birth: 1808
+  death: 1856
+  notes: Full name Claude-Joseph-Albin Gras
 gravenhorst:
   surname: Gravenhorst
   given: Johann Ludwig Christian
@@ -1122,6 +1133,11 @@ quatrefages:
   notes: >-
     Full name Jean Louis Armand de Quatrefages de Bréau, but often referenced
     as just Armand de Quatrefages.
+quenstedt:
+  surname: Quenstedt
+  given: Friedrich August von
+  birth: 1809
+  death: 1889
 rafinesque:
   surname: Rafinesque
   given: Constantine Samuel
