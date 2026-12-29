@@ -136,6 +136,12 @@ property.
 |---|---|---|
 | `citedAs` | 1812 | 16.5% |
 
+### `citedWork` -- 37 instances in `data/`
+
+| property | data | data % |
+|---|---|---|
+| `/anyOf/3.auth` | 6 | 100.0% |
+
 ### `cladisticFields` -- 803 instances in `data/`
 
 | property | data | data % |

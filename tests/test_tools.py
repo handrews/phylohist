@@ -1214,6 +1214,9 @@ def test_followed_acts_and_sensu_words(store):
   assert words.act_words({'actKind': 'emended', 'byPrinted': credit, 'byPages': 12}) == (
     'emended by Paul, 1972, p. 12'
   )
+  # The source may print the author without the year.
+  undated = {'auth': ['paul.c.r.c']}
+  assert words.act_words({'actKind': 'emended', 'byPrinted': undated}) == 'emended by Paul'
   assert words.fixation_words(
     {'fixation': 'subsequentDesignation', 'fixedByPrinted': credit | {'in': ['Smith']}}
   ).endswith('(Paul in Smith, 1972)')

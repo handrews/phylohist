@@ -296,9 +296,10 @@ after the act's mark. Any of these authorities, and `fixedBy`, may be
 `auctt` in place of a work: the act then carries `byAuctt` (or
 `fixedByAuctt`) in place of `by` and `byPages`, and the mark reads
 "emend. auctt.". A work with no record is cited by its printed credit
-(`auth` with `year`, and `in`): the act then carries those fields as
+(`auth`, with `year` and `in` when printed): the act then carries those fields as
 `byPrinted` (or `fixedByPrinted`) in place of `by`, with `byPages` as for
-a source, and the mark reads "emend. Ubaghs, 1978".
+a source, and the mark reads "emend. Ubaghs, 1978", or
+"emend. Ubaghs" when no year is printed.
 
 `moved` and `recombined` say different things. `moved` is a change of
 placement at any rank, often noted only in prose: the node left the group

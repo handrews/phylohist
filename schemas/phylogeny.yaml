@@ -325,7 +325,7 @@ $defs:
     description: |
       An attribution as a line prints it, in one of three forms: `source`,
       a work with a record; `auctt`, "of authors"; or the printed credit,
-      `auth` with `year` and `in`, for a work with no record. The block
+      `auth`, `year` and `in`, for a work with no record. The block
       also carries the locators in the work it names (`pages`,
       `illustrations`): a cited entry's, or a taxon or section record's
       protologue page and figures. On a cited entry, a derivative record
@@ -423,14 +423,19 @@ $defs:
   citedWork:
     $comment: |
       An authority that names a work, by `source`, `auctt` or the printed
-      credit (`auth` with `year`): what an act is followed from (`by`,
-      `emendedBy`, `restrictedBy`), a type's `fixedBy`, an `ex`. Locators
-      alone name none.
+      credit (`auth`, with `year` when the source prints one): what an
+      act is followed from (`by`, `emendedBy`, `restrictedBy`), a type's
+      `fixedBy`, an `ex`. A year alone, `auth: []` without a year and
+      locators alone name none.
     $ref: "#/$defs/authority"
     anyOf:
     - required: [source]
     - required: [auctt]
+    - required: [auth, year]
     - required: [auth]
+      properties:
+        auth:
+          minItems: 1
   rank:
     description: |
       The rank words of `phylohist/ranks.yaml`, in its order and casing (a test
