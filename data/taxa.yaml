@@ -10955,6 +10955,16 @@ moncereti_domínguez alonso_1999:
   authority:
     auth: [domínguez alonso]
     year: 1999
+monera:
+  name: Monera
+  latinSpellingOf: moneres
+moneres:
+  name: Moneres
+  rank: Phylum
+  authority:
+    auth: [haeckel]
+    year: 1866
+  lang: DE
 monicae_prokop_fatka_1985:
   name: monicae
   authority:
@@ -14248,6 +14258,16 @@ rhizophysaliina:
   name: Rhizophysaliina
   altSpellingOf: rhizophysaliae
   notes: nom. correct. Harrington and Moore, 1956.
+rhizopoda:
+  name: Rhizopoda
+  latinSpellingOf: rhizopodes
+rhizopodes:
+  name: Rhizopodes
+  rank: Order
+  authority:
+    auth: [Dujardin]
+    year: 1835
+  lang: FR
 rhizostomes:
   name: Rhizostomes
   rank: null
