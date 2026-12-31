@@ -2147,7 +2147,7 @@ bohemicus_roemer.f_1851:
   name: bohemicus
   rank: species
   authority:
-    source: 1851_roemer.f
+    source: 1851b_roemer.f
     pages: 375
   citedAs: 3. A. Bohemicus n. sp.
 bohemiellidae:
@@ -3353,7 +3353,7 @@ cincinnatiensis_roemer.f_1851:
   name: cincinnatiensis
   rank: species
   authority:
-    source: 1851_roemer.f
+    source: 1851b_roemer.f
     pages: 375
     illustrations:
     - plate: VIII
@@ -7127,7 +7127,8 @@ gasterocomacea:
   name: Gasterocomacea
   rank: Superfamily
   authority:
-    source: 1851_roemer.f
+    auth: [roemer.f]
+    year: 1851
 gastéropodes:
   name: Gastéropodes
   rank: Order
@@ -7976,15 +7977,17 @@ hanoveri_thomas_1924:
     year: 1924
 haplocystis:
   name: Haplocystis
-  authority:
-    source: 1851_roemer.f
-  notes: >-
-    Bather 1900 p. 208 credits C. F. Roemer (1855);
-    Bather 1899 p. 923 lists it unattributed
+  altSpellingOf: haplocystites
 haplocystites:
   name: Haplocystites
   authority:
-    source: 1851_roemer.f
+    auth: [roemer.f]
+    year: 1852
+  notes: >-
+    Some sources say 1851?
+    Bassler 1935 credits Roemer 1852
+    Bather 1900 p. 208 credits C. F. Roemer (1855);
+    Bather 1899 p. 923 lists it unattributed
 haplosphaeronis:
   name: Haplosphaeronis
   authority:
@@ -14131,7 +14134,7 @@ rhenanus_roemer.f_1851:
   name: rhenanus
   rank: species
   authority:
-    source: 1851_roemer.f
+    source: 1851b_roemer.f
     pages: 375
     illustrations:
     - plate: VIII

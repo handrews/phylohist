@@ -50,6 +50,8 @@ annual-ny:
   name: Annual Report of the New York State Museum of Natural History
 arch-min-geo:
   name: Archiv für Mineralogie, Geognosie, Bergbau und Hüttenkunde
+arch-fur-nat:
+  name: Archiv für Naturgeschichte
 arch-nat:
   name: Archiv für die gesammte Naturlehre
 arkiv-zool:

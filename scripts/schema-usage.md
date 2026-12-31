@@ -66,22 +66,22 @@ property.
 | `restricted` | 2 | 0.0% |
 | `restrictedBy` | 0 | 0.0% |
 
-### `article` -- 466 instances in `data/`
+### `article` -- 467 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `authors` | 466 | 100.0% |
-| `pubDate` | 465 | 99.8% |
-| `volume` | 365 | 78.3% |
-| `title` | 338 | 72.5% |
-| `identifiers` | 328 | 70.4% |
-| `pages` | 309 | 66.3% |
-| `journal` | 295 | 63.3% |
-| `number` | 229 | 49.1% |
-| `identifiers.url` | 221 | 67.4% |
-| `book` | 170 | 36.5% |
+| `authors` | 467 | 100.0% |
+| `pubDate` | 466 | 99.8% |
+| `volume` | 366 | 78.4% |
+| `title` | 339 | 72.6% |
+| `identifiers` | 329 | 70.4% |
+| `pages` | 310 | 66.4% |
+| `journal` | 296 | 63.4% |
+| `number` | 230 | 49.3% |
+| `identifiers.url` | 222 | 67.5% |
+| `book` | 170 | 36.4% |
 | `processDates` | 110 | 23.6% |
-| `identifiers.doi` | 85 | 25.9% |
+| `identifiers.doi` | 85 | 25.8% |
 | `notes` | 77 | 16.5% |
 | `processDates.accepted` | 71 | 64.5% |
 | `processDates.received` | 60 | 54.5% |
@@ -115,13 +115,13 @@ property.
 | `quotes` | 1 | 0.2% |
 | `reading` | 0 | 0.0% |
 
-### `authority` -- 3421 instances in `data/`
+### `authority` -- 3420 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `source` | 2364 | 69.1% |
-| `auth` | 1034 | 30.2% |
-| `year` | 1025 | 30.0% |
+| `source` | 2361 | 69.0% |
+| `auth` | 1036 | 30.3% |
+| `year` | 1027 | 30.0% |
 | `pages` | 643 | 18.8% |
 | `illustrations` | 206 | 6.0% |
 | `attributedTo` | 41 | 1.2% |
@@ -305,11 +305,11 @@ property.
 | `notes` | 580 | 7.5% |
 | `editorial` | 139 | 1.8% |
 
-### `modularDate` -- 465 instances in `data/`
+### `modularDate` -- 466 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `year` | 465 | 100.0% |
+| `year` | 466 | 100.0% |
 | `month` | 109 | 23.4% |
 | `day` | 45 | 9.7% |
 | `/then/oneOf/2.day` | 25 | 100.0% |
@@ -350,15 +350,15 @@ property.
 | `notes` | 8 | 21.6% |
 | `characteristics` | 1 | 2.7% |
 
-### `publication` -- 210 instances in `data/`
+### `publication` -- 211 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `name` | 210 | 100.0% |
+| `name` | 211 | 100.0% |
 | `editors` | 11 | 5.2% |
 | `place` | 8 | 3.8% |
 | `publisher` | 8 | 3.8% |
-| `notes` | 6 | 2.9% |
+| `notes` | 6 | 2.8% |
 | `type` | 0 | 0.0% |
 
 ### `range` -- 77 instances in `data/`
@@ -482,11 +482,11 @@ property.
 | property | data | data % |
 |---|---|---|
 | `name` | 3233 | 100.0% |
-| `authority` | 2971 | 91.9% |
-| `/if.authority` | 2970 | 100.0% |
+| `authority` | 2970 | 91.9% |
+| `/if.authority` | 2969 | 100.0% |
 | `rank` | 1329 | 41.1% |
 | `notes` | 323 | 10.0% |
-| `altSpellingOf` | 171 | 5.3% |
+| `altSpellingOf` | 172 | 5.3% |
 | `lang` | 99 | 3.1% |
 | `originalParent` | 67 | 2.1% |
 | `vulgarSpellingOf` | 46 | 1.4% |
@@ -933,11 +933,11 @@ Tests whether each multi-type declaration is actually needed.
 |---|---|---|---|---|
 | `phylogeny#/$defs/article/properties/articleNumber` | integer/string | intx8, strx4 | `e1465`, `e3312`, `e38296`, `e9586` | - |
 | `phylogeny#/$defs/article/properties/chapter` | integer/string | strx9 | `Is fossil evidence consi...`, `Medusae incertae sedis a...`, `Siphonophorida`, `Scyphomedusae` | integer |
-| `phylogeny#/$defs/article/properties/number` | integer/string | intx214, strx15 | `II`, `Supplement`, `1/2`, `Part 4, No. 220` | - |
-| `phylogeny#/$defs/article/properties/pages/items` | integer/string | intx572, strx60 | `supplementary 17`, `supplementary 1`, `S637`, `S634` | - |
+| `phylogeny#/$defs/article/properties/number` | integer/string | intx215, strx15 | `II`, `Supplement`, `1/2`, `Part 4, No. 220` | - |
+| `phylogeny#/$defs/article/properties/pages/items` | integer/string | intx574, strx60 | `supplementary 17`, `supplementary 1`, `S637`, `S634` | - |
 | `phylogeny#/$defs/article/properties/plates/items` | integer/string | intx33, strx22 | `II`, `I`, `IX`, `IV` | - |
 | `phylogeny#/$defs/article/properties/series` | integer/string | intx10, strx6 | `A`, `N.S.`, `new series`, `New Series` | - |
-| `phylogeny#/$defs/article/properties/volume` | integer/string | intx337, strx28 | `New Series`, `3: Echinoderms: Notes fo...`, `29 B`, `Jahrgang 1905` | - |
+| `phylogeny#/$defs/article/properties/volume` | integer/string | intx338, strx28 | `New Series`, `3: Echinoderms: Notes fo...`, `29 B`, `Jahrgang 1905` | - |
 | `phylogeny#/$defs/citationNumber` | integer/string | intx4329, strx910 | `5f`, `3g`, `3d`, `3f` | - |
 | `phylogeny#/$defs/cladisticFields/properties/matrix/items` | integer/string | intx139, strx5 | `?` | - |
 | `phylogeny#/$defs/editorialObject/properties/corrections/properties/authority/properties/auth` | array/null | nullx9, listx1 | - | - |
