@@ -161,6 +161,9 @@ actinia-pallas-zeeland-sp-2_pallas_1766:
   rank: species
   authority:
     source: 1766b_pallas
+actinioidea:
+  name: Actinioidea
+  altSpellingOf: actinoidea
 actinocrinites:
   name: Actinocrinites
   authority:
@@ -192,6 +195,16 @@ actinoidea:
   authority:
     auth: [Dana]
     year: 1846
+  notes: Cnidarians, later spelled Actinioidea.
+actinoidea_roemer.f_1855:
+  name: Actinoidea
+  needsQualification: true
+  rank: Order
+  authority:
+    auth: [roemer.f]
+    year: 1855
+  notes: >-
+    Obsolete crinoid taxon, not to be confused with the valid cnidarian taxon.
 actinopoda:
   name: Actinopoda
   rank: Order
@@ -2217,6 +2230,12 @@ botryllus:
   authority:
     attributedTo: [gaertner]
     source: 1774_pallas
+brachiata:
+  name: Brachiata
+  rank: Order
+  authority:
+    auth: [müller.j.p]
+    year: 1841
 brachiatus_hall_1852_glyptaster:
   name: brachiatus
   originalParent: glyptaster
@@ -6130,6 +6149,16 @@ enchelis:
   name: Enchelis
   authority:
     source: 1773_müller.o.f
+encrinidae:
+  name: Encrinidae
+  latinSpellingOf: encriniens
+encriniens:
+  name: Encriniens
+  rank: Subfamily
+  authority:
+    auth: [Dujardin, Hupé]
+    year: 1862
+  lang: FR
 encriniter:
   name: Encriniter
   lang: SV
@@ -6592,6 +6621,13 @@ eucalyptocrinites:
 eucalyptocrinus:
   name: Eucalyptocrinus
   altSpellingOf: eucalyptocrinites
+eucrinoidea:
+  name: Eucrinoidea
+  rank: Order
+  authority:
+    source: 1879_zittel
+    pages: 325
+  citedAs: 1. Ordnung. Eucrionidea. Armlilien.
 eucystis:
   name: Eucystis
   authority:
@@ -8630,6 +8666,9 @@ hydroidomedusae:
 hydromedusae:
   name: Hydromedusae
   latinSpellingOf: hydromedusen
+hydromedusa:
+  name: Hydromedusa
+  altSpellingOf: hydromedusae
 hydromedusen:
   name: Hydromedusen
   rank: Class
@@ -11974,6 +12013,12 @@ palaeocoma:
   authority:
     auth: [salter]
     year: 1857
+palaeocrinoidea:
+  name: Palaeocrinoidea
+  rank: Suborder
+  authority:
+    auth: [wachsmuth]
+    year: 1877
 palaeocystites:
   name: Palaeocystites
   authority:
@@ -13174,6 +13219,20 @@ pomum_gyllenhaal_1772:
   name: pomum
   authority:
     source: 1772_gyllenhaal
+porifera:
+  name: Porifera
+  rank: Class
+  authority:
+    auth: [grant.r.e]
+    year: 1836
+  notes: >-
+    1835 sometimes seen due to early printings, but 1836 officially accepted.
+poriphera:
+  name: Poriphera
+  altSpellingOf: porifera
+  notes: >-
+    Grant used this variant spelling of his own class in
+    some early publications.
 porocrinidae:
   name: Porocrinidae
   rank: Family
@@ -16263,6 +16322,16 @@ teres_gmelin_1791a:
   name: teres
   authority:
     source: 1791a_gmelin
+tesselata:
+  name: Tesselata
+  altSpellingOf: Tessellata
+tessellata:
+  name: Tessellata
+  rank: Order
+  authority:
+    auth: [müller.j.p]
+    year: 1841
+  notes: German rank Abtheilungen
 tessellata_lamarck_1816:
   name: tessellata
   authority:

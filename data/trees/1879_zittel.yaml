@@ -78,7 +78,7 @@ taxonomies:
         - taxon: brachiata
           authority:
             auth: [müller.j.p]
-        - taxon: actinoidea
+        - taxon: actinoidea_roemer.f_1855
           authority:
             auth: [roemer.f]
         - taxon: encrinidae
