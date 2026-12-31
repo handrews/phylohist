@@ -44,10 +44,9 @@
 #     Müller wavers (pp. 61, 64-65, 67). See the note there.
 #  4. Keys chosen for species printed without an author (angulosus, striatus,
 #     aranea, cerasus, pyriformis) are the drafter's mapping.
-#  5. "Abhandl. d. Akad. 1844. Taf. I." (p. 60) is entered as 1846c_buch, the
-#     Abhandlungen volume for 1844. The plate number is as printed; the
-#     source record has plates II-III, and plate I belongs to the 1845
-#     separate (1845_buch), which Müller may have had in hand.
+#  5. "Abhandl. d. Akad. 1844. Taf. I." (p. 60) is entered as 1845_buch, the
+#     1845 separate, on the plate number: its plates are I-II, where the
+#     Abhandlungen volume for 1844 (1846c_buch) has II-III.
 #  6. No type is entered for Anthocrinus (one species; none stated).
 
 notes: |
@@ -226,7 +225,7 @@ taxonomies:
         - taxon: aurantium_gyllenhaal_1772
           citedAs: Sphaeronites aurantium, Abhandl. d. Akad. 1844. Taf. I. fig. 11 u. 21
           authority:
-            source: 1846c_buch
+            source: 1845_buch
             illustrations:
             - plate: I
               figures: 21
@@ -236,9 +235,9 @@ taxonomies:
             P. 60: v. Buch's figures of the apex of "Hemicosmites und
             Sphaeronites aurantium" are called incorrect. Fig. 11 is taken
             as Hemicosmites and fig. 21 as S. aurantium from the order
-            printed. "1844" is the volume year of the Abhandlungen
-            (1846c_buch); "Taf. I" is as printed, where the source record
-            has plates II-III and the 1845 separate (1845_buch) has I-II.
+            printed. Entered as the 1845 separate (1845_buch) on the plate
+            number: its plates are I-II, where the Abhandlungen volume for
+            1844 (1846c_buch), which the printed title names, has II-III.
         illustrations:
         - plate: VI
           figures: [2, 3]
