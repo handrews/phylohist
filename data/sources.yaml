@@ -1631,7 +1631,23 @@
   notes: >
     Collected edition of which Siebold & Stannius were the editors,
     but are sometimes cited as authors.
-1851_roemer.f:
+1851a_roemer.f:
+  title: >-
+    Monographie der fossilen Crinoidenfamilie der Blastoideen und der
+    Gattung Pentatrematites im Besonderen
+  journal: arch-fur-nat
+  volume: 17
+  number: 1
+  pages:
+  - 323
+  - 397
+  pubDate:
+    year: 1851
+  authors:
+  - roemer.f
+  identifiers:
+    url: http://www.biodiversitylibrary.org/page/13706824
+1851b_roemer.f:
   title: >-
     Beiträge zur Kenntniss der fossilen Fauna des devonischen Gebirges am Rhein
   journal: ver-des-nathist
