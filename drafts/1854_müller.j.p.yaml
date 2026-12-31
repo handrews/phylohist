@@ -44,9 +44,10 @@
 #     Müller wavers (pp. 61, 64-65, 67). See the note there.
 #  4. Keys chosen for species printed without an author (angulosus, striatus,
 #     aranea, cerasus, pyriformis) are the drafter's mapping.
-#  5. "Abhandl. d. Akad. 1844. Taf. I." (p. 60) fits neither 1846c_buch (the
-#     Abhandlungen, plates II-III) nor 1845_buch (plate I, not the
-#     Abhandlungen) cleanly, so it is entered as printed (v. Buch, 1844).
+#  5. "Abhandl. d. Akad. 1844. Taf. I." (p. 60) is entered as 1846c_buch, the
+#     Abhandlungen volume for 1844. The plate number is as printed; the
+#     source record has plates II-III, and plate I belongs to the 1845
+#     separate (1845_buch), which Müller may have had in hand.
 #  6. No type is entered for Anthocrinus (one species; none stated).
 
 notes: |
@@ -225,8 +226,7 @@ taxonomies:
         - taxon: aurantium_gyllenhaal_1772
           citedAs: Sphaeronites aurantium, Abhandl. d. Akad. 1844. Taf. I. fig. 11 u. 21
           authority:
-            auth: [buch]
-            year: 1844
+            source: 1846c_buch
             illustrations:
             - plate: I
               figures: 21
@@ -236,8 +236,9 @@ taxonomies:
             P. 60: v. Buch's figures of the apex of "Hemicosmites und
             Sphaeronites aurantium" are called incorrect. Fig. 11 is taken
             as Hemicosmites and fig. 21 as S. aurantium from the order
-            printed. The work is 1845_buch or 1846c_buch (see the file's
-            open point 5).
+            printed. "1844" is the volume year of the Abhandlungen
+            (1846c_buch); "Taf. I" is as printed, where the source record
+            has plates II-III and the 1845 separate (1845_buch) has I-II.
         illustrations:
         - plate: VI
           figures: [2, 3]
@@ -395,9 +396,11 @@ taxonomies:
           authority:
             source: 1848b_forbes
         notes: |
-          With the next two (pp. 66-67): removed from Caryocystites v. B. as
-          Diploporiten related to Sphaeronites pomum, "noch weiter zu
-          untersuchen"; no genus is given.
+          With the next two (pp. 66-67): removed from Caryocystites v. B. and
+          called Diploporiten related ("verwandte") to Sphaeronites pomum,
+          still to be examined. No genus is given: the sentence before
+          says the position of some other Diploporiten relative to the
+          three genera is unknown, and these are the instances.
       - taxon: pyriformis_forbes_1848
         citedAs: C. pyriformis F.
         pages: 66
