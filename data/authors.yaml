@@ -36,6 +36,11 @@ andres.a:
 arbizu:
   surname: Arbizu
   given: M. A.
+archiac:
+  surname: Archiac
+  given: Adolphe d'
+  notes: >-
+    Full name: Étienne Jules Adolphe Desmier de Saint-Simon, Vicomte d'Archiac
 ausich:
   surname: Ausich
   given: William I.
@@ -1025,6 +1030,11 @@ nohejlová:
 norman:
   surname: Norman
   given: Alfred Merle
+orbigny:
+  surname: Orbigny
+  given: Alcide Dessalines d'
+  birth: 1802
+  death: 1857
 orłowski:
   surname: Orłowski
   given: S.
@@ -1373,6 +1383,11 @@ tilas:
 topper.t.p:
   surname: Topper
   given: Timothy P
+troost:
+  surname: Troost
+  given: Gerard
+  birth: 1776
+  death: 1850
 troschel:
   surname: Troschel
   given: Franz Hermann
@@ -1408,6 +1423,11 @@ vaucher:
 vecoli:
   surname: Vecoli
   given: Marco
+verneuil:
+  surname: Verneuil
+  given: Édouard de
+  birth: 1805
+  death: 1873
 vizcaïno:
   surname: Vizcaïno
   given: D.

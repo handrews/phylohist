@@ -89,6 +89,9 @@ isu:
   name: Idaho State University
   type: institution
   prefixes: [ISU]
+j-kenyon:
+  name: Joseph Kenyon
+  type: person
 lsn-mainz:
   name: Landessammlung für Naturkunde
   type: institution
@@ -408,6 +411,9 @@ walcott-l:
   notes: >
     Walcott apparently had his own locality numbering/labeling system,
     at least for his Burgess Shale work.
+white-watson:
+  name: Mr. White Watson
+  type: person
 ypm:
   name: Yale Peabody Museum of Natural History
   type: institution

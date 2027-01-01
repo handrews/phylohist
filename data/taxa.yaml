@@ -800,6 +800,12 @@ angulatus_conrad.t.a_1842:
   name: angulatus
   authority:
     source: 1842_conrad.t.a
+angulatus_sowerby.g.b_1828:
+  name: angulatus
+  rank: species
+  authority:
+    auth: [sowerby.g.b]
+    year: 1828
 angulatus_wood_1909:
   name: angulatus
   authority:
@@ -1146,6 +1152,18 @@ acrothele:
   authority:
     auth: [Linnarsson]
     year: 1876
+acutus_mccoy_1849:
+  name: acutus
+  rank: species
+  authority:
+    auth: [mccoy]
+    year: 1849
+acutus_sowerby.g.b_1828:
+  name: acutus
+  rank: species
+  authority:
+    auth: [sowerby.g.b]
+    year: 1828
 arctus_sardeson_1928:
   name: arctus
   authority:
@@ -1459,6 +1477,12 @@ asterozoa:
   authority:
     auth: [zittel]
     year: 1895
+astraeformis_austin.t_austin.t.j_1842:
+  name: astraeformis
+  rank: species
+  authority:
+    auth: [austin.t, austin.t.j]
+    year: 1842
 astrea:
   name: Astrea
   authority:
@@ -2053,6 +2077,9 @@ blastoidea:
   rank: Class
   authority:
     source: 1825a_say
+blastoideae:
+  name: Blastoideae
+  altSpellingOf: blastoidea
 blastoidocrinus:
   name: Blastoidocrinus
   authority:
@@ -2643,6 +2670,12 @@ camerata:
   rank: Subclass
   authority:
     source: 1885_wachsmuth_springer
+campanulatus_mccoy_1849:
+  name: campanulatus
+  rank: species
+  authority:
+    auth: [mccoy]
+    year: 1849
 camptostroma:
   name: Camptostroma
   rank: genus
@@ -3440,6 +3473,14 @@ clavata_müller.o.f_1776:
   name: clavata
   authority:
     source: 1776_müller.o.f
+clavati:
+  name: Clavati
+  rank: subgenus
+  authority:
+    source: 1851a_roemer.f
+    pages: 352
+  citedAs: Clavati
+  notes: Described as a "Gruppen" but in between genus and species.
 clavidiscus:
   name: Clavidiscus
   authority:
@@ -3516,6 +3557,15 @@ coccinia_müller.o.f_1776:
   name: coccinia
   authority:
     source: 1776_müller.o.f
+codaster:
+  name: Codaster
+  rank: genus
+  authority:
+    auth: [mccoy]
+    year: 1849
+codonaster:
+  name: Codonaster
+  altSpellingOf: codaster
 codyensis_sumrall_sprinkle_guensburg_1997:
   name: codyensis
   authority:
@@ -4864,6 +4914,17 @@ depressus_leske_1778:
   name: depressus
   authority:
     source: 1778_leske
+derbiensis_sowerby.g.b_1825:
+  name: derbiensis
+  rank: species
+  authority:
+    source: 1825a_sowerby.g.b
+    pages: 317
+    illustrations:
+    - plate: XI
+      figures:
+      - [3a, 3f]
+  citedAs: SPECIES 4. Pentremites Derbiensis
 destombesi_ubaghs_1963:
   name: destombesi
   authority:
@@ -5923,6 +5984,13 @@ eknomocrinus:
   name: Eknomocrinus
   authority:
     source: 2003_guensburg_sprinkle
+elaeacrinus:
+  name: Elaeacrinus
+  rank: genus
+  authority:
+    source: 1851a_roemer.f
+    pages: 379
+  citedAs: Elaeacrinus n. gen.
 eldonia:
   name: Eldonia
   rank: genus
@@ -6080,10 +6148,32 @@ elliptica_lamarck_1816:
   name: elliptica
   authority:
     source: 1816b_lamarck
+elliptica_sowerby.g.b_1825:
+  name: elliptica
+  rank: species
+  authority:
+    source: 1825a_sowerby.g.b
+    pages: 317
+    illustrations:
+    - plate: XI
+      figures:
+      - [4a, 4f]
+  citedAs: SPECIES 5. Pentremites elliptica
+elliptici:
+  name: Elliptici
+  rank: subgenus
+  authority:
+    source: 1851a_roemer.f
+    pages: 352
+  citedAs: Elliptici
+  notes: Described as a "Gruppen" but in between genus and species.
 ellipticus_miller.j.s_1821:
   name: ellipticus
   authority:
     source: 1821_miller.j.s
+ellipticus_sowerby.g.b_1825:
+  name: ellipticus
+  altGenderOf: elliptica_sowerby.g.b_1825
 elongata_thoral_1935:
   name: elongata
   authority:
@@ -6964,6 +7054,14 @@ flindersi_sprigg_1947:
   authority:
     auth: [Sprigg]
     year: 1947
+floreales:
+  name: Floreales
+  rank: subgenus
+  authority:
+    source: 1851a_roemer.f
+    pages: 352
+  citedAs: Floreales
+  notes: Described as a "Gruppen" but in between genus and species.
 florealis_billings_1854:
   name: florealis
   authority:
@@ -7305,6 +7403,15 @@ globosa_zhao.y.l_huang.y.z_gong.x.y_1994:
   name: globosa
   authority:
     source: 1994_zhao.y.l_huang.y.z_gong.x.y
+globosus_say_1825:
+  name: globosus
+  altGenderOf: globosa_say_1825
+globosus_troost_1850:
+  name: globosus
+  rank: species
+  authority:
+    auth: [troost]
+    year: 1850
 globularis_guensburg_sprinkle_2003:
   name: globularis
   authority:
@@ -7624,6 +7731,12 @@ gracilis_hecker_1939:
   authority:
     auth: [hecker]
     year: 1939
+gracilis_steininger_1849:
+  name: gracilis
+  rank: species
+  authority:
+    auth: [Steininger]
+    year: 1849
 gracilis_walcott_1911:
   name: gracilis
   rank: species
@@ -8849,6 +8962,12 @@ inflatus_parsley_zhao.y.l_2010:
   name: inflatus
   authority:
     source: 2010_parsley_zhao.y.l
+inflatus_sowerby.g.b_1828:
+  name: inflatus
+  rank: species
+  authority:
+    auth: [sowerby.g.b]
+    year: 1828
 infundibulum_müller.o.f_1776:
   name: infundibulum
   authority:
@@ -11516,6 +11635,11 @@ oblongus_pander_1830:
   name: oblongus
   authority:
     source: 1830_pander
+oblongus_sowerby.g.b_1828:
+  name: oblongus
+  authority:
+    auth: [sowerby.g.b]
+    year: 1828
 obtusa_eichwald_1840:
   name: obtusa
   authority:
@@ -11627,6 +11751,18 @@ oklahomensis_bassler_1950:
   authority:
     auth: [bassler]
     year: 1950
+olivanites:
+  name: Olivanites
+  rank: genus
+  authority:
+    auth: [Troost]
+    year: 1850
+    pages: 62
+  citedAs: Olivanites
+  notes: |
+    P. 380: published as a bare name without generic character, so
+    with no claim to priority; it would still have been adopted had
+    it not been wrongly formed.
 ombellula:
   name: Ombellula
   authority:
@@ -11716,6 +11852,11 @@ orbicularis_müller.o.f_1784:
     auth: [müller.o.f]
     year: 1784
   notes: Ascidia
+orbicularis_sowerby.g.b_1834:
+  name: orbicularis
+  authority:
+    auth: [sowerby.g.b]
+    year: 1834
 orbiculatus_leske_1778:
   name: orbiculatus
   authority:
@@ -11727,6 +11868,12 @@ orbiculus_linnaeus_1758:
     source: 1758_linnaeus
     pages: 666
   citedAs: Orbiculus. 17.
+orbignyanus_koninck_1842:
+  name: orbignyanus
+  rank: species
+  authority:
+    auth: [Koninck]
+    year: 1842
 orbitolites:
   name: Orbitolites
   authority:
@@ -11846,6 +11993,11 @@ ova:
   name: Ova
   authority:
     source: 1825i_gray.j.e
+ovalis_goldfuss_1831:
+  name: ovalis
+  rank: species
+  authority:
+    source: 1831_goldfuss
 ovalis_leske_1778_echinocyamus:
   name: ovalis
   originalParent: echinocyamus
@@ -11856,6 +12008,18 @@ ovalis_leske_1778_spatangus_leske_1778:
   originalParent: spatangus_leske_1778
   authority:
     source: 1778_leske
+ovalis_sandberger_1842:
+  name: ovalis
+  rank: species
+  authority:
+    auth: [Sandberger]
+    year: 1842
+ovalis_say_1820:
+  name: ovalis
+  rank: species
+  authority:
+    auth: [say]
+    year: 1820
 ovata_leske_1778_echinocorys:
   name: ovata
   originalParent: echinocorys
@@ -11944,6 +12108,12 @@ pahvanticystis:
   name: Pahvanticystis
   authority:
     source: 2018_lefebvre_lerosey-aubril
+pailleti_verneuil_1844:
+  name: pailleti
+  rank: species
+  authority:
+    auth: [verneuil]
+    year: 1844
 palaeaster:
   name: Palaeaster
   authority:
@@ -12446,6 +12616,12 @@ pentadactyla_linnaeus_1758:
     pages: 36
   citedAs: pentadactyla. 1.
   notes: There is a non-Unicode "ct" ligature in the citedAs.
+pentagonalis_sowerby.g.b_1834:
+  name: pentagonalis
+  rank: species
+  authority:
+    auth: [sowerby.g.b]
+    year: 1834
 pentagonius_meek_worthen_1865:
   name: pentagonius
   authority:
@@ -12494,6 +12670,16 @@ pentremite:
 pentremites:
   name: Pentremites
   altSpellingOf: pentremite
+pentatrematites:
+  name: Pentatrematites
+  altSpellingOf: pentremites
+pentremitidea:
+  name: Pentremitidea
+  rank: genus
+  authority:
+    auth: [orbigny]
+    year: 1849
+    pages: 102
 perforata_müller.o.f_1776:
   name: perforata
   authority:
@@ -13690,6 +13876,12 @@ purujoensis_zamora_smith.a.b_2012:
   authority:
     auth: [zamora, smith.a.b]
     year: 2012
+puzos_münster_1839:
+  name: puzos
+  rank: species
+  authority:
+    auth: [münster]
+    year: 1839
 pygecystis:
   name: Pygecystis
   authority:
@@ -14027,6 +14219,12 @@ regularis_orłowski_1968:
   authority:
     auth: [orłowski]
     year: 1968
+reinwardtii_troost_1835:
+  name: reinwardtii
+  rank: species
+  authority:
+    auth: [troost]
+    year: 1835
 renilla:
   name: Renilla
   authority:
@@ -14816,6 +15014,12 @@ schuchertocystis:
   authority:
     auth: [bassler]
     year: 1950
+schultzii_verneuil_archiac_1845:
+  name: schultzii
+  rank: species
+  authority:
+    auth: [verneuil, archiac]
+    year: 1845
 sciurea_linnaeus_1758:
   name: sciurea
   rank: species
@@ -15992,6 +16196,26 @@ sulcata_pennant_1777:
   authority:
     auth: [Pennant]
     year: 1777
+sulcatus_roemer.f_1851:
+  name: sulcatus
+  rank: species
+  authority:
+    source: 1851a_roemer.f
+    pages: 354
+    illustrations:
+    - plate: VI
+      figures: 10
+      of: ganz vollständiges Exemplar von Prairie du Long
+    - plate: IV
+      figures: 5
+      of: Gabelstück (Taf. IV Fig. 5)
+    - plate: IV
+      figures: 6
+      of: Exemplar von Prairie du Long, Querschnitt (Taf. IV Fig. 6)
+    - plate: V
+      figures: 7
+      of: var., Exemplar vom Mount Sano bei Huntsville
+  citedAs: Pentatrematites sulcatus n. sp.
 sulcis brevibus_leske_1778:
   name: sulcis brevibus
   rank: variety
@@ -16614,6 +16838,12 @@ trigonarius_lamarck_1816:
   name: trigonarius
   authority:
     source: 1816b_lamarck
+trilobatus_mccoy_1849:
+  name: trilobatus
+  rank: species
+  authority:
+    auth: [mccoy]
+    year: 1849
 trilobita:
   name: Trilobita
   rank: Class
@@ -16657,6 +16887,14 @@ troglodytes_linnaeus_1758:
     source: 1758_linnaeus
     pages: 24
   citedAs: Troglodytes. 2.
+truncati:
+  name: Truncati
+  rank: subgenus
+  authority:
+    source: 1851a_roemer.f
+    pages: 352
+  citedAs: Truncati
+  notes: Described as a "Gruppen" but in between genus and species.
 tubaria_lamarck_1816:
   name: tubaria
   authority:
@@ -17095,6 +17333,12 @@ vermes:
     source: 1758_linnaeus
     pages: 641
   citedAs: CLASSIS VI. VERMES.
+verneuilii_troost_1841:
+  name: verneuilii
+  rank: species
+  authority:
+    auth: [troost]
+    year: 1841
 vernicina_lamarck_1816:
   name: vernicina
   authority:

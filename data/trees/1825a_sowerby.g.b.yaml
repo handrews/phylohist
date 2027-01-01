@@ -1,0 +1,46 @@
+horizons:
+  derbyshire:
+    unit:
+    - 26th bed of limestone, Derbyshire
+localities:
+  derbyshire:
+    location:
+    - Derbyshire
+  lancashire:
+    location:
+    - Lancashire
+taxonomies:
+- taxon: pentremites
+  citedAs: Pentermite (Pentremites)
+  pages: 316
+  substituted:
+    taxon: pentremite
+  children:
+  - taxon: derbiensis_sowerby.g.b_1825
+    citedAs: SPECIES 4. Pentremites Derbiensis
+    new: true
+    pages: 317
+    material:
+    - repository: white-watson
+      collectedBy: Mr. White Watson
+      count: 2
+      horizon: derbyshire
+      locality: derbyshire
+    illustrations:
+    - plate: XI
+      figures:
+      - [3a, 3f]
+  - taxon: elliptica_sowerby.g.b_1825
+    citedAs: SPECIES 5. Pentremites elliptica
+    new: true
+    pages: 317
+    material:
+    - repository: j-kenyon
+      labels: ["a few specimens"]
+      collectedBy: Mr. Joseph Kenyon of Preston, Lancashire
+      locality: lancashire
+      notes: No horizon given.
+    illustrations:
+    - plate: XI
+      figures:
+      - [4a, 4f]
