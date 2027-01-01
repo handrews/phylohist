@@ -66,23 +66,23 @@ property.
 | `restricted` | 2 | 0.0% |
 | `restrictedBy` | 0 | 0.0% |
 
-### `article` -- 467 instances in `data/`
+### `article` -- 468 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `authors` | 467 | 100.0% |
-| `pubDate` | 466 | 99.8% |
-| `volume` | 366 | 78.4% |
-| `title` | 339 | 72.6% |
-| `identifiers` | 329 | 70.4% |
-| `pages` | 310 | 66.4% |
-| `journal` | 296 | 63.4% |
-| `number` | 230 | 49.3% |
+| `authors` | 468 | 100.0% |
+| `pubDate` | 467 | 99.8% |
+| `volume` | 366 | 78.2% |
+| `title` | 340 | 72.6% |
+| `identifiers` | 329 | 70.3% |
+| `pages` | 310 | 66.2% |
+| `journal` | 296 | 63.2% |
+| `number` | 230 | 49.1% |
 | `identifiers.url` | 222 | 67.5% |
-| `book` | 170 | 36.4% |
-| `processDates` | 110 | 23.6% |
+| `book` | 171 | 36.5% |
+| `processDates` | 110 | 23.5% |
 | `identifiers.doi` | 85 | 25.8% |
-| `notes` | 77 | 16.5% |
+| `notes` | 78 | 16.7% |
 | `processDates.accepted` | 71 | 64.5% |
 | `processDates.received` | 60 | 54.5% |
 | `audit` | 48 | 10.3% |
@@ -305,13 +305,13 @@ property.
 | `notes` | 580 | 7.5% |
 | `editorial` | 139 | 1.8% |
 
-### `modularDate` -- 466 instances in `data/`
+### `modularDate` -- 467 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `year` | 466 | 100.0% |
-| `month` | 109 | 23.4% |
-| `day` | 45 | 9.7% |
+| `year` | 467 | 100.0% |
+| `month` | 109 | 23.3% |
+| `day` | 45 | 9.6% |
 | `/then/oneOf/2.day` | 25 | 100.0% |
 | `/then/oneOf/2.month` | 25 | 100.0% |
 | `/then/oneOf/1.day` | 17 | 100.0% |
@@ -350,11 +350,11 @@ property.
 | `notes` | 8 | 21.6% |
 | `characteristics` | 1 | 2.7% |
 
-### `publication` -- 211 instances in `data/`
+### `publication` -- 212 instances in `data/`
 
 | property | data | data % |
 |---|---|---|
-| `name` | 211 | 100.0% |
+| `name` | 212 | 100.0% |
 | `editors` | 11 | 5.2% |
 | `place` | 8 | 3.8% |
 | `publisher` | 8 | 3.8% |
