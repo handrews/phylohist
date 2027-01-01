@@ -1,0 +1,549 @@
+# DRAFT -- for human audit only, not ready to commit.
+#
+# Roemer, F. 1851. Beiträge zur Kenntniss der fossilen Fauna des
+# devonischen Gebirges am Rhein. Verhandlungen des naturhistorischen
+# Vereines der preussischen Rheinlande und Westphalens 8: 357-376,
+# Taf. VII, VIII.
+# Drafted from the German text, independently of the tree in
+# `data/trees/`, which was not opened. The OCR layer of the scan is poor;
+# the plate citations under the six headings and the plate explanation
+# (p. 376) were read from the page images, the rest from the OCR.
+#
+# NEW TAXA RECORDS NEEDED (the checker lists them):
+#   genera: sphaerocrinus (new, p. 369), isocrinus, taxocrinus,
+#     cladocrinites, crotalocrinites, ctenocrinus, pentatrematites (see the
+#     draft of 1851a_roemer.f)
+#   species: stellaris_roemer.f_1851, rhenanus_roemer.f_1851_cyathocrinus
+#     (the record rhenanus_roemer.f_1851 is the Agelacrinus),
+#     crenatus_goldfuss_1831, geometricus_goldfuss_1831,
+#     macrodactylus_phillips.j_1841, polydactylus_mccoy_1844,
+#     typus_bronn.h.g_1840, pailleti_verneuil_1844
+#   sections: agelacrinus-doppelreihen, agelacrinus-einfache-reihe (p. 375)
+#
+# OPEN POINTS FOR THE AUDIT:
+#  1. "I. Crinoidea." (p. 358) is the only heading; "Ordnung der
+#     Crinoiden" on pp. 357 and 373. No family is named except for
+#     Agelacrinus ("e familia Cystidearum", p. 374), so the five other
+#     genera sit directly under Crinoidea.
+#  2. Cyathocrinus (pp. 364-366) is entered as emended, with C.
+#     tuberculatus as its type and Isocrinus, Taxocrinus and Cladocrinites
+#     as synonyms. Miller's other three species are entered where Roemer
+#     sends them (Poteriocrinus, Crotalocrinites). Roemer chooses the type
+#     himself; `fixation: subsequentDesignation` with no `fixedBy`.
+#  3. Cyathocrinus pinnatus Goldfuss, which Roemer dissolves (p. 366), is a
+#     `pars` synonym of Ctenocrinus typus; the Eifel columnals he leaves
+#     unplaced are in the note.
+#  4. The two divisions of the species of Agelacrinus (A, B; p. 375) are
+#     sections.
+#  5. "Pentatrematites Pailleti de Verneuil (?)" (no. 6, p. 375) is the
+#     species with the one specimen marked `uncertain`.
+#  6. Years in the keys of Phillips's, M'Coy's and Bronn's species are the
+#     drafter's where Roemer prints none (macrodactylus, polydactylus).
+#  7. The plate explanation prints "Fig. 1. Rhodocrinus Rhenanus Goldfuss"
+#     for R. crenatus, and the text on p. 358 "Taf. VI. Fig. 1" for
+#     Taf. VII: both taken as slips.
+
+horizons:
+  kalk-der-eifel:
+    unit:
+    - Kalk der Eifel
+  devonischer-kalk:
+    unit:
+    - Devonischer Kalk
+  aeltere-grauwacke:
+    unit:
+    - ältere Rheinische Grauwacke
+  unter-silurisch-cincinnati:
+    unit:
+    - Unter-Silurische Kalkschichten
+    notes: |
+      "dem Trenton limestone und der Hudson river group vereinigt
+      gleichstehend" (p. 370).
+  kalkige-schichten-der-eifel:
+    unit:
+    - kalkige Schichten der Eifel
+localities:
+  eifel:
+    location:
+    - Eifel
+  arnsberg:
+    location:
+    - Arnsberg
+  coblenz:
+    location:
+    - Coblenz
+  unkel:
+    location:
+    - Unkel
+  cincinnati:
+    location:
+    - Cincinnati am Ohio
+  gerolstein:
+    location:
+    - Eifel
+    - Gerolstein
+
+notes: |
+  "Der erste dieser Beiträge": new or incompletely known Crinoiden of the
+  Rhenish Devonian, six numbered entries. Calyx plates are named after Joh.
+  Müller's terminology (footnote, pp. 357-358).
+
+taxonomies:
+- taxon: crinoidea
+  rank: Order
+  citedAs: Crinoidea
+  authority: null
+  pages: 358
+  notes: '"I. Crinoidea."; "Ordnung der Crinoiden" pp. 357, 373.'
+  children:
+  - taxon: rhodocrinus
+    pages: 358
+    type:
+      taxon: verus_miller.j.s_1821
+      citedAs: Rhodocrinus verus
+      authority: null
+    notes: |
+      "der Typus der Gattung (Rhodocrinus verus)", p. 361, after Miller,
+      Nat. hist. Crinoidea p. 108. Goldfuss's other Eifel species (R.
+      gyratus, quinquepartitus and verus) rest on columnals only and their
+      belonging to the genus is doubted (p. 362).
+    children:
+    - taxon: crenatus_goldfuss_1831
+      citedAs: Rhodocrinus crenatus Goldfuss
+      pages: 358
+      synonyms:
+      - taxon: crenatus_goldfuss_1831
+        citedAs: Rhodocrinites crenatus Goldfuss Petref. Germ. I, 212, Taf. 64. Fig. 3 a, b
+        authority:
+          source: 1831_goldfuss
+          pages: 212
+          illustrations:
+          - plate: 64
+            figures: 3
+        parents:
+        - taxon: rhodocrinites
+      material:
+      - labels: Eifeler Exemplar, Eigenthum des Herrn Dr. A. Krantz
+        count: 1
+        holder: Krantz
+        locality: eifel
+        horizon: kalk-der-eifel
+      - labels: andere in dem Bonner Museum befindliche Exemplare
+      - labels: Kelch aus dem Devonischen Kalke von Arnsberg im Bonner Museum
+        count: 1
+        locality: arnsberg
+        horizon: devonischer-kalk
+      illustrations:
+      - plate: VII
+        figures: 1
+        of: Eifeler Exemplar, Eigenthum des Herrn Dr. A. Krantz
+      occurrences:
+      - horizon: kalk-der-eifel
+        locality: eifel
+      - horizon: devonischer-kalk
+        locality: arnsberg
+  - taxon: platycrinus
+    pages: 362
+    children:
+    - taxon: stellaris_roemer.f_1851
+      new: true
+      citedAs: Platycrinus stellaris n. sp.
+      pages: 362
+      material:
+      - labels: einziges, nicht ganz vollständiges Exemplar im Bonner Museum
+        count: 1
+        locality: eifel
+        horizon: kalk-der-eifel
+      - labels: einzelne Radialstücke im Bonner Museum
+        locality: eifel
+        horizon: kalk-der-eifel
+      illustrations:
+      - plate: VII
+        figures: 2
+        of: einziges, nicht ganz vollständiges Exemplar im Bonner Museum
+      notes: |
+        A larger, undescribed species in L. v. Buch's collection, from
+        Devonian limestone of Westphalia, is mentioned on p. 363.
+  - taxon: cyathocrinus
+    emended: true
+    pages: 364
+    type:
+      taxon: tuberculatus_miller.j.s_1821_cyathocrinites
+      citedAs: Cyathocrinus tuberculatus
+      authority: null
+      fixation: subsequentDesignation
+    synonyms:
+    - taxon: isocrinus
+      citedAs: Isocrinus Phillips
+      authority:
+        auth: [phillips.j]
+    - taxon: taxocrinus
+      citedAs: Taxocrinus Phillips
+      authority:
+        auth: [phillips.j]
+      notes: '"deren Benennung später in Taxocrinus umgeändert wurde" (p. 365).'
+    - taxon: cladocrinites
+      citedAs: Cladocrinites Austin
+      authority:
+        auth: [austin.t]
+      notes: '"Cladocrinus" on p. 365 in the text.'
+    notes: |
+      Pp. 364-366. Miller's four species fall to different genera; the name
+      is kept by taking C. tuberculatus as type and correcting Miller's
+      diagnosis (Crinoidea p. 85), new diagnosis pp. 365-366. Kelche of the
+      genus are not found in the Eifel limestone at all (p. 366).
+    children:
+    - taxon: rhenanus_roemer.f_1851_cyathocrinus
+      new: true
+      citedAs: Cyathocrinus Rhenanus n. sp.
+      pages: 363
+      synonyms:
+      - taxon: tuberculatus_miller.j.s_1821_cyathocrinites
+        citedAs: Cyathocrinus tuberculatus Miller bei Goldfuss Petref. I, 190 (pars) t. LVIII, fig. 6. B.
+        authority:
+          source: 1831_goldfuss
+          pages: 190
+          illustrations:
+          - plate: LVIII
+            figures: 6
+        pars: true
+        notes: Fig. 6 B only.
+      - openTaxon: cyathocrinus-sp-indet_roemer.f_1844
+        designation: Cyathocrinus sp. indet. F. Roemer, Rhein. Uebergangsgeb.
+        authority:
+          auth: [roemer.f]
+          pages: 84
+        notes: The page number is from the OCR ("P 84") and was not legible in the scan.
+      material:
+      - labels: Gutta-percha-Abdruck eines von Hrn. Wirtgen in der älteren Grauwacke bei Coblenz aufgefundenen Exemplars
+        count: 1
+        locality: coblenz
+        horizon: aeltere-grauwacke
+        preparation: Gutta-percha-Abdruck
+      - labels: unvollständigere Exemplare von anderen Punkten
+        horizon: aeltere-grauwacke
+      illustrations:
+      - plate: VIII
+        figures: 2
+        of: Gutta-percha-Abdruck eines von Hrn. Wirtgen in der älteren Grauwacke bei Coblenz aufgefundenen Exemplars
+      occurrences:
+      - horizon: aeltere-grauwacke
+      notes: The only species of the genus known from the Rhenish Devonian (p. 366).
+    - taxon: tuberculatus_miller.j.s_1821_cyathocrinites
+      citedAs: Cyathocrinus tuberculatus Miller
+      pages: 364
+      synonyms:
+      - taxon: tuberculatus_miller.j.s_1821_cyathocrinites
+        citedAs: Miller Crinoidea p. 88
+        authority:
+          source: 1821_miller.j.s
+          pages: 88
+      - taxon: tuberculatus_miller.j.s_1821_cyathocrinites
+        citedAs: Goldfuss Petref. I, 190 (pars) t. LVIII, Fig. 6, A. (non Fig. 6. B)
+        authority:
+          source: 1831_goldfuss
+          pages: 190
+          illustrations:
+          - plate: LVIII
+            figures: 6
+        pars: true
+        notes: Fig. 6 A only.
+      - taxon: tuberculatus_miller.j.s_1821_cyathocrinites
+        citedAs: Phillips in Murchison Sil. Syst. 671, t. 18. Fig. 6. 7.
+        authority:
+          source: 1839_murchison
+          pages: 671
+          illustrations:
+          - plate: 18
+            figures: [6, 7]
+      material:
+      - labels: das von Goldfuss abgebildete Englische Exemplar
+        count: 1
+    - taxon: macrodactylus_phillips.j_1841
+      citedAs: Cyathocrinus macrodactylus Phillips
+      authority:
+        auth: [phillips.j]
+        pages: 29
+        illustrations:
+        - plate: 15
+          figures: 41
+      pages: 366
+      notes: Cited as Pal. foss.; named as a near relative belonging to the genus.
+    - taxon: polydactylus_mccoy_1844
+      citedAs: Taxocrinus polydactylus M'Coy
+      authority:
+        auth: [mccoy]
+        pages: 178
+        illustrations:
+        - plate: XXVI
+          figures: 7
+      pages: 366
+      notes: |
+        Cited as Synops. Carb. Irel.; printed under Taxocrinus and said to
+        belong to Cyathocrinus as here limited.
+  - taxon: poteriocrinus
+    pages: 364
+    children:
+    - taxon: quinquangularis_miller.j.s_1821_cyathocrinites
+      citedAs: C. quinquangularis
+      authority: null
+      pages: 364
+      moved:
+        taxon: cyathocrinus
+        authority:
+          source: 1821_miller.j.s
+      notes: '"ist sicher ... ein Poteriocrinus".'
+    - taxon: planus_miller.j.s_1821
+      provisional: true
+      citedAs: C. planus
+      authority: null
+      pages: 364
+      moved:
+        taxon: cyathocrinus
+        authority:
+          source: 1821_miller.j.s
+      notes: '"wahrscheinlich ein Poteriocrinus".'
+  - taxon: crotalocrinites
+    citedAs: Crotalocrinites
+    authority:
+      auth: [austin.t]
+    pages: 364
+    type:
+      taxon: rugosus_miller.j.s_1821_cyathocrinites
+      citedAs: C. rugosus
+      authority: null
+      parents:
+      - taxon: cyathocrinus
+    notes: |
+      Named only in the account of Miller's species: C. rugosus "ist für
+      Austin der Typus seiner Gattung Crotalocrinites geworden". Printed
+      "Orolalocrinites" in the OCR.
+  - taxon: ctenocrinus
+    pages: 366
+    children:
+    - taxon: typus_bronn.h.g_1840
+      citedAs: Ctenocrinus typus Bronn
+      pages: 366
+      synonyms:
+      - taxon: typus_bronn.h.g_1840
+        citedAs: Ctenocrinus typus Bronn. Jahrb. 1840, 542, t. 8. B.
+        authority:
+          auth: [bronn.h.g]
+          year: 1840
+          pages: 542
+          illustrations:
+          - plate: 8 B
+      - taxon: typus_bronn.h.g_1840
+        citedAs: F. Roemer Rhein. Uebergangsgeb. 60, t. 1, f. 1
+        authority:
+          auth: [roemer.f]
+          pages: 60
+          illustrations:
+          - plate: 1
+            figures: 1
+      - taxon: pinnatus_goldfuss_1831
+        citedAs: Cyathocrinus pinnatus Goldfuss (Petref. Germ. I, 190, t. 58, fig. 7)
+        authority:
+          source: 1831_goldfuss
+          pages: 190
+          illustrations:
+          - plate: 58
+            figures: 7
+        pars: true
+        parents:
+        - taxon: cyathocrinus
+        notes: |
+          P. 366: a species wrongly made up of parts of different Crinoiden,
+          which "would fall away altogether". The arms of Goldfuss's fig.
+          7 a and the supposed columnals from the Grauwacke belong here;
+          the columnals from the Eifel limestone belong to Crinoiden not
+          further known, and not to Cyathocrinus.
+  - taxon: sphaerocrinus
+    new: true
+    citedAs: Sphaerocrinus, genus Crinoideorum
+    pages: 369
+    type:
+      taxon: geometricus_goldfuss_1831
+      citedAs: Cyathocrinus geometricus Goldfuss
+      parents:
+      - taxon: cyathocrinus
+      fixation: originalDesignation
+    notes: |
+      Treated pp. 366-369; "der Typus einer neuen Gattung" p. 366, the name
+      and Latin diagnosis p. 369, "Species unica". Compared with
+      Cyathocrinus, Poteriocrinus and the Cystideen, and placed with none
+      (pp. 368-369).
+    children:
+    - taxon: geometricus_goldfuss_1831
+      citedAs: Sphaerocrinus geometricus
+      authority: null
+      pages: 366
+      synonyms:
+      - taxon: geometricus_goldfuss_1831
+        citedAs: Cyathocrinites geometricus Goldfuss Petref. I, 189, t. 58, f. 5
+        authority:
+          source: 1831_goldfuss
+          pages: 189
+          illustrations:
+          - plate: 58
+            figures: 5
+        parents:
+        - taxon: cyathocrinites
+      - taxon: geometricus_goldfuss_1831
+        citedAs: Phillips Palaeoz. foss. 135, t. 60, f. 41
+        authority:
+          auth: [phillips.j]
+          pages: 135
+          illustrations:
+          - plate: 60
+            figures: 41
+        parents:
+        - taxon: cyathocrinites
+      material:
+      - labels: bis auf die Arme ganz vollständiges Exemplar im Bonner Museum
+        count: 1
+      - labels: einige mehr abgeriebene, unvollkommen erhaltene Exemplare der Bonner Sammlungen
+      illustrations:
+      - plate: VIII
+        figures: 1
+        of: bis auf die Arme ganz vollständiges Exemplar im Bonner Museum
+      occurrences:
+      - horizon: kalk-der-eifel
+        locality: eifel
+      notes: '"Sphaerocrinus geometricus F. Roem." in the plate explanation.'
+  - taxon: cystideae
+    rank: Family
+    citedAs: e familia Cystidearum
+    authority:
+      auth: [buch]
+    pages: 373
+    notes: |
+      "Cystideen L. v. Buch's" (p. 374), "Familie"; the Latin in the
+      genitive in the diagnosis of Agelacrinus. Agelacrinus belongs to the
+      "Section" whose calyx, as in Echinosphaerites (Sphaeronites), is of
+      an indefinite larger number of plates; the section has no name.
+    children:
+    - taxon: agelacrinus
+      citedAs: Agelacrinus Vanuxem
+      authority:
+        source: 1842_vanuxem
+      pages: 373
+      notes: |
+        History pp. 370; position and Latin diagnosis pp. 373-375; species
+        list p. 375. Vanuxem's name is quoted as "Agelacrinites
+        Hamiltonensis" (p. 370). The first fossil of the genus, found by
+        Bigsby on the Ottawa and described by Sowerby (Zoolog. Journ. 1826,
+        p. 319, t. 11, fig. 5), is not named and is not in the species
+        list.
+      children:
+      - taxon: hamiltonensis_vanuxem_1842
+        sectionStart:
+          section: agelacrinus-doppelreihen
+          citedAs: A. Die Radien sind aus Doppelreihen alternirender Schalstückchen zusammengesetzt.
+        citedAs: A. Hamiltonensis Vanuxem
+        authority:
+          source: 1842_vanuxem
+          pages: 158
+        pages: 375
+        notes: |
+          P. 370: New-York Geol. Part III. p. 158 and a second page the OCR
+          gives as "3t" (likely 306), "cum icone"; Devonian (Hamilton
+          Group), Hamilton, New York.
+      - taxon: cincinnatiensis_roemer.f_1851
+        new: true
+        citedAs: A. Cincinnatiensis n. sp.
+        pages: 370
+        material:
+        - labels: fast vollständiges, bei Cincinnati am Ohio aufgefundenes Exemplar
+          count: 1
+          locality: cincinnati
+          horizon: unter-silurisch-cincinnati
+          notes: Attached to a Leptaena alternata Conrad.
+        - labels: Exemplar mit nur erhaltenem äusseren Saum
+          count: 1
+          notes: Also on a Leptaena alternata (p. 374).
+        illustrations:
+        - plate: VIII
+          figures: 3
+          of: fast vollständiges, bei Cincinnati am Ohio aufgefundenes Exemplar
+        occurrences:
+        - horizon: unter-silurisch-cincinnati
+          locality: cincinnati
+        notes: |
+          Described pp. 370-372, named p. 372 ("Agelacrinus cinnatiensis"
+          in the OCR), listed p. 375. The heading of the entry is A.
+          Rhenanus, which it prepares.
+      - taxon: bohemicus_roemer.f_1851
+        new: true
+        citedAs: A. Bohemicus n. sp.
+        pages: 375
+        synonyms:
+        - openTaxon: agelacrinus-sp-indet_beyrich_1846
+          designation: Agelacrinus sp. indet., Beyrich i. Jahrb. 1846, p. 192, t. III, f. 8, 9
+          authority:
+            source: 1846_beyrich
+            pages: 192
+            illustrations:
+            - plate: III
+              figures: [8, 9]
+        notes: |
+          Named for Beyrich's Bohemian form (p. 370: from the beds with
+          Cheirurus claviger at Wesela in Böhmen), known to Roemer from
+          the description.
+      - taxon: buchianus_forbes_1848
+        sectionEnd: agelacrinus-doppelreihen
+        citedAs: A. Buchianus Forbes
+        authority:
+          source: 1848b_forbes
+          pages: 519
+          illustrations:
+          - plate: 23
+            figures:
+            - [1, 12]
+        pages: 375
+        notes: |
+          Lower Silurian of Wales (p. 370). P. 374: Forbes's statement that
+          it has a jointed column is either wrong or the fossil belongs to
+          another genus.
+      - taxon: rhenanus_roemer.f_1851
+        sectionStart:
+          section: agelacrinus-einfache-reihe
+          citedAs: B. Die Radien sind nur aus einer einfachen Reihe von Stücken zusammengesetzt.
+        sectionEnd: agelacrinus-einfache-reihe
+        new: true
+        citedAs: Agelacrinus Rhenanus n. sp.
+        pages: 372
+        material:
+        - labels: von Hrn. F. Rolle in der Grauwacke bei Unkel aufgefundenes Exemplar
+          count: 1
+          locality: unkel
+          horizon: aeltere-grauwacke
+          notes: |
+            About two thirds of the impression of the inner face; the
+            counterpart is not preserved.
+        illustrations:
+        - plate: VIII
+          figures: 4
+          of: von Hrn. F. Rolle in der Grauwacke bei Unkel aufgefundenes Exemplar
+          notes: 4 a the impression in the rock, 4 b a gutta-percha cast of it.
+        notes: |
+          Heading no. 5 on p. 370; described pp. 372-373, named p. 373,
+          listed p. 375.
+  - taxon: pentatrematites
+    pages: 375
+    children:
+    - taxon: pailleti_verneuil_1844
+      citedAs: Pentatrematites Pailleti de Verneuil (?)
+      authority:
+        auth: [verneuil]
+      pages: 375
+      material:
+      - labels: Exemplar von Gerolstein, durch Herrn Saemann
+        count: 1
+        uncertain: true
+        locality: gerolstein
+        horizon: kalkige-schichten-der-eifel
+      notes: |
+        No. 6. Agrees in essentials with de Verneuil's Asturian species;
+        the identity is not certain, the piece being incomplete. The first
+        Pentatrematit from the calcareous beds of the Eifel.
