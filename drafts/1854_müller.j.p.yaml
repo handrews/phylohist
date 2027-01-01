@@ -1,0 +1,531 @@
+# DRAFT -- for human audit only, not ready to commit to data/trees/.
+#
+# Drafted from the 1854 German separate (Berlin, Dümmler; 99 pp., 9 plates;
+# printed page = PDF page - 6), independently of data/trees/1854_müller.j.p.yaml,
+# which was not consulted.
+#
+# NEW TAXA RECORDS NEEDED:
+#   blastoiden               Blastoiden, lang DE, vulgarSpellingOf blastoidea
+#   crinoidea-costata        Crinoidea costata (Müller's own earlier division;
+#                            no author or year printed here)
+#   saccocoma                Saccocoma (no author printed)
+#   cupressocrinus           Cupressocrinus, altSpellingOf cupressocrinites
+#   anthocrinus              Anthocrinus, genus, authority 1854_müller.j.p, p. 72
+#   loveni_müller.j.p_1854   loveni, species, authority 1854_müller.j.p, p. 72;
+#                            printed "Anthocrinus Loveni M."
+#   crotalocrinus            Crotalocrinus (printed "Crotalocrinus rugosus
+#                            Austin"; "Genus Crotalocrinites ... Austin annals
+#                            nat. hist. Vol. XI. 1843. p. 198"; "Gattung
+#                            Crotalocrinus" of M'Coy)
+# EXISTING RECORDS USED (several were made for the existing tree):
+#   diploporiten, glyptosphaerites, echinosphaerites-aff-granatum_müller.j.p_1854
+#   and the genus and species records below. The three
+#   cystideae-unnamed-*_müller.j.p_1854 records are not used: the two pore
+#   types are entered as sections.
+# NEW SECTION RECORDS NEEDED (data/sections.yaml), all name: null with a
+# designation, authority 1854_müller.j.p:
+#   cystideen-mit-porenrauten        p. 64
+#   cystideen-mit-doppelporen        p. 66
+#   crinoiden-mit-netzformigen-handen  p. 67
+#
+# OPEN POINTS FOR THE AUDIT:
+#  1. Scope. Only section IV ("Kelch und Arme der Crinoiden", pp. 55-72) and
+#     the "Crinoiden" addendum (pp. 91-92) are entered. The paper also names
+#     Recent taxa as new, none of them entered: Hemicrepis Nob. for Psolus
+#     granulatus Grube (pp. 73, 85), Anaperus peruanus Nob. n. sp., Stichopus
+#     Troschelii n. sp. (section VI), a new echinoid "...dulus Nob." from
+#     Timor (addenda), "Scutella n. sp." (Taf. I fig. 8), and uses many
+#     Recent and Mesozoic echinoid, asteroid, ophiuroid and holothurian
+#     names as anatomical examples.
+#  2. The two pore types (I, II) are sections, and their subdivisions a-d
+#     are kept in notes: b and c divide the species of one genus
+#     (Echinosphaerites), so they cannot be spans of sibling genera.
+#  3. Caryocystites is entered as a tentative synonym of Echinosphaerites;
+#     Müller wavers (pp. 61, 64-65, 67). See the note there.
+#  4. Keys chosen for species printed without an author (angulosus, striatus,
+#     aranea, cerasus, pyriformis) are the drafter's mapping.
+#  5. "Abhandl. d. Akad. 1844. Taf. I." (p. 60) is entered as 1845_buch, the
+#     1845 separate, on the plate number: its plates are I-II, where the
+#     Abhandlungen volume for 1844 (1846c_buch) has II-III.
+#  6. No type is entered for Anthocrinus (one species; none stated).
+
+notes: |
+  The section on the Cystideen (pp. 58-67) is mostly anatomical argument
+  (arms, mouth, calyx pores). The classification is on pp. 64-67. Works
+  cited in the argument but not tied to a name here: v. Buch,
+  Monatsbericht März 1840 and Abhandl. 1844 (p. 59); Volborth, Bull. Acad.
+  St. Petersb. T. III N. 6 and Verhandl. mineral. Ges. 1845-46 (p. 59);
+  Forbes, Mem. geol. survey T. II, 1848 (p. 60); Roemer, Archiv f.
+  Naturgesch. XVII. I. p. 323 (p. 55).
+
+taxonomies:
+- taxon: crinoiden
+  rank: null
+  pages: 55
+  notes: |
+    No rank word. Section IV, "Kelch und Arme der Crinoiden". The
+    "Comatulen" (pp. 57, 58) are not entered. Cyathocrinus is named only
+    for comparison (p. 68).
+  children:
+  - taxon: blastoiden
+    rank: null
+    pages: 55
+    notes: |
+      Treated throughout section IV as Crinoiden (pp. 55-56). "Abtheilungen"
+      on p. 63 is Müller's report of Forbes, who separates both Blastoiden
+      and Cystideen from the Crinoiden.
+    children:
+    - taxon: pentremites
+      pages: 55
+      notes: |
+        Also "Pentremiten". Cites Roemer's analysis (Archiv f. Naturgesch.
+        Jahrg. XVII. I. p. 323) and Müller's own Monatsbericht 1840 p. 106.
+  - taxon: actinocrinus
+    pages: 56
+  - taxon: platycrinus
+    pages: 56
+  - taxon: pentacrinus
+    pages: 57
+    notes: |
+      Recent; "Pentacrinus caput Medusae" figured Taf. VI fig. 7-9 (p. 95),
+      not entered. Named with Caryocrinus and most Cystideen as having
+      anambulacral calyx pores (p. 63).
+  - taxon: cupressocrinus
+    pages: 56
+  - taxon: crinoidea-costata
+    citedAs: Crinoidea costata
+    authority: null
+    pages: 56
+    notes: |
+      Printed rank word: "Abtheilung". The one place where Müller himself
+      writes "Crinoidea".
+    children:
+    - taxon: saccocoma
+      pages: 56
+  - taxon: cystideen
+    rank: Group
+    citedAs: Cystideen L. v. Buch's
+    pages: 58
+    notes: |
+      "eine Gruppe" among the Crinoiden (pp. 14, 58); p. 63 states this as
+      Müller's own view, with Volborth and Roemer and against Forbes. Dates
+      the founding to v. Buch's "zweiten Abhandlung (1844)" (p. 59).
+      Forbes's division by arms (with arms: Pseudocrinites, Apiocystites,
+      Agelocrinites; with oral pinnulae: Prunocystites; armless:
+      Caryocystites, Sphaeronites) is reported on p. 60 and not adopted.
+    children:
+    - taxon: cryptocrinites
+      pages: 64
+      children:
+      - taxon: cerasus_buch_1840
+        citedAs: Cryptocrinites cerasus
+        authority: null
+        pages: 64
+        notes: |
+          The one Cystidee excepted from having calyx pores (p. 64), so in
+          neither section; no arms observed (p. 63).
+    - taxon: hemicosmites
+      sectionStart:
+        section: cystideen-mit-porenrauten
+        citedAs: I. Cystideen mit Porenrauten.
+        pages: 64
+        new: true
+        notes: |
+          One of "zwei Hauptunterschiede" in the calyx pores; no name and
+          no rank word. Subdivided a-d by how the pores of a rhomb are
+          joined; the letter is given in each genus's or species' notes.
+      pages: 61
+      notes: |
+        Subdivision a (p. 64), "Hemicosmites wie Caryocrinus": a comparison,
+        Caryocrinus is not listed among the Cystideen. Apex described
+        pp. 61-62. v. Buch's figure of the apex (Abhandl. d. Akad. 1844,
+        Taf. I fig. 11) is called incorrect on p. 60.
+      children:
+      - taxon: pyriformis_buch_1840
+        citedAs: Hemicosmites pyriformis
+        authority: null
+        pages: 95
+        notes: |
+          The species is named only in the plate explanation; the text
+          (pp. 61-62) says "Hemicosmites".
+        material:
+        - labels: Exemplar der Sammlung von L. v. Buch
+        - labels: Exemplar der Sammlung von Dr. Ewald
+        illustrations:
+        - plate: VI
+          figures: 4
+          of: Exemplar der Sammlung von L. v. Buch
+        - plate: VI
+          figures: 5
+          of: Exemplar der Sammlung von Dr. Ewald
+    - taxon: echinosphaerites
+      pages: 64
+      notes: |
+        Subdivisions b (E. granatum) and c (E. aurantium, aranea,
+        testudinarius), pp. 64-65.
+      synonyms:
+      - taxon: caryocystites
+        citedAs: Caryocystites v. B.
+        tentative: true
+        type:
+          taxon: granatum_wahlenberg_1821
+          citedAs: Echinosphaerites granatum Wahlenb.
+          parents:
+          - taxon: echinosphaerites
+        notes: |
+          Müller does not settle it. P. 61: Caryocystites "not distinguished
+          at all" from Echinosphaerites; p. 65: by the arrangement of plates
+          the two could not be kept apart, and "der unsichern Gattung
+          Caryocystites"; but p. 64 stresses that its type (granatum) has a
+          single connecting canal where other Echinosphaeriten have several,
+          and pp. 64-65 and 67 still write "Caryocystites granatum" and
+          "Gattung Caryocystites v. B.". Type statement on p. 64.
+      children:
+      - taxon: granatum_wahlenberg_1821
+        citedAs: Echinosphaerites granatum Wahlenb.
+        pages: 64
+        notes: Subdivision b. Called "Caryocystites granatum" on pp. 64-65.
+        synonyms:
+        - taxon: granatum_wahlenberg_1821
+          citedAs: Caryocystites granatum v. B.
+          authority:
+            auth: [buch]
+          parents:
+          - taxon: caryocystites
+      - openTaxon: echinosphaerites-aff-granatum_müller.j.p_1854
+        aff: granatum_wahlenberg_1821
+        designation: >-
+          Eine dem Caryocystites granatum nahe verwandte von Hrn. Beyrich
+          beobachtete Form
+        pages: 65
+        localities:
+          berlin:
+            location:
+            - Berlin
+            notes: '"Geschiebe bei Berlin gefunden": a glacial erratic.'
+        occurrences:
+        - locality: berlin
+        notes: Unnamed; observed by Beyrich. Under subdivision b.
+      - taxon: aurantium_gyllenhaal_1772
+        citedAs: Echinosphaerites aurantium Wahlenb.
+        authority:
+          auth: [wahlenberg]
+        pages: 60
+        notes: |
+          Subdivision c (p. 65). Arms described pp. 60-61 from Müller's own
+          specimens (number and holder not given); Volborth's figures of the
+          apex are accepted (p. 95).
+        synonyms:
+        - taxon: aurantium_gyllenhaal_1772
+          citedAs: Sphaeronites aurantium His.
+          authority:
+            auth: [hisinger]
+          parents:
+          - taxon: sphaeronites
+        - taxon: aurantium_gyllenhaal_1772
+          citedAs: Sphaeronites aurantium, Abhandl. d. Akad. 1844. Taf. I. fig. 11 u. 21
+          authority:
+            source: 1845_buch
+            illustrations:
+            - plate: I
+              figures: 21
+          parents:
+          - taxon: sphaeronites
+          notes: |
+            P. 60: v. Buch's figures of the apex of "Hemicosmites und
+            Sphaeronites aurantium" are called incorrect. Fig. 11 is taken
+            as Hemicosmites and fig. 21 as S. aurantium from the order
+            printed. Entered as the 1845 separate (1845_buch) on the plate
+            number: its plates are I-II, where the Abhandlungen volume for
+            1844 (1846c_buch), which the printed title names, has II-III.
+        illustrations:
+        - plate: VI
+          figures: [2, 3]
+      - taxon: aranea_schlotheim_1826
+        citedAs: Echinosphaerites aurantium und aranea
+        authority: null
+        pages: 65
+        notes: Subdivision c.
+      - taxon: testudinarius_hisinger_1837
+        citedAs: Echinosphaerites testudinarius
+        authority: null
+        pages: 65
+        notes: |
+          Subdivision c. Spelled "Echinosphaerites testidunarius" in the
+          plate explanation (p. 95).
+        synonyms:
+        - taxon: testudinarius_hisinger_1837
+          citedAs: von L. v. Buch zu der unsichern Gattung Caryocystites gezogen
+          authority:
+            auth: [buch]
+          parents:
+          - taxon: caryocystites
+        illustrations:
+        - plate: VI
+          figures: 6
+    - taxon: echinoencrinus
+      pages: 65
+      notes: |
+        Subdivision d (pp. 65-66), with the three genera that follow: only a
+        few pore rhombs. Arms pp. 59-60. "Echinoencrinen" on p. 66.
+      children:
+      - taxon: angulosus_pander_1830
+        citedAs: Echinoencrinus angulosus
+        authority: null
+        pages: 60
+        notes: |
+          Müller has a specimen with 8 pits round the mouth (p. 60); no
+          holder given.
+        synonyms:
+        - taxon: granatum_volborth_1842
+          citedAs: Echinoencrinus granatum Volb.
+          tentative: true
+          notes: 'P. 66: "dürfte ... nur eine solche Varietät" of E. angulosus.'
+      - taxon: striatus_pander_1830
+        citedAs: Echinoencrinus striatus
+        authority: null
+        pages: 60
+    - taxon: pseudocrinites
+      pages: 65
+      notes: Also "Pseudocrinus" (p. 63).
+    - taxon: apiocystites
+      pages: 65
+    - taxon: prunocystites
+      sectionEnd: cystideen-mit-porenrauten
+      pages: 65
+    - taxon: diploporiten
+      sectionStart:
+        section: cystideen-mit-doppelporen
+        citedAs: II. Cystideen mit Doppelporen der Kelchtafeln
+        pages: 66
+        new: true
+        notes: The second of the "zwei Hauptunterschiede"; no rank word.
+      sectionEnd: cystideen-mit-doppelporen
+      rank: Group
+      new: true
+      citedAs: Diploporiten
+      pages: 66
+      notes: |
+        "eine kleine Gruppe von Cystideen", named conditionally ("nennen
+        könnte"). Misprinted "Diplopoporiten" once on p. 66. Three genera
+        are numbered; the position of "einiger anderer" Diploporiten
+        relative to them is left open, and three of Forbes's species follow.
+      children:
+      - taxon: sphaeronites
+        restricted: true
+        pages: 66
+        type:
+          taxon: pomum_gyllenhaal_1772
+          citedAs: Sphaeronites pomum His.
+          authority:
+            auth: [hisinger]
+          parents:
+          - taxon: sphaeronites
+        notes: |
+          "1)". The name is kept for the genus typified by S. pomum His., as
+          against the Echinosphaeriten with pore rhombs. Earlier pages use
+          "Sphaeronites" and "Sphaeroniten" in the older, wider sense
+          (pp. 60, 62, 63).
+        children:
+        - taxon: pomum_gyllenhaal_1772
+          citedAs: Sphaeronites pomum His.
+          authority:
+            auth: [hisinger]
+          pages: 66
+          non:
+          - taxon: pomum_leuchtenberg_1843
+            citedAs: Sphaeronites pomum Leuchtenb.
+            parents:
+            - taxon: sphaeronites
+          material:
+          - labels: Exemplare der schwedischen Form im hiesigen mineralogischen Museum
+          notes: |
+            "der wahre", "der schwedische" S. pomum. Number of specimens not
+            given. Volborth is credited with having found the distinction
+            "aus Gyllenhal"; no work is cited for either.
+      - taxon: protocrinites
+        pages: 66
+        notes: '"2)".'
+        children:
+        - taxon: oviformis_eichwald_1840
+          citedAs: P. oviformis Eichw.
+          pages: 66
+          notes: |
+            Calyx grooves and arm sites far from the mouth, after Volborth's
+            figures (pp. 59, 62, 63).
+      - taxon: glyptosphaerites
+        new: true
+        pages: 66
+        type:
+          taxon: leuchtenbergii_volborth_1846
+          citedAs: Sphaeronites Leuchtenbergi Volb.
+          parents:
+          - taxon: sphaeronites
+          fixation: originalDesignation
+        notes: |
+          "3)". Named conditionally ("genannt werden könnte"). The
+          combination Glyptosphaerites Leuchtenbergi is not printed.
+        children:
+        - taxon: leuchtenbergii_volborth_1846
+          citedAs: Sphaeronites Leuchtenbergi Volb.
+          pages: 66
+          synonyms:
+          - taxon: pomum_leuchtenberg_1843
+            citedAs: Sphaeronites pomum Leuchtenb.
+            parents:
+            - taxon: sphaeronites
+          non:
+          - taxon: pomum_gyllenhaal_1772
+            citedAs: Sph. pomum His.
+            authority:
+              auth: [hisinger]
+            parents:
+            - taxon: sphaeronites
+          material:
+          - labels: Exemplar in der Sammlung L. v. Buch's
+          notes: |
+            "der russische". The v. Buch specimen (p. 59) agrees with the
+            figures of the Duke of Leuchtenberg and of Volborth, which are
+            cited without work or plate. Spelled "Leuchtenbergi" throughout.
+      - taxon: litchi_forbes_1848
+        citedAs: C. Litchi F.
+        pages: 66
+        moved:
+          taxon: caryocystites
+          authority:
+            source: 1848b_forbes
+        notes: |
+          With the next two (pp. 66-67): removed from Caryocystites v. B. and
+          called Diploporiten related ("verwandte") to Sphaeronites pomum,
+          still to be examined. No genus is given: the sentence before
+          says the position of some other Diploporiten relative to the
+          three genera is unknown, and these are the instances.
+      - taxon: pyriformis_forbes_1848
+        citedAs: C. pyriformis F.
+        pages: 66
+        moved:
+          taxon: caryocystites
+          authority:
+            source: 1848b_forbes
+      - taxon: munitus_forbes_1848
+        citedAs: C. munitus F.
+        pages: 66
+        moved:
+          taxon: caryocystites
+          authority:
+            source: 1848b_forbes
+    - taxon: stephanocrinus
+      citedAs: Stephanocrinus Conrad
+      pages: 91
+      notes: |
+        Addendum. "Die Gattung von Cystideen"; refers to Roemer, Archiv f.
+        Naturgesch. XVI. Jahrg. 1. p. 365. Taf. V.
+    - taxon: agelacrinus
+      pages: 91
+      notes: |
+        Addendum, after Roemer (Verhandl. naturhist. Ver. Preuss. Rheinl.
+        Westph. VIII, 1851, p. 370 = 1851_roemer.f): agrees with the
+        Cystideen in the valve pyramid but is stalkless, with radial fields
+        in place of arms. On p. 59 v. Buch's inclusion of "Agelocrinus" in
+        the Cystideen is called "richtige Voraussicht". Spelled Agelocrinus
+        (pp. 14, 59), Agelocrinites (pp. 14, 60), Agelacrinus (pp. 91-92).
+      children:
+      - taxon: rhenanus_roemer.f_1851
+        citedAs: A. rhenanus
+        authority: null
+        pages: 92
+  - taxon: caryocrinus
+    pages: 62
+    notes: |
+      Among the Crinoiden with anambulacral calyx pores (pp. 63-64), named
+      beside "die mehrsten Cystideen" and so outside them; compared with
+      Hemicosmites pp. 62 and 64.
+  - taxon: anthocrinus
+    sectionStart:
+      section: crinoiden-mit-netzformigen-handen
+      citedAs: Crinoiden mit netzförmigen Händen.
+      pages: 67
+      new: true
+      notes: |
+        Run-in heading, p. 67. P. 72: these crinoids "bilden eine besondere
+        kleine Abtheilung", unnamed, of which only this form is known; their
+        relation to the other Crinoiden is deferred.
+    sectionEnd: crinoiden-mit-netzformigen-handen
+    new: true
+    pages:
+    - [67, 72]
+    notes: Described unnamed pp. 67-70; the name is proposed on p. 72.
+    children:
+    - taxon: loveni_müller.j.p_1854
+      new: true
+      citedAs: Anthocrinus Loveni M.
+      pages:
+      - [67, 72]
+      material:
+      - labels:
+        - Lovén, größter Theil des Kelchs mit einem Theil der Hände
+        - Lovén, Theil des Kelchs mit den blattförmigen Händen
+        - Lovén, drittes Exemplar, Hände
+        - Retzius, Exemplar der Hand
+        locality: gothland
+        horizon: silurische-formation
+      - labels: frühere Fragmente (Retzius, L. v. Buch, mineralogisches Museum)
+        locality: gothland
+        notes: |
+          Fragments of hands seen years earlier: from A. Retzius and L. v.
+          Buch, given by Müller to the mineralogical museum, and further
+          ones there shown him by Beyrich (p. 67). Number not given.
+      illustrations:
+      - plate: VIII
+        figures:
+        - [1, 11]
+      horizons:
+        silurische-formation:
+          unit:
+          - Silurische Formation
+      localities:
+        gothland:
+          location:
+          - Gothland
+      occurrences:
+      - horizon: silurische-formation
+        locality: gothland
+      notes: |
+        Specimens p. 67; figures explained p. 98, none tied to a named
+        specimen (fig. 4 is "ein Exemplar mit vollständigerer Basis"). Stem
+        unknown. Hisinger's Cyathocrinus pulcher (Leth. suec. supplem. II.
+        Tab. 39. Fig. 5) is discussed pp. 70-71 as related but expressly not
+        identified with it.
+  - taxon: crotalocrinus
+    pages: 71
+    notes: |
+      Pp. 71-72. Whether the English crinoid is related to Anthocrinus is
+      left open, so it is outside the section. Quotes the diagnosis of
+      "Genus Crotalocrinites" from Austin, annals nat. hist. Vol. XI. 1843.
+      p. 198, and cites M'Coy, Synopsis ... brit. palaeoz. rocks P. II.
+      p. 55, for "Gattung Crotalocrinus".
+    children:
+    - taxon: rugosus_miller.j.s_1821_cyathocrinites
+      citedAs: Crotalocrinus rugosus Austin
+      authority:
+        auth: [Austin]
+        year: 1843
+        pages: 198
+      pages: 71
+      synonyms:
+      - taxon: rugosus_miller.j.s_1821_cyathocrinites
+        citedAs: Cyathocrinus rugosus Mill.
+        parents:
+        - taxon: cyathocrinus
+      material:
+      - labels: Gipsmodell eines englischen Crinoids von Dudley
+        preparation: Gipsmodell
+        holder: k. mineralogisches Museum (Berlin), von Hrn. Krantz
+        locality: dudley
+      localities:
+        dudley:
+          location:
+          - Dudley
+      notes: |
+        The plaster model is referred to the species from its calyx and
+        from M'Coy's description (p. 72).

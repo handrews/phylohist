@@ -1,0 +1,4740 @@
+# DRAFT -- for human audit only, not ready to commit.
+#
+# Roemer, F. 1852-1854. Palaeo-Lethaea: II. Theil. Kohlen-Periode. In
+# Bronn, Lethaea geognostica, 3. Aufl., Bd. 2 (Erste Periode.
+# Kohlen-Gebirge). Drafted from the German text.
+#
+# SCOPE: the echinoderms only, "VIII. Echinodermata", pp. 210-291 of
+# Roemer's part (PDF pp. 450-531; printed page = PDF page - 240 in this
+# stretch). The other animal groups of the part and the faunal lists of
+# its general section are not entered, and `coverage` should say so.
+# Read from the OCR layer; the headings and citations that the OCR
+# garbled were checked on the page images where a note says "as
+# printed". Plate numbers IV and IV¹ are as cited in the text; the plate
+# explanations at the end of the volume were not read.
+#
+# NEW RECORDS NEEDED: the checker lists them (about 180 taxa, 27
+# authors). Among them
+#   new names of this work: actinoidea_roemer.f_1854 (p. 224; `actinoidea`
+#     is Dana's), astylida_roemer.f_1854, stylida_roemer.f_1854, the
+#     families of the Actinoidea (see point 2), astylocrinus and
+#     laevis_roemer.f_1854 (p. 229), castanocrinus (p. 252),
+#     americanus_roemer.f_1854 (Amphoracrinus, p. 250),
+#     eifeliensis_roemer.f_1854 (Pentatrematites, p. 280);
+#   spellings as printed, beside existing records: apiocrinus,
+#     eugeniacrinus, cupressocrinus, melocrinus, dimerocrinus,
+#     marsupiocrinus, hypanthocrinus, pseudocrinus, cryptocrinus
+#     (records exist in -ites), codonaster, pentatrematites, elaeacrinus
+#     (see the drafts of 1851a_roemer.f and 1851b_roemer.f).
+#
+# OPEN POINTS FOR THE AUDIT:
+#  1. Ranks. Echinodermata "Classe" (p. 223); Crinoidea an "Ordnung"
+#     (p. 223); Actinoidea, Cystideen and Blastoidea "Unterordnungen oder
+#     Sectionen" (pp. 223-224), entered as Suborder. Astylida and Stylida
+#     (pp. 226-227) have only "Hauptabtheilung" in a footnote and carry
+#     no rank. Echinidae, Asteriadae and Ophiuridae are headings without
+#     a rank word; Perischoëchinidae is M'Coy's "Ordnung".
+#  2. The 23 families of the Actinoidea (pp. 226-229) are Roemer's own
+#     arrangement, printed without attribution (`authority: null`). None
+#     is marked `new`: which of the names are first published here
+#     (Holopocrinidae, Cyathidiocrinidae, Astylocrinidae, ... ) was not
+#     decided from the text. The unnamed divisions of the key (a, b; aa,
+#     bb; α, β) are given in each family's note. Each "Typische Gattung"
+#     is the family's `type`.
+#  3. Genera that only the list of families names are stubs under their
+#     family, with the printed author as `auth` and no publication.
+#     "?" before a genus is `provisional` (Closterocrinus,
+#     Phillipsocrinus, Crotalocrinus, Coccocrinus).
+#  4. Castanocrinus (footnote, p. 252) is entered as a new genus holding
+#     group B of Melocrinus, whose species the text still prints as "M.".
+#     Haplocystites (footnote, p. 277), proposed "eventuell" for division
+#     B of Agelacrinus, is in a note only.
+#  5. Cystideen: only the Diploporiten (Joh. Müller's) are a named
+#     group; the other genera stand directly under the Cystideen with
+#     their place in the key (p. 266) in a note. "L. v. Buch (1845)" and
+#     the citations "Cystideen ... t. 1", "t. I", "t. II" are entered as
+#     1845_buch, the separate print with two plates that the literature
+#     list (p. 261) describes.
+#  6. Type species: "Die typische Art" statements are `type` nodes
+#     without `fixation`, except where Roemer chooses the type himself
+#     (Cyathocrinus, `subsequentDesignation`) or the genus has one
+#     species (`monotypy`).
+#  7. Synonymies are entered entry by entry, each with its locators;
+#     works with no source record have the printed author as `auth` and
+#     a year only where the text prints one. De Koninck and Le Hon's
+#     Recherches is given 1854; the author key `lehon` and the keys
+#     `roemer.f.a` (A. Roemer) and `owen.d.d` are the drafter's.
+#  8. Years in the species keys of Goldfuss (1831 for the Petrefacta,
+#     1839 for the Acta Leopoldina paper), Phillips, M'Coy, Schlotheim,
+#     Troost and others are the drafter's guesses wherever the text gives
+#     no year. Troost's five Caryocrinus names (p. 271) are list names,
+#     entered `nudum` with keys without a year.
+#  9. Plate citations of 1851a_roemer.f and 1851b_roemer.f follow the
+#     print: plates 1-5 of the separate print for the monograph, "t. 1"
+#     and "t. 2" (but "t. 8" under Cyathocrinus Rhenanus) for the
+#     Verhandlungen paper.
+# 10. Eucalyptocrinus granulatus is printed twice in the list on pp.
+#     259-260 (nos. 2 and 5) and entered once. Amphoracrinus atlas (p.
+#     250) is printed without an author. Codonaster is numbered "2." a
+#     second time.
+# 11. Asteriadae and Ophiuridae (pp. 289-291) give no classification;
+#     the species are entered under the generic names they are cited
+#     with, Aspidosoma `provisional` under Ophiuridae, where Goldfuss put
+#     it and Joh. Müller did not.
+# 12. Material is entered only for the figured or expressly mentioned
+#     specimens (Bonn museum, Krantz, Roemer's own collecting).
+
+horizons:
+  kohlenkalk:
+    unit:
+    - Kohlen-Kalk
+  kalk-der-eifel:
+    unit:
+    - Kalk der Eifel
+  devonisch:
+    unit:
+    - Devonische Schichten
+  calceola-schiefer:
+    unit:
+    - Calceola-Schiefer
+  silurisch:
+    unit:
+    - Silurische Schichten
+  ober-silurischer-kalk:
+    unit:
+    - Ober-Silurischer Kalk (Wenlock-limestone)
+  devonische-grauwacke:
+    unit:
+    - Devonische Grauwacke
+  zechstein:
+    unit:
+    - Zechstein
+  silurischer-kalk:
+    unit:
+    - Silurischer Kalk
+  devonischer-kalk:
+    unit:
+    - Devonischer Kalk
+  kohlenkalk-obere:
+    unit:
+    - Kohlenkalk
+    - obere Abtheilung
+  devonisch-obere:
+    unit:
+    - Devonische Gruppe
+    - obere Abtheilung
+  grauwacke-von-coblenz:
+    unit:
+    - Devonische ältere Rheinische Grauwacke (Grauwacke von Coblenz)
+  alter-des-eifeler-kalks:
+    unit:
+    - sandig thonige, grauwackenartige Schichten vom Alter des Eifeler Kalks
+  ober-silurisch:
+    unit:
+    - Ober-Silurische Schichten
+  devonisch-obere-eisenkalk:
+    unit:
+    - Devonische Gruppe
+    - obere Abtheilung
+    - eisenschüssiger Kalkstein
+  unter-silurisch:
+    unit:
+    - Unter-Silurische Kalkschichten (mit Orthoceras duplex)
+  bala-limestone:
+    unit:
+    - Unter-Silurische Schichten (Bala limestone)
+  niagara-group:
+    unit:
+    - Ober-Silurische Schichten (Niagara-Group)
+  unter-silurische-kalkschichten:
+    unit:
+    - Unter-Silurische kalkige Schichten
+  hamilton-group:
+    unit:
+    - Devonische Schichten (Hamilton group)
+  silurisch-cheirurus:
+    unit:
+    - Silurische Schichten (mit Cheirurus claviger)
+  unter-silurisch-schichten:
+    unit:
+    - Unter-Silurische Schichten
+  kohlenkalk-nordamerika-obere:
+    unit:
+    - Kohlenkalk
+    - bestimmte obere Abtheilung
+  devonischer-kalkstein:
+    unit:
+    - Devonischer Kalkstein
+  devonischer-grauwackensandstein:
+    unit:
+    - Devonischer Grauwackensandstein
+
+localities:
+  prairie-du-long:
+    location:
+    - Illinois
+    - Prairie du Long südlich von Belleville
+  warsaw:
+    location:
+    - Illinois
+    - Warsaw am Mississippi
+  indiana:
+    location:
+    - Indiana
+  eifel:
+    location:
+    - Eifel
+  clausthal:
+    location:
+    - Harz
+    - Clausthal
+  russland:
+    location:
+    - Russland
+  dudley:
+    location:
+    - England
+    - Dudley
+  coblenz:
+    location:
+    - Coblenz
+  bristol:
+    location:
+    - Bristol
+  mendip-hills:
+    location:
+    - Mendip Hills
+  clevedon:
+    location:
+    - Clevedon und Woodspring unweit Bristol
+  beerendorf:
+    location:
+    - Eifel
+    - Beerendorf
+  gerolstein:
+    location:
+    - Eifel
+    - Umgebungen von Gerolstein
+  gottland:
+    location:
+    - Insel Gottland
+  england:
+    location:
+    - England
+  irland:
+    location:
+    - Irland
+  belgien:
+    location:
+    - Belgien
+  tournay:
+    location:
+    - Belgien
+    - Tournay
+  white-creek-springs:
+    location:
+    - Tennessee
+    - White-Creek-Springs unweit Nashville
+  bolland:
+    location:
+    - Yorkshire
+    - Bolland
+  stollberg:
+    location:
+    - Aachen
+    - Stollberg
+  senzelles:
+    location:
+    - Belgien
+    - Senzelles unweit Valcourt
+  franken:
+    location:
+    - Franken
+  siegen:
+    location:
+    - Siegen
+  lüdenscheid:
+    location:
+    - Grafschaft Mark
+    - Lüdenscheid
+  karlstein:
+    location:
+    - Böhmen
+    - Karlstein
+  westphalen:
+    location:
+    - Westphalen
+    - Finnentrop bei Attendorn
+  lockport:
+    location:
+    - New-York
+    - Lockport
+  walsall:
+    location:
+    - Walsall
+  perryville:
+    location:
+    - Tennessee
+    - Decatur County
+    - Perryville
+  wisby:
+    location:
+    - Insel Gottland
+    - Wisby
+  gerolstein-ort:
+    location:
+    - Eifel
+    - Gerolstein
+  enkeberg:
+    location:
+    - Enkeberg bei Bredelar unweit Stadtberge an der Diemel
+  weilburg:
+    location:
+    - Nassau
+    - Weilburg
+  schweden:
+    location:
+    - Schweden
+  norwegen:
+    location:
+    - Norwegen
+    - Umgegend von Christiania
+  russland-petersburg:
+    location:
+    - Russland
+    - Umgebungen von Petersburg und Reval
+  nord-wales:
+    location:
+    - Nord-Wales
+    - Reulas
+  süd-wales:
+    location:
+    - Süd-Wales
+    - Shole Hook
+  böhmen:
+    location:
+    - Böhmen
+  new-york-west:
+    location:
+    - New-York
+    - Lockport, Rochester und Sweden
+  brownsport:
+    location:
+    - Tennessee
+    - Decatur County
+    - zwischen Brownsport und Perryville
+  beargrass-creek:
+    location:
+    - Kentucky
+    - Beargrass-Creek unweit Louisville
+  petersburg:
+    location:
+    - Russland
+    - Umgebungen von St. Petersburg
+  new-york:
+    location:
+    - New-York
+  hamilton:
+    location:
+    - New-York
+    - Hamilton
+  wesela:
+    location:
+    - Böhmen
+    - Wesela
+  wales:
+    location:
+    - Wales
+  cincinnati:
+    location:
+    - Ohio
+    - Cincinnati
+  unkel:
+    location:
+    - Unkel am Rhein
+  romersheim:
+    location:
+    - Eifel
+    - Romersheim unweit Prüm
+  mississippi:
+    location:
+    - Nord-Amerika
+    - Flussgebiet des Mississippi
+  kentucky:
+    location:
+    - Kentucky
+  mount-sano:
+    location:
+    - Alabama
+    - Mount Sano bei Huntsville
+  ratingen:
+    location:
+    - Ratingen
+  louisville:
+    location:
+    - Kentucky
+    - Fälle des Ohio bei Louisville
+  columbus:
+    location:
+    - Ohio
+    - Columbus
+  sandusky:
+    location:
+    - Ohio
+    - Sandusky City
+  derbyshire:
+    location:
+    - Derbyshire
+  st-louis:
+    location:
+    - St. Louis
+  tennessee:
+    location:
+    - Tennessee
+  aisne:
+    location:
+    - Frankreich
+    - Dept. de l'Aisne
+
+notes: |
+  The echinoderm section of the "Erste Periode. Kohlen-Gebirge" (pp.
+  210-291): "VIII. Echinodermata." with the Crinoidea (Actinoidea,
+  Cystideen, Blastoidea), Echinidae, Asteriadae and Ophiuridae. Each genus
+  has a diagnosis, its "Geognostische Verbreitung" and one or two species
+  figured on Tf. IV and the supplementary Tf. IV¹; further species are
+  listed by name and citation.
+
+taxonomies:
+- taxon: echinodermata
+  rank: Class
+  citedAs: Echinodermata
+  authority: null
+  pages: 210
+  notes: |
+    "VIII. Echinodermata."; "Classe der Echinodermen oder Radiaria", p. 223.
+    Agassiz's three orders (Fistuliden, Echiniden, Stelleriden) are reported
+    there and not followed for the Crinoiden.
+  children:
+  - taxon: crinoidea
+    rank: Order
+    citedAs: Crinoidea
+    authority: null
+    pages: 223
+    notes: |
+      Heading "Crinoidea." p. 210. P. 223: an order of its own, with Forbes
+      (History of British starfishes, 1841) against Agassiz. "Die Crinoiden
+      zerfallen demnach in die 3 Unterordnungen: 1. Actinoideen, 2. Cystideen,
+      3. Blastoideen", p. 224; "Unterordnungen oder Sectionen". Miller's four
+      divisions (Crinoidea articulata, semiarticulata, inarticulata, coadunata)
+      are reported pp. 224-225 and rejected.
+    children:
+    - taxon: actinoidea_roemer.f_1854
+      new: true
+      rank: Suborder
+      citedAs: Actinoidea
+      pages: 224
+      notes: |
+        Proposed p. 224 as "Actinoideen" ("schlage als solche den Namen
+        Actinoideen vor"), heading "1. Actinoidea"; "Ächte Crinoiden, Crinoiden
+        im engeren Sinne". "Uebersicht der Familien der Actinoideen", pp.
+        226-229: 23 numbered families, each with its "Typische Gattung" and
+        "Andere Gattungen"; Roemer's own arrangement (p. 225), after those of
+        Miller and the Austins.
+      children:
+      - taxon: astylida_roemer.f_1854
+        new: true
+        citedAs: ASTYLIDA
+        pages: 226
+        notes: |
+          "A.", "d. i. Crinoiden ohne gegliederte Säule". Rank word only in the
+          footnote: "Hauptabtheilung", a grouping of convenience that Roemer
+          expects not to last.
+        children:
+        - taxon: holopocrinidae
+          rank: Family
+          citedAs: Holopocrinidae
+          authority: null
+          pages: 226
+          type:
+            taxon: holopus
+            citedAs: Holopus A. d'Orbigny
+            authority:
+              auth:
+              - orbigny
+          notes: '"1."; a. Kelch mit der Unterseite angewachsen.'
+          children:
+          - taxon: holopus
+            citedAs: Holopus A. d'Orbigny
+            authority:
+              auth:
+              - orbigny
+            pages: 226
+            notes: Only in the list of families.
+        - taxon: cyathidiocrinidae
+          rank: Family
+          citedAs: Cyathidiocrinidae
+          authority: null
+          pages: 226
+          type:
+            taxon: cyathidium
+            citedAs: Cyathidium Steenstrup
+            authority:
+              auth:
+              - steenstrup
+          notes: '"2."; a. Kelch mit der Unterseite angewachsen.'
+          children:
+          - taxon: cyathidium
+            citedAs: Cyathidium Steenstrup
+            authority:
+              auth:
+              - steenstrup
+            pages: 226
+            notes: Only in the list of families.
+        - taxon: astylocrinidae
+          rank: Family
+          citedAs: Astylocrinidae
+          authority: null
+          pages: 226
+          type:
+            taxon: astylocrinus
+            citedAs: Astylocrinus Ferd. Roemer
+            authority:
+              auth:
+              - roemer.f
+          notes: |
+            "3."; b. Kelch frei. The type genus is printed with "(Agassizocrinus
+            Troost ?)".
+          children:
+          - taxon: astylocrinus
+            new: true
+            citedAs: Astylocrinus Ferd. Roemer n. g.
+            pages: 229
+            type:
+              taxon: laevis_roemer.f_1854
+              citedAs: Astylocrinus laevis n. sp.
+              fixation: monotypy
+            synonyms:
+            - taxon: agassizocrinus
+              tentative: true
+              citedAs: Agassizocrinus Troost ?
+              authority:
+                auth:
+                - troost
+              notes: |
+                P. 226, in the list of families. Footnote p. 230: Shumard's
+                Agassizocrinus dactyliformis Troost MSS. (Marcy, Natural History
+                of the Red River of Louisiana, Appendix E, pp. 199-211, pl. I
+                fig. 7), from the Kohlen-Kalk of Washington County, Arkansas,
+                seems identical with A. laevis; if so Shumard's name, not
+                Troost's bare list, would have priority.
+            notes: |
+              "Die einzige bekannte Art"; the only stemless free crinoid of the
+              older rocks.
+            children:
+            - taxon: laevis_roemer.f_1854
+              new: true
+              citedAs: Astylocrinus laevis n. sp.
+              pages: 229
+              synonyms:
+              - taxon: dactyliformis_shumard_1853
+                tentative: true
+                citedAs: Agassizocrinus dactyliformis Troost MSS.
+                authority:
+                  auth:
+                  - shumard
+                  illustrations:
+                  - plate: I
+                    figures: 7
+                parents:
+                - taxon: agassizocrinus
+                notes: Footnote p. 230; see the genus.
+              material:
+              - labels: vollständiges Exemplar aus dem Kohlen-Kalke des Staates
+                  Indiana (Gyps-Abguss, in Louisville erhalten)
+                count: 1
+                locality: indiana
+                horizon: kohlenkalk
+                preparation: Gyps-Abguss
+              - labels: Exemplar von Prairie du Long (unterer Theil des Kelches)
+                count: 1
+                locality: prairie-du-long
+              - labels: Knopf-förmige Kelch-Basis
+                count: 1
+              illustrations:
+              - plate: IV¹
+                figures: 13a
+                of: vollständiges Exemplar aus dem Kohlen-Kalke des Staates Indiana
+                  (Gyps-Abguss, in Louisville erhalten)
+              - plate: IV¹
+                figures:
+                - 13b
+                - 13d
+                of: Exemplar von Prairie du Long (unterer Theil des Kelches)
+              - plate: IV¹
+                figures: 13c
+                of: Knopf-förmige Kelch-Basis
+              occurrences:
+              - locality: prairie-du-long
+                horizon: kohlenkalk
+              - locality: warsaw
+                horizon: kohlenkalk
+                notes: From a consignment received by Dr. Krantz.
+              notes: |
+                Footnote p. 230: basal pieces had been sent out under this name
+                for several years, and the supplementary plate IV¹ issued some
+                time before.
+        - taxon: marsupitidae
+          rank: Family
+          citedAs: Marsupitidae
+          authority: null
+          pages: 226
+          type:
+            taxon: marsupites
+            citedAs: Marsupites Mantell
+            authority:
+              auth:
+              - mantell
+          notes: '"4."; b. Kelch frei.'
+          children:
+          - taxon: marsupites
+            citedAs: Marsupites Mantell
+            authority:
+              auth:
+              - mantell
+            pages: 226
+            notes: Only in the list of families.
+        - taxon: saccocomidae
+          rank: Family
+          citedAs: Saccocomidae
+          authority: null
+          pages: 226
+          type:
+            taxon: saccocoma
+            citedAs: Saccocoma Agassiz
+            authority:
+              auth:
+              - agassiz.l
+          notes: |
+            "5."; b. Kelch frei. Printed with "(Crinoidea costata Joh. Müller)",
+            cited from Über Pentacrinus caput-Medusae, 29.
+          children:
+          - taxon: saccocoma
+            citedAs: Saccocoma Agassiz
+            authority:
+              auth:
+              - agassiz.l
+            pages: 226
+            notes: Only in the list of families.
+        - taxon: comatulidae
+          rank: Family
+          citedAs: Comatulidae
+          authority: null
+          pages: 226
+          type:
+            taxon: comatula
+            citedAs: Comatula Lam.
+            authority:
+              auth:
+              - lamarck
+          notes: '"6."; b. Kelch frei.'
+          children:
+          - taxon: comatula
+            citedAs: Comatula Lam.
+            authority:
+              auth:
+              - lamarck
+            pages: 226
+            notes: Only in the list of families.
+          - taxon: comaturella
+            citedAs: Comaturella Joh. Müll.
+            authority:
+              auth:
+              - müller.j.p
+            pages: 226
+            notes: Only in the list of families.
+          - taxon: solanocrinus
+            citedAs: Solanocrinus Goldf.
+            authority:
+              auth:
+              - goldfuss
+            pages: 226
+            notes: Only in the list of families.
+          - taxon: glenotremites
+            citedAs: Glenotremites Goldf.
+            authority:
+              auth:
+              - goldfuss
+            pages: 226
+            notes: Only in the list of families.
+      - taxon: stylida_roemer.f_1854
+        new: true
+        citedAs: STYLIDA
+        pages: 227
+        notes: |
+          "B.", "d. i. Crinoiden mit gegliederter Säule". The subdivisions (a,
+          b; aa, bb; α, β; αα, ββ) have no names; each family's note gives its
+          path.
+        children:
+        - taxon: pentacrinidae
+          rank: Family
+          citedAs: Pentacrinidae
+          authority: null
+          pages: 227
+          type:
+            taxon: pentacrinus
+            citedAs: Pentacrinus Schlotheim
+            authority:
+              auth:
+              - schlotheim
+          notes: |
+            "7."; a. Arme stark entwickelt; aa. Kelchdecke häutig; α. Arme nicht
+            regelmässig über der Kelchdecke zusammenschliessend.
+          children:
+          - taxon: pentacrinus
+            citedAs: Pentacrinus Schlotheim
+            authority:
+              auth:
+              - schlotheim
+            pages: 227
+            notes: Only in the list of families.
+          - taxon: cainocrinus
+            citedAs: Cainocrinus Forbes
+            authority:
+              auth:
+              - forbes
+            pages: 227
+            notes: Only in the list of families.
+        - taxon: apiocrinidae
+          rank: Family
+          citedAs: Apiocrinidae
+          authority: null
+          pages: 227
+          type:
+            taxon: apiocrinus
+            citedAs: Apiocrinus Miller
+            authority:
+              auth:
+              - miller.j.s
+          notes: |
+            "8."; a; aa; β. Arme zu einer regelmässigen Pyramide über der
+            Kelchdecke zusammenschliessend.
+          children:
+          - taxon: apiocrinus
+            citedAs: Apiocrinus Miller
+            authority:
+              auth:
+              - miller.j.s
+            pages: 227
+            notes: Only in the list of families.
+          - taxon: millericrinus
+            citedAs: Millericrinus d'Orbigny
+            authority:
+              auth:
+              - orbigny
+            pages: 227
+            notes: Only in the list of families.
+          - taxon: bourgueticrinus
+            citedAs: Bourgueticrinus d'Orb.
+            authority:
+              auth:
+              - orbigny
+            pages: 227
+            notes: Only in the list of families.
+          - taxon: guettardocrinus
+            citedAs: Guettardocrinus d'Orb.
+            authority:
+              auth:
+              - orbigny
+            pages: 227
+            notes: Only in the list of families.
+          - taxon: balanocrinus
+            citedAs: Balanocrinus Agassiz
+            authority:
+              auth:
+              - agassiz.l
+            pages: 227
+            notes: Only in the list of families.
+        - taxon: eugeniacrinidae
+          rank: Family
+          citedAs: Eugeniacrinidae
+          authority: null
+          pages: 227
+          type:
+            taxon: eugeniacrinus
+            citedAs: Eugeniacrinus Miller
+            authority:
+              auth:
+              - miller.j.s
+          notes: '"9."; a; aa; β.'
+          children:
+          - taxon: eugeniacrinus
+            citedAs: Eugeniacrinus Miller
+            authority:
+              auth:
+              - miller.j.s
+            pages: 227
+            notes: Only in the list of families.
+          - taxon: plicatocrinus
+            citedAs: Plicatocrinus Münster
+            authority:
+              auth:
+              - münster
+            pages: 227
+            notes: Only in the list of families.
+        - taxon: encrinidae
+          rank: Family
+          citedAs: Encrinidae
+          authority: null
+          pages: 227
+          type:
+            taxon: encrinus
+            citedAs: Encrinus Agassiz
+            authority:
+              auth:
+              - agassiz.l
+          notes: '"10."; a; aa; β.'
+          children:
+          - taxon: encrinus
+            citedAs: Encrinus Agassiz
+            authority:
+              auth:
+              - agassiz.l
+            pages: 227
+            notes: Only in the list of families.
+          - taxon: dadocrinus
+            citedAs: Dadocrinus H. v. Meyer
+            authority:
+              auth:
+              - meyer
+            pages: 227
+            notes: Only in the list of families.
+        - taxon: cupressocrinidae
+          rank: Family
+          citedAs: Cupressocrinidae
+          authority: null
+          pages: 227
+          type:
+            taxon: cupressocrinus
+            citedAs: Cupressocrinus Goldf.
+            authority:
+              auth:
+              - goldfuss
+          notes: '"11."; a; aa; β.'
+          children:
+          - taxon: cupressocrinus
+            citedAs: Cupressocrinus Goldfuss
+            authority:
+              auth:
+              - goldfuss
+            pages: 230
+            notes: |
+              Confined to Devonian beds (p. 232). Footnote p. 232: M'Coy's two
+              species from the Kohlen-Kalk of Derbyshire (Brit. Pal. Foss. Part
+              II, 117) belong to a genus of their own, not named.
+            children:
+            - taxon: crassus_goldfuss_1831
+              citedAs: Cupressocrinus crassus
+              authority: null
+              pages: 232
+              synonyms:
+              - taxon: crassus_goldfuss_1831
+                citedAs: Cupressocrinus crassus Goldfuss Petref. I, 212, t. 64,
+                  f. 4
+                authority:
+                  source: 1831_goldfuss
+                  pages: 212
+                  illustrations:
+                  - plate: 64
+                    figures: 4
+              - taxon: crassus_goldfuss_1831
+                citedAs: i. Acta Leop. XIX, 331, t. 30, f. 1
+                authority:
+                  auth:
+                  - goldfuss
+                  pages: 331
+                  illustrations:
+                  - plate: 30
+                    figures: 1
+              - taxon: crassus_goldfuss_1831
+                citedAs: Bronn Leth. ed. 1 et 2, I, 64
+                authority:
+                  auth:
+                  - bronn.h.g
+                  pages: 64
+              illustrations:
+              - plate: IV
+                figures: 9
+                notes: After Goldfuss.
+              occurrences:
+              - locality: eifel
+                horizon: kalk-der-eifel
+            - taxon: elongatus_goldfuss_1831
+              citedAs: C. elongatus Goldf.
+              pages: 232
+              occurrences:
+              - locality: eifel
+                horizon: kalk-der-eifel
+            - taxon: abbreviatus_goldfuss_1831
+              citedAs: C. abbreviatus Goldf.
+              pages: 232
+              occurrences:
+              - locality: eifel
+            - taxon: urogalli_roemer.f.a_1843
+              citedAs: C. Urogalli A. Roemer
+              authority:
+                auth:
+                - roemer.f.a
+                pages: 9
+                illustrations:
+                - plate: 2
+                  figures: 7
+              pages: 232
+              occurrences:
+              - locality: clausthal
+                horizon: calceola-schiefer
+              notes: |
+                Cited as Beitr. zur geol. Kenntn. des Harzgeb. I. If its arms
+                are of two or three rows, as stated, it could hardly stay in the
+                genus (p. 233).
+            - taxon: gracilis_goldfuss_1831
+              questionable: true
+              citedAs: C. gracilis Goldf.
+              pages: 233
+              notes: Its specific independence needs closer examination.
+            - taxon: pentaporus_eichwald_1840
+              provisional: true
+              citedAs: Cupressocrinus pentaporus
+              authority:
+                auth:
+                - murchison
+                - verneuil
+                - keyserling
+                pages: 36
+                illustrations:
+                - plate: 1
+                  figures: 15
+              pages: 232
+              occurrences:
+              - locality: russland
+                horizon: silurisch
+              notes: |
+                Footnote: columnals, cited as M. V. K. Russia II; their
+                belonging to the genus "mehr als zweifelhaft".
+        - taxon: cyathocrinidae
+          rank: Family
+          citedAs: Cyathocrinidae
+          authority: null
+          pages: 227
+          type:
+            taxon: cyathocrinus
+            citedAs: Cyathocrinus Miller
+            authority:
+              auth:
+              - miller.j.s
+          notes: '"12."; a; aa; β.'
+          children:
+          - taxon: cyathocrinus
+            emended: true
+            citedAs: Cyathocrinus Miller 1821
+            authority:
+              source: 1821_miller.j.s
+            pages: 233
+            type:
+              taxon: tuberculatus_miller.j.s_1821_cyathocrinites
+              citedAs: C. tuberculatus
+              authority: null
+              fixation: subsequentDesignation
+            synonyms:
+            - taxon: isocrinus
+              citedAs: Isocrinus Phillips
+              authority:
+                auth:
+                - phillips.j
+            - taxon: taxocrinus
+              citedAs: Taxocrinus Phillips
+              authority:
+                auth:
+                - phillips.j
+            - taxon: cladocrinus
+              citedAs: Cladocrinus Austin
+              authority:
+                auth:
+                - austin.t
+            notes: |
+              Pp. 233-237: the genus is founded anew on C. tuberculatus, the
+              second of Miller's four species, because Miller's first, C.
+              planus, is a Poteriocrinus; as in 1851b_roemer.f. "Die typische
+              Art der Gattung" p. 236. De Koninck and Le Hon's Forbesiocrinus
+              (l. c. 118-123) is discussed p. 235 and not taken up: its supposed
+              type, Poteriocrinus nobilis, is entered here as a Cyathocrinus.
+              Cyathocrinus pinnatus Goldfuss (Petrf. Germ. I, 190, t. 58, f. 7)
+              is again dissolved (p. 237), in part into Ctenocrinus typus. The
+              genus ranges through all four divisions of the first period (p.
+              236).
+            children:
+            - taxon: tuberculatus_miller.j.s_1821_cyathocrinites
+              citedAs: Cyathocrinus tuberculatus
+              authority: null
+              pages: 236
+              synonyms:
+              - taxon: tuberculatus_miller.j.s_1821_cyathocrinites
+                citedAs: Cyathocrinus (Cyathocrinites) tuberculatus Miller nat.
+                  hist. Crinoid. 88, c. t. f. 1, 2
+                authority:
+                  source: 1821_miller.j.s
+                  pages: 88
+                  illustrations:
+                  - figures:
+                    - 1
+                    - 2
+              - taxon: tuberculatus_miller.j.s_1821_cyathocrinites
+                citedAs: Goldfuss Petrfk. I, 190, t. 58, f. 6
+                authority:
+                  source: 1831_goldfuss
+                  pages: 190
+                  illustrations:
+                  - plate: 58
+                    figures: 6
+              - taxon: tuberculatus_miller.j.s_1821_cyathocrinites
+                citedAs: Phillips i. Murchison's Sil. Syst. 671, t. 18, f. 6, 7
+                authority:
+                  source: 1839_murchison
+                  pages: 671
+                  illustrations:
+                  - plate: 18
+                    figures:
+                    - 6
+                    - 7
+              - taxon: armatus_schlotheim_1823
+                citedAs: Encrinites armatus Schlotheim Petrfk. III, 98, t. 26, f.
+                  7
+                authority:
+                  auth:
+                  - schlotheim
+                  pages: 98
+                  illustrations:
+                  - plate: 26
+                    figures: 7
+                parents:
+                - taxon: encrinites
+              - taxon: tuberculatus_miller.j.s_1821_cyathocrinites
+                citedAs: Cladocrinites tuberculatus Austin i. Zool. Journ. XI, 197
+                authority:
+                  auth:
+                  - austin.t
+                  pages: 197
+                parents:
+                - taxon: cladocrinites
+              material:
+              - labels: Exemplar des Bonner Museum
+                count: 1
+                notes: The one Goldfuss figured, t. 58, f. 6.
+              illustrations:
+              - plate: IV¹
+                figures: 16
+                of: Exemplar des Bonner Museum
+              occurrences:
+              - locality: dudley
+                horizon: ober-silurischer-kalk
+            - taxon: rhenanus_roemer.f_1851_cyathocrinus
+              citedAs: Cyathocrinus Rhenanus Ferd. Roemer
+              authority:
+                source: 1851b_roemer.f
+                pages: 363
+                illustrations:
+                - plate: 8
+                  figures: 2
+              pages: 236
+              occurrences:
+              - locality: coblenz
+                horizon: devonische-grauwacke
+              notes: |
+                "1." of five other species. Without interradials between the
+                second radials (p. 235).
+            - taxon: egertoni_phillips.j_1836
+              citedAs: Cyathocrinus Egertoni
+              authority: null
+              pages: 236
+              synonyms:
+              - taxon: egertoni_phillips.j_1836
+                citedAs: Poteriocrinus Egertoni Phillips Yorksh. II, t. 3, f. 39
+                authority:
+                  auth:
+                  - phillips.j
+                  illustrations:
+                  - plate: 3
+                    figures: 39
+                parents:
+                - taxon: poteriocrinus
+            - taxon: nobilis_phillips.j_1836
+              citedAs: Cyathocrinus nobilis
+              authority: null
+              pages: 236
+              synonyms:
+              - taxon: nobilis_phillips.j_1836
+                citedAs: Poteriocrinus nobilis Phillips Yorksh. II, t. 3, f. 40
+                authority:
+                  auth:
+                  - phillips.j
+                  illustrations:
+                  - plate: 3
+                    figures: 40
+                parents:
+                - taxon: poteriocrinus
+              - taxon: nobilis_phillips.j_1836
+                citedAs: Forbesiocrinus nobilis De Koninck et Le Hon l. c. 121,
+                  t. 2, f. 2 ab
+                authority:
+                  auth:
+                  - koninck
+                  - lehon
+                  year: 1854
+                  pages: 121
+                  illustrations:
+                  - plate: 2
+                    figures: 2
+                parents:
+                - taxon: forbesiocrinus
+            - taxon: macrodactylus_phillips.j_1841
+              citedAs: Cyathocrinus macrodactylus Phillips
+              authority:
+                auth:
+                - phillips.j
+                pages: 29
+                illustrations:
+                - plate: 15
+                  figures: 41
+              pages: 237
+              notes: Cited as Pal. foss.
+            - taxon: polydactylus_mccoy_1844
+              citedAs: Cyathocrinus polydactylus
+              authority: null
+              pages: 237
+              synonyms:
+              - taxon: polydactylus_mccoy_1844
+                citedAs: Taxocrinus polydactylus M'Coy Synops. Carb. Irel. 178,
+                  t. 26, f. 7
+                authority:
+                  auth:
+                  - mccoy
+                  pages: 178
+                  illustrations:
+                  - plate: 26
+                    figures: 7
+                parents:
+                - taxon: taxocrinus
+            - taxon: ramosus_schlotheim_1820
+              citedAs: Cyathocrinus ramosus Schloth.
+              authority:
+                auth:
+                - schlotheim
+              pages: 236
+              occurrences:
+              - horizon: zechstein
+              notes: |
+                The only crinoid so far known from the Zechstein (pp. 224, 236).
+          - taxon: ichthyocrinus
+            citedAs: Ichthyocrinus Conrad
+            authority:
+              auth:
+              - conrad.t.a
+            pages: 237
+            type:
+              taxon: laevis_conrad.t.a_1842
+              citedAs: I. laevis Conrad
+            children:
+            - taxon: laevis_conrad.t.a_1842
+              citedAs: I. laevis Conrad i. Journ. Acad. Nat. Sc. Philad. VIII, 279,
+                t. 15, f. 16
+              authority:
+                source: 1842_conrad.t.a
+                pages: 279
+                illustrations:
+                - plate: 15
+                  figures: 16
+              pages: 237
+              synonyms:
+              - taxon: laevis_conrad.t.a_1842
+                citedAs: Hall New-York Palaeontol. II, 195, t. 43, f. 2 a-p
+                authority:
+                  source: 1852_hall
+                  pages: 195
+                  illustrations:
+                  - plate: 43
+                    figures: 2
+              - taxon: pyriformis_phillips.j_1839
+                tentative: true
+                citedAs: Cyathocrinus pyriformis Phillips i. Murchison Sil. Syst.
+                  672, t. 17, f. 6
+                authority:
+                  source: 1839_murchison
+                  pages: 672
+                  illustrations:
+                  - plate: 17
+                    figures: 6
+                parents:
+                - taxon: cyathocrinus
+                notes: |
+                  "wahrscheinlich identisch, in jedem Falle sehr nahe verwandt".
+          - taxon: schizocrinus
+            citedAs: Schizocrinus Hall
+            authority:
+              auth:
+              - hall
+            pages: 227
+            notes: Only in the list of families.
+          - taxon: dimerocrinus
+            citedAs: Dimerocrinus Phillips
+            authority:
+              auth:
+              - phillips.j
+            pages: 237
+            type:
+              taxon: decadactylus_phillips.j_1839
+              citedAs: D. decadactylus Phillips
+            children:
+            - taxon: decadactylus_phillips.j_1839
+              citedAs: D. decadactylus Phillips i. Murchison Sil. Syst. 674, t.
+                17, f. 4
+              authority:
+                source: 1839_murchison
+                pages: 674
+                illustrations:
+                - plate: 17
+                  figures: 4
+              pages: 237
+          - taxon: heterocrinus
+            citedAs: Heterocrinus Hall
+            authority:
+              source: 1847_hall
+              pages: 278
+              illustrations:
+              - plate: 76
+                figures: 2
+            pages: 238
+            notes: |
+              Under Graphiocrinus: "jedenfalls sehr nahe verwandt, wenn nicht
+              identisch"; if identical Hall's name would have priority. Cited as
+              New-York Palaeont. I. Listed as its own genus on p. 227.
+          - taxon: carpocrinus
+            citedAs: Carpocrinus Joh. Müller
+            authority:
+              auth:
+              - müller.j.p
+            pages: 237
+            type:
+              taxon: simplex_phillips.j_1839
+              citedAs: C. simplex Joh. Müller
+              authority:
+                auth:
+                - müller.j.p
+            synonyms:
+            - taxon: phoenicocrinus
+              citedAs: Phoenicocrinus Austin
+              authority:
+                auth:
+                - austin.t
+              notes: P. 227, in the list of families.
+            notes: |
+              "1." of four genera related to Cyathocrinus and to be put in the
+              same family (pp. 237-238), each with its "Typische Art" and its
+              differences from Cyathocrinus. Footnote: the other species the
+              founder put in the genus belong elsewhere.
+            children:
+            - taxon: simplex_phillips.j_1839
+              citedAs: C. simplex Joh. Müller
+              authority:
+                auth:
+                - müller.j.p
+                pages: 33
+              pages: 237
+              synonyms:
+              - taxon: simplex_phillips.j_1839
+                citedAs: Actinocrites simplex Phillips i. Murchison Sil. Syst. t.
+                  18, f. 8
+                authority:
+                  source: 1839_murchison
+                  illustrations:
+                  - plate: 18
+                    figures: 8
+                parents:
+                - taxon: actinocrinites
+              notes: |
+                Müller's work cited as "über Pentacrinus Caput-Medusae 33".
+          - taxon: lecanocrinus
+            citedAs: Lecanocrinus Hall
+            authority:
+              auth:
+              - hall
+            pages: 227
+            notes: Only in the list of families.
+          - taxon: graphiocrinus
+            citedAs: Graphiocrinus De Koninck et Le Hon
+            authority:
+              auth:
+              - koninck
+              - lehon
+            pages: 238
+            type:
+              taxon: encrinoides_koninck_lehon_1854
+              citedAs: G. encrinoides De Koninck et Le Hon
+            children:
+            - taxon: encrinoides_koninck_lehon_1854
+              citedAs: G. encrinoides De Koninck et Le Hon l. c. 117, t. 4, f. 15
+                ab
+              authority:
+                auth:
+                - koninck
+                - lehon
+                year: 1854
+                pages: 117
+                illustrations:
+                - plate: 4
+                  figures: 15
+              pages: 238
+          - taxon: closterocrinus
+            provisional: true
+            citedAs: Closterocrinus Hall
+            authority:
+              auth:
+              - hall
+            pages: 227
+            notes: Only in the list of families.
+          - taxon: macrostylocrinus
+            citedAs: Macrostylocrinus Hall
+            authority:
+              auth:
+              - hall
+            pages: 227
+            notes: Only in the list of families.
+        - taxon: poteriocrinidae
+          rank: Family
+          citedAs: Poteriocrinidae
+          authority: null
+          pages: 228
+          type:
+            taxon: poteriocrinus
+            citedAs: Poteriocrinus Miller
+            authority:
+              auth:
+              - miller.j.s
+          notes: |
+            "13."; a; bb. Kelchdecke aus unbeweglich verbundenen Schalstücken;
+            α. Kelchdecke zwischen dem Grunde der Arme ausgebreitet; αα.
+            Verzweigungen der Arme getrennt.
+          children:
+          - taxon: poteriocrinus
+            citedAs: Poteriocrinus Miller 1821
+            authority:
+              source: 1821_miller.j.s
+            pages: 238
+            type:
+              taxon: crassus_miller.j.s_1821
+              citedAs: P. crassus
+              authority: null
+            notes: |
+              "der typischen Art seiner Gattung Poteriocrinus (P. crassus)", p.
+              234, in the discussion of Cyathocrinus. Confined to the three
+              older groups, chiefly the Kohlenkalk (p. 239).
+            children:
+            - taxon: tenuis_miller.j.s_1821
+              citedAs: Poteriocrinus tenuis
+              authority: null
+              pages: 239
+              synonyms:
+              - taxon: tenuis_miller.j.s_1821
+                citedAs: Poteriocrinus (Poteriocrinites) tenuis Miller Nat. hist.
+                  Crinoid. 71, c. tab.
+                authority:
+                  source: 1821_miller.j.s
+                  pages: 71
+              - taxon: tenuis_miller.j.s_1821
+                citedAs: Encrinites tenuis Schlotheim Petrfk. III, 94, t. 25, f.
+                  3
+                authority:
+                  auth:
+                  - schlotheim
+                  pages: 94
+                  illustrations:
+                  - plate: 25
+                    figures: 3
+                parents:
+                - taxon: encrinites
+              illustrations:
+              - plate: IV
+                figures: 8
+                notes: Copies after Miller.
+              occurrences:
+              - locality: bristol
+                horizon: kohlenkalk
+                notes: After Miller.
+              - locality: mendip-hills
+                horizon: kohlenkalk
+                notes: After Miller.
+              notes: '"1."; the next species is not numbered.'
+            - taxon: planus_miller.j.s_1821
+              citedAs: Poteriocrinus planus
+              authority: null
+              pages: 239
+              moved:
+                taxon: cyathocrinus
+                authority:
+                  source: 1821_miller.j.s
+              synonyms:
+              - taxon: planus_miller.j.s_1821
+                citedAs: Cyathocrinus planus Miller nat. hist. Crinoid. 85 c. tab.
+                authority:
+                  source: 1821_miller.j.s
+                  pages: 85
+                parents:
+                - taxon: cyathocrinus
+              - taxon: planus_miller.j.s_1821
+                citedAs: Bronn Leth. ed. 1 et 2, I, 62
+                authority:
+                  auth:
+                  - bronn.h.g
+                  pages: 62
+                parents:
+                - taxon: cyathocrinus
+              - taxon: planus_miller.j.s_1821
+                citedAs: Encrinites planus Schlotheim Petrfk. III, 98, t. 26, f.
+                  6
+                authority:
+                  auth:
+                  - schlotheim
+                  pages: 98
+                  illustrations:
+                  - plate: 26
+                    figures: 6
+                parents:
+                - taxon: encrinites
+              illustrations:
+              - plate: IV
+                figures: 6
+                notes: Copies after Miller.
+              occurrences:
+              - locality: clevedon
+                horizon: kohlenkalk
+                notes: After Miller.
+            - taxon: quinquangularis_miller.j.s_1821_cyathocrinites
+              citedAs: C. quinquangularis
+              authority: null
+              pages: 233
+              moved:
+                taxon: cyathocrinus
+                authority:
+                  source: 1821_miller.j.s
+              notes: |
+                With C. planus, "alle Charaktere von Poteriocrinus"; not treated
+                further.
+            - taxon: goniodactylus_phillips.j_1839
+              citedAs: Poteriocrinus (Cyathocrinus) goniodactylus
+              authority:
+                source: 1839_murchison
+                pages: 671
+              pages: 239
+              occurrences:
+              - horizon: silurisch
+              notes: Footnote, with the next.
+            - taxon: capillaris_phillips.j_1839
+              citedAs: P. capillaris Phillips
+              authority:
+                source: 1839_murchison
+                pages: 671
+              pages: 239
+              occurrences:
+              - horizon: silurisch
+            - taxon: fusiformis_roemer.f_1844
+              citedAs: Poteriocrinus fusiformis Ferd. Roemer
+              authority:
+                auth:
+                - roemer.f
+                pages: 61
+                illustrations:
+                - plate: 3
+                  figures: 2
+              pages: 239
+              occurrences:
+              - locality: beerendorf
+                horizon: kalk-der-eifel
+              - locality: gerolstein
+                horizon: kalk-der-eifel
+              notes: |
+                Footnote: the one Devonian species; cited as Rhein.
+                Übergangsgeb.
+          - taxon: mespilocrinus
+            citedAs: Mespilocrinus De Koninck et Le Hon
+            authority:
+              auth:
+              - koninck
+              - lehon
+            pages: 228
+            notes: Only in the list of families.
+          - taxon: woodocrinus
+            citedAs: Woodocrinus Koninck
+            authority:
+              auth:
+              - koninck
+            pages: 228
+            notes: Only in the list of families.
+          - taxon: homocrinus
+            citedAs: Homocrinus Hall
+            authority:
+              auth:
+              - hall
+            pages: 228
+            notes: Only in the list of families.
+          - taxon: thysanocrinus
+            citedAs: Thysanocrinus Hall
+            authority:
+              auth:
+              - hall
+            pages: 228
+            notes: Only in the list of families.
+          - taxon: dendrocrinus
+            citedAs: Dendrocrinus Hall
+            authority:
+              auth:
+              - hall
+            pages: 228
+            notes: Only in the list of families.
+        - taxon: rhodocrinidae
+          rank: Family
+          citedAs: Rhodocrinidae
+          authority: null
+          pages: 228
+          type:
+            taxon: rhodocrinus
+            citedAs: Rhodocrinus Goldf.
+            authority:
+              auth:
+              - goldfuss
+          notes: |
+            "14."; a; bb; α; αα. "zum Typus einer eigenen Familie erheben", p.
+            240.
+          children:
+          - taxon: rhodocrinus
+            citedAs: Rhodocrinus Miller 1821
+            authority:
+              source: 1821_miller.j.s
+            pages: 240
+            type:
+              taxon: verus_miller.j.s_1821
+              citedAs: Rhodocrinus verus
+              authority: null
+            synonyms:
+            - taxon: gilbertsocrinus
+              citedAs: Gilbertsocrinus Phillips 1836
+              authority:
+                auth:
+                - phillips.j
+                year: 1836
+              notes: |
+                Founded on Miller's wrong count of three basals (Yorksh. II,
+                207).
+            notes: |
+              "Goldf." in the list of families, p. 228. "Die typische Art der
+              Gattung, nach welcher Miller die letztere errichtete", p. 241.
+              Five or six species in the three older groups.
+            children:
+            - taxon: verus_miller.j.s_1821
+              citedAs: Rhodocrinus verus
+              authority: null
+              pages: 241
+              synonyms:
+              - taxon: verus_miller.j.s_1821
+                citedAs: Rhodocrinus verus Miller Nat. hist. Crinoid. 106 cum tab.
+                  2
+                authority:
+                  source: 1821_miller.j.s
+                  pages: 106
+              - taxon: verus_miller.j.s_1821
+                citedAs: Bronn Leth. ed. 1 et 2, I (non Goldfuss!)
+                authority:
+                  auth:
+                  - bronn.h.g
+              - taxon: echidnoides_schlotheim_1820
+                citedAs: Encrinites echidnoides Schlotheim Petrfk. I, 333, III,
+                  98
+                authority:
+                  auth:
+                  - schlotheim
+                  pages: 333
+                parents:
+                - taxon: encrinites
+              - taxon: rhodocrinites_schlotheim_1823
+                citedAs: Encrinites Rhodocrinites Schlotheim Petrfk. III, 101, t.
+                  28, f. 3
+                authority:
+                  auth:
+                  - schlotheim
+                  pages: 101
+                  illustrations:
+                  - plate: 28
+                    figures: 3
+                parents:
+                - taxon: encrinites
+              non:
+              - taxon: verus_miller.j.s_1821
+                citedAs: Rh. verus
+                authority:
+                  source: 1831_goldfuss
+                  pages: 198
+                notes: |
+                  Footnote p. 241: Goldfuss's Rh. verus of the Eifel rests on
+                  columnals; so do plate IV figs 2c-e, which Bronn put here.
+              illustrations:
+              - plate: IV
+                figures:
+                - 2a
+                - 2b
+                notes: |
+                  Copies after Miller; three basals drawn in error for five.
+              occurrences:
+              - locality: bristol
+                horizon: kohlenkalk
+                notes: |
+                  After Miller. His Dudley record is "fast ohne Zweifel irrig".
+              notes: '"1."'
+            - taxon: crenatus_goldfuss_1831
+              citedAs: Rhodocrinus crenatus
+              authority: null
+              pages: 241
+              synonyms:
+              - taxon: crenatus_goldfuss_1831
+                citedAs: Rhodocrinus crenatus Goldfuss I, 211, t. 64, f. 3
+                authority:
+                  source: 1831_goldfuss
+                  pages: 211
+                  illustrations:
+                  - plate: 64
+                    figures: 3
+              - taxon: crenatus_goldfuss_1831
+                citedAs: Ferd. Roemer i. Verh. nat. Ver. für Rheinl. und Westph.
+                  Jahrg. VIII, 1851, 358, t. 1, f. 1 a-c
+                authority:
+                  source: 1851b_roemer.f
+                  pages: 358
+                  illustrations:
+                  - plate: 1
+                    figures: 1
+                notes: '"t. 1" as printed; Taf. VII of the volume.'
+              material:
+              - labels: mit der Kelchdecke erhaltenes Exemplar
+                count: 1
+                holder: Krantz
+                notes: |
+                  The specimen of 1851b_roemer.f; the only one known with the
+                  tegmen.
+              illustrations:
+              - plate: IV¹
+                figures: 17
+                of: mit der Kelchdecke erhaltenes Exemplar
+              - plate: IV
+                figures:
+                - 2c
+                - 2d
+                - 2e
+                notes: |
+                  Columnals from the Kalk der Eifel that Bronn put in Rh. verus;
+                  "vielleicht dem Rh. crenatus" (p. 241).
+              occurrences:
+              - locality: eifel
+                horizon: devonischer-kalk
+              notes: '"2."; the one Devonian species.'
+            - taxon: tesseracontadactylus_goldfuss_1831
+              citedAs: Rhodocrinus tesseracontadactylus
+              authority: null
+              pages: 241
+              moved:
+                taxon: actinocrinites
+                authority:
+                  source: 1831_goldfuss
+              synonyms:
+              - taxon: tesseracontadactylus_goldfuss_1831
+                citedAs: Actinocrinites tesseracontadactylus Goldfuss (Petrfk. I,
+                  194, t. 59, f. 5)
+                authority:
+                  source: 1831_goldfuss
+                  pages: 194
+                  illustrations:
+                  - plate: 59
+                    figures: 5
+                parents:
+                - taxon: actinocrinites
+              material:
+              - labels: das von Goldfuss beschriebene Exemplar des Bonner Museum
+                count: 1
+              occurrences:
+              - locality: gottland
+                horizon: silurischer-kalk
+                notes: Inferred from the rock, "sehr wahrscheinlich".
+              notes: |
+                Footnote: the one Silurian species, "fast ohne Zweifel" of this
+                genus; earlier figures by Scheuchzer (Sciagraphia Litholog.
+                curiosa f. 1 A) and König (Icon. sect. t. XIII, f. 154).
+            - taxon: gyratus_goldfuss_1831
+              questionable: true
+              citedAs: Rh. gyratus
+              authority:
+                source: 1831_goldfuss
+                pages: 198
+              pages: 241
+              notes: |
+                Footnote, with Rh. quinquepartitus: columnals from the Eifel,
+                probably of the genus, perhaps of Rh. crenatus.
+            - taxon: quinquepartitus_goldfuss_1831
+              questionable: true
+              citedAs: quinquepartitus
+              authority:
+                source: 1831_goldfuss
+                pages: 198
+              pages: 241
+        - taxon: platycrinidae
+          rank: Family
+          citedAs: Platycrinidae
+          authority: null
+          pages: 228
+          type:
+            taxon: platycrinus
+            citedAs: Platycrinus Miller
+            authority:
+              auth:
+              - miller.j.s
+          notes: '"15."; a; bb; α; αα.'
+          children:
+          - taxon: platycrinus
+            citedAs: Platycrinus Miller 1821
+            authority:
+              source: 1821_miller.j.s
+            pages: 242
+            notes: |
+              Chiefly Kohlenkalk; several Devonian species (whether all are
+              Hexacrinus needs examination) and one undescribed Silurian
+              species, near Pl. megastylus M'Coy, found by Roemer in Decatur
+              County, Tennessee (footnotes p. 244). Austin's Centrocrinus and
+              Pleurocrinus (Monogr. p. 6) are mentioned p. 244 and not taken up.
+              Pl. rugosus Miller is named p. 245 as distinct from Pl. expansus.
+            children:
+            - taxon: laevis_miller.j.s_1821
+              citedAs: Platycrinus laevis
+              authority: null
+              pages: 244
+              synonyms:
+              - taxon: laevis_miller.j.s_1821
+                citedAs: Platycrinus (Platycrinites) laevis Miller Nat. hist. Crinoidea
+                  74
+                authority:
+                  source: 1821_miller.j.s
+                  pages: 74
+                notes: Figures listed p. 245, "fig. caet. exclusis".
+              - taxon: laevis_miller.j.s_1821
+                citedAs: Schlotheim Nachtr. I, 84
+                authority:
+                  auth:
+                  - schlotheim
+                  pages: 84
+              - taxon: laevis_miller.j.s_1821
+                citedAs: Bronn Leth. ed. 1 et 2, I, 60
+                authority:
+                  auth:
+                  - bronn.h.g
+                  pages: 60
+              - taxon: laevis_miller.j.s_1821
+                pars: true
+                citedAs: De Koninck Anim. carb. Belg. 41, t. F, f. 1 c, e, f (fig.
+                  caet. exclusis)
+                authority:
+                  auth:
+                  - koninck
+                  pages: 41
+                  illustrations:
+                  - plate: F
+                    figures:
+                    - 1c
+                    - 1e
+                    - 1f
+              - taxon: laevis_miller.j.s_1821
+                citedAs: Austin Monogr. on rec. and foss. Crinoidea 8, t. 1, f.
+                  1
+                authority:
+                  auth:
+                  - austin.t
+                  - austin.t.j
+                  pages: 8
+                  illustrations:
+                  - plate: 1
+                    figures: 1
+              - taxon: laevis_miller.j.s_1821
+                citedAs: M'Coy Synops. Carb. Irel. 176
+                authority:
+                  auth:
+                  - mccoy
+                  pages: 176
+              - taxon: laevis_miller.j.s_1821
+                citedAs: De Koninck et Le Hon Rech. Crinoid. Belg. 161, t. 5, f.
+                  1, t. 6, f. 1
+                authority:
+                  auth:
+                  - koninck
+                  - lehon
+                  year: 1854
+                  pages: 161
+                  illustrations:
+                  - plate: 5
+                    figures: 1
+                  - plate: 6
+                    figures: 1
+              illustrations:
+              - plate: IV
+                figures: 3
+                notes: Copies after Miller.
+              occurrences:
+              - locality: england
+                horizon: kohlenkalk-obere
+                notes: |
+                  "Mendip Hills und Black-Port unweit Bristol"; upper division
+                  only, after De Koninck.
+              - locality: belgien
+                horizon: kohlenkalk-obere
+                notes: Tournay, Soignies, Feluy, Ecaussinnes, Lüttich.
+              notes: '"1."'
+            - taxon: expansus_mccoy_1844
+              citedAs: Platycrinus expansus
+              authority: null
+              pages: 245
+              synonyms:
+              - taxon: expansus_mccoy_1844
+                citedAs: Platycrinus expansus M'Coy Synops. carb. Irel. 175, t.
+                  25, f. 18, 19
+                authority:
+                  auth:
+                  - mccoy
+                  pages: 175
+                  illustrations:
+                  - plate: 25
+                    figures:
+                    - 18
+                    - 19
+              material:
+              - labels: vollständig erhaltenes Exemplar des Bonner Museum aus Irland
+                count: 1
+                locality: irland
+              illustrations:
+              - plate: IV¹
+                figures: 14
+                of: vollständig erhaltenes Exemplar des Bonner Museum aus Irland
+              occurrences:
+              - locality: irland
+                horizon: kohlenkalk
+              notes: '"2."'
+          - taxon: hexacrinus
+            citedAs: Hexacrinus
+            authority:
+              auth:
+              - austin.t
+              - austin.t.j
+            pages: 243
+            notes: |
+              Devonian species with a sixth piece among the radials; accepted
+              conditionally ("so mag man immerhin ... trennen"). Footnote
+              examples: P. granifer Ferd. Roemer and P. exsculptus Goldf.
+          - taxon: culicocrinus
+            citedAs: Culicocrinus
+            authority:
+              auth:
+              - müller.j.p
+            pages: 243
+            notes: |
+              For a fossil of the Grauwacke of Coblenz; cited from a paper by
+              Wirtgen and Zeiler (Verh. naturh. Ver. Rheinl. Westph. 1854) seen
+              in manuscript.
+          - taxon: marsupiocrinus
+            citedAs: Marsupiocrinus
+            authority:
+              auth:
+              - phillips.j
+            pages: 244
+          - taxon: dichocrinus
+            citedAs: Dichocrinus
+            authority:
+              auth:
+              - münster
+            pages: 244
+            notes: |
+              Cited as Beitr. I, 1, 2; several species in the Kohlenkalk.
+          - taxon: atocrinus
+            questionable: true
+            citedAs: Atocrinus M'Coy 1844
+            authority:
+              auth:
+              - mccoy
+              year: 1844
+            pages: 246
+            type:
+              taxon: milleri_mccoy_1844
+              citedAs: Atocrinus Milleri
+              authority: null
+              fixation: monotypy
+            notes: |
+              "diese angebliche Gattung": with De Koninck (a. a. O. 160),
+              probably founded on a Platycrinus with fused sutures. "Die einzige
+              Art".
+            children:
+            - taxon: milleri_mccoy_1844
+              citedAs: Atocrinus Milleri
+              authority: null
+              pages: 246
+              synonyms:
+              - taxon: milleri_mccoy_1844
+                citedAs: Atocrinus Milleri M'Coy Synops. carb. Irel. 183, t. 25,
+                  f. 20
+                authority:
+                  auth:
+                  - mccoy
+                  pages: 183
+                  illustrations:
+                  - plate: 25
+                    figures: 20
+              illustrations:
+              - plate: IV¹
+                figures: 12
+                notes: Copy after M'Coy.
+              occurrences:
+              - locality: irland
+                horizon: kohlenkalk
+          - taxon: synbathocrinus
+            citedAs: Synbathocrinus (Phillips Yorksh. II)
+            authority:
+              auth:
+              - phillips.j
+            pages: 244
+            notes: '"schon entfernte verwandte Gattung".'
+        - taxon: actinocrinidae
+          rank: Family
+          citedAs: Actinocrinidae
+          authority: null
+          pages: 228
+          type:
+            taxon: actinocrinus
+            citedAs: Actinocrinus Miller
+            authority:
+              auth:
+              - miller.j.s
+          notes: |
+            "16."; a; bb; α; αα. Scheme of the four genera p. 247: a. mouth
+            central, drawn out into a tube (α Actinocrinus, β Batocrinus); b.
+            mouth lateral, no tube (α Amphoracrinus, β Dorycrinus). Genus and
+            family confined to the Kohlenkalk.
+          children:
+          - taxon: actinocrinus
+            citedAs: Actinocrinus Miller 1821
+            authority:
+              source: 1821_miller.j.s
+            pages: 246
+            notes: |
+              The many Silurian and Devonian species referred to Actinocrinus
+              all belong to other genera (p. 248).
+            children:
+            - taxon: stellaris_koninck_lehon_1854
+              citedAs: Actinocrinus stellaris
+              authority: null
+              pages: 248
+              synonyms:
+              - taxon: stellaris_koninck_lehon_1854
+                citedAs: Actinocrinus stellaris De Koninck et Le Hon Rech. sur les
+                  Crinoides du Terr. carbonif. Belg. 144, t. 3, f. 3 ab, f. 4 a-g,
+                  t. 4, f. 3
+                authority:
+                  auth:
+                  - koninck
+                  - lehon
+                  year: 1854
+                  pages: 144
+                  illustrations:
+                  - plate: 3
+                    figures:
+                    - 3
+                    - 4
+                  - plate: 4
+                    figures: 3
+              - taxon: gilbertsoni_koninck_1842
+                citedAs: Actinocrinus Gilbertsoni De Koninck Anim. foss. terr. carbonif.
+                  Belg. 50, t. G, f. 2 (non Miller, nec Phillips)
+                authority:
+                  auth:
+                  - koninck
+                  pages: 50
+                  illustrations:
+                  - plate: G
+                    figures: 2
+              illustrations:
+              - plate: IV¹
+                figures: 18
+              occurrences:
+              - locality: tournay
+                horizon: kohlenkalk-obere
+            - taxon: polydactylus_miller.j.s_1821
+              citedAs: Actinocrinus polydactylus
+              authority: null
+              pages: 248
+              synonyms:
+              - taxon: polydactylus_miller.j.s_1821
+                pars: true
+                citedAs: Actinocrinus (Actinocrinites) polydactylus Miller Nat.
+                  hist. of the Crinoidea 103, t. 1, f. 1 et 2 (fig. caet. exclusis)
+                authority:
+                  source: 1821_miller.j.s
+                  pages: 103
+                  illustrations:
+                  - plate: 1
+                    figures:
+                    - 1
+                    - 2
+              - taxon: polydactylus_miller.j.s_1821
+                citedAs: Schlotheim Nachtr. zur Petrfk. I, 83
+                authority:
+                  auth:
+                  - schlotheim
+                  pages: 83
+              - taxon: polydactylus_miller.j.s_1821
+                citedAs: Bronn Leth. ed. 1 et 2, I, 61
+                authority:
+                  auth:
+                  - bronn.h.g
+                  pages: 61
+              - taxon: polydactylus_miller.j.s_1821
+                citedAs: Phillips Geol. of Yorksh. II, 206, t. 4, f. 17, 18
+                authority:
+                  auth:
+                  - phillips.j
+                  pages: 206
+                  illustrations:
+                  - plate: 4
+                    figures:
+                    - 17
+                    - 18
+              - taxon: polydactylus_miller.j.s_1821
+                citedAs: De Koninck Anim. foss. terr. carbonif. Belg. 51, t. G,
+                  f. 3 ab
+                authority:
+                  auth:
+                  - koninck
+                  pages: 51
+                  illustrations:
+                  - plate: G
+                    figures: 3
+              - taxon: polydactylus_miller.j.s_1821
+                citedAs: M'Coy Synopsis of the char. carb. foss. Irel. 183
+                authority:
+                  auth:
+                  - mccoy
+                  pages: 183
+              - taxon: polydactylus_miller.j.s_1821
+                citedAs: Idem. Brit. Pal. foss. in the Mus. of Cambridge Part II,
+                  121
+                authority:
+                  auth:
+                  - mccoy
+                  pages: 121
+              - taxon: polydactylus_miller.j.s_1821
+                citedAs: De Koninck et Le Hon Crinoides du terr. Carbonif. Belg.
+                  142, t. 4, f. 2
+                authority:
+                  auth:
+                  - koninck
+                  - lehon
+                  year: 1854
+                  pages: 142
+                  illustrations:
+                  - plate: 4
+                    figures: 2
+              - taxon: polydactylus_miller.j.s_1821
+                pars: true
+                citedAs: Encrinites polydactylus Schlotheim Nachtr. Th. II, 1823,
+                  100, t. 27, f. 4 a (fig. caet. exclusis)
+                authority:
+                  auth:
+                  - schlotheim
+                  year: 1823
+                  pages: 100
+                  illustrations:
+                  - plate: 27
+                    figures: 4a
+                parents:
+                - taxon: encrinites
+              illustrations:
+              - plate: IV
+                figures: 4
+                notes: After Miller, reduced.
+              occurrences:
+              - locality: england
+                horizon: kohlenkalk
+                notes: '"Bristol, Hook-Head".'
+              - locality: irland
+                horizon: kohlenkalk
+              - locality: tournay
+                horizon: kohlenkalk
+          - taxon: amphoracrinus
+            citedAs: Amphoracrinus Austin 1848
+            authority:
+              source: 1848_austin.t
+              pages: 292
+            pages: 249
+            type:
+              taxon: gilbertsoni_phillips.j_1836
+              citedAs: Amphoracrinus Gilbertsoni
+              authority: null
+            notes: |
+              Cited as Quart. Journ. geol. soc. IV, 1848, 292. "Diese typische
+              Art, für welche die Gattung errichtet wurde", p. 250. Kept as a
+              genus against De Koninck and Le Hon (a. a. O. 126), who make it a
+              section of Actinocrinus. Two or three species, Kohlenkalk of
+              Europe and North America.
+            children:
+            - taxon: gilbertsoni_phillips.j_1836
+              citedAs: Amphoracrinus Gilbertsoni
+              authority: null
+              pages: 250
+              synonyms:
+              - taxon: gilbertsoni_phillips.j_1836
+                citedAs: Amphoracrinus Gilbertsoni Austin i. Quart. Journ. soc.
+                  geol. IV, 1848, 292
+                authority:
+                  source: 1848_austin.t
+                  pages: 292
+              - taxon: gilbertsoni_phillips.j_1836
+                citedAs: Ferd. Roemer i. Archiv für Naturgesch. Jahrg. XIX, Bd.
+                  I, 213
+                authority:
+                  auth:
+                  - roemer.f
+                  year: 1853
+                  pages: 213
+              - taxon: amphora_cumberland_1826
+                citedAs: Amphora Cumberland Reliquiae conservatae 1826, 37, t. C,
+                  f. 1, 3, 4, 22
+                authority:
+                  auth:
+                  - cumberland
+                  year: 1826
+                  pages: 37
+                  illustrations:
+                  - plate: C
+                    figures:
+                    - 1
+                    - 3
+                    - 4
+                    - 22
+                notes: |
+                  "unter der gleichzeitig generischen und spezifischen Benennung
+                  Amphora" (p. 249).
+              - taxon: gilbertsoni_phillips.j_1836
+                citedAs: Actinocrinites Gilbertsoni (Miller Mss.) Phillips Yorksh.
+                  II, 206, t. 4, f. 19
+                authority:
+                  auth:
+                  - phillips.j
+                  pages: 206
+                  illustrations:
+                  - plate: 4
+                    figures: 19
+                parents:
+                - taxon: actinocrinites
+              - taxon: amphora_goldfuss_1839
+                citedAs: Melocrinus amphora Goldfuss i. Acta Leop. XIX, 341, t.
+                  31, f. 4
+                authority:
+                  auth:
+                  - goldfuss
+                  pages: 341
+                  illustrations:
+                  - plate: 31
+                    figures: 4
+                parents:
+                - taxon: melocrinus
+              - taxon: amphora_portlock_1843
+                citedAs: Actinocrinites amphora (Gilbertsoni) Portlock Londonderry,
+                  347, t. 15, f. 4, 5, 6
+                authority:
+                  auth:
+                  - portlock
+                  pages: 347
+                  illustrations:
+                  - plate: 15
+                    figures:
+                    - 4
+                    - 5
+                    - 6
+                parents:
+                - taxon: actinocrinites
+              - taxon: amphora_portlock_1843
+                citedAs: M'Coy Synops. Carb. Irel. 181
+                authority:
+                  auth:
+                  - mccoy
+                  pages: 181
+                parents:
+                - taxon: actinocrinites
+              occurrences:
+              - locality: england
+                horizon: kohlenkalk
+              - locality: irland
+                horizon: kohlenkalk
+              notes: '"1."; not figured.'
+            - taxon: americanus_roemer.f_1854
+              new: true
+              citedAs: Amphoracrinus Americanus n. sp.
+              pages: 250
+              material:
+              - labels: kleines Exemplar von White-Creek-Springs
+                count: 1
+                locality: white-creek-springs
+                horizon: kohlenkalk
+                preparation: verkieselt
+              - labels: mehre vollständige verkieselte Kelche von White-Creek-Springs
+                locality: white-creek-springs
+                horizon: kohlenkalk
+                notes: Collected by Roemer.
+              - labels: mehre vollständige Kelche von Warsaw
+                holder: Krantz
+                locality: warsaw
+                horizon: kohlenkalk
+              illustrations:
+              - plate: IV¹
+                figures: 15
+                of: kleines Exemplar von White-Creek-Springs
+              occurrences:
+              - locality: white-creek-springs
+                horizon: kohlenkalk
+              - locality: warsaw
+                horizon: kohlenkalk
+              notes: '"2."'
+            - taxon: atlas_mccoy_1849
+              citedAs: Amphoracrinus atlas
+              authority: null
+              pages: 250
+              occurrences:
+              - locality: bolland
+                horizon: kohlenkalk
+              notes: |
+                "3."; no author printed, only "i. Ann. nat. hist. II, 248; Brit.
+                Pal. Foss. Part II, 120, t. 3 D, f. 5" (M'Coy's work, by the
+                citations elsewhere in the text). Near A. Gilbertsoni.
+          - taxon: dorycrinus
+            citedAs: Dorycrinus Ferd. Roemer
+            authority:
+              auth:
+              - roemer.f
+              year: 1853
+              pages: 207
+              illustrations:
+              - plate: 10
+            pages: 249
+            notes: |
+              Cited as Archiv für Naturgesch. Jahrg. XIX, Bd. I, 207-218, t. 10;
+              under Amphoracrinus.
+          - taxon: batocrinus
+            citedAs: Batocrinus Casseday
+            authority:
+              auth:
+              - casseday
+              year: 1854
+              pages: 237
+            pages: 247
+            notes: |
+              Cited as Zeitschr. der Deutsch. geol. Ges. IV, 1854, 237-242.
+        - taxon: melocrinidae
+          rank: Family
+          citedAs: Melocrinidae
+          authority: null
+          pages: 228
+          type:
+            taxon: melocrinus
+            citedAs: Melocrinus Goldf.
+            authority:
+              auth:
+              - goldfuss
+          notes: |
+            "17."; a; bb; α; αα. Raised to a family of its own beside the
+            Actinocriniden, pp. 247, 251.
+          children:
+          - taxon: melocrinus
+            citedAs: Melocrinus Goldfuss
+            authority:
+              auth:
+              - goldfuss
+            pages: 250
+            type:
+              taxon: hieroglyphicus_goldfuss_1831
+              citedAs: Melocrinus hieroglyphicus
+              authority: null
+            notes: |
+              "Die typische Art ist", p. 251. P. 252: the species fall into two
+              groups by the mouth and tegmen. Group A (mouth excentric): type M.
+              hieroglyphicus, and M. verrucosus. Group B is raised to the genus
+              Castanocrinus in the footnote. Devonian of the Rhenish-Belgian
+              slate mountains.
+            children:
+            - taxon: hieroglyphicus_goldfuss_1831
+              citedAs: Melocrinus hieroglyphicus
+              authority: null
+              pages: 251
+              synonyms:
+              - taxon: hieroglyphicus_goldfuss_1831
+                citedAs: Melocrinus hieroglyphicus Goldfuss Petrf. I, 197, t. 60,
+                  f. 1, A-E
+                authority:
+                  source: 1831_goldfuss
+                  pages: 197
+                  illustrations:
+                  - plate: 60
+                    figures: 1
+              - taxon: hieroglyphicus_goldfuss_1831
+                citedAs: i. Acta Leop. XIX, 339
+                authority:
+                  auth:
+                  - goldfuss
+                  pages: 339
+              - taxon: hieroglyphicus_goldfuss_1831
+                citedAs: Bronn Leth. ed. 1 et 2, I, 63
+                authority:
+                  auth:
+                  - bronn.h.g
+                  pages: 63
+              material:
+              - labels: die von Goldfuss beschriebenen Exemplare von Stollberg (Bonner
+                  Museum)
+                locality: stollberg
+              illustrations:
+              - plate: IV
+                figures: 10
+                notes: After Goldfuss; five basals drawn in error for four.
+              occurrences:
+              - locality: stollberg
+                horizon: devonisch-obere
+                notes: After Goldfuss; the level inferred from Senzelles.
+              - locality: senzelles
+                horizon: devonisch-obere
+            - taxon: verrucosus_goldfuss_1839
+              citedAs: M. verrucosus Goldfuss
+              pages: 252
+              material:
+              - labels: einziges Exemplar des Bonner Museum
+                count: 1
+              occurrences:
+              - locality: eifel
+                horizon: kalk-der-eifel
+              notes: Group A.
+            - taxon: laevis_goldfuss_1831
+              provisional: true
+              citedAs: Melocrinus laevis Goldfuss
+              pages: 253
+              occurrences:
+              - locality: franken
+                notes: '"aus älteren Schichten Frankens".'
+              notes: |
+                On a calyx fragment; its belonging to the genus "sehr
+                zweifelhaft, kaum wahrscheinlich".
+          - taxon: castanocrinus
+            new: true
+            citedAs: Castanocrinus
+            pages: 252
+            type:
+              taxon: gibbosus_goldfuss_1831
+              citedAs: M. gibbosus Goldfuss
+            notes: |
+              Footnote to group B of Melocrinus (mouth central or subcentral,
+              tegmen of many irregular plates): "nenne ich dieselbe
+              Castanocrinus". "Castanocrinus Ferd. Roemer" in the list of
+              families, p. 228. The species stay printed as "M." in the text;
+              "Typische Art: M. gibbosus" is printed of the group.
+            children:
+            - taxon: gibbosus_goldfuss_1831
+              citedAs: M. gibbosus Goldfuss
+              pages: 252
+              occurrences:
+              - locality: eifel
+                horizon: kalk-der-eifel
+            - taxon: pyramidalis_goldfuss_1839
+              citedAs: M. pyramidalis Goldfuss
+              pages: 252
+              occurrences:
+              - locality: eifel
+                horizon: kalk-der-eifel
+              notes: '"1."'
+            - taxon: fornicatus_goldfuss_1839
+              questionable: true
+              citedAs: M. fornicatus Goldf.
+              pages: 252
+              material:
+              - labels: Exemplar des Bonner Museum, auf welchem die Beschreibung
+                  von Goldfuss beruht
+                count: 1
+              occurrences:
+              - locality: eifel
+                horizon: kalk-der-eifel
+              notes: '"2."; needs closer examination (p. 253).'
+          - taxon: phillipsocrinus
+            provisional: true
+            citedAs: Phillipsocrinus M'Coy
+            authority:
+              auth:
+              - mccoy
+            pages: 228
+            notes: Only in the list of families.
+        - taxon: ctenocrinidae
+          rank: Family
+          citedAs: Ctenocrinidae
+          authority: null
+          pages: 228
+          type:
+            taxon: ctenocrinus
+            citedAs: Ctenocrinus Bronn
+            authority:
+              auth:
+              - bronn.h.g
+          notes: '"18."; a; bb; α; αα.'
+          children:
+          - taxon: ctenocrinus
+            citedAs: Ctenocrinus Bronn 1840
+            authority:
+              auth:
+              - bronn.h.g
+              year: 1840
+            pages: 253
+            type:
+              taxon: typus_bronn.h.g_1840
+              citedAs: Ctenocrinus typus Bronn
+            notes: |
+              "Die typische Art, für welche Bronn die Gattung errichtete", p.
+              254. Three or four species, all Devonian.
+            children:
+            - taxon: typus_bronn.h.g_1840
+              citedAs: Ctenocrinus typus Bronn i. Jahrb. 1840, 542, t. 8, f. B
+              authority:
+                auth:
+                - bronn.h.g
+                year: 1840
+                pages: 542
+                illustrations:
+                - plate: 8
+                  figures: B
+              pages: 254
+              synonyms:
+              - taxon: typus_bronn.h.g_1840
+                citedAs: Ferd. Roemer Rhein. Übergangsgeb. 60, t. 1, f. 1
+                authority:
+                  auth:
+                  - roemer.f
+                  pages: 60
+                  illustrations:
+                  - plate: 1
+                    figures: 1
+              - taxon: typus_bronn.h.g_1840
+                citedAs: idem. i. Verh. des naturh. Ver. für Rheinl. und Westph.
+                authority:
+                  source: 1851b_roemer.f
+                  pages: 366
+              - taxon: pinnatus_goldfuss_1831
+                pars: true
+                citedAs: Cyathocrinus pinnatus Goldfuss I, 190, t. 58, f. 7 (pars)
+                authority:
+                  source: 1831_goldfuss
+                  pages: 190
+                  illustrations:
+                  - plate: 58
+                    figures: 7
+                parents:
+                - taxon: cyathocrinus
+              illustrations:
+              - plate: IV
+                figures: 7
+                notes: A single arm copied from Goldfuss's fig. 7 a.
+              occurrences:
+              - locality: siegen
+                horizon: grauwacke-von-coblenz
+              - locality: coblenz
+                horizon: grauwacke-von-coblenz
+              notes: '"1."'
+            - taxon: stellaris_roemer.f_1852
+              citedAs: Ctenocrinus stellaris
+              authority: null
+              pages: 254
+              synonyms:
+              - taxon: stellaris_roemer.f_1852
+                citedAs: Ctenocrinus stellaris Ferd. Roemer i. Verh. des nat. Ver.
+                  für Rheinl. und Westph. IX, 1852, 283, t. 2, f. 2 a-c
+                authority:
+                  auth:
+                  - roemer.f
+                  year: 1852
+                  pages: 283
+                  illustrations:
+                  - plate: 2
+                    figures: 2
+              illustrations:
+              - plate: IV¹
+                figures: 19
+              occurrences:
+              - locality: lüdenscheid
+                horizon: alter-des-eifeler-kalks
+              notes: '"2."'
+            - taxon: decadactylus_goldfuss_1839
+              citedAs: Ctenocrinus decadactylus Ferd. Roemer Rhein. Übergangsgeb.
+                61
+              authority:
+                auth:
+                - roemer.f
+                pages: 61
+              pages: 255
+              moved:
+                taxon: actinocrinus
+                authority:
+                  auth:
+                  - goldfuss
+              synonyms:
+              - taxon: decadactylus_goldfuss_1839
+                citedAs: Actinocrinus decadactylus Goldfuss i. Acta Leop. XIX, 342,
+                  t. 31, f. 5
+                authority:
+                  auth:
+                  - goldfuss
+                  pages: 342
+                  illustrations:
+                  - plate: 31
+                    figures: 5
+                parents:
+                - taxon: actinocrinus
+              - taxon: decadactylus_goldfuss_1839
+                tentative: true
+                citedAs: Ct. decadactylus bei A. Roemer Beitr. zur geol. Kenntn.
+                  des nordw. Harzgeb. 1850, 2, t. 1, f. 1
+                authority:
+                  auth:
+                  - roemer.f.a
+                  year: 1850
+                  pages: 2
+                  illustrations:
+                  - plate: 1
+                    figures: 1
+              occurrences:
+              - locality: coblenz
+                horizon: devonische-grauwacke
+              notes: '"3."'
+          - taxon: pradocrinus
+            citedAs: Pradocrinus
+            authority:
+              auth:
+              - verneuil
+              pages: 137
+              illustrations:
+              - plate: 2
+                figures: 11
+            pages: 254
+            notes: |
+              Kept apart from Ctenocrinus against De Koninck (Crinoides du
+              terrain Carbonif. Belg. 127), in the same family. Cited as Bullet.
+              soc. geol. Fr. 2ème Ser. VII; Devonian of Spain.
+          - taxon: periechocrinus
+            citedAs: Periechocrinus Austin
+            authority:
+              auth:
+              - austin.t
+            pages: 228
+            type:
+              taxon: costatus_austin.t_1843
+              citedAs: P. costatus Aust.
+            notes: Footnote to the list of families.
+            children:
+            - taxon: costatus_austin.t_1843
+              citedAs: P. costatus Aust.
+              authority:
+                auth:
+                - austin.t
+              pages: 228
+              synonyms:
+              - taxon: moniliformis_miller.j.s_1821
+                citedAs: Actinocrinites moniliformis Miller bei Phillips i. Murchison
+                  Sil. Syst. t. 18, f. 4
+                authority:
+                  source: 1839_murchison
+                  illustrations:
+                  - plate: 18
+                    figures: 4
+                parents:
+                - taxon: actinocrinites
+          - taxon: glyptocrinus
+            citedAs: Glyptocrinus Hall
+            authority:
+              auth:
+              - hall
+            pages: 228
+            notes: Only in the list of families.
+          - taxon: saccocrinus
+            citedAs: Saccocrinus Hall
+            authority:
+              auth:
+              - hall
+            pages: 228
+            notes: Only in the list of families.
+          - taxon: scyphocrinus
+            citedAs: Scyphocrinus Zenker 1833
+            authority:
+              auth:
+              - zenker
+              year: 1833
+            pages: 255
+            type:
+              taxon: elegans_zenker_1833
+              citedAs: Scyphocrinus elegans
+              authority: null
+              fixation: monotypy
+            notes: |
+              "Die einzige Art". Placed in Ctenocrinidae by the list of
+              families, p. 228.
+            children:
+            - taxon: elegans_zenker_1833
+              citedAs: Scyphocrinus elegans
+              authority: null
+              pages: 255
+              synonyms:
+              - taxon: elegans_zenker_1833
+                citedAs: Scyphonocrinites elegans Zenker Beitr. Natg. Urw. 26, t.
+                  4, f. A-F
+                authority:
+                  auth:
+                  - zenker
+                  year: 1833
+                  pages: 26
+                  illustrations:
+                  - plate: 4
+                    figures:
+                    - A
+                    - B
+                    - C
+                    - D
+                    - E
+                    - F
+                parents:
+                - taxon: scyphonocrinites
+              - taxon: elegans_zenker_1833
+                tentative: true
+                citedAs: Münster Beitr. III, 112, t. 9, f. 8 (?)
+                authority:
+                  auth:
+                  - münster
+                  pages: 112
+                  illustrations:
+                  - plate: 9
+                    figures: 8
+              illustrations:
+              - plate: IV
+                figures: 5
+                notes: After Zenker.
+              occurrences:
+              - locality: karlstein
+                horizon: silurisch
+        - taxon: sagenocrinidae
+          rank: Family
+          citedAs: Sagenocrinidae
+          authority: null
+          pages: 228
+          type:
+            taxon: sagenocrinus
+            citedAs: Sagenocrinus Austin
+            authority:
+              auth:
+              - austin.t
+          notes: '"19."; a; bb; α; αα.'
+          children:
+          - taxon: sagenocrinus
+            citedAs: Sagenocrinus Austin
+            authority:
+              auth:
+              - austin.t
+              year: 1843
+              pages: 195
+            pages: 228
+            type:
+              taxon: expansus_phillips.j_1839
+              citedAs: S. expansus
+              authority: null
+            notes: |
+              Footnote to the list of families; cited as Ann. nat. hist. XI,
+              1843, 195 seq.
+            children:
+            - taxon: expansus_phillips.j_1839
+              citedAs: S. expansus
+              authority: null
+              pages: 228
+              synonyms:
+              - taxon: expansus_phillips.j_1839
+                citedAs: Actinocrinites expansus Phillips i. Murchison Sil. Syst.
+                  674, t. 17, f. 9
+                authority:
+                  source: 1839_murchison
+                  pages: 674
+                  illustrations:
+                  - plate: 17
+                    figures: 9
+                parents:
+                - taxon: actinocrinites
+        - taxon: anthocrinidae
+          rank: Family
+          citedAs: Anthocrinidae
+          authority: null
+          pages: 228
+          type:
+            taxon: anthocrinus
+            citedAs: Anthocrinus Joh. Müller
+            authority:
+              auth:
+              - müller.j.p
+          notes: |
+            "20."; a; bb; α; ββ. Verzweigungen der Arme zu fünf
+            Blumenblatt-förmigen, netzförmig durchbrochenen Lamellen verwachsen.
+            "Familie der Anthocriniden", p. 256.
+          children:
+          - taxon: anthocrinus
+            citedAs: Anthocrinus Joh. Müller 1853
+            authority:
+              source: 1854_müller.j.p
+              pages: 67
+            pages: 255
+            type:
+              taxon: loveni_müller.j.p_1854
+              citedAs: Anthocrinus Loveni Joh. Müller
+              fixation: monotypy
+            notes: |
+              "Die einzige bekannte Art". Müller's memoir cited as read 1853,
+              pp. 67-72, Berlin 1854.
+            children:
+            - taxon: loveni_müller.j.p_1854
+              citedAs: Anthocrinus Loveni Joh. Müller
+              authority:
+                source: 1854_müller.j.p
+                illustrations:
+                - plate: VIII
+              pages: 256
+              occurrences:
+              - locality: gottland
+                horizon: ober-silurischer-kalk
+          - taxon: crotalocrinus
+            provisional: true
+            citedAs: Crotalocrinus
+            authority:
+              auth:
+              - austin.t
+            pages: 256
+            notes: |
+              "?" in the list of families, p. 228; p. 256, put "wenigstens der
+              gleichen Familie" on a fired-clay model from a set of models of
+              Dudley crinoids.
+            children:
+            - taxon: rugosus_miller.j.s_1821_cyathocrinites
+              citedAs: Crotalocrinus rugosus Austin
+              authority:
+                auth:
+                - austin.t
+              pages: 256
+              synonyms:
+              - taxon: rugosus_miller.j.s_1821_cyathocrinites
+                citedAs: Cyathocrinites rugosus Miller
+                authority:
+                  source: 1821_miller.j.s
+                parents:
+                - taxon: cyathocrinites
+        - taxon: eucalyptocrinidae
+          rank: Family
+          citedAs: Eucalyptocrinidae
+          authority: null
+          pages: 229
+          type:
+            taxon: eucalyptocrinus
+            citedAs: Eucalyptocrinus Goldf.
+            authority:
+              auth:
+              - goldfuss
+          notes: |
+            "21."; a; bb; β. Kelchdecke über die Spitze der Arme sich erhebend.
+            "nothwendig zum Typus einer eigenen Familie erhoben", p. 258.
+          children:
+          - taxon: eucalyptocrinus
+            citedAs: Eucalyptocrinus Goldfuss 1826
+            authority:
+              auth:
+              - goldfuss
+              year: 1826
+            pages: 257
+            type:
+              taxon: rosaceus_goldfuss_1831
+              citedAs: Eucalyptocrinus rosaceus
+              authority: null
+            synonyms:
+            - taxon: hypanthocrinus
+              citedAs: Hypanthocrinus Phillips 1839
+              authority:
+                source: 1839_murchison
+                pages: 672
+              notes: '"Hypanthocrinites" in the text, p. 258.'
+            notes: |
+              "Die typische Art, für welche Goldfuss die Gattung errichtete", p.
+              259. Several Upper Silurian species, one Devonian; the Silurian
+              species may later be separated generically (pp. 258-259).
+            children:
+            - taxon: rosaceus_goldfuss_1831
+              citedAs: Eucalyptocrinus rosaceus
+              authority: null
+              pages: 259
+              synonyms:
+              - taxon: rosaceus_goldfuss_1831
+                citedAs: Eucalyptocrinus rosaceus Goldfuss Petrf. I, 214, t. 64,
+                  f. 7
+                authority:
+                  source: 1831_goldfuss
+                  pages: 214
+                  illustrations:
+                  - plate: 64
+                    figures: 7
+              - taxon: rosaceus_goldfuss_1831
+                citedAs: i. Acta Leop. XIX, 335, t. 30, f. 6
+                authority:
+                  auth:
+                  - goldfuss
+                  pages: 335
+                  illustrations:
+                  - plate: 30
+                    figures: 6
+              - taxon: rosaceus_goldfuss_1831
+                citedAs: Ferd. Roemer Rhein. Überg. 64
+                authority:
+                  auth:
+                  - roemer.f
+                  pages: 64
+              - taxon: rosaceus_goldfuss_1831
+                citedAs: De Koninck et Le Hon Crinoides Carb. Belg. 73, 74
+                authority:
+                  auth:
+                  - koninck
+                  - lehon
+                  year: 1854
+                  pages: 73
+              material:
+              - labels: vollständiges Exemplar des Bonner Museums
+                count: 1
+                notes: |
+                  The one figured by Goldfuss, Act. Leop. XIX, t. 30, f. 6.
+              illustrations:
+              - plate: IV¹
+                figures:
+                - 20a
+                - 20b
+                of: vollständiges Exemplar des Bonner Museums
+              - plate: IV¹
+                figures: 20c
+              - plate: IV
+                figures: 11
+                notes: Cited in the heading; not explained in the text.
+              occurrences:
+              - locality: eifel
+                horizon: devonischer-kalk
+              - locality: westphalen
+                horizon: devonischer-kalk
+            - taxon: decorus_phillips.j_1839
+              citedAs: Eucalyptocrinus decorus Hall Palaeont. of New-York II, 207,
+                t. 47, f. 1, 2, 3
+              authority:
+                source: 1852_hall
+                pages: 207
+                illustrations:
+                - plate: 47
+                  figures:
+                  - 1
+                  - 2
+                  - 3
+              pages: 259
+              synonyms:
+              - taxon: decorus_phillips.j_1839
+                citedAs: Hypanthocrinites decorus Phillips i. Murchison Sil. Syst.
+                  672, t. 17, f. 3
+                authority:
+                  source: 1839_murchison
+                  pages: 672
+                  illustrations:
+                  - plate: 17
+                    figures: 3
+                parents:
+                - taxon: hypanthocrinites
+              material:
+              - labels: Exemplar von Lockport
+                count: 1
+                locality: lockport
+                notes: Roemer's own, mentioned p. 258 for the pinnules.
+              occurrences:
+              - locality: dudley
+                horizon: ober-silurischer-kalk
+              - locality: lockport
+                horizon: ober-silurischer-kalk
+              notes: '"1."'
+            - taxon: granulatus_lewis_1847
+              questionable: true
+              citedAs: Eucalyptocrinus granulatus Morris Catal. Brit. Foss. sec.
+                ed. 79
+              authority:
+                auth:
+                - morris
+                pages: 79
+              pages: 260
+              synonyms:
+              - taxon: granulatus_lewis_1847
+                citedAs: Hypanthocrinites granulatus Lewis i. London Geol. Journ.
+                  1847, p. 99, t. 21
+                authority:
+                  auth:
+                  - lewis
+                  year: 1847
+                  pages: 99
+                  illustrations:
+                  - plate: 21
+                parents:
+                - taxon: hypanthocrinites
+              occurrences:
+              - locality: walsall
+                horizon: ober-silurisch
+              notes: |
+                Printed twice, as "2." (p. 259, shorter citation) and again as
+                "5.", where its specific independence is said to need
+                examination.
+            - taxon: caelatus_hall_1843
+              citedAs: Eucalyptocrinus caelatus Hall Palaeontol. of New-York II,
+                210, t. 47, f. 4 a-e
+              authority:
+                source: 1852_hall
+                pages: 210
+                illustrations:
+                - plate: 47
+                  figures: 4
+              pages: 260
+              occurrences:
+              - locality: lockport
+                horizon: ober-silurisch
+              notes: '"3."'
+            - taxon: papulosus_hall_1852
+              citedAs: Eucalyptocrinus papulosus J. Hall ibidem 211, t. 47, f. 5
+              authority:
+                source: 1852_hall
+                pages: 211
+                illustrations:
+                - plate: 47
+                  figures: 5
+              pages: 260
+              occurrences:
+              - locality: lockport
+                horizon: ober-silurisch
+              - locality: perryville
+                horizon: ober-silurisch
+                notes: Observed by Roemer.
+              notes: '"4."'
+            - taxon: polydactylus_mccoy_1851
+              questionable: true
+              citedAs: Eucalyptocrinus polydactylus M'Coy Brit. Pal. Foss. Part.
+                II, 58, t. 1 D, f. 2
+              authority:
+                auth:
+                - mccoy
+                pages: 58
+                illustrations:
+                - plate: 1 D
+                  figures: 2
+              pages: 260
+              occurrences:
+              - locality: dudley
+              notes: '"6."; needs confirmation.'
+            - taxon: regularis_hisinger_1840
+              citedAs: Eucalyptocrinus regularis Bronn Ind. Palaeontol. I, 474
+              authority:
+                auth:
+                - bronn.h.g
+                pages: 474
+              pages: 260
+              moved:
+                taxon: actinocrinites
+                authority:
+                  auth:
+                  - hisinger
+              synonyms:
+              - taxon: regularis_hisinger_1840
+                citedAs: Actinocrinites regularis Hisinger Leth. Suec. Supplem.
+                  II, 1840
+                authority:
+                  auth:
+                  - hisinger
+                  year: 1840
+                parents:
+                - taxon: actinocrinites
+              occurrences:
+              - locality: wisby
+                horizon: ober-silurischer-kalk
+              notes: '"7."'
+        - taxon: haplocrinidae
+          rank: Family
+          citedAs: Haplocrinidae
+          authority: null
+          pages: 229
+          type:
+            taxon: haplocrinus
+            citedAs: Haplocrinus Steininger
+            authority:
+              auth:
+              - steininger
+          notes: |
+            "22."; b. Arme unvollkommen entwickelt. "Typische Gattung:
+            Haplocrinus Steininger; ? Coccocrinus Joh. Müller".
+          children:
+          - taxon: haplocrinus
+            citedAs: Haplocrinus Steininger 1834
+            authority:
+              auth:
+              - steininger
+              year: 1834
+            pages: 260
+            notes: Two species in Devonian beds.
+            children:
+            - taxon: mespiliformis_goldfuss_1831
+              citedAs: Haplocrinus mespiliformis
+              authority: null
+              pages: 261
+              synonyms:
+              - taxon: mespiliformis_goldfuss_1831
+                citedAs: Haplocrinus mespiliformis Ferd. Roemer Rhein. 63
+                authority:
+                  auth:
+                  - roemer.f
+                  pages: 63
+              - taxon: mespiliformis_goldfuss_1831
+                citedAs: Bronn Ind. Pal. 569
+                authority:
+                  auth:
+                  - bronn.h.g
+                  pages: 569
+              - taxon: mespiliformis_goldfuss_1831
+                citedAs: Eugeniacrinites mespiliformis Goldfuss Petrf. I, 213, t.
+                  64, f. 6
+                authority:
+                  source: 1831_goldfuss
+                  pages: 213
+                  illustrations:
+                  - plate: 64
+                    figures: 6
+                parents:
+                - taxon: eugeniacrinites
+              - taxon: sphaeroideus_steininger_1834
+                citedAs: Haplocrinus sphaeroideus Steininger i. Bull. soc. géol.
+                  Fr. VIII, 232
+                authority:
+                  auth:
+                  - steininger
+                  pages: 232
+              - taxon: sphaeroideus_steininger_1834
+                citedAs: i. Mem. soc. géol. Fr. I, 232, t. 8, f. 19
+                authority:
+                  auth:
+                  - steininger
+                  pages: 232
+                  illustrations:
+                  - plate: 8
+                    figures: 19
+                notes: Both citations print page 232.
+              illustrations:
+              - plate: IV
+                figures: 13
+                notes: Copies after Goldfuss.
+              occurrences:
+              - locality: gerolstein-ort
+                horizon: devonischer-kalk
+              notes: '"1."'
+            - taxon: stellaris_roemer.f_1844
+              citedAs: Haplocrinus stellaris Ferd. Roemer Rhein. Überg. 63, t. 3,
+                f. 5
+              authority:
+                auth:
+                - roemer.f
+                pages: 63
+                illustrations:
+                - plate: 3
+                  figures: 5
+              pages: 261
+              synonyms:
+              - taxon: stellaris_roemer.f_1844
+                citedAs: Sandberger i. Jahrb. 1843, 777
+                authority:
+                  auth:
+                  - sandberger
+                  year: 1843
+                  pages: 777
+              occurrences:
+              - locality: enkeberg
+                horizon: devonisch-obere-eisenkalk
+              - locality: weilburg
+                horizon: devonisch-obere-eisenkalk
+              notes: '"2."'
+          - taxon: coccocrinus
+            provisional: true
+            citedAs: Coccocrinus Joh. Müller
+            authority:
+              auth:
+              - müller.j.p
+            pages: 229
+            notes: Only in the list of families.
+        - taxon: gasterocomidae
+          rank: Family
+          citedAs: Gasterocomidae
+          authority: null
+          pages: 229
+          type:
+            taxon: gasterocoma
+            citedAs: Gasterocoma Goldf.
+            authority:
+              auth:
+              - goldfuss
+          notes: '"23."; b. Arme unvollkommen entwickelt.'
+          children:
+          - taxon: gasterocoma
+            citedAs: Gasterocoma Goldf.
+            authority:
+              auth:
+              - goldfuss
+            pages: 229
+            notes: Only in the list of families.
+    - taxon: cystideen
+      rank: Suborder
+      citedAs: Cystideen
+      authority:
+        source: 1845_buch
+      pages: 262
+      notes: |
+        "L. v. Buch (1845) die Cystideen", p. 223. "II. Cystideen.", definition
+        p. 262; literature p. 261. "Uebersicht über die Gattungen der
+        Cystideen", p. 266: A. Kelch gestielt (a. mit Kelchporen: aa. paired
+        pores, Diploporiten; bb. pore rhombs: aα rhombs on all plates, bβ single
+        rhombs; b. ohne Kelchporen); B. Kelch ungestielt. Only the Diploporiten
+        have a name, so the other genera stand directly under the Cystideen,
+        each with its place in the key in its note. Confined to the Silurian but
+        for two species of Agelacrinus (p. 265).
+      children:
+      - taxon: diploporiten
+        citedAs: Diploporiten Joh. Müller's
+        authority:
+          source: 1854_müller.j.p
+        pages: 266
+        notes: |
+          A. a. aa. "Kelchporen nicht in rautenförmigen Figuren angeordnet,
+          sondern paarweise die Täfelchen durchbohrend". No rank word; on p. 264
+          the first of two "Gruppen von Cystideen" after Joh. Müller.
+        children:
+        - taxon: sphaeronites
+          emended: true
+          citedAs: Sphaeronites
+          authority:
+            source: 1854_müller.j.p
+          pages: 266
+          type:
+            taxon: pomum_gyllenhaal_1772
+            citedAs: Sphaeronites pomum Hisinger
+            authority:
+              auth:
+              - hisinger
+          notes: |
+            Footnote: Joh. Müller proposes the name, formerly a synonym of
+            Echinosphaerites, in another sense, for a genus whose type is
+            Sphaeronites pomum Hisinger.
+          children:
+          - taxon: pomum_gyllenhaal_1772
+            citedAs: Sphaeronites pomum Hisinger
+            authority:
+              auth:
+              - hisinger
+            pages: 264
+        - taxon: protocrinites
+          citedAs: Protocrinites Eichwald
+          authority:
+            auth:
+            - eichwald
+          pages: 266
+          type:
+            taxon: oviformis_eichwald_1840
+            citedAs: Protocrinites oviformis Eichwald
+          notes: '"Protocrinus oviformis" on pp. 262 and 264.'
+          children:
+          - taxon: oviformis_eichwald_1840
+            citedAs: Protocrinites oviformis Eichwald
+            authority:
+              auth:
+              - eichwald
+            pages: 266
+        - taxon: glyptosphaerites
+          citedAs: Glyptosphaerites Joh. Müller
+          authority:
+            source: 1854_müller.j.p
+          pages: 266
+          type:
+            taxon: leuchtenbergii_volborth_1846
+            citedAs: Sphaeronites Leuchtenbergi Volborth
+          children:
+          - taxon: leuchtenbergii_volborth_1846
+            citedAs: Sphaeronites Leuchtenbergi Volborth
+            authority:
+              auth:
+              - volborth
+            pages: 266
+            moved:
+              taxon: sphaeronites
+              authority:
+                auth:
+                - volborth
+            synonyms:
+            - taxon: pomum_leuchtenberg_1843
+              citedAs: Sphaeronites pomum Leuchtenberg, non Hisinger!
+              authority:
+                auth:
+                - leuchtenberg
+              parents:
+              - taxon: sphaeronites
+      - taxon: echinosphaerites
+        citedAs: Echinosphaerites Wahlenberg 1821
+        authority:
+          auth:
+          - wahlenberg
+          year: 1821
+        pages: 266
+        type:
+          taxon: aurantium_gyllenhaal_1772
+          citedAs: Echinosphaerites aurantium
+          authority: null
+        synonyms:
+        - taxon: sphaeronites
+          citedAs: Sphaeronites Hisinger 1828
+          authority:
+            source: 1828_hisinger
+        notes: |
+          A. a. bb. aα. α: rhombs on all plates, calyx of an indefinite larger
+          number of pieces. "die eigentlich typische Form der Cystideen", p.
+          267; "Die typische Art ist", p. 267. Lower Silurian of Scandinavia and
+          Russia. E. aranea is named on p. 264.
+        children:
+        - taxon: aurantium_gyllenhaal_1772
+          citedAs: Echinosphaerites aurantium
+          authority: null
+          pages: 267
+          synonyms:
+          - taxon: aurantium_gyllenhaal_1772
+            citedAs: Echinosphaerites aurantium Wahlenberg i. Act. Upsal. 1821,
+              VIII, 52
+            authority:
+              auth:
+              - wahlenberg
+              year: 1821
+              pages: 52
+          - taxon: aurantium_gyllenhaal_1772
+            citedAs: Pander Russ. Beitr. 144, t. 2, f. 21, t. 29, f. 2, 3
+            authority:
+              source: 1830_pander
+              pages: 144
+              illustrations:
+              - plate: 2
+                figures: 21
+              - plate: 29
+                figures:
+                - 2
+                - 3
+          - taxon: aurantium_gyllenhaal_1772
+            citedAs: M. V. K. Russia II, 20, t. 1, f. 8, t. 27, f. 6
+            authority:
+              auth:
+              - murchison
+              - verneuil
+              - keyserling
+              pages: 20
+              illustrations:
+              - plate: 1
+                figures: 8
+              - plate: 27
+                figures: 6
+          - taxon: aurantium_gyllenhaal_1772
+            citedAs: Bronn Ind. Pal. I, 448
+            authority:
+              auth:
+              - bronn.h.g
+              pages: 448
+          - taxon: aurantium_gyllenhaal_1772
+            citedAs: Quenstedt Handb. der Petrf. 627, t. 55, f. 21, 22
+            authority:
+              auth:
+              - quenstedt
+              pages: 627
+              illustrations:
+              - plate: 55
+                figures:
+                - 21
+                - 22
+          - taxon: ostracion-sp_walch_1776
+            citedAs: Ostracion Walch i. Naturforsch. VIII, 259, t. 5, f. 1, 2
+            authority:
+              source: 1776_walch
+              pages: 259
+              illustrations:
+              - plate: 5
+                figures:
+                - 1
+                - 2
+          - taxon: aurantium_gyllenhaal_1772
+            citedAs: Echinus aurantium Gyllenhall i. Acad. Vetensc. Handl. 1772,
+              242
+            authority:
+              source: 1772_gyllenhaal
+              pages: 242
+            parents:
+            - taxon: echinus
+          - taxon: strangwaysii_koenig_1825
+            citedAs: Leucophthalmus Strangwaysii König Icon. sect. t. 1, f. 1
+            authority:
+              auth:
+              - koenig
+              illustrations:
+              - plate: 1
+                figures: 1
+            parents:
+            - taxon: leucophthalmus
+            notes: The year is printed "(1885)", a misprint.
+          - taxon: aurantium_gyllenhaal_1772
+            citedAs: Sphaeronites aurantium Hisinger Esquisse d'un tableau des petrific.
+              de la Suède, nouv. ed. Stockholm 1831, 23
+            authority:
+              auth:
+              - hisinger
+              year: 1831
+              pages: 23
+            parents:
+            - taxon: sphaeronites
+          - taxon: aurantium_gyllenhaal_1772
+            citedAs: L. v. Buch Beiträge zur Best. der Gebirgsform. i. Russland,
+              Berlin 1840, 27, t. 1, f. 14, 17
+            authority:
+              auth:
+              - buch
+              year: 1840
+              pages: 27
+              illustrations:
+              - plate: 1
+                figures:
+                - 14
+                - 17
+            parents:
+            - taxon: sphaeronites
+          - taxon: aurantium_gyllenhaal_1772
+            citedAs: Cystideen 14, t. 1, f. 21, 22
+            authority:
+              source: 1845_buch
+              pages: 14
+              illustrations:
+              - plate: 1
+                figures:
+                - 21
+                - 22
+            parents:
+            - taxon: sphaeronites
+            notes: |
+              v. Buch's memoir is listed p. 261 as "mit 2 Kupfertafeln. Berlin
+              1845. 4°. (Aus den Abhandl. der Berl. Acad.)", so the separate
+              print, as with Müller's citation of plate I in 1854_müller.j.p.
+          - taxon: aurantium_gyllenhaal_1772
+            citedAs: Forbes i. Mem. geol. surv. II, 2, 516, t. 22, f. 1
+            authority:
+              source: 1848b_forbes
+              pages: 516
+              illustrations:
+              - plate: 22
+                figures: 1
+            parents:
+            - taxon: sphaeronites
+          - taxon: citrus_hisinger_1837
+            citedAs: Sphaeronites citrus Hisinger Leth. Suec. 91, t. 25, f. 8
+            authority:
+              source: 1837_hisinger
+              pages: 91
+              illustrations:
+              - plate: 25
+                figures: 8
+            parents:
+            - taxon: sphaeronites
+          - taxon: granulatus_mccoy_1846
+            tentative: true
+            citedAs: Echinosphaerites granulatus M'Coy (Synops. Silur. Foss. of
+              Irel. 59)
+            authority:
+              auth:
+              - mccoy
+              pages: 59
+            notes: P. 269, after Forbes; from Wexford.
+          illustrations:
+          - plate: IV¹
+            figures: 3
+            notes: |
+              Copy after L. v. Buch; the pierced tips of the pyramid plates are
+              drawn after him and are wrong (p. 269).
+          occurrences:
+          - locality: schweden
+            horizon: unter-silurisch
+            notes: |
+              Mösseberg, Billingen, Aasse-Berg, Kinnekulle (Westgothland),
+              Osmundsberg (Dalecarlien), Oeland.
+          - locality: norwegen
+            horizon: unter-silurisch
+            notes: In black slates.
+          - locality: russland-petersburg
+            horizon: unter-silurisch
+            notes: Pulkowa, Krasnoe-Selo; Reval.
+          - locality: nord-wales
+            horizon: bala-limestone
+            notes: After Forbes.
+          - locality: süd-wales
+            horizon: bala-limestone
+            notes: After Forbes; in slates.
+          - tentative:
+            - locality
+            locality: böhmen
+            notes: |
+              Needs confirmation, "kaum wahrscheinlich"; cited from Jahrb. 1848,
+              56.
+      - taxon: caryocystites
+        citedAs: Caryocystites L. v. Buch
+        authority:
+          auth:
+          - buch
+        pages: 267
+        type:
+          taxon: granatum_wahlenberg_1821
+          citedAs: C. granatum L. v. Buch
+          authority:
+            auth:
+            - buch
+        notes: |
+          A. a. bb. aα. β. αα: fixed smaller number of plates, pores joined by
+          ridges visible outside. Treated under Echinosphaerites, p. 267.
+        children:
+        - taxon: granatum_wahlenberg_1821
+          citedAs: C. granatum L. v. Buch
+          authority:
+            auth:
+            - buch
+          pages: 267
+          moved:
+            taxon: echinosphaerites
+            authority:
+              auth:
+              - wahlenberg
+          synonyms:
+          - taxon: granatum_wahlenberg_1821
+            citedAs: Echinosphaerites granatum Wahlenberg
+            authority:
+              auth:
+              - wahlenberg
+            parents:
+            - taxon: echinosphaerites
+      - taxon: hemicosmites
+        citedAs: Hemicosmites L. v. Buch
+        authority:
+          auth:
+          - buch
+        pages: 266
+        notes: |
+          A. a. bb. aα. β. ββ, with Caryocrinus: pores without outwardly visible
+          connection. Only in the key.
+      - taxon: caryocrinus
+        emended: true
+        citedAs: Caryocrinus Say 1820
+        authority:
+          auth:
+          - say
+          year: 1820
+        pages: 269
+        type:
+          taxon: ornatus_say_1825
+          citedAs: Caryocrinus ornatus
+          authority: null
+          fixation: monotypy
+        notes: |
+          Footnote: "Emend. pro: Caryocrinites". "Die einzige Art", p. 271. Held
+          to be a cystid against v. Buch's view of it as a link to the
+          Actinoideen (p. 270).
+        children:
+        - taxon: ornatus_say_1825
+          citedAs: Caryocrinus ornatus
+          authority: null
+          pages: 271
+          synonyms:
+          - taxon: ornatus_say_1825
+            citedAs: Caryocrinus (Caryocrinites) ornatus Say i. Journ. Acad. Philad.
+              VI, 289 (1825)
+            authority:
+              source: 1825a_say
+              pages: 289
+            notes: |
+              Volume printed "VI" here and "IV" under C. loricatus, two lines
+              on.
+          - taxon: ornatus_say_1825
+            citedAs: Zool. Journ. II, 311, t. 9, f. 1 (1825)
+            authority:
+              auth:
+              - say
+              year: 1825
+              pages: 311
+              illustrations:
+              - plate: 9
+                figures: 1
+          - taxon: ornatus_say_1825
+            citedAs: Blainville Man. d'Actinologie 263, t. 29, f. 5
+            authority:
+              auth:
+              - blainville
+              pages: 263
+              illustrations:
+              - plate: 29
+                figures: 5
+            notes: Year printed "(1843)".
+          - taxon: ornatus_say_1825
+            citedAs: 'Castelnau: Essai sur le Système Silur. de l''Amérique septentrionale
+              t. 25, f. 2 (1843)'
+            authority:
+              auth:
+              - castelnau
+              year: 1843
+              illustrations:
+              - plate: 25
+                figures: 2
+          - taxon: ornatus_say_1825
+            citedAs: Hall Geology of New-York IV, 111, t. 41, Nro. 19, f. 4-7, Nro.
+              20, f. 1, 2 (1843)
+            authority:
+              source: 1843_hall
+              pages: 111
+          - taxon: ornatus_say_1825
+            citedAs: L. v. Buch Cystideen 1-13, t. 1, f. 1-7, t. 2, f. 1-3, 8 (1845)
+            authority:
+              source: 1845_buch
+              pages: 1
+              illustrations:
+              - plate: 1
+                figures:
+                - 1
+                - 2
+                - 3
+                - 4
+                - 5
+                - 6
+                - 7
+              - plate: 2
+                figures:
+                - 1
+                - 2
+                - 3
+                - 8
+          - taxon: ornatus_say_1825
+            citedAs: Hall Palaeontol. of New-York II, 216-227, t. 49, f. 1 a-z,
+              t. 49 A, f. 1 a-d (1852)
+            authority:
+              source: 1852_hall
+              pages: 216
+              illustrations:
+              - plate: 49
+                figures: 1
+              - plate: 49 A
+                figures: 1
+          - taxon: loricatus_say_1825
+            citedAs: Caryocrinites loricatus Say i. Journ. Acad. Philad. IV, 289
+            authority:
+              source: 1825a_say
+              pages: 289
+            parents:
+            - taxon: caryocrinites
+          - taxon: meconidens_troost
+            nudum: true
+            citedAs: C. meconidens
+            authority:
+              auth:
+              - troost
+            notes: |
+              With C. hexagonus, granulatus, insculptus and globosus: names in
+              Troost's list of the crinoids of Tennessee, all forms of C.
+              ornatus on sight of Troost's collection. "meconidens" as printed.
+          - taxon: hexagonus_troost
+            nudum: true
+            citedAs: C. hexagonus
+            authority:
+              auth:
+              - troost
+          - taxon: granulatus_troost
+            nudum: true
+            citedAs: granulatus
+            authority:
+              auth:
+              - troost
+          - taxon: insculptus_troost
+            nudum: true
+            citedAs: insculptus
+            authority:
+              auth:
+              - troost
+          - taxon: globosus_troost
+            nudum: true
+            citedAs: globosus
+            authority:
+              auth:
+              - troost
+          material:
+          - labels: Exemplar von Lockport
+            count: 1
+            locality: new-york-west
+          - labels: von Roemer zwischen Brownsport und Perryville gesammelte Kelche
+            locality: brownsport
+          illustrations:
+          - plate: IV¹
+            figures: 7
+            of: Exemplar von Lockport
+            notes: Only five plates of the pyramid drawn, regularly six.
+          occurrences:
+          - locality: new-york-west
+            horizon: niagara-group
+          - locality: brownsport
+            horizon: niagara-group
+          - locality: beargrass-creek
+            horizon: niagara-group
+      - taxon: echinoencrinus
+        emended: true
+        citedAs: Echinoencrinus H. v. Meyer 1826
+        authority:
+          source: 1826_meyer
+        pages: 272
+        synonyms:
+        - taxon: sycocystites
+          citedAs: Sycocystites L. v. Buch 1844
+          authority:
+            source: 1844_buch
+        notes: |
+          A. a. bb. bβ: single pore rhombs at fixed places, with Pseudocrinus,
+          Apiocystites, Prunocystites and Callocystites. Footnote: "Emend. pro:
+          Echinoencrinites". Lower Silurian, chiefly Russia. Forbes's Upper
+          Silurian English species (Mem. geol. Surv. II, 2, 505-508) probably
+          need a genus of their own (p. 273).
+        children:
+        - taxon: senckenbergii_meyer_1826
+          citedAs: Echinoencrinus Senkenbergii
+          authority: null
+          pages: 273
+          synonyms:
+          - taxon: senckenbergii_meyer_1826
+            citedAs: Echino-Encrinites Senkenbergii H. v. Meyer i. Kastner's Archiv
+              für Naturlehre 1826, VII, 185
+            authority:
+              source: 1826_meyer
+              pages: 185
+            parents:
+            - taxon: echinoencrinites
+          - taxon: senckenbergii_meyer_1826
+            citedAs: Echinosphaerites Senkenbergii Bronn Leth. ed. 1 et 2, I, 59
+            authority:
+              auth:
+              - bronn.h.g
+              pages: 59
+            parents:
+            - taxon: echinosphaerites
+          - taxon: senckenbergii_meyer_1826
+            citedAs: Sycocystites angulosus vel Senkenbergii v. Buch, Berlin. Monatsb.
+              1844, 128
+            authority:
+              source: 1844_buch
+              pages: 128
+            parents:
+            - taxon: sycocystites
+          - taxon: senckenbergii_meyer_1826
+            citedAs: Cystideen 1844, 21, t. I, f. 15-19, t. II, f. 6 et 7
+            authority:
+              source: 1845_buch
+              pages: 21
+              illustrations:
+              - plate: I
+                figures:
+                - 15
+                - 16
+                - 17
+                - 18
+                - 19
+              - plate: II
+                figures:
+                - 6
+                - 7
+            parents:
+            - taxon: sycocystites
+            notes: |
+              Year printed 1844; plates I and II, so the separate print, as
+              under Echinosphaerites aurantium.
+          - taxon: angulosus_pander_1830
+            tentative: true
+            citedAs: Echinoencrinites angulosus Volborth
+            authority:
+              auth:
+              - volborth
+            parents:
+            - taxon: echinoencrinites
+            notes: |
+              "aller Wahrscheinlichkeit nach" identical; Meyer's original
+              specimen is lost.
+          - taxon: angulosus_pander_1830
+            tentative: true
+            citedAs: Echinosphaerites angulosa Pander
+            authority:
+              source: 1830_pander
+            parents:
+            - taxon: echinosphaerites
+          - taxon: angulosus_pander_1830
+            tentative: true
+            citedAs: Gonocrinites angulosus Eichwald
+            authority:
+              auth:
+              - eichwald
+            parents:
+            - taxon: gonocrinites
+          illustrations:
+          - plate: IV¹
+            figures: 5
+            notes: Copy after L. v. Buch.
+          - plate: IV
+            figures: 1
+            notes: '"(male)"; copy after H. v. Meyer.'
+          occurrences:
+          - locality: petersburg
+            horizon: unter-silurische-kalkschichten
+        - taxon: anatiformis_hall_1847
+          questionable: true
+          citedAs: E. anatiformis
+          authority:
+            source: 1847_hall
+            pages: 89
+            illustrations:
+            - plate: 29
+              figures: 4
+          pages: 273
+          occurrences:
+          - locality: new-york
+            horizon: unter-silurisch-schichten
+          notes: |
+            Its generic characters need confirmation from complete specimens.
+      - taxon: pseudocrinus
+        citedAs: Pseudocrinus Pearce 1843
+        authority:
+          auth:
+          - pearce
+          year: 1843
+        pages: 274
+        notes: |
+          A. a. bb. bβ. Four species described by Forbes from the Upper Silurian
+          limestone of Dudley; one entered. The synonymy prints
+          "Pseudocrinites".
+        children:
+        - taxon: quadrifasciatus_pearce_1843
+          citedAs: Pseudocrinus quadrifasciatus
+          authority: null
+          pages: 275
+          synonyms:
+          - taxon: quadrifasciatus_pearce_1843
+            citedAs: Pseudocrinites quadrifasciatus Pearce i. Proceed. Geol. Soc.
+              London, IV, 160
+            authority:
+              auth:
+              - pearce
+              pages: 160
+            parents:
+            - taxon: pseudocrinites
+          - taxon: quadrifasciatus_pearce_1843
+            citedAs: Forbes Brit. Cystideae 498, t. 13
+            authority:
+              source: 1848b_forbes
+              pages: 498
+              illustrations:
+              - plate: 13
+            parents:
+            - taxon: pseudocrinites
+          - taxon: quadricopuladigiti_pearce
+            citedAs: Pseudocrinites quadricopuladigiti Pearce i. Athenaeum Nro.
+              803
+            authority:
+              auth:
+              - pearce
+            parents:
+            - taxon: pseudocrinites
+          illustrations:
+          - plate: IV¹
+            figures: 4
+            notes: Copies after Forbes.
+          occurrences:
+          - locality: dudley
+            horizon: silurischer-kalk
+      - taxon: apiocystites
+        citedAs: Apiocystites Forbes
+        authority:
+          auth:
+          - forbes
+        pages: 266
+        notes: |
+          A. a. bb. bβ. Near Pseudocrinus, the arms somewhat different (p. 274).
+      - taxon: prunocystites
+        citedAs: Prunocystites Forbes
+        authority:
+          auth:
+          - forbes
+        pages: 266
+        notes: A. a. bb. bβ. Only in the key and on p. 264.
+      - taxon: callocystites
+        citedAs: Callocystites J. Hall
+        authority:
+          source: 1852_hall
+          pages: 238
+        pages: 266
+        notes: |
+          A. a. bb. bβ. "Calocystites" on p. 274, where its differences from
+          Pseudocrinus are given.
+      - taxon: stephanocrinus
+        citedAs: Stephanocrinus Conrad
+        authority:
+          auth:
+          - conrad.t.a
+        pages: 266
+        notes: |
+          A. b. aa: without calyx pores, with distinct arm scars. Footnote cites
+          Ferd. Roemer, Archiv für Naturgesch. Jahrg. XVI, Bd. I, and Hall,
+          Palaeontology of New-York II, 212, t. 48.
+      - taxon: cryptocrinus
+        citedAs: Cryptocrinus L. v. Buch
+        authority:
+          auth:
+          - buch
+        pages: 266
+        notes: 'A. b. bb: without calyx pores and without any trace of arms.'
+      - taxon: agelacrinus
+        citedAs: Agelacrinus Vanuxem 1842
+        authority:
+          source: 1842_vanuxem
+        pages: 275
+        type:
+          taxon: hamiltonensis_vanuxem_1842
+          citedAs: A. Hamiltonensis Vanuxem
+        synonyms:
+        - taxon: hemicystites
+          citedAs: Hemicystites
+          authority:
+            source: 1852_hall
+            pages: 245
+            illustrations:
+            - plate: 51
+              figures:
+              - 18
+              - 19
+              - 20
+          notes: P. 277.
+        notes: |
+          B. Kelch ungestielt. "die typische Art Vanuxem's", p. 276, in the
+          remarks on A. Buchianus. History of the genus pp. 275-276, with
+          Sowerby's fossil from the Ottawa (Zool. Journ. II, 319, t. 11, f. 5,
+          1826). "Arten der Gattung Agelacrinus", p. 277: A. rays of double rows
+          (a. rays curved: aa Hamiltonensis, bb Cincinnatiensis; b. rays nearly
+          straight: aa Bohemicus, bb parasiticus); B. rays of a single row
+          (Rhenanus). Footnote to B: the name Haplocystites is proposed
+          "eventuell", should that division need a genus; entered as a note
+          only.
+        children:
+        - taxon: hamiltonensis_vanuxem_1842
+          citedAs: A. Hamiltonensis Vanuxem
+          authority:
+            source: 1842_vanuxem
+            pages: 158
+          pages: 277
+          occurrences:
+          - locality: hamilton
+            horizon: hamilton-group
+          notes: |
+            A. a. aa. Cited p. 275 as "N.-York Geol. 158 et 306 fig.",
+            "Agelacrinites Hamiltonensis".
+        - taxon: cincinnatiensis_roemer.f_1851
+          citedAs: Agelacrinus Cincinnatiensis
+          authority: null
+          pages: 277
+          synonyms:
+          - taxon: cincinnatiensis_roemer.f_1851
+            citedAs: Agelacrinus Cincinnatiensis Ferd. Roemer i. Verh. naturh. Ver.
+              für Rheinl. und Westph. VIII, 1851, 372, t. 2, f. 3 a, b
+            authority:
+              source: 1851b_roemer.f
+              pages: 372
+              illustrations:
+              - plate: 2
+                figures: 3
+            notes: '"t. 2" as printed; Taf. VIII of the volume.'
+          material:
+          - labels: auf die convexe grössere Klappe von Leptaena radiata aufgewachsenes
+              Exemplar
+            count: 1
+          illustrations:
+          - plate: IV¹
+            figures: 6
+            of: auf die convexe grössere Klappe von Leptaena radiata aufgewachsenes
+              Exemplar
+          occurrences:
+          - locality: cincinnati
+            horizon: unter-silurische-kalkschichten
+          notes: A. a. bb. The one species treated at length.
+        - taxon: bohemicus_roemer.f_1851
+          citedAs: A. Bohemicus Ferd. Roemer
+          authority:
+            source: 1851b_roemer.f
+          pages: 277
+          synonyms:
+          - taxon: agelacrinites-sp_beyrich_1846
+            citedAs: A. sp. indet. Beyrich
+            authority:
+              source: 1846_beyrich
+              pages: 192
+              illustrations:
+              - plate: III
+                figures:
+                - 8
+                - 9
+          occurrences:
+          - locality: wesela
+            horizon: silurisch-cheirurus
+          notes: A. b. aa.
+        - taxon: parasiticus_hall_1852
+          citedAs: A. parasiticus Ferd. Roemer
+          authority:
+            auth:
+            - roemer.f
+          pages: 277
+          moved:
+            taxon: hemicystites
+            authority:
+              source: 1852_hall
+          synonyms:
+          - taxon: parasiticus_hall_1852
+            citedAs: Hemicystites parasitica Hall
+            authority:
+              source: 1852_hall
+              pages: 245
+              illustrations:
+              - plate: 51
+                figures:
+                - 18
+                - 19
+                - 20
+            parents:
+            - taxon: hemicystites
+          notes: A. b. bb. The combination is new here; grows on Spirifer.
+        - taxon: buchianus_forbes_1848
+          provisional: true
+          citedAs: A. Buchianus
+          authority:
+            source: 1848b_forbes
+            pages: 519
+            illustrations:
+            - plate: 23
+              figures:
+              - 1
+              - 2
+              - 3
+              - 4
+              - 5
+              - 6
+              - 7
+              - 8
+              - 9
+              - 10
+              - 11
+              - 12
+          pages: 276
+          occurrences:
+          - locality: wales
+            horizon: unter-silurisch-schichten
+          notes: |
+            Also "A. Buchii". If Forbes's characters are right (stalk, grooves
+            for free arms) it is not an Agelacrinus, "wie ich auch in der That
+            glaube"; left out of the table of species on p. 277.
+        - taxon: rhenanus_roemer.f_1851
+          citedAs: A. Rhenanus Ferd. Roemer
+          authority:
+            source: 1851b_roemer.f
+            pages: 372
+          pages: 277
+          occurrences:
+          - locality: unkel
+            horizon: devonisch
+          notes: B.
+    - taxon: blastoidea
+      rank: Suborder
+      citedAs: Blastoidea
+      authority:
+        auth:
+        - say
+        year: 1820
+      pages: 278
+      notes: |
+        "Say (1820) die Blastoideen", p. 223. "III. Blastoidea.", definition p.
+        278; "eine ganz erloschene Section der Crinoiden". Three genera (p.
+        279); "Die typische Gattung der Section ist" Pentatrematites.
+      children:
+      - taxon: pentatrematites
+        citedAs: Pentatrematites Say 1820
+        authority:
+          auth:
+          - say
+          year: 1820
+        pages: 279
+        type:
+          taxon: florealis_schlotheim_1820
+          citedAs: P. florealis
+          authority: null
+        notes: |
+          "1."; footnote "Emendat. pro Pentremites". P. florealis "passend als
+          Typus der Gattung überhaupt angesehen", p. 281. One Silurian species,
+          five or six Devonian, more than twenty in the Kohlenkalk; three
+          treated. The groups of 1851a_roemer.f are not used here. P. ellipticus
+          and P. pentangularis are named in passing (pp. 284, 285).
+        children:
+        - taxon: florealis_schlotheim_1820
+          citedAs: Pentatrematites florealis
+          authority: null
+          pages: 281
+          synonyms:
+          - taxon: florealis_schlotheim_1820
+            citedAs: Pentatrematites (Pentremites) florealis Say i. Journ. of the
+              Acad. nat. sc. Philad. Vol. IV, Nro. 9
+            authority:
+              source: 1825a_say
+            parents:
+            - taxon: pentremites
+          - taxon: florealis_schlotheim_1820
+            citedAs: Sowerby i. Zoolog. Journ. II, 1826, 311, t. 11, f. 2
+            authority:
+              source: 1825a_sowerby.g.b
+              pages: 311
+              illustrations:
+              - plate: 11
+                figures: 2
+            parents:
+            - taxon: pentremites
+          - taxon: florealis_schlotheim_1820
+            citedAs: Goldfuss Petref. I, 161, t. 50, f. 2 a-c
+            authority:
+              source: 1831_goldfuss
+              pages: 161
+              illustrations:
+              - plate: 50
+                figures: 2
+            parents:
+            - taxon: pentremites
+          - taxon: florealis_schlotheim_1820
+            citedAs: Ferd. Roemer Monographie der Blastoideen 353 (33), t. 1, f.
+              1-4, t. 2, f. 8
+            authority:
+              source: 1851a_roemer.f
+              pages: 353
+              illustrations:
+              - plate: 1
+                figures:
+                - 1
+                - 2
+                - 3
+                - 4
+              - plate: 2
+                figures: 8
+            notes: |
+              Plates by the numbering of the separate print (IV and V of the
+              Archiv).
+          - taxon: asterial-fossil_parkinson
+            citedAs: Asterial fossil Parkinson organ. rem. V, 2, t. 13
+            authority:
+              auth:
+              - parkinson
+              illustrations:
+              - plate: 13
+          - taxon: florealis_schlotheim_1820
+            citedAs: Encrinites florealis Schlotheim Petref. I, 339
+            authority:
+              auth:
+              - schlotheim
+              pages: 339
+            parents:
+            - taxon: encrinites
+          material:
+          - labels: Exemplar aus dem Kohlenkalke von Kentucky
+            count: 1
+            locality: kentucky
+            horizon: kohlenkalk
+          illustrations:
+          - plate: IV¹
+            figures: 8
+            of: Exemplar aus dem Kohlenkalke von Kentucky
+            notes: |
+              Fig. 8d, an enlarged pseudambulacral field, is not tied to the
+              specimen.
+          occurrences:
+          - locality: mississippi
+            horizon: kohlenkalk-nordamerika-obere
+            notes: Kentucky, Tennessee, Alabama, Illinois, Indiana.
+        - taxon: sulcatus_roemer.f_1851
+          citedAs: Pentatrematites sulcatus
+          authority: null
+          pages: 282
+          synonyms:
+          - taxon: sulcatus_roemer.f_1851
+            citedAs: Pentatrematites sulcatus Ferd. Roemer Monogr. der Blastoideen
+              354, t. 3, f. 10
+            authority:
+              source: 1851a_roemer.f
+              pages: 354
+              illustrations:
+              - plate: 3
+                figures: 10
+          - taxon: pentremites-sp_roemer.f_1848
+            citedAs: Pentremites sp.? Ferd. Roemer i. Jb. 1848, 292-296, Tf. V A
+            authority:
+              auth:
+              - roemer.f
+              year: 1848
+              pages: 292
+              illustrations:
+              - plate: V
+                figures: A
+          material:
+          - labels: Exemplar aus dem Kohlenkalk vom Mount Sano bei Huntsville
+            count: 1
+            locality: mount-sano
+            horizon: kohlenkalk
+            uncertain: true
+            notes: |
+              The specimen with the pinnule-like appendages; its belonging to P.
+              sulcatus "nicht sicher" (crushed calyx).
+          illustrations:
+          - plate: IV¹
+            figures: 9
+            of: Exemplar aus dem Kohlenkalk vom Mount Sano bei Huntsville
+          notes: '"2."; no description or occurrence given.'
+        - taxon: ovalis_goldfuss_1831
+          citedAs: Pentatrematites ovalis
+          authority: null
+          pages: 282
+          synonyms:
+          - taxon: ovalis_goldfuss_1831
+            citedAs: Pentatrematites (Pentremites) ovalis Goldfuss Petref. I, 161,
+              t. 50, f. 1
+            authority:
+              source: 1831_goldfuss
+              pages: 161
+              illustrations:
+              - plate: 50
+                figures: 1
+            parents:
+            - taxon: pentremites
+          - taxon: ovalis_goldfuss_1831
+            citedAs: Bronn Leth. ed. 1 et 2, 66
+            authority:
+              auth:
+              - bronn.h.g
+              pages: 66
+          - taxon: ovalis_goldfuss_1831
+            citedAs: Phillips Palaeoz. Foss. 29, t. 14, f. 40
+            authority:
+              auth:
+              - phillips.j
+              pages: 29
+              illustrations:
+              - plate: 14
+                figures: 40
+          - taxon: ovalis_goldfuss_1831
+            citedAs: Ferd. Roemer Blastoideen 355 (35) t. 4, f. 14 a, b
+            authority:
+              source: 1851a_roemer.f
+              pages: 355
+              illustrations:
+              - plate: 4
+                figures: 14
+          illustrations:
+          - plate: IV
+            figures: 12
+            notes: Copy after Goldfuss.
+          occurrences:
+          - locality: ratingen
+            horizon: kohlenkalk
+            notes: |
+              Goldfuss's originals; dark greywacke-like beds under the
+              Kohlenkalk, "wahrscheinlich selbst noch zum Kohlenkalke".
+          notes: '"3."'
+        - taxon: eifeliensis_roemer.f_1854
+          new: true
+          citedAs: Pentatrematites Eifeliensis
+          pages: 280
+          material:
+          - labels: zahlreiche Exemplare von Romersheim
+            locality: romersheim
+            horizon: devonischer-kalk
+            notes: Collected by Roemer.
+          occurrences:
+          - locality: romersheim
+            horizon: devonischer-kalk
+          notes: |
+            Footnote: named with its difference from P. Pailleti (summit
+            vaulted, nearly hemispherical); figure and description reserved. The
+            single incomplete specimen taken for P. Pailleti in 1851a_roemer.f
+            (Monogr. S. 49) belongs here.
+        - taxon: pailleti_verneuil_1844
+          citedAs: P. Pailleti Verneuil
+          authority:
+            auth:
+            - verneuil
+          pages: 280
+          notes: |
+            The Spanish species, named in the footnote on P. Eifeliensis and on
+            p. 285.
+      - taxon: elaeacrinus
+        citedAs: Elaeacrinus Ferd. Roemer 1851
+        authority:
+          source: 1851a_roemer.f
+        pages: 283
+        type:
+          taxon: verneuilii_troost_1841
+          citedAs: Elaeacrinus Verneuilii
+          authority: null
+          fixation: monotypy
+        synonyms:
+        - taxon: olivanites
+          nudum: true
+          citedAs: Olivanites
+          authority:
+            auth:
+            - troost
+            year: 1850
+          notes: 'P. 284-285: a bare name, and wrongly formed.'
+        notes: '"2."; "Die einzige Art der Gattung", p. 284.'
+        children:
+        - taxon: verneuilii_troost_1841
+          citedAs: Elaeacrinus Verneuilii
+          authority: null
+          pages: 284
+          synonyms:
+          - taxon: verneuilii_troost_1841
+            citedAs: Elaeacrinus Verneulii Ferd. Roemer Monogr. der Blastoideen
+              379 (59), t. 5, f. 1 a-d
+            authority:
+              source: 1851a_roemer.f
+              pages: 379
+              illustrations:
+              - plate: 5
+                figures: 1
+          - taxon: verneuilii_troost_1841
+            citedAs: Pentremites Verneuilii Troost Sixth Report on the geology of
+              the State of Tennessee. Nashville 1841, 14
+            authority:
+              auth:
+              - troost
+              year: 1841
+              pages: 14
+            parents:
+            - taxon: pentremites
+          - taxon: verneuilii_troost_1841
+            citedAs: Pentremites Verneuilii (Beadle) d'Orbigny Prodr. Pal. strat.
+              I, 102
+            authority:
+              auth:
+              - orbigny
+              pages: 102
+            parents:
+            - taxon: pentremites
+          - taxon: verneuilii_troost_1841
+            citedAs: 'Olivanites Verneuilii Troost: A list of the fossil Crinoids
+              of Tennessee, Boston 1850, p. 62'
+            authority:
+              auth:
+              - troost
+              year: 1850
+              pages: 62
+            parents:
+            - taxon: olivanites
+          - taxon: globosus_troost_1850
+            citedAs: Olivanites globosus Troost ibidem
+            authority:
+              auth:
+              - troost
+              year: 1850
+              pages: 62
+            parents:
+            - taxon: olivanites
+          material:
+          - labels: grosses Exemplar von Louisville
+            count: 1
+            locality: louisville
+          illustrations:
+          - plate: IV¹
+            figures: 10
+            of: grosses Exemplar von Louisville
+          occurrences:
+          - locality: louisville
+            horizon: devonischer-kalkstein
+          - locality: columbus
+            horizon: devonischer-kalkstein
+          - locality: sandusky
+            horizon: devonischer-kalkstein
+      - taxon: codonaster
+        emended: true
+        citedAs: Codonaster M'Coy 1849
+        authority:
+          auth:
+          - mccoy
+          year: 1849
+        pages: 285
+        type:
+          taxon: acutus_mccoy_1849
+          citedAs: Codonaster acutus
+          authority: null
+        notes: |
+          Numbered "2." again, after Elaeacrinus. Footnote "Emendat. pro:
+          Codaster". "Die typische Art der Gattung", p. 286. Two species in the
+          Kohlenkalk.
+        children:
+        - taxon: acutus_mccoy_1849
+          citedAs: Codonaster acutus
+          authority: null
+          pages: 285
+          synonyms:
+          - taxon: acutus_mccoy_1849
+            citedAs: Codonaster (Codaster) acutus M'Coy i. Ann. Magaz. of nat. hist.
+              Sec. Ser. III, 1849, 250, 251
+            authority:
+              auth:
+              - mccoy
+              year: 1849
+              pages: 250
+            parents:
+            - taxon: codaster
+          - taxon: acutus_mccoy_1849
+            citedAs: British Pal. foss. in the geol. Mus. of the Univers. of Cambridge.
+              Part II, 123, t. 3 D, f. 7
+            authority:
+              auth:
+              - mccoy
+              pages: 123
+              illustrations:
+              - plate: 3 D
+                figures: 7
+            parents:
+            - taxon: codaster
+          - taxon: acutus_mccoy_1849
+            citedAs: Ferd. Roemer Monogr. der Blastoideen 65, t. 5, f. 2 a-d
+            authority:
+              source: 1851a_roemer.f
+              illustrations:
+              - plate: 5
+                figures: 2
+            notes: '"65" is the page of the separate print.'
+          - taxon: pentagonalis_forbes_1848
+            citedAs: Pentremites pentagonalis Forbes i. Mem. geol. Survey of Great
+              Britain. Vol. II, Part 2, p. 529
+            authority:
+              source: 1848b_forbes
+              pages: 529
+            parents:
+            - taxon: pentremites
+            notes: '"Non: Pentremites pentagonalis G. Sowerby, Phillips etc."'
+          illustrations:
+          - plate: IV¹
+            figures: 11
+          occurrences:
+          - locality: derbyshire
+            horizon: kohlenkalk
+        - taxon: trilobatus_mccoy_1849
+          questionable: true
+          citedAs: C. trilobatus M'Coy
+          authority:
+            auth:
+            - mccoy
+          pages: 286
+          notes: |
+            "Vielleicht ... nur eine Varietät" of C. acutus; cf. 1851a_roemer.f,
+            separate print p. 66, t. 5, f. 3.
+  - taxon: echinidae
+    citedAs: Echinidae
+    authority: null
+    pages: 286
+    notes: |
+      Heading, with cross-references to the other parts of the Lethaea; in the
+      text "Echiniden". No rank word.
+    children:
+    - taxon: perischoechinidae
+      rank: Order
+      citedAs: Perischoëchinidae
+      authority:
+        auth:
+        - mccoy
+        year: 1849
+        pages: 253
+      pages: 286
+      notes: |
+        "Ordnung", after M'Coy (Ann. nat. hist. Sec. Ser. III, 1849, 253), set
+        against all the true Echiniden; two families by the form of the
+        tubercles. Silurian remains of one species only; chiefly Kohlenkalk.
+      children:
+      - taxon: palaechinidae
+        rank: Family
+        citedAs: Palaechinidae
+        authority:
+          auth:
+          - mccoy
+          year: 1849
+        pages: 286
+        notes: '"1."'
+        children:
+        - taxon: palaechinus
+          citedAs: Palaechinus M'Coy
+          authority:
+            auth:
+            - mccoy
+          pages: 287
+          notes: |
+            P. sphaericus M'Coy is named for plates from Hausdorf in Schlesien;
+            a plaster cast from Sablé "wahrscheinlich einer eigenthümlichen Art"
+            is not named (pp. 287-288).
+          children:
+          - taxon: elegans_mccoy_1844
+            citedAs: Palaechinus elegans
+            authority: null
+            pages: 287
+            synonyms:
+            - taxon: elegans_mccoy_1844
+              citedAs: Palaechinus elegans M'Coy Synops. Carb. Irel. 172, t. 24,
+                f. 2
+              authority:
+                auth:
+                - mccoy
+                pages: 172
+                illustrations:
+                - plate: 24
+                  figures: 2
+            illustrations:
+            - plate: IV¹
+              figures: 1
+              notes: Copies after M'Coy.
+            occurrences:
+            - locality: irland
+              horizon: kohlenkalk
+          - taxon: phillipsiae_forbes_1848
+            provisional: true
+            citedAs: P. Phillipsiae Forbes
+            authority:
+              auth:
+              - forbes
+              pages: 384
+              illustrations:
+              - plate: 29
+            pages: 288
+            occurrences:
+            - horizon: silurisch
+            notes: |
+              Cited as Mem. geol. Surv. II. The one Silurian species; its
+              interambulacra "wohl eine generische Trennung begründen möchte".
+        - taxon: melonites
+          citedAs: Melonites
+          authority:
+            auth:
+            - norwood
+            - owen.d.d
+            year: 1846
+            pages: 225
+          pages: 288
+          notes: |
+            Treated under Palaechinus, from which it is distinguished; no family
+            stated. Cited as Silliman's Journ. Sec. Ser. 1846, II.
+          children:
+          - taxon: multipora_norwood_owen.d.d_1846
+            citedAs: M. multipora
+            authority:
+              auth:
+              - norwood
+              - owen.d.d
+              year: 1846
+              pages: 225
+            pages: 288
+            material:
+            - labels: Exemplar aus dem Kohlenkalke von St. Louis
+              count: 1
+              locality: st-louis
+              horizon: kohlenkalk
+            occurrences:
+            - locality: st-louis
+              horizon: kohlenkalk
+            - locality: indiana
+              horizon: kohlenkalk
+              notes: Single plates, from several points.
+      - taxon: archaeocidaridae
+        rank: Family
+        citedAs: Archaeocidaridae
+        authority:
+          auth:
+          - mccoy
+          year: 1849
+        pages: 286
+        notes: '"2."'
+        children:
+        - taxon: archaeocidaris
+          citedAs: Archaeocidaris M'Coy
+          authority:
+            auth:
+            - mccoy
+          pages: 288
+          synonyms:
+          - taxon: echinocrinus
+            citedAs: Echinocrinus Agassiz (Monogr. Echinod. foss. II, 15)
+            authority:
+              auth:
+              - agassiz.l
+              pages: 15
+          notes: |
+            "a." Other species are named on p. 289 as "P. Rossicus Bronn"
+            (Russia), "P. Nerei Agassiz" (Belgium) and Archaeocidaris
+            Verneuiliana King (Perm. foss. 53, t. 6, f. 22-24; Zechstein).
+          children:
+          - taxon: urii_fleming_1828
+            citedAs: Archaeocidaris Urii
+            authority: null
+            pages: 288
+            synonyms:
+            - taxon: urii_fleming_1828
+              citedAs: Echinocrinus Urii Agassiz Monogr. II, 16
+              authority:
+                auth:
+                - agassiz.l
+                pages: 16
+              parents:
+              - taxon: echinocrinus
+            - taxon: urii_fleming_1828
+              citedAs: M'Coy Synops. Carb. Irel. 174, t. XXVII, f. 1
+              authority:
+                auth:
+                - mccoy
+                pages: 174
+                illustrations:
+                - plate: XXVII
+                  figures: 1
+              parents:
+              - taxon: echinocrinus
+            - taxon: urii_fleming_1828
+              citedAs: Cidaris Urii Fleming Brit. an. 478
+              authority:
+                auth:
+                - fleming
+                pages: 478
+              parents:
+              - taxon: cidaris
+            illustrations:
+            - plate: IV¹
+              figures: 2
+              notes: Copy after M'Coy.
+            occurrences:
+            - locality: england
+              horizon: kohlenkalk
+            - locality: irland
+              horizon: kohlenkalk
+          - taxon: verneuiliana_king_1850
+            citedAs: Archaeocidaris Verneuiliana King Perm. foss. 53, t. 6, f. 22-24
+            authority:
+              auth:
+              - king
+              pages: 53
+              illustrations:
+              - plate: 6
+                figures:
+                - 22
+                - 23
+                - 24
+            pages: 289
+            occurrences:
+            - horizon: zechstein
+        - taxon: perischodomus
+          citedAs: Perischodomus M'Coy
+          authority:
+            auth:
+            - mccoy
+          pages: 286
+          notes: '"b."'
+          children:
+          - taxon: biserialis_mccoy_1849
+            citedAs: P. biserialis M'Coy
+            authority:
+              auth:
+              - mccoy
+            pages: 286
+            occurrences:
+            - locality: england
+              horizon: kohlenkalk
+  - taxon: asteriadae
+    citedAs: Asteriadae
+    authority: null
+    pages: 289
+    notes: |
+      Heading; "Seesterne" in the text. No classification is given: the passage
+      reports Forbes's referral of the British Silurian starfishes to Uraster
+      Agassiz (Asteracanthion Müller et Troschel), Hall's Palaeaster
+      (Palaeontol. of New-York II, 247) and Joh. Müller's preference for the
+      general name Asterias (Verh. naturh. Ver. Rheinl. Westph. XII, 1855). The
+      names below are entered as cited.
+    children:
+    - taxon: asterias
+      citedAs: Asterias
+      authority: null
+      pages: 290
+      children:
+      - taxon: rhenana_müller.j.p_1855
+        citedAs: Asterias Rhenana
+        authority:
+          auth:
+          - müller.j.p
+          year: 1855
+        pages: 290
+        occurrences:
+        - locality: coblenz
+          horizon: devonischer-grauwackensandstein
+      - taxon: constellata_thorent_1839
+        citedAs: Asterias constellata
+        authority:
+          auth:
+          - thorent
+          illustrations:
+          - plate: 22
+            figures: 7
+        pages: 290
+        occurrences:
+        - locality: aisne
+          notes: From Dumont's "Terrain anthraxifère".
+        notes: |
+          Cited as Mem. soc. géol. Fr. III. One of the forms Forbes puts in
+          Uraster.
+      - taxon: antiqua_troost_1835
+        questionable: true
+        citedAs: Asterias antiqua Troost i. Transact. geol. soc. Pennsylv. I, 232,
+          t. 10, f. 9
+        authority:
+          auth:
+          - troost
+          pages: 232
+          illustrations:
+          - plate: 10
+            figures: 9
+        pages: 290
+        occurrences:
+        - locality: tennessee
+          horizon: silurisch
+        notes: Needs closer examination, with the next.
+      - taxon: matutina_hall_1847
+        questionable: true
+        citedAs: Asterias matutina Hall Palaeontol. of New-York I, t. 29, f. 5
+        authority:
+          source: 1847_hall
+          illustrations:
+          - plate: 29
+            figures: 5
+        pages: 290
+        occurrences:
+        - locality: new-york
+          horizon: unter-silurisch-schichten
+    - taxon: lepidaster
+      citedAs: Lepidaster Forbes
+      authority:
+        auth:
+        - forbes
+        year: 1850
+      pages: 290
+      notes: Cited as Brit. org. rem. Dec. III, 1850, t. 1.
+      children:
+      - taxon: grayi_forbes_1850
+        citedAs: L. Grayi
+        authority:
+          auth:
+          - forbes
+          year: 1850
+        pages: 290
+        occurrences:
+        - locality: england
+          horizon: silurisch
+  - taxon: ophiuridae
+    citedAs: Ophiuridae Müll. Trosch.
+    authority:
+      auth:
+      - müller.j.p
+      - troschel
+    pages: 290
+    notes: |
+      Heading. Hardly known with certainty from Palaeozoic beds. After Joh.
+      Müller, Aspidosoma (with which he makes Protaster synonymous) forms a
+      division of its own of the Asteriden, confined to Silurian and Devonian
+      beds (p. 291).
+    children:
+    - taxon: aspidosoma
+      provisional: true
+      citedAs: Aspidosoma
+      authority:
+        auth:
+        - goldfuss
+        year: 1848
+      pages: 290
+      synonyms:
+      - taxon: protaster
+        citedAs: Protaster
+        authority:
+          auth:
+          - forbes
+        notes: After Joh. Müller (p. 291).
+      children:
+      - taxon: arnoldi_goldfuss_1848
+        citedAs: Aspidosoma Arnoldi Goldfuss i. Verh. des naturh. Ver. für Rheinl.
+          und Westph. V, 1848, 145, t. V (male)
+        authority:
+          auth:
+          - goldfuss
+          year: 1848
+          pages: 145
+          illustrations:
+          - plate: V
+        pages: 290
+        synonyms:
+        - taxon: arnoldi_goldfuss_1848
+          citedAs: Joh. Müller ibidem Jahrg. XII, 1855, 4, t. 1
+          authority:
+            auth:
+            - müller.j.p
+            year: 1855
+            pages: 4
+            illustrations:
+            - plate: 1
+        occurrences:
+        - locality: coblenz
+          horizon: devonische-grauwacke
+      - taxon: sedgwickii_forbes_1849
+        citedAs: Protaster Sedgwickii
+        authority:
+          auth:
+          - forbes
+          illustrations:
+          - plate: 4
+        pages: 290
+        occurrences:
+        - locality: england
+          horizon: ober-silurisch
+        notes: |
+          Cited as Brit. organ. rem. Dec. I, t. 4; Forbes puts it in the family
+          of the Euryalen.

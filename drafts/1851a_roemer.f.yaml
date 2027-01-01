@@ -1,0 +1,1527 @@
+# DRAFT -- for human audit only, not ready to commit.
+#
+# Roemer, F. 1851. Monographie der fossilen Crinoidenfamilie der
+# Blastoideen und der Gattung Pentatrematites im Besonderen. Archiv für
+# Naturgeschichte 17(1): 323-397, Taf. IV-VIII.
+# Drafted from the German text (OCR layer of the scan; the species list
+# pp. 350-351, the groups p. 352, every plate citation under a species
+# heading and the plate explanation pp. 396-397 were read from the page
+# images).
+#
+# NEW TAXA RECORDS NEEDED (the checker lists them):
+#   spelling records: blastoideae (of blastoidea), pentatrematites (Roemer's
+#     emendation of Pentremites, p. 324), codonaster (his emendation of
+#     Codaster, p. 381), and codaster itself
+#   groups of Pentatrematites (p. 352): floreales_roemer.f_1851,
+#     elliptici_roemer.f_1851, truncati_roemer.f_1851, clavati_roemer.f_1851
+#   genera: elaeacrinus (new, p. 379), olivanites, pentremitidea
+#   new species: sulcatus_roemer.f_1851, granulatus_roemer.f_1851,
+#     crenulatus_roemer.f_1851, obliquatus_roemer.f_1851
+#   species of other authors: see open point 3
+#
+# OPEN POINTS FOR THE AUDIT:
+#  1. The four "Gruppen" of Pentatrematites are entered as taxa of rank
+#     Group, new, each with its "Typus" as a `type` node. They could be
+#     sections instead, which would lose the type statements.
+#  2. Ranks: Roemer writes "Familie oder Section in der Ordnung der
+#     Crinoiden" (p. 388) and "Familia ... ordinis Crinoideorum"; entered as
+#     Order and Family. "Cystideen" has no Latin form in this paper. The
+#     third family, "die eigentlichen armtragenden Crinoiden", has no name
+#     and is in a note only.
+#  3. Keys for species of other authors are the drafter's. Where Roemer
+#     prints no year the year in the key is a guess to be replaced:
+#     inflatus/acutus/angulatus/oblongus_sowerby.g.b_1828 (Zool. Journ.
+#     III), orbicularis/pentagonalis_sowerby.g.b_1834 (Zool. Journ. V),
+#     orbignyanus_koninck_1842, puzos_münster_1839, ovalis_goldfuss_1831,
+#     reinwardtii_troost_1835, verneuilii_troost_1841. Roemer credits the
+#     Yorkshire species to Sowerby in the headings and to Gilbertson in the
+#     list on pp. 350-351. "Pentremites Dutertrii" is printed with no author
+#     (key dutertrii_unknown_1844).
+#  4. Names that are no Linnaean binomen are in notes only: Parkinson's
+#     "Asterial fossil", Owen's "Pentremites n. sp.", Shumard's unpublished
+#     "P. occidentalis", Cumberland's "Astrocrinites sp.", Sandberger's
+#     "P. planus sp. ined." (list p. 350 only).
+#  5. Austin's Asterocrinites (Zygocrinus Bronn), p. 389-390, is excluded
+#     from the family and guessed to be a Cystidee; in a note only.
+#  6. The plate cited under P. Reinwardtii is "Taf. VI. Fig. 13", the same
+#     figure as P. granulatus; the plate explanation gives fig. 12 for
+#     Reinwardtii and fig. 13 for granulatus. Entered as 12, with a note.
+#  7. Material is entered only where Roemer cites an identifiable specimen
+#     or lot. Diagnoses he copies from Sowerby, Phillips, M'Coy and
+#     De Koninck are not recorded.
+
+horizons:
+  ober-silurisch:
+    unit:
+    - Ober-Silurische Schichten
+  devonisch:
+    unit:
+    - Devonische Schichten
+  kohlenkalk:
+    unit:
+    - Kohlenkalk
+  schichten-unter-kohlenkalk:
+    unit:
+    - dunkele grauwackenähnliche Schichten unter dem Kohlenkalke
+    notes: '"die aber wohl selbst noch zum Kohlenkalke gehören" (p. 356).'
+  thon-tournay:
+    unit:
+    - der den Kohlenkalk von Tournay begleitende Thon
+  kalk-der-eifel:
+    unit:
+    - Kalk der Eifel
+localities:
+  kentucky:
+    location:
+    - Kentucky
+  tennessee:
+    location:
+    - Tennessee
+  alabama:
+    location:
+    - Alabama
+  illinois:
+    location:
+    - Illinois
+  indiana:
+    location:
+    - Indiana
+  westliche-staaten:
+    location:
+    - westliche Staaten Nordamerika's
+  prairie-du-long:
+    location:
+    - Illinois
+    - Prairie du Long, südlich von Belleville
+  mount-sano:
+    location:
+    - Alabama
+    - Mount Sano bei Huntsville
+  ratingen:
+    location:
+    - Ratingen
+  tournay:
+    location:
+    - Belgien
+    - Tournay
+  bolland:
+    location:
+    - Yorkshire
+    - Bolland
+  yorkshire:
+    location:
+    - Yorkshire
+  preston:
+    location:
+    - Lancashire
+    - Preston
+  irland:
+    location:
+    - Irland
+  derbyshire:
+    location:
+    - Derbyshire
+  grassington:
+    location:
+    - Grassington
+  shelbyville:
+    location:
+    - Tennessee
+    - Shelbyville
+  allen-county:
+    location:
+    - Kentucky
+    - Allen-County
+  greenville:
+    location:
+    - Indiana
+    - Greenville, 12 engl. Meilen nördlich von Louisville
+  ferrones:
+    location:
+    - Asturien
+    - Ferrones
+  eifel:
+    location:
+    - Eifel
+  brownsport:
+    location:
+    - Tennessee
+    - Decatur County
+    - Eisenwerk Brownsport am Tennessee-Flusse
+  bristol:
+    location:
+    - Bristol
+  vilmar:
+    location:
+    - Herzogthum Nassau
+    - Vilmar
+  pelm:
+    location:
+    - Eifel
+    - Pelm bei Gerolstein
+  louisville:
+    location:
+    - Fälle des Ohio bei Louisville
+  columbus:
+    location:
+    - Ohio
+    - Columbus
+  sandusky:
+    location:
+    - Sandusky City am Ufer des Erie-See's
+  burlington:
+    location:
+    - Territorium Jowa
+    - Burlington
+  augusta:
+    location:
+    - Territorium Jowa
+    - Augusta
+  oquawka:
+    location:
+    - Illinois
+    - Oquawka
+  mill-creek:
+    location:
+    - Illinois
+    - Randolph County
+    - Mill Creek
+
+notes: |
+  Sections 1-3 on Pentatrematites (history, structure, zoological position
+  and diagnosis, pp. 324-349) are anatomical and historical argument. The
+  classification is in the species list by formation (pp. 350-351), the
+  four groups (p. 352), the species descriptions (pp. 353-375), the two
+  other genera (pp. 375-386), the family diagnosis (pp. 386-389), the
+  appendix on supposed genera (pp. 389-391) and the Nachtrag (pp. 391-392).
+  Plate explanation pp. 392-397.
+
+taxonomies:
+- taxon: crinoidea
+  rank: Order
+  citedAs: ordinis Crinoideorum
+  authority: null
+  pages: 388
+  notes: |
+    "Ordnung der Crinoiden"; the Latin only in the genitive. Three
+    families of equal rank (p. 388): Blastoideen, Cystideen and "die
+    eigentlichen armtragenden Crinoiden", the last with no name.
+  children:
+  - taxon: blastoideae
+    rank: Family
+    citedAs: Blastoideae
+    authority: null
+    pages: 388
+    notes: |
+      "Familie oder Section". Latin and German family diagnoses pp. 388-389;
+      three genera (pp. 324, 389). Say is credited with erecting the family
+      "Blastoidea" (pp. 325, 342), with no work cited for it. Excluded or
+      rejected supposed genera, pp. 389-391: Asterocrinites Austin (Annals
+      of nat. hist. Vol. XV p. 206; renamed Zygocrinus by Bronn, Index
+      Palaeont. I 1381), thought more likely one of Forbes's Cystideen;
+      Nucleocrinus and Pentremitidea, entered under Pentatrematites.
+    children:
+    - taxon: pentatrematites
+      citedAs: Pentatrematites Say. 1820
+      authority:
+        auth: [say]
+        year: 1820
+      pages: 324
+      notes: |
+        "Nomen emendatum pro Pentremites" (footnote, p. 324). Diagnosis
+        pp. 348-349. Say's first account is cited as Silliman American
+        Journ. Vol. II p. 36, his corrected one as Journal of the Acad.
+        Philadelphia Vol. IV Nr. 9 (p. 325). Two undescribed Devonian
+        species in de Verneuil's collection from Asturien are mentioned
+        on p. 375.
+      synonyms:
+      - taxon: pentremitidea
+        citedAs: Pentremitidea von d'Orbigny
+        authority:
+          auth: [orbigny]
+          year: 1849
+          pages: 102
+        notes: |
+          Pp. 368-369 and 390-391: the supposed character rests on the
+          small deltoid pieces having been overlooked. Work cited as
+          Prodrome de Pal. stratigr. I. 1849.
+      - taxon: nucleocrinus
+        citedAs: Nucleocrinus
+        authority:
+          source: 1842_conrad.t.a
+          pages: 235
+          illustrations:
+          - plate: XV
+            figures: 17
+        tentative: true
+        notes: |
+          P. 390: the character "wohl" rests on the five peripheral
+          openings having been overlooked. Work cited as Journal of the
+          Acad. of Philadelphia 1842. Vol. VIII. P. II.
+      children:
+      - taxon: floreales_roemer.f_1851
+        rank: Group
+        new: true
+        citedAs: Floreales
+        pages: 352
+        type:
+          taxon: florealis_schlotheim_1820
+          citedAs: P. florealis
+          parents:
+          - taxon: pentatrematites
+        notes: '"1." of four "Gruppen"; "Typus: P. florealis". Heading p. 353.'
+        children:
+        - taxon: florealis_schlotheim_1820
+          citedAs: Pentatrematites florealis Say
+          authority:
+            auth: [say]
+          pages: 353
+          synonyms:
+          - taxon: florealis_schlotheim_1820
+            citedAs: Pentremites florealis Say im Journal of the Acad. nat. sc. of Philadelphia Vol. IV. nro. 9
+            authority:
+              source: 1825a_say
+            parents:
+            - taxon: pentremites
+          - taxon: florealis_schlotheim_1820
+            citedAs: Sowerby im Zoological Journal Vol. II. 1826. p. 311. Pl. XI. Fig. 2
+            authority:
+              auth: [sowerby.g.b]
+              year: 1826
+              pages: 311
+              illustrations:
+              - plate: XI
+                figures: 2
+            parents:
+            - taxon: pentremites
+          - taxon: florealis_schlotheim_1820
+            citedAs: Goldfuss Petrif. Germ. I. 161. Tab. L. Fig. 2. a. b. c.
+            authority:
+              source: 1831_goldfuss
+              pages: 161
+              illustrations:
+              - plate: L
+                figures: 2
+            parents:
+            - taxon: pentremites
+          - taxon: florealis_schlotheim_1820
+            citedAs: Encrinites florealis Schlotheim Petrefk. I. 339
+            authority:
+              source: 1820_schlotheim
+              pages: 339
+            parents:
+            - taxon: encrinites
+          - taxon: ovalis_say_1820
+            citedAs: P. ovalis Say
+            authority:
+              source: 1820_say
+              pages: 36
+            parents:
+            - taxon: pentremites
+            notes: |
+              P. 356: "blosse Varietät des P. florealis"; cited on p. 355
+              as Silliman Americ. Journ. II. 36.
+          material:
+          - labels: Exemplar der typischen Form aus dem Kohlenkalke von Kentucky
+            locality: kentucky
+            horizon: kohlenkalk
+          - labels: var., Exemplar von Prairie du Long (Fig. 2)
+            locality: prairie-du-long
+          - labels: var., Exemplar von Prairie du Long (Fig. 3)
+            locality: prairie-du-long
+          - labels: Varietät mit stumpf konischer Basis, Exemplar von Prairie du Long
+            locality: prairie-du-long
+          illustrations:
+          - plate: IV
+            figures: 1
+            of: Exemplar der typischen Form aus dem Kohlenkalke von Kentucky
+          - plate: IV
+            figures: 2
+            of: var., Exemplar von Prairie du Long (Fig. 2)
+          - plate: IV
+            figures: 3
+            of: var., Exemplar von Prairie du Long (Fig. 3)
+          - plate: IV
+            figures: 4
+          - plate: V
+            figures: 8
+            of: Varietät mit stumpf konischer Basis, Exemplar von Prairie du Long
+          occurrences:
+          - horizon: kohlenkalk
+            locality: kentucky
+          - horizon: kohlenkalk
+            locality: tennessee
+          - horizon: kohlenkalk
+            locality: alabama
+          - horizon: kohlenkalk
+            locality: illinois
+          - horizon: kohlenkalk
+            locality: indiana
+          notes: |
+            Also listed: "Asterial fossil Parkinson Organ. rem. V. 2. Pl.
+            13" (p. 324: "Kentucky Asterial fossil", 1811, Pl. XIII Fig.
+            36, 37). Whether the two Prairie du Long specimens of figs. 2
+            and 3 are one is not said. Fig. 2 is completed in one field
+            from the P. sulcatus of Taf. V fig. 7 (p. 393). A specimen of
+            P. florealis or P. pyriformis with the arm-like appendages was
+            placed by Roemer in the mineralogical museum at Berlin
+            (p. 336). Owen and Shumard's specimen from Chester, Illinois,
+            is reported on p. 392.
+        - taxon: pyriformis_say_1825
+          citedAs: Pentatrematites pyriformis Say
+          pages: 354
+          synonyms:
+          - taxon: pyriformis_say_1825
+            citedAs: Pentremites pyriformis Say im Journal of the Acad. nat. sc. of Philadelphia Vol. IV. nro. 9
+            authority:
+              source: 1825a_say
+            parents:
+            - taxon: pentremites
+          - taxon: pyriformis_say_1825
+            citedAs: Sowerby im Zoolog. Journ. Vol. II. 1826. p. 315
+            authority:
+              auth: [sowerby.g.b]
+              year: 1826
+              pages: 315
+            parents:
+            - taxon: pentremites
+          - taxon: pyriformis_say_1825
+            citedAs: Troost in Transact. of the geol. soc. of Pennsylvania Vol. I. p. 224 seq.
+            authority:
+              auth: [troost]
+              pages: 224
+            parents:
+            - taxon: pentremites
+          material:
+          - labels: ungewöhnlich grosses, ganz vollständiges Exemplar von Prairie du Long
+            locality: prairie-du-long
+            horizon: kohlenkalk
+          illustrations:
+          - plate: V
+            figures: 9
+            of: ungewöhnlich grosses, ganz vollständiges Exemplar von Prairie du Long
+          occurrences:
+          - horizon: kohlenkalk
+            locality: westliche-staaten
+          notes: |
+            Its independence from P. florealis is doubted (pp. 353, 354).
+            Also listed: "Pentremites n. sp. D. D. Owen im Silliman Amer.
+            Journ. Vol. 43. 1824. p. 20. fig. 3", taken for a mere variety.
+            Troost's paper is dated 1835 on p. 326.
+        - taxon: sulcatus_roemer.f_1851
+          new: true
+          citedAs: Pentatrematites sulcatus n. sp.
+          pages: 354
+          material:
+          - labels: ganz vollständiges Exemplar von Prairie du Long
+            locality: prairie-du-long
+            horizon: kohlenkalk
+          - labels: Gabelstück (Taf. IV Fig. 5)
+          - labels: Exemplar von Prairie du Long, Querschnitt (Taf. IV Fig. 6)
+            locality: prairie-du-long
+          - labels: var., Exemplar vom Mount Sano bei Huntsville
+            locality: mount-sano
+            horizon: kohlenkalk
+          illustrations:
+          - plate: VI
+            figures: 10
+            of: ganz vollständiges Exemplar von Prairie du Long
+          - plate: IV
+            figures: 5
+            of: Gabelstück (Taf. IV Fig. 5)
+          - plate: IV
+            figures: 6
+            of: Exemplar von Prairie du Long, Querschnitt (Taf. IV Fig. 6)
+          - plate: V
+            figures: 7
+            of: var., Exemplar vom Mount Sano bei Huntsville
+          occurrences:
+          - horizon: kohlenkalk
+            locality: prairie-du-long
+          - locality: illinois
+            notes: '"an einigen anderen nördlicher gelegenen Punkten desselben Staates".'
+          notes: |
+            The Mount Sano specimen, with the arm-like appendages, is
+            described pp. 336-337 and was first published in Leonh. und
+            Bronn's Jahrb. 1848, 292-296, Taf. V. A.
+        - taxon: ovalis_goldfuss_1831
+          citedAs: Pentatrematites ovalis Goldfuss
+          pages: 355
+          synonyms:
+          - taxon: ovalis_goldfuss_1831
+            citedAs: Pentremites ovalis Goldfuss Petref. I. 161. Taf. L. Fig. 1. a, b, c.
+            authority:
+              source: 1831_goldfuss
+              pages: 161
+              illustrations:
+              - plate: L
+                figures: 1
+            parents:
+            - taxon: pentremites
+          - taxon: ovalis_goldfuss_1831
+            citedAs: Phillips Palaeoz. foss. 29. Pl. 14. Fig. 40 (?)
+            authority:
+              auth: [phillips.j]
+              pages: 29
+              illustrations:
+              - plate: 14
+                figures: 40
+            tentative: true
+            parents:
+            - taxon: pentremites
+            notes: |
+              P. 356: hardly likely to belong here, the bed being
+              different. The list on p. 350 has it among the Devonian
+              species as "P. ovalis (Goldfuss) Phillips".
+          non:
+          - taxon: ovalis_say_1820
+            citedAs: P. ovalis Say in Silliman Americ. Journ. II. 36
+            authority:
+              source: 1820_say
+              pages: 36
+            parents:
+            - taxon: pentremites
+          material:
+          - labels: Goldfuss'sche Original-Exemplare
+            locality: ratingen
+            horizon: schichten-unter-kohlenkalk
+          illustrations:
+          - plate: VII
+            figures: 14
+        - taxon: puzos_münster_1839
+          citedAs: Pentatrematites Puzos Münster
+          pages: 356
+          synonyms:
+          - taxon: puzos_münster_1839
+            citedAs: Pentremites Puzos Münster Beiträge zur Petrefk. I. p. 1. Taf. I. Fig. 5. a-d.
+            authority:
+              auth: [münster]
+              pages: 1
+              illustrations:
+              - plate: I
+                figures: 5
+            parents:
+            - taxon: pentremites
+          - taxon: puzos_münster_1839
+            citedAs: De Koninck Anim. foss. du terr. anthraxif. Belg. 36. Pl. E. Fig. 3. a, b, c, d.
+            authority:
+              auth: [koninck]
+              pages: 36
+              illustrations:
+              - plate: E
+                figures: 3
+            parents:
+            - taxon: pentremites
+          occurrences:
+          - horizon: thon-tournay
+            locality: tournay
+            notes: After De Koninck.
+          notes: |
+            No specimen seen. Roemer inclines to take it for an inexactly
+            described young P. crenulatus or P. Orbignyanus (pp. 356-357),
+            and leaves it standing.
+        - taxon: inflatus_sowerby.g.b_1828
+          provisional: true
+          citedAs: Pentatrematites inflatus Sowerby
+          pages: 357
+          synonyms:
+          - taxon: inflatus_sowerby.g.b_1828
+            citedAs: P. inflatus Sowerby im Zool. Journ. III. 89. t. XXXIII. fig. 2
+            authority:
+              auth: [sowerby.g.b]
+              pages: 89
+              illustrations:
+              - plate: XXXIII
+                figures: 2
+          - taxon: inflatus_sowerby.g.b_1828
+            citedAs: Phillips Yorkshire II. 207. t. III. fig. 1-3
+            authority:
+              auth: [phillips.j]
+              pages: 207
+              illustrations:
+              - plate: III
+                figures:
+                - [1, 3]
+          - taxon: inflatus_sowerby.g.b_1828
+            citedAs: De Koninck. Anim. foss. Carb. Belg. p. 38
+            authority:
+              auth: [koninck]
+              pages: 38
+          material:
+          - labels: von Phillips beschriebene Original-Exemplare im British Museum
+            notes: Formerly the Gilbertson collection.
+          occurrences:
+          - horizon: kohlenkalk
+            locality: bolland
+          - horizon: kohlenkalk
+            locality: tournay
+            tentative: [locality]
+            notes: Doubtful according to De Koninck.
+          notes: |
+            "(?)" in the list of the group (p. 352); p. 357: it might
+            better form a group of its own. "P. inflatus Gilbertson" in
+            the list on p. 351.
+        - taxon: acutus_sowerby.g.b_1828
+          citedAs: Pentatrematites acutus Sowerby
+          pages: 358
+          synonyms:
+          - taxon: acutus_sowerby.g.b_1828
+            citedAs: Pentremites acutus (Gilbertson) Sowerby. Zool. Journ. III. 89. tab. 33. fig. 6
+            authority:
+              auth: [sowerby.g.b]
+              pages: 89
+              illustrations:
+              - plate: 33
+                figures: 6
+            parents:
+            - taxon: pentremites
+          - taxon: acutus_sowerby.g.b_1828
+            citedAs: Phillips Yorkshire II. 207. fig. 4. 5.
+            authority:
+              auth: [phillips.j]
+              pages: 207
+              illustrations:
+              - figures: [4, 5]
+            parents:
+            - taxon: pentremites
+          material:
+          - labels: von Phillips abgebildete Original-Exemplare im British Museum
+            notes: Formerly the Gilbertson collection.
+          occurrences:
+          - horizon: kohlenkalk
+            locality: bolland
+        - taxon: orbignyanus_koninck_1842
+          provisional: true
+          citedAs: Pentatrematites Orbignyanus (De Koninck?)
+          pages: 358
+          synonyms:
+          - taxon: orbignyanus_koninck_1842
+            citedAs: Pentremites Orbignyanus De Koninck Anim. foss. du terr. Carbonif. de Belgique p. 37. Pl. E. fig. 4. a-e. (?)
+            authority:
+              auth: [koninck]
+              pages: 37
+              illustrations:
+              - plate: E
+                figures: 4
+            tentative: true
+            parents:
+            - taxon: pentremites
+          illustrations:
+          - plate: VII
+            figures: 16
+          occurrences:
+          - horizon: kohlenkalk
+            locality: tournay
+          notes: |
+            "? P. Orbignyanus" in the list of the group (p. 352). Described
+            from Roemer's own numerous Tournay specimens. Pp. 359-360: De
+            Koninck's original in the École des mines, Paris, seen
+            afterwards, is a different thing and agrees with P. Pailleti;
+            the name is either to be carried over to the Tournay species
+            described here, or that species needs a new name. None is
+            given.
+      - taxon: elliptici_roemer.f_1851
+        rank: Group
+        new: true
+        citedAs: Elliptici
+        pages: 352
+        type:
+          taxon: ellipticus_sowerby.g.b_1825
+          citedAs: P. ellipticus
+          parents:
+          - taxon: pentatrematites
+        notes: '"2."; "Typus: P. ellipticus". Heading p. 360.'
+        children:
+        - taxon: ellipticus_sowerby.g.b_1825
+          citedAs: Pentatrematites ellipticus Sowerby
+          pages: 360
+          synonyms:
+          - taxon: ellipticus_sowerby.g.b_1825
+            citedAs: Pentremites ellipticus Sowerby im Zool. Journ. Vol. II. p. 318. t. XI. fig. 4
+            authority:
+              source: 1825a_sowerby.g.b
+              pages: 318
+              illustrations:
+              - plate: XI
+                figures: 4
+            parents:
+            - taxon: pentremites
+          - taxon: ellipticus_sowerby.g.b_1825
+            citedAs: Phillips Yorksh. Vol. II. p. 207. Pl. III. fig. 6-8
+            authority:
+              auth: [phillips.j]
+              pages: 207
+              illustrations:
+              - plate: III
+                figures:
+                - [6, 8]
+            parents:
+            - taxon: pentremites
+          - taxon: ellipticus_sowerby.g.b_1825
+            citedAs: Morris Cat. Brit. foss. p. 56
+            authority:
+              auth: [morris]
+              pages: 56
+            parents:
+            - taxon: pentremites
+          - taxon: ellipticus_sowerby.g.b_1825
+            citedAs: M'Coy, Synops. Carb. limest. Fossils of Irel. p. 174
+            authority:
+              auth: [mccoy]
+              pages: 174
+            parents:
+            - taxon: pentremites
+          - taxon: ellipticus_sowerby.g.b_1825
+            citedAs: M'Coy Brit. Palaeoz. foss. in the Mus. of the U. of Cambridge (1851) Part. II. p. 124
+            authority:
+              auth: [mccoy]
+              year: 1851
+              pages: 124
+            parents:
+            - taxon: pentremites
+          material:
+          - labels: zwei durch E. de Verneuil mitgetheilte Exemplare aus Yorkshire
+            count: 2
+            locality: yorkshire
+          - labels: Exemplare der Gilbertson'schen Sammlung in London
+          occurrences:
+          - horizon: kohlenkalk
+            locality: preston
+            notes: After Sowerby.
+          - horizon: kohlenkalk
+            locality: bolland
+            notes: After Phillips.
+          - horizon: kohlenkalk
+            locality: irland
+            notes: After M'Coy.
+          - horizon: kohlenkalk
+            locality: derbyshire
+            notes: After M'Coy.
+        - taxon: campanulatus_mccoy_1849
+          citedAs: Pentatrematites campanulatus M'Coy
+          pages: 361
+          synonyms:
+          - taxon: campanulatus_mccoy_1849
+            citedAs: Pentremites campanulatus M'Coy in Ann. nat. hist. 1849 p. 249
+            authority:
+              auth: [mccoy]
+              year: 1849
+              pages: 249
+            parents:
+            - taxon: pentremites
+          - taxon: campanulatus_mccoy_1849
+            citedAs: Brit. Palaeoz. foss. in the geol. Mus. of the University of Cambridge. Part. II. p. 123. Pl. 3. D. fig. 9
+            authority:
+              auth: [mccoy]
+              pages: 123
+              illustrations:
+              - plate: 3 D
+                figures: 9
+            parents:
+            - taxon: pentremites
+          illustrations:
+          - plate: VIII
+            figures: 4
+            notes: '"Copie nach M''Coy".'
+          occurrences:
+          - horizon: kohlenkalk
+            locality: derbyshire
+            notes: After M'Coy; his material in the Cambridge University collection.
+          notes: Known to Roemer only from M'Coy's description and figure.
+        - taxon: angulatus_sowerby.g.b_1828
+          citedAs: Pentatrematites angulatus Sowerby
+          pages: 362
+          synonyms:
+          - taxon: angulatus_sowerby.g.b_1828
+            citedAs: Pentremites angulatus Sowerby im Zool. Journ. III, 89,; Sup. t. 33. fig. 6
+            authority:
+              auth: [sowerby.g.b]
+              pages: 89
+              illustrations:
+              - plate: 33
+                figures: 6
+            parents:
+            - taxon: pentremites
+            notes: The same plate and figure as printed for P. acutus.
+          - taxon: angulatus_sowerby.g.b_1828
+            citedAs: Phillips Yorksh. II. 207. t. 2. fig. 13
+            authority:
+              auth: [phillips.j]
+              pages: 207
+              illustrations:
+              - plate: 2
+                figures: 13
+            parents:
+            - taxon: pentremites
+          occurrences:
+          - horizon: kohlenkalk
+            locality: bolland
+          notes: No specimen seen.
+        - taxon: oblongus_sowerby.g.b_1828
+          citedAs: Pentatrematites oblongus Sowerby
+          pages: 362
+          synonyms:
+          - taxon: oblongus_sowerby.g.b_1828
+            citedAs: Pentremites oblongus Sowerby im Zool. Journ. III. 90. sup. t. 33. fig. 3. 4.
+            authority:
+              auth: [sowerby.g.b]
+              pages: 90
+              illustrations:
+              - plate: 33
+                figures: [3, 4]
+            parents:
+            - taxon: pentremites
+          - taxon: oblongus_sowerby.g.b_1828
+            citedAs: Phillips Yorkshire II. 207
+            authority:
+              auth: [phillips.j]
+              pages: 207
+            parents:
+            - taxon: pentremites
+          material:
+          - labels: Exemplar des Bonner Museums
+            count: 1
+          occurrences:
+          - horizon: kohlenkalk
+            locality: bolland
+        - taxon: orbicularis_sowerby.g.b_1834
+          citedAs: Pentatrematites orbicularis Sowerby
+          pages: 363
+          synonyms:
+          - taxon: orbicularis_sowerby.g.b_1834
+            citedAs: Pentremites orbicularis Sowerby im Zool. Journ. V. 456. Sup. t. 33. fig. 5
+            authority:
+              auth: [sowerby.g.b]
+              pages: 456
+              illustrations:
+              - plate: 33
+                figures: 5
+            parents:
+            - taxon: pentremites
+          - taxon: orbicularis_sowerby.g.b_1834
+            citedAs: Phillips Yorkshire II. 207. t. III. fig. 9
+            authority:
+              auth: [phillips.j]
+              pages: 207
+              illustrations:
+              - plate: III
+                figures: 9
+            parents:
+            - taxon: pentremites
+          material:
+          - labels: von Phillips beschriebene Original-Exemplare
+          occurrences:
+          - horizon: kohlenkalk
+            locality: bolland
+        - taxon: granulatus_roemer.f_1851
+          new: true
+          citedAs: Pentatrematites granulatus n. sp.
+          pages: 363
+          synonyms:
+          - taxon: elegans_conrad.t.a_1842
+            citedAs: Nucleocrinus elegans
+            authority:
+              source: 1842_conrad.t.a
+            tentative: true
+            parents:
+            - taxon: nucleocrinus
+            notes: |
+              P. 390: "vielleicht" identical, the stated locality (Upper
+              Silurian of western New York) resting on a mix-up.
+          material:
+          - labels: verkieselter Steinkern
+            count: 1
+            notes: '"aus derselben Gegend" as Troost''s specimens.'
+          - labels: vollständige Exemplare in der Sammlung des Prof. Troost in Nashville
+            holder: Troost
+            locality: shelbyville
+            notes: Labelled with the species name adopted here.
+          illustrations:
+          - plate: VI
+            figures: 13
+            of: verkieselter Steinkern
+          occurrences:
+          - locality: shelbyville
+            notes: Given by Troost.
+          - horizon: kohlenkalk
+            locality: allen-county
+            notes: Oral communication of Dr. Shumard.
+          notes: |
+            The epithet is the one on Troost's labels (p. 364). The text on
+            p. 364 cites the figure as Taf. VI Fig. 13, as the heading and
+            the plate explanation do.
+        - taxon: derbiensis_sowerby.g.b_1825
+          citedAs: Pentatrematites Derbiensis Sowerby
+          pages: 364
+          synonyms:
+          - taxon: derbiensis_sowerby.g.b_1825
+            citedAs: Pentremites Derbiensis Sowerby im Zool. Journ. Vol. II. p. 316
+            authority:
+              source: 1825a_sowerby.g.b
+              pages: 316
+            parents:
+            - taxon: pentremites
+          - taxon: derbiensis_sowerby.g.b_1825
+            citedAs: Phillips Yorksh. Vol. II. p. 207. t. III. p. 10
+            authority:
+              auth: [phillips.j]
+              pages: 207
+              illustrations:
+              - plate: III
+                figures: 10
+            parents:
+            - taxon: pentremites
+            notes: '"p. 10" is taken as fig. 10; p. 365 cites "Pl. II. Fig. 16".'
+          - taxon: derbiensis_sowerby.g.b_1825
+            citedAs: Morris Cat. Brit. foss.
+            authority:
+              auth: [morris]
+            parents:
+            - taxon: pentremites
+          - taxon: derbiensis_sowerby.g.b_1825
+            citedAs: M'Coy Brit. Palaeoz. foss. in the Mus. of the U. of Cambridge. (1851.) Part. II. p. 124
+            authority:
+              auth: [mccoy]
+              year: 1851
+              pages: 124
+            parents:
+            - taxon: pentremites
+          material:
+          - labels: durch E. de Verneuil mitgetheiltes Exemplar
+            count: 1
+          occurrences:
+          - horizon: kohlenkalk
+            locality: grassington
+        - taxon: crenulatus_roemer.f_1851
+          new: true
+          citedAs: Pentatrematites crenulatus n. sp.
+          pages: 366
+          illustrations:
+          - plate: VII
+            figures: 15
+          occurrences:
+          - horizon: kohlenkalk
+            locality: tournay
+          notes: |
+            "P. crenatus n. sp." in the list on p. 350. About half of more
+            than 100 Pentatrematiten from Tournay before Roemer.
+        - taxon: obliquatus_roemer.f_1851
+          new: true
+          provisional: true
+          citedAs: Pentatrematites obliquatus n. sp.
+          pages: 367
+          material:
+          - labels: Gabelstück von Greenville im Staate Indiana
+            locality: greenville
+            horizon: kohlenkalk
+          - labels: vollständige Exemplare in der Sammlung der Hrn. Yandell und Shumard in Louisville
+            holder: Yandell und Shumard
+          illustrations:
+          - plate: VI
+            figures: 11
+            of: Gabelstück von Greenville im Staate Indiana
+          occurrences:
+          - horizon: kohlenkalk
+            locality: greenville
+          notes: |
+            "(?)" in the list of the group, "vielleicht Typus einer eigenen
+            Familie" (p. 352); p. 367: perhaps better a group of its own.
+            Shumard's unpublished name "P. occidentalis" for it is not
+            adopted (pp. 367-368).
+        - taxon: norwoodi_owen.d.d_shumard_1850
+          citedAs: Pentremites Norwoodi
+          authority:
+            auth: [owen.d.d, shumard]
+            year: 1850
+            pages: 64
+            illustrations:
+            - plate: VII
+              figures: 13
+          pages: 391
+          occurrences:
+          - horizon: kohlenkalk
+            locality: burlington
+          - horizon: kohlenkalk
+            locality: augusta
+          - horizon: kohlenkalk
+            locality: oquawka
+          notes: |
+            Nachtrag (pp. 391-392): four species of Owen and Shumard,
+            Journal of the Academy of Natural Sciences of Philadelphia, New
+            Series Vol. II Part I, 1850, pp. 57-69, Pl. VII, placed from the
+            descriptions and figures alone.
+        - taxon: melo_owen.d.d_shumard_1850
+          citedAs: Pentremites melo
+          authority:
+            auth: [owen.d.d, shumard]
+            year: 1850
+            pages: 65
+            illustrations:
+            - plate: VII
+              figures: 14
+          pages: 391
+          occurrences:
+          - horizon: kohlenkalk
+            locality: burlington
+      - taxon: truncati_roemer.f_1851
+        rank: Group
+        new: true
+        citedAs: Truncati
+        pages: 352
+        type:
+          taxon: pailleti_verneuil_1844
+          citedAs: P. Pailleti
+          parents:
+          - taxon: pentatrematites
+        notes: '"3."; "Typus: P. Pailleti". Heading p. 368.'
+        children:
+        - taxon: pailleti_verneuil_1844
+          citedAs: Pentatrematites Pailleti
+          authority: null
+          pages: 368
+          synonyms:
+          - taxon: pailleti_verneuil_1844
+            citedAs: Pentremites Pailleti de Verneuil in Bullet. soc. géol. de Fr. 1844. I. 213. Pl. III. fig. 4, 5
+            authority:
+              auth: [verneuil]
+              year: 1844
+              pages: 213
+              illustrations:
+              - plate: III
+                figures: [4, 5]
+            parents:
+            - taxon: pentremites
+            notes: The plate number is hard to read in the scan ("11" or "III").
+          - taxon: pailleti_verneuil_1844
+            citedAs: d'Archiac et de Verneuil ibidem II, 1845. 479. Pl. XV. fig. 10. 11.
+            authority:
+              auth: [archiac, verneuil]
+              year: 1845
+              pages: 479
+              illustrations:
+              - plate: XV
+                figures: [10, 11]
+            parents:
+            - taxon: pentremites
+          - taxon: pailleti_verneuil_1844
+            citedAs: Pentremitidea Pailleti d'Orbigny Prodrome Pal. stratigr. I. 1849. p. 102
+            authority:
+              auth: [orbigny]
+              year: 1849
+              pages: 102
+            parents:
+            - taxon: pentremitidea
+          - taxon: orbignyanus_koninck_1842
+            citedAs: P. Orbignyanus
+            authority:
+              auth: [koninck]
+            tentative: true
+            parents:
+            - taxon: pentremites
+            notes: |
+              Pp. 359-360, 369: De Koninck's original specimen only, which
+              Roemer suspects is a Spanish P. Pailleti with a wrong
+              locality.
+          material:
+          - labels: mehrere von de Verneuil mitgetheilte Exemplare
+            locality: ferrones
+          - labels: Exemplar des Hrn. Dr. Krantz aus dem devonischen Kalke der Eifel
+            count: 1
+            holder: Krantz
+            locality: eifel
+            horizon: kalk-der-eifel
+            notes: Not quite complete; the only Pentatrematit so far known from the Eifel limestone.
+          illustrations:
+          - plate: VII
+            figures: 17
+          occurrences:
+          - horizon: devonisch
+            locality: ferrones
+          notes: '"P. Pailletii de Verneuil" in the list on p. 350.'
+        - taxon: schultzii_verneuil_archiac_1845
+          citedAs: Pentatrematites Schultzii Vern. et d'Archiac
+          pages: 369
+          synonyms:
+          - taxon: schultzii_verneuil_archiac_1845
+            citedAs: Pentremites Schultzii de Verneuil et d'Archiac, Note sur les foss. du terr. paléoz. des Asturies im Bullet. soc. géol. de France. 2. Sér. Vol. II. 1844-1845. p. 479. Pl. XV. fig. 12. a, b. fig. 13. a, b.
+            authority:
+              auth: [verneuil, archiac]
+              year: 1845
+              pages: 479
+              illustrations:
+              - plate: XV
+                figures: [12, 13]
+            parents:
+            - taxon: pentremites
+          - taxon: schultzii_verneuil_archiac_1845
+            citedAs: Pentremitidea Schultii d'Orbigny Prodr. Paléont. stratigr. I. 102
+            authority:
+              auth: [orbigny]
+              pages: 102
+            parents:
+            - taxon: pentremitidea
+          material:
+          - labels: mehrere von de Verneuil herrührende Exemplare
+          illustrations:
+          - plate: VII
+            figures: 18
+          occurrences:
+          - horizon: devonisch
+            locality: ferrones
+          notes: |
+            The heading cites "Taf. VI. Fig. 18" in the OCR and Taf. VII in
+            the scan; the plate explanation has it on Taf. VII.
+        - openTaxon: pentatrematites-sp-ind-louisville_roemer.f_1851
+          designation: P. sp. ind. von Louisville
+          pages: 375
+          occurrences:
+          - horizon: devonisch
+            locality: louisville
+          notes: |
+            Listed in the group on p. 352 and among the Devonian species on
+            p. 350; p. 375: several specimens, too poorly preserved for a
+            diagnosis, near P. Pailleti.
+        - taxon: pentangularis_miller.j.s_1821
+          provisional: true
+          citedAs: Pentatrematites pentangularis Bronn
+          authority:
+            auth: [bronn.h.g]
+          pages: 371
+          synonyms:
+          - taxon: pentangularis_miller.j.s_1821
+            citedAs: Pentatrematites pentangularis Bronn Index Pal. I. 946
+            authority:
+              auth: [bronn.h.g]
+              pages: 946
+          - taxon: pentangularis_miller.j.s_1821
+            citedAs: Platycrinites pentangularis Miller Nat. hist. Crinoid. p. 83. (e. icone)
+            authority:
+              source: 1821_miller.j.s
+              pages: 83
+            parents:
+            - taxon: platycrinites
+          - taxon: pentangularis_miller.j.s_1821
+            citedAs: Encrinites pentangularis Schloth. Petrefk. III. 97. t. 26. fig. 5. (Copie nach Miller)
+            authority:
+              auth: [schlotheim]
+              pages: 97
+              illustrations:
+              - plate: 26
+                figures: 5
+            parents:
+            - taxon: encrinites
+          - taxon: pentagonalis_sowerby.g.b_1834
+            citedAs: Pentremites pentagonalis Gilbertson im Sow. Zool. Journ. V. 457. t. 33. fig. 7
+            authority:
+              auth: [gilbertson]
+              in: [sowerby.g.b]
+              pages: 457
+              illustrations:
+              - plate: 33
+                figures: 7
+            parents:
+            - taxon: pentremites
+          - taxon: pentagonalis_sowerby.g.b_1834
+            citedAs: Phillips Yorkshire II. 207
+            authority:
+              auth: [phillips.j]
+              pages: 207
+            parents:
+            - taxon: pentremites
+          non:
+          - taxon: pentagonalis_sowerby.g.b_1834
+            citedAs: Pentremites pentagonalis Forbes im Mem. Geol. Surv. Vol. II. Part. II. p. 529
+            authority:
+              source: 1848b_forbes
+              pages: 529
+            parents:
+            - taxon: pentremites
+          material:
+          - labels: Gilbertson'sches Originalexemplar in dem British Museum
+            count: 1
+          occurrences:
+          - horizon: kohlenkalk
+            locality: bolland
+          notes: |
+            "(?)" in the list of the group (p. 352). The synonymy ends
+            "Vgl. Codaster acutus M'Coy", with the two M'Coy citations
+            entered under Codonaster acutus.
+      - taxon: clavati_roemer.f_1851
+        rank: Group
+        new: true
+        citedAs: Clavati
+        pages: 352
+        type:
+          taxon: reinwardtii_troost_1835
+          citedAs: P. Reinwardtii
+          parents:
+          - taxon: pentatrematites
+        notes: '"4."; "Typus und einzige Art: P. Reinwardtii". Heading p. 372.'
+        children:
+        - taxon: reinwardtii_troost_1835
+          citedAs: Pentatrematites Reinwardtii Troost
+          pages: 372
+          synonyms:
+          - taxon: reinwardtii_troost_1835
+            citedAs: Pentremites Reinwardtii Troost in Transact. of the geolog. soc. of Pennsylvania Vol. I. Part. II. p. 224 sq. Pl. X.
+            authority:
+              auth: [troost]
+              pages: 224
+              illustrations:
+              - plate: X
+            parents:
+            - taxon: pentremites
+          - taxon: reinwardtii_troost_1835
+            citedAs: idem in Sixth Geological Report on the State of Tennessee. Nashville 1841. p. 14
+            authority:
+              auth: [troost]
+              year: 1841
+              pages: 14
+            parents:
+            - taxon: pentremites
+          - taxon: reinwardtii_troost_1835
+            citedAs: F. Roemer in Leonh. et Bronn Jahrb. 1848. p. 296
+            authority:
+              auth: [roemer.f]
+              year: 1848
+              pages: 296
+            parents:
+            - taxon: pentremites
+          material:
+          - labels: etwa 100 Exemplare, darunter mehrere von Troost selbst erhaltene
+            locality: brownsport
+            horizon: ober-silurisch
+          - labels: ungewöhnlich grosses vollständiges Exemplar
+            count: 1
+          illustrations:
+          - plate: VI
+            figures: 12
+            of: ungewöhnlich grosses vollständiges Exemplar
+          occurrences:
+          - horizon: ober-silurisch
+            locality: brownsport
+            notes: |
+              Marly beds equated with the Niagara group (the Niagara shale
+              of New York) and the English Wenlock limestone (p. 373).
+          notes: |
+            The heading cites "Taf. VI. Fig. 13. a, b, c."; the plate
+            explanation gives fig. 12 a-c for this species and fig. 13 for
+            P. granulatus. Troost's first paper is dated 1835 on p. 326,
+            with Pl. X Fig. 1-12.
+      - taxon: globosus_say_1825
+        citedAs: Pentremites globosus Say
+        pages: 374
+        synonyms:
+        - taxon: globosus_say_1825
+          citedAs: Say im Journ. of the Acad. of nat. Philad. Vol. IV. Nro. 9
+          authority:
+            source: 1825a_say
+        - taxon: globosus_say_1825
+          citedAs: Sowerby Zool. Journ. II. p. 314
+          authority:
+            auth: [sowerby.g.b]
+            pages: 314
+        - taxon: globosus_say_1825
+          citedAs: Sillim. Americ. Journ. Vol. II. p. 36
+          authority:
+            source: 1820_say
+            pages: 36
+        - taxon: globosus_say_1825
+          citedAs: Morris Catal. Brit. foss. p. 56
+          authority:
+            auth: [morris]
+            pages: 56
+        - taxon: globosus_say_1825
+          citedAs: Bronn Index Pal. I. 945
+          authority:
+            auth: [bronn.h.g]
+            pages: 945
+        occurrences:
+        - horizon: kohlenkalk
+          locality: bristol
+          notes: After Morris.
+        notes: |
+          "Anhang. Unvollständig gekannte und deshalb den angenommenen
+          Gruppen nicht eingeordnete Arten" (pp. 374-375), nos. 1-5, under
+          "Pentremites" (no. 5 "Pentatrematites"). Known only from Say's
+          diagnosis.
+      - taxon: dutertrii_unknown_1844
+        citedAs: Pentremites Dutertrii
+        authority: null
+        pages: 374
+        occurrences:
+        - horizon: devonisch
+        notes: |
+          Cited from L'Institut, 1. Sect., XII. année 1844, nro. 539-559,
+          p. 216, after Leonh. und Bronn's Jahrb. 1844 p. 711. "Not named by
+          de Verneuil", correcting the list on p. 350, which has it among
+          the Devonian species.
+      - taxon: astraeformis_austin.t_austin.t.j_1842
+        citedAs: Pentremites astraeformis. Austin
+        authority:
+          source: 1842_austin.t_austin.t.j
+          pages: 111
+        pages: 374
+        occurrences:
+        - horizon: kohlenkalk
+          locality: yorkshire
+      - taxon: ovalis_sandberger_1842
+        citedAs: Pentrimites ovalis. Sandberger
+        authority:
+          auth: [sandberger]
+          year: 1842
+          pages: 396
+        nudum: true
+        pages: 374
+        occurrences:
+        - horizon: devonisch
+          locality: vilmar
+        notes: |
+          "Bisher blosser Name ohne Beschreibung und Abbildung." Cited from
+          Leonh. und Bronn's Jahrb. 1842. The first letter of the epithet is
+          blurred in the scan. The list on p. 350 has "P. planus Sandberger
+          sp. ined." among the Devonian species and no P. ovalis Sandberger.
+      - taxon: gracilis_steininger_1849
+        questionable: true
+        citedAs: Pentatrematites gracilis
+        authority:
+          auth: [steininger]
+          year: 1849
+          pages: 19
+        pages: 374
+        occurrences:
+        - locality: pelm
+          tentative: [locality]
+        notes: |
+          Pp. 374-375: Steininger's words make no sense of a Pentatrematit,
+          and the fossil is presumed to belong to another, unrecognisable
+          genus. Cited from the Jahresbericht of the Gymnasium at Trier,
+          1848-49.
+      - taxon: laterniformis_owen.d.d_shumard_1850
+        citedAs: Pentremites laterniformis
+        authority:
+          auth: [owen.d.d, shumard]
+          year: 1850
+          pages: 66
+          illustrations:
+          - plate: VII
+            figures: 15
+        pages: 392
+        occurrences:
+        - horizon: kohlenkalk
+          locality: mill-creek
+        notes: Nachtrag; no group stated, it recalls P. obliquatus.
+      - taxon: stelliformis_owen.d.d_shumard_1850
+        citedAs: Pentremites stelliformis
+        authority:
+          auth: [owen.d.d, shumard]
+          year: 1850
+          pages: 67
+          illustrations:
+          - plate: VII
+            figures: 16
+        pages: 392
+        occurrences:
+        - horizon: kohlenkalk
+          locality: burlington
+        notes: |
+          Nachtrag; no group stated. Like P. inflatus in outward form;
+          their identity is left open.
+    - taxon: elaeacrinus
+      new: true
+      citedAs: Elaeacrinus n. gen.
+      pages: 379
+      type:
+        taxon: verneuilii_troost_1841
+        citedAs: Pentremites Verneuilii Troost
+        authority:
+          auth: [troost]
+        parents:
+        - taxon: pentremites
+        fixation: originalDesignation
+      synonyms:
+      - taxon: olivanites
+        citedAs: Olivanites
+        authority:
+          auth: [troost]
+          year: 1850
+          pages: 62
+        nudum: true
+        notes: |
+          P. 380: published as a bare name without generic character, so
+          with no claim to priority; it would still have been adopted had
+          it not been wrongly formed.
+      notes: |
+        Treated pp. 375-381; "zum Typus einer neuen Gattung" p. 375, "den
+        Typus" p. 379, with the Latin diagnosis. "Die einzige bekannte Art."
+        Dated "n. gen. 1851" on p. 389.
+      children:
+      - taxon: verneuilii_troost_1841
+        citedAs: Elaeacrinus Verneuilii
+        authority: null
+        pages: 379
+        synonyms:
+        - taxon: verneuilii_troost_1841
+          citedAs: Pentremites Verneuilii Troost Sixth Report on the geology of the State of Tennessee Nashville 1841 p. 14
+          authority:
+            auth: [troost]
+            year: 1841
+            pages: 14
+          parents:
+          - taxon: pentremites
+        - taxon: verneuilii_troost_1841
+          citedAs: Pentremites Verneuilii (Beadle) d'Orbigny Prodrome de Pal. stratigr. I. 102
+          authority:
+            auth: [orbigny]
+            pages: 102
+          parents:
+          - taxon: pentremites
+        - taxon: verneuilii_troost_1841
+          citedAs: 'Olivanites Verneuilii Troost in: A list of the fossil Crinoids of Tennessee'
+          authority:
+            auth: [troost]
+            year: 1850
+            pages: 62
+          parents:
+          - taxon: olivanites
+          notes: |
+            In Proceedings of the American Association for the Advancement
+            of Science, Sec. Meeting held at Cambridge, Boston, 1850.
+        - taxon: globosus_troost_1850
+          citedAs: Olivanites globosus Troost
+          authority:
+            auth: [troost]
+            year: 1850
+          tentative: true
+          parents:
+          - taxon: olivanites
+          notes: 'P. 380: "sehr wahrscheinlich" rounder varieties.'
+        material:
+        - labels: etwa 30 Exemplare
+        - labels: Exemplar von Louisville
+          count: 1
+          locality: louisville
+        - labels: durch Hr. Dr. Dunker in Cassel mitgetheiltes Exemplar
+          count: 1
+          holder: Dunker
+          notes: The one showing the plates of the summit (p. 378); fig. 1 e.
+        illustrations:
+        - plate: VIII
+          figures: 1
+          of: Exemplar von Louisville
+        occurrences:
+        - horizon: devonisch
+          locality: louisville
+          notes: The uppermost beds of the section on the right bank.
+        - horizon: devonisch
+          locality: columbus
+        - horizon: devonisch
+          locality: sandusky
+          notes: Collected by Saemann.
+        notes: |
+          The heading cites fig. 1 a-d; the plate explanation has a-e, of
+          which a-c are stated to be of the Louisville specimen. Whether
+          the Dunker specimen is among the "etwa 30" is not said.
+    - taxon: codonaster
+      citedAs: Codonaster M'Coy 1849
+      authority:
+        auth: [mccoy]
+        year: 1849
+      pages: 381
+      notes: |
+        "Emend. pro Codaster" (footnote, p. 381). Treated pp. 381-386;
+        Latin diagnosis pp. 384-385. M'Coy's genus cited as Annals and
+        Magaz. of nat. hist. Second Ser. Vol. III. 1849, p. 250.
+      children:
+      - taxon: acutus_mccoy_1849
+        citedAs: Codonaster acutus M'Coy
+        pages: 385
+        synonyms:
+        - taxon: acutus_mccoy_1849
+          citedAs: Codaster acutus M'Coy, Annals and Mag. of nat. hist. Sec. Ser. Vol. III. 1849. 250. 251.
+          authority:
+            auth: [mccoy]
+            year: 1849
+            pages: [250, 251]
+          parents:
+          - taxon: codaster
+        - taxon: acutus_mccoy_1849
+          citedAs: British Palaeoz. foss. in the geol. Mus. of the University of Cambridge Part. II. p. 123. Pl. 3. D. fig. 7
+          authority:
+            auth: [mccoy]
+            pages: 123
+            illustrations:
+            - plate: 3 D
+              figures: 7
+          parents:
+          - taxon: codaster
+        - taxon: pentagonalis_sowerby.g.b_1834
+          citedAs: Pentremites pentagonalis Forbes Mem. of the geol. Serv. of Great. Brit. vol. II. Part. 2. p. 529
+          authority:
+            source: 1848b_forbes
+            pages: 529
+          parents:
+          - taxon: pentremites
+          non:
+          - taxon: pentangularis_miller.j.s_1821
+            citedAs: Pentremites pentangularis G. Sowerby, Phillips etc.
+            authority:
+              auth: [sowerby.g.b, phillips.j]
+            parents:
+            - taxon: pentremites
+        material:
+        - labels: mehrere durch J. Ewald und E. de Verneuil mitgetheilte Exemplare aus dem Kohlenkalke von Yorkshire
+          locality: yorkshire
+          horizon: kohlenkalk
+        - labels: einzelnes Exemplar der Gilbertson'schen Sammlung im British Museum
+          count: 1
+          notes: With a nearly square summit face.
+        illustrations:
+        - plate: VIII
+          figures: 2
+        occurrences:
+        - horizon: kohlenkalk
+          locality: bolland
+        notes: |
+          Also listed: "Astrocrinites sp.", Cumberland's fossil (Reliq.
+          diluviana 1826), identical according to an oral communication of
+          de Verneuil.
+      - taxon: trilobatus_mccoy_1849
+        citedAs: Codonaster trilobatus M'Coy
+        pages: 386
+        synonyms:
+        - taxon: trilobatus_mccoy_1849
+          citedAs: Codaster trilobatus M'Coy. in Ann. of. nat. hist. Sec. Ser. Vol. III. p. 251
+          authority:
+            auth: [mccoy]
+            pages: 251
+          parents:
+          - taxon: codaster
+        - taxon: trilobatus_mccoy_1849
+          citedAs: Description of the British Palaeoz. foss. in the geol. Museum of the University of Cambridge by F. M'Coy. Part. II. (1851.) p. 123. Pl. 3. D. fig. 8
+          authority:
+            auth: [mccoy]
+            year: 1851
+            pages: 123
+            illustrations:
+            - plate: 3 D
+              figures: 8
+          parents:
+          - taxon: codaster
+        illustrations:
+        - plate: VIII
+          figures: 3
+          notes: '"Copie nach M''Coy".'
+        occurrences:
+        - horizon: kohlenkalk
+          locality: derbyshire
+        notes: |
+          No specimen seen; its distinctness from C. acutus is all but
+          doubted.
+  - taxon: cystideen
+    rank: Family
+    pages: 388
+    notes: |
+      Named only as one of the three families and compared with the
+      Blastoideen (pp. 387-388); Echinosphaerites, Pseudocrinus,
+      Apiocystites and Prunocystites are named in the comparison.
