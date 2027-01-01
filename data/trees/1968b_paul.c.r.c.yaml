@@ -59,7 +59,7 @@ taxonomies:
             - taxon: monobrachiolata_paul.c.r.c_1967
       - taxon: rhombiferidae
         children:
-        - taxon: rhombifera
+        - taxon: rhombifera_barrande_1867
           children:
           - taxon: bohemica_barrande_1867
       - taxon: pleurocystitidae
