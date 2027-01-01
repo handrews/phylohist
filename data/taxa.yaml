@@ -14297,8 +14297,10 @@ rhodocrinites:
 rhodocrinus:
   name: Rhodocrinus
   altSpellingOf: rhodocrinites
-rhombifera:
+rhombifera_barrande_1867:
   name: Rhombifera
+  needsQualification: true
+  rank: genus
   authority:
     auth: [barrande]
     year: 1867

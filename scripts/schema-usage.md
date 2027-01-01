@@ -484,13 +484,13 @@ property.
 | `name` | 3233 | 100.0% |
 | `authority` | 2970 | 91.9% |
 | `/if.authority` | 2969 | 100.0% |
-| `rank` | 1329 | 41.1% |
+| `rank` | 1330 | 41.1% |
 | `notes` | 323 | 10.0% |
 | `altSpellingOf` | 172 | 5.3% |
 | `lang` | 99 | 3.1% |
 | `originalParent` | 67 | 2.1% |
 | `vulgarSpellingOf` | 46 | 1.4% |
-| `needsQualification` | 35 | 1.1% |
+| `needsQualification` | 36 | 1.1% |
 | `latinSpellingOf` | 29 | 0.9% |
 | `altRankOf` | 27 | 0.8% |
 | `homonym` | 20 | 0.6% |
@@ -713,7 +713,7 @@ property.
 
 ### `phylogeny#/$defs/rank`
 
-29 of 33 members used, 2371 occurrences.
+29 of 33 members used, 2372 occurrences.
 
 | value | count |
 |---|---|
@@ -721,7 +721,7 @@ property.
 | `'Class'` | 403 |
 | `'species'` | 386 |
 | `'Family'` | 341 |
-| `'genus'` | 233 |
+| `'genus'` | 234 |
 | `'variety'` | 103 |
 | `'Phylum'` | 75 |
 | `'Subphylum'` | 64 |
