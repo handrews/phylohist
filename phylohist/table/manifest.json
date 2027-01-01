@@ -4199,7 +4199,7 @@
     "authors": [
      "Baer"
     ],
-    "in": "Nova acta physico-medica Academiae Caesareae Leopoldino-Carolinae Naturae Curiosum\n",
+    "in": "Nova acta physico-medica Academiae Caesareae Leopoldino-Carolinae Naturae Curiosum",
     "number": "Part 2",
     "title": "Beiträge zur Kenntniss der Niedern Thiere",
     "volume": 13,
@@ -6381,6 +6381,36 @@
    "inconsistencies": [],
    "material": {},
    "tree": true
+  },
+  "1854_roemer.f": {
+   "acts": {},
+   "audit": {
+    "state": "unaudited"
+   },
+   "citation": {
+    "authors": [
+     "Roemer"
+    ],
+    "in": "H. G. Bronn's Lethaea geognostica oder Abbildung und Beschreibung der für die Gebirgs-Formationen bezeichnendsten Versteinerungen, 3rd.",
+    "title": "Palaeo-Lethaea: II. Theil. Kohlen-Periode (Silur-, Devon-, Kohlen- und Zechstein-Formation)",
+    "year": 1854
+   },
+   "claims": {},
+   "coverage": {
+    "illustrations": null,
+    "material": null,
+    "newTaxa": null,
+    "occurrences": null,
+    "phylogeny": null,
+    "skeleton": null,
+    "synonymy": null,
+    "types": null
+   },
+   "derived": {},
+   "derivedCoverage": {},
+   "inconsistencies": [],
+   "material": {},
+   "tree": false
   },
   "1854a_billings": {
    "acts": {

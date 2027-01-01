@@ -253,9 +253,13 @@ lehrbuch:
   - siebold
   - stannius
 leopoldo:
-  name: >
+  name: >-
     Nova acta physico-medica Academiae Caesareae Leopoldino-Carolinae
     Naturae Curiosum
+leth-geog-3rd:
+  name: >-
+    H. G. Bronn's Lethaea geognostica oder Abbildung und Beschreibung
+    der für die Gebirgs-Formationen bezeichnendsten Versteinerungen, 3rd.
 lethaea-suecica:
   name: Lethaea Suecica
 lethaia:

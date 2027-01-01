@@ -1742,6 +1742,19 @@
   - müller.j.p
   identifiers:
     url: https://www.google.com/books/edition/_/JOlAAAAAcAAJ
+1854_roemer.f:
+  title: >-
+    Palaeo-Lethaea: II. Theil. Kohlen-Periode
+    (Silur-, Devon-, Kohlen- und Zechstein-Formation)
+  book: leth-geog-3rd
+  pubDate:
+    year: 1854
+  authors:
+  - roemer.f
+  notes: >-
+    Pre-prints of irregular numbers of pages from 1852 to 1854, but
+    the exact page numbers and years are not known.  1854 is the most
+    widely accepted (ICZN) choice for a single year.
 1857_billings:
   book: geo-survey-canada
   chapter: Report of E. Billings, Esq., for the year 1856
